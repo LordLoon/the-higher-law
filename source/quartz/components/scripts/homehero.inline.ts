@@ -384,14 +384,20 @@ document.addEventListener("nav", () => {
   window.addCleanup(() => dark.removeEventListener("pointermove", move))
 })
 
-// Lamplighters' Board load-in: aim the rising lantern at the hanging one,
-// and keep repeat visits in a session short.
+// Lamplighters' Board load-in: move the quote carousel under the board,
+// aim the rising lantern at the hanging one, and keep repeat visits short.
 document.addEventListener("nav", () => {
-  const hero = document.querySelector<HTMLElement>(".thl-board-hero")
-  if (!hero) return
-  const fly = hero.querySelector<HTMLElement>(".thl-fly-lantern")
-  const hang = hero.querySelector<HTMLElement>(".thl-hang-lantern")
-  if (sessionStorage.getItem("thl-board-seen")) {
+  const quest = document.querySelector<HTMLElement>(".thl-quest")
+  if (!quest) return
+  const slot = document.querySelector<HTMLElement>("[data-thl-carousel-slot]")
+  const src = document.querySelector<HTMLElement>(".thl-carousel-src")
+  if (slot && src) {
+    while (src.firstChild) slot.appendChild(src.firstChild)
+  }
+  const fly = document.querySelector<HTMLElement>(".thl-fly-lantern")
+  const hang = quest.querySelector<HTMLElement>(".thl-hang-lantern")
+  const seen = sessionStorage.getItem("thl-board-seen")
+  if (seen) {
     document.body.classList.add("thl-quick-intro")
   } else if (fly && hang) {
     window.scrollTo(0, 0)

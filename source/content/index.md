@@ -3,21 +3,38 @@ title: The Higher Law
 description: "A Pathfinder Second Edition campaign in the Infernal Empire of Cheliax, Lamashan 4726 AR."
 ---
 
-<div class="thl-d1 thl-board">
-<div class="thl-d1-board">
-<a class="thl-d1-note n1" style="--r:-2.5deg;--i:0" href="./01-Campaign/Player-Introduction"><b>Read First</b>New members: the realm, the guild and the rules of the table. Ask the clerk if you cannot read.</a>
-<a class="thl-d1-note n2" style="--r:1.5deg;--i:1" href="./01-Campaign/Player-Introduction#character-creation"><b>Members Wanted</b>Level 2. Free Archetype. 30 gp, item level 1, and a reason to be here.</a>
-<a class="thl-d1-note n3 wax" style="--r:-1deg;--i:2" href="./09-Lamplighters/Kantaria-Board"><b>Contracts Posted</b>Escorts, bounties, clearings and stranger work. Pay rises with risk. Half on signing for some.</a>
-<a class="thl-d1-note n4" style="--r:2deg;--i:3" href="./05-Places/Kantaria/Kantaria"><b>Kantaria</b>Iomedae's holy town, a day's ride from Citadel Vadum. The garrison is larger than the town needs.</a>
-<a class="thl-d1-broadsheet" style="--r:0.8deg;--i:4" href="./08-History/Hellfire-Crisis"><b>THE WAR</b><i>Lamashan 4726 AR</i>Isger declares itself free; Cheliax has not answered. The Wall is finished. The Arch is sealed. Nidal calls its soldiers home. Molthune fights Nirmathas.</a>
-<a class="thl-d1-note n5" style="--r:-1.5deg;--i:5" href="./09-Lamplighters/The-Code"><b>The Code</b>I. Take the work, finish the work.<br/>II. Carry light, not banners.<br/>III. What the chapter knows, the chapter keeps.</a>
-<a class="thl-d1-note n6" style="--r:2.5deg;--i:6" href="./11-Rumors/"><b>Heard in the Taproom</b>None of it confirmed. All of it repeated.</a>
-<a class="thl-d1-note n7 crown" style="--r:-0.5deg;--i:7" href="./06-Factions/Hellknight-Orders/Order-of-the-Rack"><b>By Order of the Rack</b>All travelers must carry papers. Report the unlicensed, the unregistered and the unrepentant.</a>
-<a class="thl-d1-note n8" style="--r:1deg;--i:8" href="./00-Home/Your-Journey-So-Far"><b>Your Journey So Far</b>A map of where the road has taken you.</a>
-<a class="thl-d1-note n9" style="--r:-2deg;--i:9" href="./00-Home/Gallery"><b>Faces and Scenes</b>Portraits and paintings of the empire and its neighbors.</a>
-<button class="thl-d1-note n10 thl-random" style="--r:-2.5deg;--i:10" type="button"><b>Odd Job</b>Pull a notice at random.</button>
+<section class="thl-quest" aria-label="The Lamplighters' Board">
+<div class="thl-quest-top">
+<span class="thl-hang" aria-hidden="true"><span class="thl-hang-chain"></span><span class="thl-hang-lantern"><span class="thl-flame"></span></span></span>
+<p class="thl-quest-kicker">The Lamplighters ✦ Kantaria Outpost</p>
+<h1 class="thl-quest-title">The Higher Law</h1>
+<p class="thl-quest-motto">We Light the Way</p>
 </div>
+<div class="thl-quest-board">
+<a class="thl-notice guild pin-red" style="--r:-2deg;--i:0" href="./01-Campaign/Player-Introduction"><b>Read First</b>New members: the realm, the guild and the rules of the table. Ask the clerk if you cannot read.</a>
+<a class="thl-notice post pin-red" style="--r:1.5deg;--i:1" href="./09-Lamplighters/Kantaria-Board"><b>Raftsmen Wanted</b>Hands to pole barroak rafts down the Sedna to Lake Sorrow. 1 sp a day. <i>Labor Guild.</i></a>
+<a class="thl-notice guild pin-red" style="--r:-1deg;--i:2" href="./01-Campaign/Player-Introduction#character-creation"><b>Members Wanted</b>Level 2. Free Archetype. 30 gp, item level 1, and a reason to be here.</a>
+<a class="thl-notice rack pin-black" style="--r:2deg;--i:3" href="./06-Factions/Hellknight-Orders/Order-of-the-Rack"><b>By Order of the Rack</b>All travelers must carry papers. Report the unlicensed, the unregistered and the unrepentant.</a>
+<a class="thl-notice post pin-black" style="--r:-2.5deg;--i:4" href="./09-Lamplighters/Kantaria-Board"><b>Lost Mule</b>Gray, brass bell, answers to Pudding. 5 sp. <i>Ask at the Oathday Market.</i></a>
+<a class="thl-notice war pin-red" style="--r:0.8deg;--i:5" href="./08-History/Hellfire-Crisis"><b><span>THE WAR</span></b><em>Lamashan 4726 AR</em>Isger declares itself free; Cheliax has not answered. The Wall is finished. The Arch is sealed. Nidal calls its soldiers home.</a>
+<a class="thl-notice post pin-black" style="--r:-1.5deg;--i:6" href="./09-Lamplighters/Kantaria-Board"><b>Goblin Ears</b>2 sp a pair, from the northern logging camp.</a>
+<a class="thl-notice code pin-red" style="--r:1deg;--i:7" href="./09-Lamplighters/The-Code"><b>The Code</b>I. Take the work, finish the work.<br/>II. Carry light, not banners.<br/>III. What the chapter knows, the chapter keeps.</a>
+<a class="thl-notice post pin-black" style="--r:-0.5deg;--i:8" href="./09-Lamplighters/Kantaria-Board"><b>Rat-Catching</b>The Historicum cellar. 3 sp. <i>This posting has been up for three years.</i></a>
+<a class="thl-notice guild pin-red" style="--r:2.5deg;--i:9" href="./05-Places/Kantaria/Kantaria"><b>Kantaria</b>Iomedae's holy town, a day's ride from Citadel Vadum. The garrison is larger than the town needs.</a>
+<a class="thl-notice post pin-red" style="--r:-2deg;--i:10" href="./09-Lamplighters/Kantaria-Board"><b>Escort to Egorian</b>For a caravan in Little Uskwood. Terms in person.</a>
+<a class="thl-notice guild pin-red" style="--r:1.5deg;--i:11" href="./00-Home/Your-Journey-So-Far"><b>Your Journey So Far</b>A map of where the road has taken you.</a>
+<a class="thl-notice post pin-black" style="--r:-1deg;--i:12" href="./09-Lamplighters/Kantaria-Board"><b>Witnesses</b>Citizens of good standing, for the Oathday clarity pyre. Paid in a crown token. <i>Order of the Rack.</i></a>
+<a class="thl-notice rumor pin-black" style="--r:2deg;--i:13" href="./11-Rumors/"><b>Heard in the Taproom</b>None of it confirmed. All of it repeated.</a>
+<a class="thl-notice guild pin-red" style="--r:-1.5deg;--i:14" href="./00-Home/Gallery"><b>Faces and Scenes</b>Portraits and paintings of the empire and its neighbors.</a>
+<button class="thl-notice odd pin-red thl-random" style="--r:-2.5deg;--i:15" type="button"><b>Odd Job</b>Pull a notice at random. Any page of the wiki.</button>
 </div>
+<a class="thl-quest-down" href="#below-the-board" aria-label="Scroll down">▾</a>
+</section>
+
+<section class="thl-below" id="below-the-board">
+<div data-thl-carousel-slot></div>
+<button class="thl-btn thl-random thl-big-random" type="button">✦ Take me somewhere at random ✦</button>
+</section>
 
 ## Quick Reference
 

@@ -91,21 +91,13 @@ export default ((userOpts?: Partial<Options>) => {
 
     if (opts.variant === "board") {
       return (
-        <div class="thl-board-hero">
+        <div class="thl-board-intro">
           <div class="thl-intro-veil" aria-hidden="true" />
           <div class="thl-fly-lantern" aria-hidden="true">
             <span class="thl-flame" />
           </div>
-          <div class="thl-hang" aria-hidden="true">
-            <span class="thl-hang-chain" />
-            <span class="thl-hang-lantern">
-              <span class="thl-flame" />
-            </span>
-          </div>
-          <p class="thl-board-kicker">A Pathfinder Second Edition Campaign</p>
-          <h1 class="thl-board-title">The Higher Law</h1>
-          <p class="thl-board-sub">The Lamplighters ✦ Kantaria Outpost ✦ We Light the Way</p>
-          {carousel}
+          {/* moved under the board by the page script */}
+          <div class="thl-carousel-src">{carousel}</div>
         </div>
       )
     }
