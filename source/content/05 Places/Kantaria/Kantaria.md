@@ -25,6 +25,8 @@ description: "Kantaria is a small town just west of the Sedna River, with the Me
 ---
 
 > [!infobox] Kantaria
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

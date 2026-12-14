@@ -21,6 +21,8 @@ description: "A town on the Adivian River."
 ---
 
 > [!infobox] Westpool
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

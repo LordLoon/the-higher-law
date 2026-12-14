@@ -394,6 +394,10 @@ document.addEventListener("nav", () => {
   if (slot && src) {
     while (src.firstChild) slot.appendChild(src.firstChild)
   }
+  // Bring the site search out of the hidden sidebar and under the board.
+  const searchSlot = document.querySelector<HTMLElement>("[data-thl-search-slot]")
+  const search = document.querySelector<HTMLElement>(".sidebar .search")
+  if (searchSlot && search) searchSlot.appendChild(search)
   const fly = document.querySelector<HTMLElement>(".thl-fly-lantern")
   const hang = quest.querySelector<HTMLElement>(".thl-hang-lantern")
   const seen = sessionStorage.getItem("thl-board-seen")

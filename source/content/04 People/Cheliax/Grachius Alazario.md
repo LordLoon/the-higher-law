@@ -23,6 +23,8 @@ description: "The crown-appointed lord-mayor of Egorian, and a lifelong appeaser
 ---
 
 > [!infobox] Grachius Alazario
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

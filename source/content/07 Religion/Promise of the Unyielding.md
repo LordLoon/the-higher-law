@@ -21,6 +21,8 @@ description: "The herald of Arazni, and patron saint of the Order of the Yoke."
 ---
 
 > [!infobox] Promise of the Unyielding
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

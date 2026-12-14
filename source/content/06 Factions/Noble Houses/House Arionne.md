@@ -23,6 +23,8 @@ description: "A minor house with a reputation for ruthlessness, built on the sla
 ---
 
 > [!infobox] House Arionne
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

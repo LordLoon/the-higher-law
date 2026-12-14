@@ -21,7 +21,7 @@ description: "The home page as it was before the Lamplighters' Board design, kep
 <a class="thl-card" href="../../01-Campaign/Player-Introduction"><span class="thl-card-kicker">Read first</span><span class="thl-card-title">Player Introduction</span><span class="thl-card-desc">The empire, its neighbors, the guild and the rules of the table, in one page.</span></a>
 <a class="thl-card" href="../../01-Campaign/Player-Introduction#character-creation"><span class="thl-card-kicker">Level 2 · Free Archetype</span><span class="thl-card-title">Make a Character</span><span class="thl-card-desc">30 gp, item level 1, and a story that ends at the Kantaria outpost.</span></a>
 <a class="thl-card" href="../../00-Home/The-Board-Is-Full"><span class="thl-card-kicker">Session 1</span><span class="thl-card-title">The Board Is Full</span><span class="thl-card-desc">The opening words, and the lantern above the door.</span></a>
-<a class="thl-card" href="../../09-Lamplighters/Kantaria-Board"><span class="thl-card-kicker">Now posting</span><span class="thl-card-title">The Kantaria Board</span><span class="thl-card-desc">The contracts pinned in the outpost's common room.</span></a>
+<a class="thl-card" href="../../09-Lamplighters/Kantaria-Outpost"><span class="thl-card-kicker">Now posting</span><span class="thl-card-title">The Kantaria Board</span><span class="thl-card-desc">The contracts pinned in the outpost's common room.</span></a>
 </div>
 
 ## The Realm at War

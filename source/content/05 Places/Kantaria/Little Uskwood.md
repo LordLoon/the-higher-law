@@ -22,6 +22,8 @@ description: "A quarter of Kantaria where Nidalese shadow-masters stable their c
 ---
 
 > [!infobox] Little Uskwood
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

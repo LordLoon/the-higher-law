@@ -23,6 +23,8 @@ description: "The capable captain of Egorian's watch, popular for rooting out co
 ---
 
 > [!infobox] Marcellano Ratarion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

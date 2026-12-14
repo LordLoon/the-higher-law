@@ -23,6 +23,8 @@ description: "A secretive lesser order that preserves the true, unrevised histor
 ---
 
 > [!infobox] Order of the Glyph
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

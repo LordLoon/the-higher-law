@@ -21,6 +21,8 @@ description: "Supreme Elect of Andoran."
 ---
 
 > [!infobox] Andira Marusek
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

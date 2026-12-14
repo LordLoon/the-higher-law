@@ -23,6 +23,8 @@ description: "The town's fortress."
 ---
 
 > [!infobox] Valor's Fastness
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

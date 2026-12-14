@@ -24,6 +24,8 @@ description: "A one-armed Lamplighter out of the Senara Outpost, a follower of P
 ---
 
 > [!infobox] Halvard Rusk
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

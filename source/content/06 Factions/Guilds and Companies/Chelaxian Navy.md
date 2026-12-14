@@ -22,6 +22,8 @@ description: "The navy of Cheliax is blockading the Hespereth Strait and fightin
 ---
 
 > [!infobox] Chelaxian Navy
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

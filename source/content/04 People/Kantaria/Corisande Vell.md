@@ -23,6 +23,8 @@ description: "Mother Corisande Vell is the priest of Asmodeus at the Shrine of t
 ---
 
 > [!infobox] Corisande Vell
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

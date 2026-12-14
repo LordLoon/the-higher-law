@@ -22,6 +22,8 @@ description: "In 4640 AR Abrogail Thrune I signed a pact with Hell."
 ---
 
 > [!infobox] Thrune Ascendancy
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

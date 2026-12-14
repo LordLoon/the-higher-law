@@ -28,6 +28,8 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 ---
 
 > [!infobox] House Charthagnion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

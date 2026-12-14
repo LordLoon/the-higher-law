@@ -24,6 +24,8 @@ description: "A town on the Maiestas River between the Menador Mountains and the
 ---
 
 > [!infobox] Belde
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

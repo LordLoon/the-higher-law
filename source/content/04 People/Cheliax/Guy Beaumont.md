@@ -22,6 +22,8 @@ description: "Guildmaster Guy Beaumont leads the Mother Chapter in Egorian and i
 ---
 
 > [!infobox] Guy Beaumont
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

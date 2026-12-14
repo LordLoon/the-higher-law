@@ -26,6 +26,8 @@ description: "The noble house that rules the Archduchy of Menador from Kantaria,
 ---
 
 > [!infobox] House Narikopolus
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

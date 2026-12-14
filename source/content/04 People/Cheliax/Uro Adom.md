@@ -23,6 +23,8 @@ description: "The Osirion-born Lictor of the Order of the Chain."
 ---
 
 > [!infobox] Uro Adom
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

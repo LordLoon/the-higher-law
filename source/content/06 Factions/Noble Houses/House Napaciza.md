@@ -23,6 +23,8 @@ description: "A Chelish noble house known for its bowmen, nicknamed \"the archer
 ---
 
 > [!infobox] House Napaciza
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

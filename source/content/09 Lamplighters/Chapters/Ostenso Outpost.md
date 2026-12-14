@@ -22,6 +22,8 @@ description: "An outpost in the naval town of Ostenso, near Citadel Krane and un
 ---
 
 > [!infobox] Ostenso Outpost
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -22,6 +22,8 @@ description: "A fishing town on Lake Sorrow at the Barrowood's eastern edge."
 ---
 
 > [!infobox] Dekarium
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

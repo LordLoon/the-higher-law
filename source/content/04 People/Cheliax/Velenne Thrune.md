@@ -23,6 +23,8 @@ description: "A cousin of Queen Abrogail Thrune II, and a diabolist who negotiat
 ---
 
 > [!infobox] Velenne Thrune
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

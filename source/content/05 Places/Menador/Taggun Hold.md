@@ -26,6 +26,8 @@ description: "A dwarven silver-mining town high in the Menador Mountains near th
 ---
 
 > [!infobox] Taggun Hold
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

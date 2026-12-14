@@ -23,6 +23,8 @@ description: "A cousin of the queen and an ambitious, capable admiral of the Che
 ---
 
 > [!infobox] Druvalia Thrune
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

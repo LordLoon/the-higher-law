@@ -22,6 +22,8 @@ description: "In 4724 AR Gorum, the Lord in Iron, god of battle, was slain."
 ---
 
 > [!infobox] Godsrain
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

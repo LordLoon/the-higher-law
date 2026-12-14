@@ -23,6 +23,8 @@ description: "A noble house of Absalom of Chelish blood."
 ---
 
 > [!infobox] House Dureanz
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

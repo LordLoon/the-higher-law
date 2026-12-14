@@ -24,6 +24,8 @@ description: "A house that fell hard when its patriarch was executed for opening
 ---
 
 > [!infobox] House Melesiva
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

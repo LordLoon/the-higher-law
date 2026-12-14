@@ -22,6 +22,8 @@ description: "Once called the Pen, this was the slave pen where mountain captive
 ---
 
 > [!infobox] Hardship's Hearth
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

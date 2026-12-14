@@ -22,6 +22,8 @@ description: "One of the major rivers of central Cheliax."
 ---
 
 > [!infobox] Sedna River
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -21,6 +21,8 @@ description: "The prophecy that Aroden would return and begin a new Age of Glory
 ---
 
 > [!infobox] Starfall Doctrine
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | concept |

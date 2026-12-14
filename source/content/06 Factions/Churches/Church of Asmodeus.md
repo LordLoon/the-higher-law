@@ -22,6 +22,8 @@ description: "The state church of Cheliax, devoted to Asmodeus."
 ---
 
 > [!infobox] Church of Asmodeus
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

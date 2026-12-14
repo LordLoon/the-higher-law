@@ -22,6 +22,8 @@ description: "The Elberwicks once held the largest county in Cheliax, the County
 ---
 
 > [!infobox] Elberwick Family
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

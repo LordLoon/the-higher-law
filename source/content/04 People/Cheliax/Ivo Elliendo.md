@@ -23,6 +23,8 @@ description: "Paralictor of the Order of the Scourge and its local commander in 
 ---
 
 > [!infobox] Ivo Elliendo
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

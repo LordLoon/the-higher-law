@@ -24,6 +24,8 @@ description: "The decisive battle of the civil war, fought near Corentyn, where 
 ---
 
 > [!infobox] Battle of a Hundred Kings
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

@@ -21,6 +21,8 @@ description: "A lightless forest in Nidal."
 ---
 
 > [!infobox] Uskwood
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

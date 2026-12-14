@@ -23,6 +23,8 @@ description: "Charles Logshure drew up the first charter of The Lamplighters: ta
 ---
 
 > [!infobox] Charles Logshure
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

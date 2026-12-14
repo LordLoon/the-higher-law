@@ -22,6 +22,8 @@ description: "Kantaria's weekly market, held on Oathday."
 ---
 
 > [!infobox] Oathday Market
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

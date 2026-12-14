@@ -22,6 +22,8 @@ description: "The largest woodland in western Cheliax, between Lake Sorrow and t
 ---
 
 > [!infobox] Barrowood
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

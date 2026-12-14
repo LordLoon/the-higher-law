@@ -23,6 +23,8 @@ description: "A retired general of Andoran's Eagle Knights, once their commander
 ---
 
 > [!infobox] Reginald Cormoth
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

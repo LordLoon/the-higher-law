@@ -38,4 +38,4 @@ description: "The words read at the table to open the campaign."
 >
 > *The board is full. Pick a job.*
 
-See [[The Lamplighters]] and [[Kantaria Board]].
+See [[The Lamplighters]] and [[Kantaria Outpost]].

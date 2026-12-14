@@ -24,6 +24,8 @@ description: "The largest of Cheliax's archduchies, often just called the Heartl
 ---
 
 > [!infobox] Archduchy of the Heartlands
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

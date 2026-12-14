@@ -22,6 +22,8 @@ description: "The crown's military governor of Pezzack, which she has never set 
 ---
 
 > [!infobox] Vedra Sawndannac
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

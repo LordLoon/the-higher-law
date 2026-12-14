@@ -24,6 +24,8 @@ description: "The hills of Devil's Perch and the town of Pezzack, in the far wes
 ---
 
 > [!infobox] Archduchy of Hellcoast
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -22,6 +22,8 @@ description: "Founded before Ravounel broke away from Cheliax, the chapter in Ki
 ---
 
 > [!infobox] Kintargo Chapter
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -21,6 +21,8 @@ description: "Goblins in the northern Barrowood have been changed into something
 ---
 
 > [!infobox] The Changed Goblins
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | rumor |

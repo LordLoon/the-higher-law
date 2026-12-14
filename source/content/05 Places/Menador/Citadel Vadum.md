@@ -23,6 +23,8 @@ description: "The fortress of the Order of the Yoke, in Menador, a day's ride fr
 ---
 
 > [!infobox] Citadel Vadum
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

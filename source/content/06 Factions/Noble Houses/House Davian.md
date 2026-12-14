@@ -23,6 +23,8 @@ description: "House Davian was the last great rival of House Thrune in the civil
 ---
 
 > [!infobox] House Davian
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

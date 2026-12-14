@@ -21,6 +21,8 @@ description: "Fortress of the Order of the Nail, in the Mindspin Mountains near 
 ---
 
 > [!infobox] Citadel Vraid
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

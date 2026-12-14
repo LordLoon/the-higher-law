@@ -22,6 +22,8 @@ description: "Archcountess of House Vasvion, from Egorian."
 ---
 
 > [!infobox] Levisvia Vasvion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

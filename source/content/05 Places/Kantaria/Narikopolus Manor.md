@@ -23,6 +23,8 @@ description: "The seat of House Narikopolus."
 ---
 
 > [!infobox] Narikopolus Manor
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

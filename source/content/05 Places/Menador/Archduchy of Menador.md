@@ -24,6 +24,8 @@ description: "The Archduchy of Menador is named for the Menador Mountains that r
 ---
 
 > [!infobox] Archduchy of Menador
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

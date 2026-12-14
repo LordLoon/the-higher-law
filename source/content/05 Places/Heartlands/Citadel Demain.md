@@ -22,6 +22,8 @@ description: "Just west of Egorian, the rebuilt Citadel Demain has been the head
 ---
 
 > [!infobox] Citadel Demain
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

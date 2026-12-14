@@ -23,6 +23,8 @@ description: "A small town in eastern Isger, in the foothills of the Five Kings 
 ---
 
 > [!infobox] Breachill
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

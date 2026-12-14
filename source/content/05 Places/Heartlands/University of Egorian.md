@@ -23,6 +23,8 @@ description: "The university in Egorian's Suitor's Cross district, controlled by
 ---
 
 > [!infobox] University of Egorian
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

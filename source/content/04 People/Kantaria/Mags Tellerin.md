@@ -24,6 +24,8 @@ description: "The clerk of the Kantaria Outpost."
 ---
 
 > [!infobox] Mags Tellerin
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

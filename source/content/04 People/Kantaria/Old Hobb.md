@@ -22,6 +22,8 @@ description: "A member of the Sedna Pikes."
 ---
 
 > [!infobox] Old Hobb
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -21,6 +21,8 @@ description: "The wall along Cheliax's eastern border."
 ---
 
 > [!infobox] Aspodean Wall
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

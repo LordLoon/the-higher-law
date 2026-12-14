@@ -21,6 +21,8 @@ description: "The capital of Isger, where Steward Hedvend VI ruled."
 ---
 
 > [!infobox] Elidir
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

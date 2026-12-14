@@ -21,6 +21,8 @@ description: "A city in Varisia near Citadel Vraid."
 ---
 
 > [!infobox] Korvosa
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

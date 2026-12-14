@@ -22,6 +22,8 @@ description: "Innkeeper of The Day."
 ---
 
 > [!infobox] Loredana
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

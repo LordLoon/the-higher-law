@@ -21,6 +21,8 @@ description: "A town on the Adivian River between Lake Sorrow and Westcrown."
 ---
 
 > [!infobox] East Rikkan
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

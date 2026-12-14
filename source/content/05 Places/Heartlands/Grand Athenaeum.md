@@ -22,6 +22,8 @@ description: "The great museum of Egorian."
 ---
 
 > [!infobox] Grand Athenaeum
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

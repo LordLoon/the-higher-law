@@ -26,6 +26,8 @@ description: "Over the door of every chapterhouse are carved the same words: \"W
 ---
 
 > [!infobox] The Lamplighters
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

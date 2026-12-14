@@ -21,6 +21,8 @@ description: "A nation that refused House Thrune and broke away from Cheliax aft
 ---
 
 > [!infobox] Galt
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

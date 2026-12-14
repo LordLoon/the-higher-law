@@ -21,6 +21,8 @@ description: "The Aspodell Mountains and the Keld River form Cheliax's eastern b
 ---
 
 > [!infobox] Archduchy of Sirmium
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

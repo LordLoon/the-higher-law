@@ -22,6 +22,8 @@ description: "The guild's only presence in Nidal is a single discreet contact in
 ---
 
 > [!infobox] Nisroch Contact
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

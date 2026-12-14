@@ -24,6 +24,8 @@ description: "A port city of the Archduchy of Longmarch on the Inner Sea."
 ---
 
 > [!infobox] Hinji
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

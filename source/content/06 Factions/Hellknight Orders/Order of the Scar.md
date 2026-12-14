@@ -23,6 +23,8 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 ---
 
 > [!infobox] Order of the Scar
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

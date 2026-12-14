@@ -23,6 +23,8 @@ description: "Vesper Voidwhisper was the founding party's blade, a cambion knigh
 ---
 
 > [!infobox] Vesper Voidwhisper
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

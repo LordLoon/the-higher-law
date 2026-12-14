@@ -22,6 +22,8 @@ description: "A port chapter at the mouth of the Inner Sea, in Corentyn, busy wi
 ---
 
 > [!infobox] Corentyn Chapter
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

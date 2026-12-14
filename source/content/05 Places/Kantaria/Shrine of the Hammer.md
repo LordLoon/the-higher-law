@@ -22,6 +22,8 @@ description: "A former temple of Asmodeus that the Glorious Reclamation gave to 
 ---
 
 > [!infobox] Shrine of the Hammer
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

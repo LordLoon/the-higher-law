@@ -22,6 +22,8 @@ description: "The narrow two-room stone house where Iomedae lived for her year a
 ---
 
 > [!infobox] Iomedae's Home
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

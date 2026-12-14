@@ -23,6 +23,8 @@ description: "A minor family raised to the nobility for loyalty to House Thrune.
 ---
 
 > [!infobox] House Dralneen
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

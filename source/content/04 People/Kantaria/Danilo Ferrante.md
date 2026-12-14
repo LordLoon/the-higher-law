@@ -22,6 +22,8 @@ description: "The Labor Guild's factor on the docks, and landlord of the Kantari
 ---
 
 > [!infobox] Danilo Ferrante
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -21,6 +21,8 @@ description: "Druma's army, the black-uniformed Blackjackets, among the best pai
 ---
 
 > [!infobox] Mercenary League
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

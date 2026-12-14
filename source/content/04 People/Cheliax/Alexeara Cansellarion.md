@@ -21,6 +21,8 @@ description: "The paladin Lord Marshal who founded and led the Glorious Reclamat
 ---
 
 > [!infobox] Alexeara Cansellarion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

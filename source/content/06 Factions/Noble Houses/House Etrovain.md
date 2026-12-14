@@ -22,6 +22,8 @@ description: "A Chelish house with members living in Nidal."
 ---
 
 > [!infobox] House Etrovain
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

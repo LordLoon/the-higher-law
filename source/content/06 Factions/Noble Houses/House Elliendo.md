@@ -25,6 +25,8 @@ description: "One of the most influential noble families in modern Cheliax, seat
 ---
 
 > [!infobox] House Elliendo
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

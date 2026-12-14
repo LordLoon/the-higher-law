@@ -24,6 +24,8 @@ description: "A noble house of Westcrown that House Thrune stripped of its title
 ---
 
 > [!infobox] House Cansellarion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

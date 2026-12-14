@@ -22,6 +22,8 @@ description: "Since the Godsrain, worship of Szuriel, the Rider of War, has spre
 ---
 
 > [!infobox] Cult of Szuriel
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

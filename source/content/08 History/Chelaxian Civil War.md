@@ -23,6 +23,8 @@ description: "With no god and no clear successor after the Death of Aroden, the 
 ---
 
 > [!infobox] Chelaxian Civil War
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

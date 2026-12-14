@@ -22,6 +22,8 @@ description: "The first saint of Iomedae."
 ---
 
 > [!infobox] Ilnea
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

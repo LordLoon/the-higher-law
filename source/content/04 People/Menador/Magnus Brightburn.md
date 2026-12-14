@@ -22,6 +22,8 @@ description: "A renowned veteran of the Mendevian Crusades who founded the Order
 ---
 
 > [!infobox] Magnus Brightburn
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

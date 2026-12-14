@@ -22,6 +22,8 @@ description: "An Iomedaean holy site in a rock-ringed vale in the Menador Mounta
 ---
 
 > [!infobox] Saint Ilnea's Fountain
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

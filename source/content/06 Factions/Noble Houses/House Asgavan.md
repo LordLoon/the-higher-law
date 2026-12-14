@@ -23,6 +23,8 @@ description: "The Imperial House of Asgavan once held the throne of Cheliax."
 ---
 
 > [!infobox] House Asgavan
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

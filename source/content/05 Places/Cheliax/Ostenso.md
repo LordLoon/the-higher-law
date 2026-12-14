@@ -21,6 +21,8 @@ description: "A naval town near Citadel Krane, headquarters of the Aspis Consort
 ---
 
 > [!infobox] Ostenso
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

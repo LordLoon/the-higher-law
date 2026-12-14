@@ -30,4 +30,4 @@ description: "A shepherd on the Sedna road past the second mill."
 > | **Knowledge** | regional |
 > | **Profession** | Shepherd |
 
-A shepherd on the Sedna road past the second mill. He posted [[The Lambs at Venn's Fold]].
+A shepherd on the Sedna road past the second mill.

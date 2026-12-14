@@ -26,6 +26,8 @@ description: "The Order of the Yoke operates from Citadel Vadum in Menador, a da
 ---
 
 > [!infobox] Order of the Yoke
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

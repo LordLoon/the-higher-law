@@ -23,6 +23,8 @@ description: "A secret society of halfling smugglers of people, long devoted to 
 ---
 
 > [!infobox] Bellflower Network
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

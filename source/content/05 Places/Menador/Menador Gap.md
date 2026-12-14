@@ -22,6 +22,8 @@ description: "The only pass through the Menador Mountains and Ravounel Forest, l
 ---
 
 > [!infobox] Menador Gap
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

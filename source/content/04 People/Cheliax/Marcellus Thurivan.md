@@ -22,6 +22,8 @@ description: "Paraduke Marcellus Thurivan is the crown's appointed ruler of the 
 ---
 
 > [!infobox] Marcellus Thurivan
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

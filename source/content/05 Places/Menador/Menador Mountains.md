@@ -22,6 +22,8 @@ description: "One of the great mountain ranges of southwestern Avistan."
 ---
 
 > [!infobox] Menador Mountains
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

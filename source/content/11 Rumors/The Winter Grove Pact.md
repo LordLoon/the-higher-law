@@ -21,6 +21,8 @@ description: "The Winter Grove, a ruined druid grove in the southern Barrowood o
 ---
 
 > [!infobox] The Winter Grove Pact
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | rumor |

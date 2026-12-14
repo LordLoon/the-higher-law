@@ -21,6 +21,8 @@ description: "The self-styled King of Barrowood, brought down over the Barrowood
 ---
 
 > [!infobox] Segruchen the Iron Gargoyle
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -24,6 +24,8 @@ description: "Revolutionaries who fought to end Cheliax's rule over Isger, led b
 ---
 
 > [!infobox] Hellbreakers League
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

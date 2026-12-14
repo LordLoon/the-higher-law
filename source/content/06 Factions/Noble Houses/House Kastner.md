@@ -23,6 +23,8 @@ description: "A house with two branches, one in Cheliax and one in Taldor, each 
 ---
 
 > [!infobox] House Kastner
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

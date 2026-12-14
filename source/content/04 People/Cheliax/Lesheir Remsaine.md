@@ -23,6 +23,8 @@ description: "Lesheir \"The Spear\" Remsaine is Lictor of the Order of the Pike,
 ---
 
 > [!infobox] Lesheir Remsaine
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

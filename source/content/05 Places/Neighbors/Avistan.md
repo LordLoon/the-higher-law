@@ -22,6 +22,8 @@ description: "The northern continent of the Inner Sea region, home of Cheliax an
 ---
 
 > [!infobox] Avistan
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

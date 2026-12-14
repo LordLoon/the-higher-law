@@ -21,6 +21,8 @@ description: "A gray-winged griffon kills devil-worshippers, and anyone making s
 ---
 
 > [!infobox] The Gray Griffon
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | rumor |

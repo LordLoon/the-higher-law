@@ -21,6 +21,8 @@ description: "The hills of the Archduchy of Hellcoast, home of the strix."
 ---
 
 > [!infobox] Devil's Perch
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

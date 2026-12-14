@@ -22,6 +22,8 @@ description: "People say there is a ruined druid grove in the southern Barrowood
 ---
 
 > [!infobox] Winter Grove
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

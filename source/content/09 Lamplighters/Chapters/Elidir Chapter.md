@@ -22,6 +22,8 @@ description: "The chapter in Elidir, capital of Isger, has the largest backlog i
 ---
 
 > [!infobox] Elidir Chapter
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

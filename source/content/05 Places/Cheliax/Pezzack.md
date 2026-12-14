@@ -22,6 +22,8 @@ description: "The capital of the Archduchy of Hellcoast, in open rebellion again
 ---
 
 > [!infobox] Pezzack
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

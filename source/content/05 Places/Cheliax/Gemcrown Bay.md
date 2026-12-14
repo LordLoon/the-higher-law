@@ -21,6 +21,8 @@ description: "The bay at Westcrown where the Adivian River meets the sea."
 ---
 
 > [!infobox] Gemcrown Bay
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

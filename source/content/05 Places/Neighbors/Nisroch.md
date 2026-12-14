@@ -21,6 +21,8 @@ description: "A port in Nidal, where the Lamplighters keep their only contact."
 ---
 
 > [!infobox] Nisroch
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

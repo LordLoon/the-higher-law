@@ -22,6 +22,8 @@ description: "The youngest of the Sedna Pikes, sixteen years old."
 ---
 
 > [!infobox] Teo
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

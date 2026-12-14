@@ -1346,10 +1346,10 @@ a.thl-d4-spot {
 // the top -> the board appears -> notices are pinned up one by one.
 // ======================================================================
 $thl-ignite: 0.3s;   // lantern lights
-$thl-fly: 1.4s;      // lantern rises
-$thl-board: 2.5s;    // board appears
-$thl-pin: 3.3s;      // first notice pinned
-$thl-step: 0.14s;    // between notices
+$thl-fly: 1.05s;     // lantern rises
+$thl-board: 1.1s;    // board appears, alongside the rise
+$thl-pin: 1.75s;     // first notice pinned
+$thl-step: 0.11s;    // between notices
 
 // No sidebars, title, breadcrumbs or page chrome on the home page.
 body[data-slug="index"] {
@@ -1385,7 +1385,7 @@ body[data-slug="index"] {
     repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0 3px, rgba(0,0,0,0.03) 3px 7px),
     linear-gradient(#4a2f1c, #3a2415);
   box-shadow: inset 0 -30px 40px -20px rgba(0, 0, 0, 0.8);
-  animation: thl-board-in 1s ease both;
+  animation: thl-board-in 0.7s ease both;
   animation-delay: $thl-board;
 }
 @keyframes thl-board-in { from { filter: brightness(0.15); } to { filter: brightness(1); } }
@@ -1394,7 +1394,7 @@ body[data-slug="index"] {
   position: relative;
   text-align: center;
   padding-top: 4.4rem;
-  .thl-quest-kicker, .thl-quest-title, .thl-quest-motto { animation: thl-fade 0.9s ease both; animation-delay: $thl-board + 0.2s; }
+  .thl-quest-kicker, .thl-quest-title, .thl-quest-motto { animation: thl-fade 0.7s ease both; animation-delay: $thl-board + 0.1s; }
 }
 .thl-quest-kicker { margin: 0; font-family: var(--headerFont); letter-spacing: 0.32em; font-size: 0.78rem; color: #d9b06a; text-transform: uppercase; }
 .thl-quest-title {
@@ -1409,7 +1409,7 @@ body[data-slug="index"] {
 .thl-hang {
   position: absolute; top: 0; left: 50%; transform: translateX(-50%);
   display: flex; flex-direction: column; align-items: center;
-  opacity: 0; animation: thl-show 0.2s ease forwards; animation-delay: $thl-fly + 1.05s;
+  opacity: 0; animation: thl-show 0.2s ease forwards; animation-delay: $thl-fly + 0.7s;
 }
 .thl-hang-chain { display: block; width: 2px; height: 14px; background: repeating-linear-gradient(#1c120a 0 3px, #8a6c40 3px 5px); }
 .thl-hang-lantern, .thl-fly-lantern {
@@ -1432,7 +1432,7 @@ body[data-slug="index"] {
 // The load-in overlay.
 .thl-intro-veil {
   position: fixed; inset: 0; z-index: 3000; pointer-events: none; background: #040302;
-  animation: thl-veil-lift 0.9s ease forwards; animation-delay: $thl-board;
+  animation: thl-veil-lift 0.7s ease forwards; animation-delay: $thl-board;
 }
 @keyframes thl-veil-lift { to { opacity: 0; visibility: hidden; } }
 .thl-fly-lantern {
@@ -1442,8 +1442,8 @@ body[data-slug="index"] {
   transform: scale(2.4);
   animation:
     thl-ignite 0.9s ease-out $thl-ignite both,
-    thl-fly 1.05s cubic-bezier(0.55, 0, 0.25, 1) $thl-fly both,
-    thl-handoff 0.15s linear $thl-fly + 1.05s forwards;
+    thl-fly 0.7s cubic-bezier(0.55, 0, 0.25, 1) $thl-fly both,
+    thl-handoff 0.15s linear $thl-fly + 0.7s forwards;
   .thl-flame { transform: scale(0); animation: thl-flame-up 0.7s ease-out $thl-ignite both; }
 }
 @keyframes thl-ignite {
@@ -1532,3 +1532,67 @@ body.thl-quick-intro {
   .thl-intro-veil, .thl-fly-lantern { display: none; }
   .thl-quest, .thl-quest *, .thl-notice, .thl-notice::before { animation: none !important; opacity: 1 !important; filter: none !important; }
 }
+
+// Notice marks: stamps, ribbon and legend.
+.thl-stamp {
+  position: absolute; top: 0.55rem; right: 0.55rem; width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; pointer-events: none;
+  font-family: var(--headerFont); font-style: normal; line-height: 1; transform: rotate(-12deg);
+  mix-blend-mode: multiply; opacity: 0.85;
+  &.thrune {
+    width: 40px; height: 40px; color: #8a1a10; border: 2px solid #8a1a10;
+    background: radial-gradient(circle, rgba(138, 26, 16, 0.12), transparent 70%);
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.35), inset 0 0 0 4px #8a1a10;
+    &::before { content: "⛧"; font-size: 1.25rem; }
+  }
+  &.lantern {
+    color: #8a6420; border: 2px dashed #9b722c;
+    &::before { content: "✦"; font-size: 1rem; }
+  }
+  &.unverified {
+    width: auto; height: auto; border-radius: 3px; padding: 0.12rem 0.35rem; color: #3b4a7a; border: 2px solid #3b4a7a;
+    &::before { content: "UNVERIFIED"; font-size: 0.55rem; letter-spacing: 0.12em; }
+  }
+}
+.thl-notice .thl-stamp ~ b { padding-right: 2.2rem; }
+.thl-notice.missive {
+  background: linear-gradient(170deg, #efe5d2, #d9ccb2); border-top: 5px solid #7e1d16;
+  b { font-family: var(--thl-title-font); font-size: 1.9rem; text-align: center; color: #1c1510; border-bottom: 3px double #1c1510; margin-bottom: 0.2rem; padding-right: 0 !important; }
+  em { display: block; text-align: center; font-size: 0.78rem; margin-bottom: 0.4rem; }
+}
+.thl-notice.wide { grid-column: span 2; }
+.thl-notice.lore { background: linear-gradient(170deg, #f1e6cc, #e2d1a8); }
+@media #{$mobile} { .thl-notice.wide { grid-column: auto; } }
+.thl-ribbon {
+  position: absolute; top: 10px; left: -6px; padding: 0.1rem 0.5rem; font-family: var(--headerFont); font-size: 0.62rem;
+  letter-spacing: 0.15em; text-transform: uppercase; color: #fff4dc; background: #9b722c; box-shadow: 0 2px 3px rgba(0,0,0,0.35);
+}
+.thl-quest-legend {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.4rem; margin: 1.4rem auto 1.2rem;
+  font-size: 0.78rem; color: #d9c49a; opacity: 0;
+  animation: thl-show 0.6s ease forwards; animation-delay: calc(#{$thl-pin} + 1.4s);
+  span { display: inline-flex; align-items: center; gap: 0.45rem; }
+  i.nail { display: inline-block; width: 11px; height: 11px; border-radius: 50%; }
+  i.nail.red { background: radial-gradient(circle at 35% 35%, #ec6a5a, #8a1a10 70%); }
+  i.nail.black { background: radial-gradient(circle at 35% 35%, #77706a, #141210 70%); }
+  .thl-stamp { position: static; transform: none; width: 20px; height: 20px; mix-blend-mode: normal; background: #efe2c2;
+    &::before { font-size: 0.7rem; } &.thrune { width: 20px; height: 20px; &::before { font-size: 0.75rem; } }
+    &.unverified { width: auto; height: auto; padding: 0.05rem 0.25rem; &::before { font-size: 0.45rem; } } }
+}
+body.thl-quick-intro .thl-quest-legend { animation-delay: 0.6s; }
+
+// The site search, under the random button on the home page.
+.thl-search-slot {
+  max-width: 34rem; margin: 1.4rem auto 0;
+  .search { width: 100%; }
+  .search-button {
+    width: 100%; height: 2.8rem; padding: 0 1rem; border-radius: 999px;
+    border: 1px solid var(--tertiary); background: var(--highlight);
+    p { font-size: 1rem; }
+    p::after { content: " the whole wiki"; }
+  }
+}
+
+// A wide rule, heading line or quote shrinks beside a floated infobox
+// instead of running underneath it.
+article hr, article h2, article h3, article blockquote, article pre { display: flow-root; }

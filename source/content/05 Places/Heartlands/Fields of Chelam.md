@@ -22,6 +22,8 @@ description: "Broad, open plains in central Cheliax, between the Barrowood to th
 ---
 
 > [!infobox] Fields of Chelam
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

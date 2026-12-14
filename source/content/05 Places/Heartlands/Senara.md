@@ -23,6 +23,8 @@ description: "A town inland in the Whisperwood, home to the Lamplighters' Senara
 ---
 
 > [!infobox] Senara
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -21,6 +21,8 @@ description: "Domina of Ravounel."
 ---
 
 > [!infobox] Jilia Bainilus
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

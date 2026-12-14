@@ -21,6 +21,8 @@ description: "A Hellknight citadel in Isger, taken by the Glorious Reclamation."
 ---
 
 > [!infobox] Citadel Dinyar
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

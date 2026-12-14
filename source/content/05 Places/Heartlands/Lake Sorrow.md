@@ -22,6 +22,8 @@ description: "The largest body of fresh water in Cheliax, just south of the Barr
 ---
 
 > [!infobox] Lake Sorrow
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

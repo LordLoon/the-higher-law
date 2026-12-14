@@ -25,6 +25,8 @@ description: "A Chelish house with a strong presence in Absalom, where it keeps 
 ---
 
 > [!infobox] House Caperina
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

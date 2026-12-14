@@ -22,6 +22,8 @@ description: "The dwarven families of Taggun Hold hold the silver, and deal with
 ---
 
 > [!infobox] Taggun Hold Mining Families
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

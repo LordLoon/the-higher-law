@@ -22,6 +22,8 @@ description: "Not a full chapter: a rented building, one clerk and a board."
 ---
 
 > [!infobox] Kantaria Outpost
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |
@@ -43,7 +45,6 @@ The board is the auction board from the Pen, now [[Hardship's Hearth]], bought c
 - a **red nail** means the clerk has checked the client;
 - a **black nail** means she hasn't.
 
-See [[Kantaria Board]] for what is posted.
 
 ## House rules
 

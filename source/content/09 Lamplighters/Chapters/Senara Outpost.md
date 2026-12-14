@@ -22,6 +22,8 @@ description: "An outpost inland at Senara in the Whisperwood: monster clearings 
 ---
 
 > [!infobox] Senara Outpost
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

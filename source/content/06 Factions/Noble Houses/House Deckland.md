@@ -23,6 +23,8 @@ description: "A minor house that once stood high in Absalom."
 ---
 
 > [!infobox] House Deckland
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -21,6 +21,8 @@ description: "The trade link between Cheliax and Druma, controlled by Isger."
 ---
 
 > [!infobox] Conerica Straits
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

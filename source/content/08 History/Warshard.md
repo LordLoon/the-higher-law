@@ -21,6 +21,8 @@ description: "Fragments of Gorum's living armor, scattered across the world by t
 ---
 
 > [!infobox] Warshard
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | item |

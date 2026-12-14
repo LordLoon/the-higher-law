@@ -21,6 +21,8 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 ---
 
 > [!infobox] Jarbati
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

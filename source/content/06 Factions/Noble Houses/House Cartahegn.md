@@ -24,6 +24,8 @@ description: "A minor house that runs a food-trading company in the southern por
 ---
 
 > [!infobox] House Cartahegn
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

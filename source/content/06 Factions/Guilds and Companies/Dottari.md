@@ -21,6 +21,8 @@ description: "The city watch of Chelish cities such as Egorian."
 ---
 
 > [!infobox] Dottari
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

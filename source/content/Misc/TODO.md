@@ -34,7 +34,6 @@ Each character page stays hidden until its player approves the public bio. Then 
 
 - [ ] Add a region map to [[00 Home/index|Home]] (save the image in `assets`).
 - [ ] Decide whether any hidden Part 5 note goes public. Hidden notes have `draft: true`:
-  - [[The Taggun Silver Train]], [[House Napaciza's Bandits]], [[The Lambs at Venn's Fold]]
   - [[Kantaria in Lamashan 4726]] (town situations), [[Ezio Mardane]], [[Velaine Ostrovar]], [[Matthias Venn]]
   - [[Jeni River]], [[Everpine]], [[Mistress Vanessil]], [[Jurdan's Volunteers]], [[Ironwing Kazi]], [[Outpost Standing]]
 - [ ] Replace the placeholder quotes in [[Homepage Quotes]] with your own, if you want.
@@ -89,7 +88,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 - [ ] **Regional map** of Cheliax and its neighbors, with Kantaria marked. Used on the home page and [[Player Introduction#Setting Overview|Setting Overview]]. Also listed under Before Session 1.
 - [ ] [[Kantaria]]: a town view, and a town map showing the districts and landmarks.
 - [ ] [[Kantaria Outpost]]: the rented building with the lantern over the door.
-- [ ] [[Kantaria Board]] and [[The Board Is Full]]: the posting board, crowded with notices.
+- [ ] [[The Board Is Full]]: the posting board, crowded with notices.
 - [ ] [[Order of the Yoke]]: the order's symbol, and a knight in Yoke armor. The symbol also goes in the home page's Hellknight table, which has a blank slot for it.
 - [ ] [[Citadel Vadum]]
 - [ ] [[Magnus Brightburn]]
@@ -150,7 +149,7 @@ Read these for canon and tone. Tick each one off, or tell Claude what to change.
 **Batch 0: the codex (Part 4)**
 
 - [ ] [[Player Introduction#Setting Overview|Setting Overview]], [[Sandbox and Tone]], [[Player Introduction#Character Creation|Character Creation]], [[Calendar]]
-- [ ] [[The Lamplighters]], [[The Code]], [[Chapters and Outposts]], [[Kantaria Outpost]], [[Kantaria Board]]
+- [ ] [[The Lamplighters]], [[The Code]], [[Chapters and Outposts]], [[Kantaria Outpost]]
 - [ ] [[Kantaria]] and its places
 - [ ] [[Cheliax]], [[House Thrune]], [[Abrogail Thrune II]]
 - [ ] [[Hellknights]] and each order. ([[Order of the Yoke]] has been reviewed and approved.)

@@ -23,6 +23,8 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 ---
 
 > [!infobox] Kholas
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

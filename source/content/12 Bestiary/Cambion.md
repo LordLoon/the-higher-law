@@ -21,6 +21,8 @@ description: "People with fiendish blood in their ancestry."
 ---
 
 > [!infobox] Cambion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | concept |

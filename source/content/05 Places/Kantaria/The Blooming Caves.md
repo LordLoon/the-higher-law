@@ -22,6 +22,8 @@ description: "Caves near Kantaria."
 ---
 
 > [!infobox] The Blooming Caves
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -21,6 +21,8 @@ description: "Fey live hidden in the western Barrowood."
 ---
 
 > [!infobox] Fey of the Western Wood
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | rumor |

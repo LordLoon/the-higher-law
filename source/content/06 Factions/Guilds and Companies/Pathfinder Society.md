@@ -23,6 +23,8 @@ description: "A world-spanning society of explorers and lore-hunters based in Ab
 ---
 
 > [!infobox] Pathfinder Society
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

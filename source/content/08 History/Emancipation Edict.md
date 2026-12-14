@@ -22,6 +22,8 @@ description: "In 4722 AR Queen Abrogail Thrune II declared every slave in Chelia
 ---
 
 > [!infobox] Emancipation Edict
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

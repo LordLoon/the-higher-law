@@ -21,6 +21,8 @@ description: "The age that began with the Death of Aroden in 4606 AR, and the ag
 ---
 
 > [!infobox] Age of Lost Omens
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

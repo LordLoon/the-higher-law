@@ -21,6 +21,8 @@ description: "The treaty signed on 19 Calistril 4640 AR that marked the Thrune A
 ---
 
 > [!infobox] Treaty of Egorian
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

@@ -23,6 +23,8 @@ description: "Brother Anselm Coile keeps Iomedae's Home in Kantaria."
 ---
 
 > [!infobox] Anselm Coile
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -22,6 +22,8 @@ description: "Kantaria's inn, kept by Loredana."
 ---
 
 > [!infobox] The Day
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

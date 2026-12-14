@@ -23,6 +23,8 @@ description: "The god of humanity, who saw Cheliax as his chosen nation."
 ---
 
 > [!infobox] Aroden
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

@@ -23,6 +23,8 @@ description: "An unscrupulous trading company headquartered in Ostenso with inte
 ---
 
 > [!infobox] Aspis Consortium
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

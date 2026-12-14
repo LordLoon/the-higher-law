@@ -21,6 +21,8 @@ description: "A shadow wizard of noble birth, trained at Dusk Hall in Nidal cent
 ---
 
 > [!infobox] Ganderhal
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -22,6 +22,8 @@ description: "The last Steward of Isger, who ruled from Elidir."
 ---
 
 > [!infobox] Hedvend VI
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

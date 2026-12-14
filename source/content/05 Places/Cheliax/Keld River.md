@@ -21,6 +21,8 @@ description: "A river on Cheliax's eastern border, in the Archduchy of Sirmium."
 ---
 
 > [!infobox] Keld River
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

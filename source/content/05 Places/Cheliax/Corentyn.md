@@ -21,6 +21,8 @@ description: "A port city at the mouth of the Inner Sea, near Citadel Gheradesca
 ---
 
 > [!infobox] Corentyn
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

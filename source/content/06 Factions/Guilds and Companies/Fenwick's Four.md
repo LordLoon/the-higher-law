@@ -22,6 +22,8 @@ description: "A Lamplighter party that signed a Taggun Hold silver run and never
 ---
 
 > [!infobox] Fenwick's Four
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

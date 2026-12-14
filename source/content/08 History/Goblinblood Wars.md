@@ -22,6 +22,8 @@ description: "In 4697 AR goblinoid tribes poured out of the Chitterwood into Isg
 ---
 
 > [!infobox] Goblinblood Wars
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

@@ -25,6 +25,8 @@ description: "Three Kantarians who stayed when the levy marched."
 ---
 
 > [!infobox] Sedna Pikes
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

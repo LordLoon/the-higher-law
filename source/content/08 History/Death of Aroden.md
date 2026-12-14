@@ -22,6 +22,8 @@ description: "For centuries Cheliax believed the Starfall Doctrine: that Aroden,
 ---
 
 > [!infobox] Death of Aroden
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

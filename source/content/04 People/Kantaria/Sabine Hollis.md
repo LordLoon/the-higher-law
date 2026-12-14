@@ -23,6 +23,8 @@ description: "Leader of the Hollis Company, four professional Lamplighters from 
 ---
 
 > [!infobox] Sabine Hollis
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

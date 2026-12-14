@@ -24,6 +24,8 @@ description: "A town on the Fields of Chelam near the western edge of the Whispe
 ---
 
 > [!infobox] Longacre
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

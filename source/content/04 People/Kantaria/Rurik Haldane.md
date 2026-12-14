@@ -22,6 +22,8 @@ description: "Boss of the logging crews cutting barroak in the northern Barrowoo
 ---
 
 > [!infobox] Rurik Haldane
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |
@@ -32,4 +34,4 @@ description: "Boss of the logging crews cutting barroak in the northern Barrowoo
 > | **Knowledge** | regional |
 > | **Profession** | Logging boss |
 
-Boss of the logging crews cutting barroak in the northern [[Barrowood]] for the navy's blockade hulls. He pays 2 sp a pair for goblin ears from the northern logging camp (see [[Kantaria Board]]).
+Boss of the logging crews cutting barroak in the northern [[Barrowood]] for the navy's blockade hulls. He pays 2 sp a pair for goblin ears from the northern logging camp.

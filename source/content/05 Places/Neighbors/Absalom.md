@@ -21,6 +21,8 @@ description: "The City at the Center of the World, home of the Pathfinder Societ
 ---
 
 > [!infobox] Absalom
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

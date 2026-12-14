@@ -21,6 +21,8 @@ description: "A forest in Isger."
 ---
 
 > [!infobox] Chitterwood
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -23,6 +23,8 @@ description: "Rulers of the Barony of Pamiatazova on the Andoren border, much sh
 ---
 
 > [!infobox] House Fordyce
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

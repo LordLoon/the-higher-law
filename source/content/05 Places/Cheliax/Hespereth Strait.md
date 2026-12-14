@@ -21,6 +21,8 @@ description: "The only western entrance to the Inner Sea, under the Arch of Arod
 ---
 
 > [!infobox] Hespereth Strait
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

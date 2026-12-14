@@ -22,6 +22,8 @@ description: "A ruined Hellknight citadel on the north shore of Lake Sorrow, nea
 ---
 
 > [!infobox] Citadel Darvhage
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

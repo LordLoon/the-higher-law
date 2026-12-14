@@ -21,6 +21,8 @@ description: "A kind of devil, winged and beautiful, often seen in Cheliax."
 ---
 
 > [!infobox] Erinys
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | creature |

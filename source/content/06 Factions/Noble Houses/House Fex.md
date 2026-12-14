@@ -24,6 +24,8 @@ description: "A minor house that rose by backing House Thrune in the civil war."
 ---
 
 > [!infobox] House Fex
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

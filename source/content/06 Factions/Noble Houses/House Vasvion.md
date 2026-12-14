@@ -24,6 +24,8 @@ description: "A house that has been tied to the Abyss for generations and accuse
 ---
 
 > [!infobox] House Vasvion
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

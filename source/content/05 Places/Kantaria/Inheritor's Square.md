@@ -22,6 +22,8 @@ description: "The square is named for Iomedae's title, the Inheritor."
 ---
 
 > [!infobox] Inheritor's Square
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

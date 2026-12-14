@@ -22,6 +22,8 @@ description: "An Asmodean order in Isger that runs orphanages."
 ---
 
 > [!infobox] Sisters of the Golden Erinyes
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

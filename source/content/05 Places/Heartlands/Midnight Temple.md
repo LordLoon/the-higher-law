@@ -23,6 +23,8 @@ description: "The great temple of Asmodeus in Egorian, headquarters of the Churc
 ---
 
 > [!infobox] Midnight Temple
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

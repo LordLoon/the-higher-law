@@ -22,6 +22,8 @@ description: "Commandant Bertrand Oszek commands Kantaria's garrison at the Must
 ---
 
 > [!infobox] Bertrand Oszek
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

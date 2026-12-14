@@ -22,6 +22,8 @@ description: "A minor house of Longmarch that stayed neutral in the civil war."
 ---
 
 > [!infobox] House Moragatalli
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

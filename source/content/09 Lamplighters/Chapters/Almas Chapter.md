@@ -22,6 +22,8 @@ description: "The guild's second largest chapter, in Almas, capital of Andoran."
 ---
 
 > [!infobox] Almas Chapter
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

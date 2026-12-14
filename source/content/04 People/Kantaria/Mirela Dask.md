@@ -22,6 +22,8 @@ description: "Leader of the Sedna Pikes, and sister of Kantaria's levy-master."
 ---
 
 > [!infobox] Mirela Dask
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

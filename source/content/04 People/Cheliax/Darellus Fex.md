@@ -23,6 +23,8 @@ description: "The last of House Fex, once archbaron of Longacre, ruling from his
 ---
 
 > [!infobox] Darellus Fex
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -21,6 +21,8 @@ description: "The capital of Andoran, seat of the People's Council and home of t
 ---
 
 > [!infobox] Almas
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

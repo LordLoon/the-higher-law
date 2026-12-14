@@ -22,6 +22,8 @@ description: "Sellswords House Narikopolus hired to hold the Sedna road while th
 ---
 
 > [!infobox] Graylance Company
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

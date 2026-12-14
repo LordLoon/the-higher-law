@@ -23,6 +23,8 @@ description: "The largest chapter of The Lamplighters, in Egorian, the capital o
 ---
 
 > [!infobox] Mother Chapter
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

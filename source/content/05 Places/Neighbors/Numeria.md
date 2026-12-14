@@ -21,6 +21,8 @@ description: "A distant land, home of Charles Logshure."
 ---
 
 > [!infobox] Numeria
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

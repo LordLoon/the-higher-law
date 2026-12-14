@@ -21,6 +21,8 @@ description: "The mountains on Cheliax's eastern border with Andoran."
 ---
 
 > [!infobox] Aspodell Mountains
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

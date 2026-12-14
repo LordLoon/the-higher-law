@@ -22,6 +22,8 @@ description: "One of two quiet Iomedaeans, with Tamsin, who guard pilgrim partie
 ---
 
 > [!infobox] Vey
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

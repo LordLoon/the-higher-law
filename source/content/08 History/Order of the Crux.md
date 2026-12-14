@@ -24,6 +24,8 @@ description: "Mercenaries who called themselves Hellknights during the civil war
 ---
 
 > [!infobox] Order of the Crux
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

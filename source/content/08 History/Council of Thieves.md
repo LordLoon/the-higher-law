@@ -22,6 +22,8 @@ description: "A criminal syndicate that ran beneath Westcrown for generations."
 ---
 
 > [!infobox] Council of Thieves
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

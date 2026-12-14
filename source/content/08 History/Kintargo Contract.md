@@ -22,6 +22,8 @@ description: "The infernal contract binding Kintargo and its archduchy to Chelia
 ---
 
 > [!infobox] Kintargo Contract
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

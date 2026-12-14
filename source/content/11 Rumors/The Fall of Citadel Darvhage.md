@@ -21,6 +21,8 @@ description: "Citadel Darvhage, the ruined Hellknight citadel on the north shore
 ---
 
 > [!infobox] The Fall of Citadel Darvhage
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | rumor |

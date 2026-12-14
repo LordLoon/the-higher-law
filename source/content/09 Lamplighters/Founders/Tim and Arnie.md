@@ -22,6 +22,8 @@ description: "Tim and Arnie were the guild's soul: a human hermit druid with a g
 ---
 
 > [!infobox] Tim and Arnie
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

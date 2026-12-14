@@ -23,6 +23,8 @@ description: "A minor house with long ties to House Thrune, based in the city of
 ---
 
 > [!infobox] House Junianis
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

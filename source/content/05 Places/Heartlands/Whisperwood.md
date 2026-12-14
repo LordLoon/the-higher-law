@@ -22,6 +22,8 @@ description: "A forest of the Archduchy of the Heartlands, east of the Fields of
 ---
 
 > [!infobox] Whisperwood
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

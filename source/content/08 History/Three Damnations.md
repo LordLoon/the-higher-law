@@ -21,6 +21,8 @@ description: "The three contracts Abrogail Thrune I made on her way to power."
 ---
 
 > [!infobox] Three Damnations
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | event |

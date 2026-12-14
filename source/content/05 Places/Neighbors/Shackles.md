@@ -21,6 +21,8 @@ description: "Pirate-held waters where a Chelish war fleet was lost in 4715–47
 ---
 
 > [!infobox] Shackles
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

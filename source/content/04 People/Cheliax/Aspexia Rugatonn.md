@@ -24,6 +24,8 @@ description: "Most High Aspexia Rugatonn is the Grand High Priestess of Asmodeus
 ---
 
 > [!infobox] Aspexia Rugatonn
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

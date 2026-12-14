@@ -21,6 +21,8 @@ description: "Flows south from Lake Sorrow past Westpool and East Rikkan into Ge
 ---
 
 > [!infobox] Adivian River
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

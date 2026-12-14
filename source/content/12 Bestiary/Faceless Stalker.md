@@ -21,6 +21,8 @@ description: "Boneless shapechangers whose true form is a mass of dark crimson, 
 ---
 
 > [!infobox] Faceless Stalker
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | creature |

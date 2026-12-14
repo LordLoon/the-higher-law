@@ -23,6 +23,8 @@ description: "Four professional Lamplighters from the Mother Chapter in Egorian,
 ---
 
 > [!infobox] Hollis Company
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -21,6 +21,8 @@ description: "The Order of the Scourge is digging a hidden redoubt and an underg
 ---
 
 > [!infobox] The Scourge's Hidden Road
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | rumor |

@@ -21,6 +21,8 @@ description: "Cheliax's most distant holding, in far Arcadia."
 ---
 
 > [!infobox] Anchor's End
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |

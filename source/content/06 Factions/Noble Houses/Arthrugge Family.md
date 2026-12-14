@@ -22,6 +22,8 @@ description: "A wealthy family of druids who have tended farms and olive groves 
 ---
 
 > [!infobox] Arthrugge Family
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

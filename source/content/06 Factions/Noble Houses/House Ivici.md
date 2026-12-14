@@ -23,6 +23,8 @@ description: "A minor house of Hinji, in the Archduchy of Longmarch."
 ---
 
 > [!infobox] House Ivici
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -26,6 +26,8 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 ---
 
 > [!infobox] House Henderthane
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

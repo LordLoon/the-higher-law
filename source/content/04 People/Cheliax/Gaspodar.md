@@ -22,6 +22,8 @@ description: "The last king of the old Chelish Empire before the civil war."
 ---
 
 > [!infobox] Gaspodar
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

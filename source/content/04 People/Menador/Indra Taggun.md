@@ -23,6 +23,8 @@ description: "Mayor of Taggun Hold, and a descendant of the dwarf who gave the t
 ---
 
 > [!infobox] Indra Taggun
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | person |

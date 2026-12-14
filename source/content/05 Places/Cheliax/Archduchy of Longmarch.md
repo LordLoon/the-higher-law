@@ -21,6 +21,8 @@ description: "The southern coast of Cheliax on the Inner Sea, with port cities b
 ---
 
 > [!infobox] Archduchy of Longmarch
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
 > | **Type** | place |
