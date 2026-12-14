@@ -553,7 +553,7 @@ footer .cup-notice {
 // ======================================================================
 
 :root {
-  --thl-title-font: "Cinzel Decorative", var(--headerFont);
+  --thl-title-font: "IM Fell English SC", var(--headerFont);
   --thl-ink: #0b0908;
 }
 
@@ -1060,4 +1060,22 @@ a.thl-scene {
     inset 0 0 0 4px rgba(255, 255, 255, 0.08),
     inset 0 -6px 12px rgba(0, 0, 0, 0.35),
     0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+// ---------- Font set: Marcellus SC (Roman inscription) for headings,
+// IM Fell English SC (old print) for titles, Libre Caslon Text (legal
+// ink) for body. Marcellus and Fell have one weight, so no faux bold.
+body { font-size: 1.04rem; line-height: 1.7; }
+h1, h2, h3, h4, h5, h6, .page-title, .thl-title, .thl-card-title, .thl-front-name,
+.thl-flag-name, .thl-land-name, .thl-motto, .thl-year, .thl-status-date, .thl-btn {
+  font-weight: 400 !important;
+}
+h1.article-title, .thl-hero .thl-title { letter-spacing: 0.03em; }
+.thl-hero .thl-title { font-size: clamp(2.6rem, 7vw, 4.4rem); }
+.thl-more {
+  text-align: center;
+  font-family: var(--headerFont);
+  letter-spacing: 0.06em;
+  margin: 1.5rem 0;
+  a { margin: 0 0.3rem; }
 }

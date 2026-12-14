@@ -22,8 +22,6 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 
 ## The Realm at War
 
-<figure class="thl-banner"><img src="./assets/art/hero-destruction.jpg" alt="An empire burning" loading="lazy"/><figcaption>Thomas Cole, The Course of Empire: Destruction (1836)</figcaption></figure>
-
 Cheliax is powerful but cornered. Since the Hellknights executed an Andoren general at [[Breachill]], the empire and [[Andoran]] have fought in the open, and every power in the region has been pulled in after them. With the soldiers gone, the roads at home belong to bandits and worse.
 
 <div class="thl-fronts">
@@ -31,35 +29,6 @@ Cheliax is powerful but cornered. Since the Hellknights executed an Andoren gene
 <a class="thl-front" href="./05-Places/Cheliax/Arch-of-Aroden"><span class="thl-front-name">The Arch</span><span class="thl-front-desc">The Arch of Aroden is sealed and the Hespereth Strait blockaded. Corentyn's merchants suffer.</span></a>
 <a class="thl-front" href="./08-History/Hellfire-Crisis"><span class="thl-front-name">The Allies</span><span class="thl-front-desc">Nidal has called its soldiers home. Molthune is mired in its own war with Nirmathas.</span></a>
 <a class="thl-front" href="./06-Factions/Nations/Isger"><span class="thl-front-name">Isger</span><span class="thl-front-desc">The Steward is dead. The Hellbreakers League has beaten the Hellknights and declared Isger free.</span></a>
-</div>
-
-## Banners of the Inner Sea
-
-<div class="thl-heraldry">
-<a class="thl-banner-flag" href="./05-Places/Cheliax/Cheliax"><span class="thl-flag-frame"><img src="./assets/paizo/cheliax-flag.webp" alt="Cheliax symbol" loading="lazy"/></span><span class="thl-flag-name">Cheliax</span><span class="thl-flag-sub">The Infernal Empire</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Andoran"><span class="thl-flag-frame"><img src="./assets/paizo/andoran.png" alt="Andoran symbol" loading="lazy"/></span><span class="thl-flag-name">Andoran</span><span class="thl-flag-sub">The enemy</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Isger"><span class="thl-flag-frame"><img src="./assets/paizo/isger-symbol.webp" alt="Isger symbol" loading="lazy"/></span><span class="thl-flag-name">Isger</span><span class="thl-flag-sub">Free, for now</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Nidal"><span class="thl-flag-frame"><img src="./assets/paizo/nidal-symbol.webp" alt="Nidal symbol" loading="lazy"/></span><span class="thl-flag-name">Nidal</span><span class="thl-flag-sub">The shadow ally</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Ravounel"><span class="thl-flag-frame"><img src="./assets/paizo/ravounel-symbol.jpg" alt="Ravounel symbol" loading="lazy"/></span><span class="thl-flag-name">Ravounel</span><span class="thl-flag-sub">The silver rebel</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Molthune"><span class="thl-flag-frame"><img src="./assets/paizo/molthune-symbol.webp" alt="Molthune symbol" loading="lazy"/></span><span class="thl-flag-name">Molthune</span><span class="thl-flag-sub">The hired ally</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Druma"><span class="thl-flag-frame"><img src="./assets/paizo/druma-symbol.webp" alt="Druma symbol" loading="lazy"/></span><span class="thl-flag-name">Druma</span><span class="thl-flag-sub">The money</span></a>
-</div>
-
-## Noble Families of Cheliax
-
-Nine ranks of nobility, modeled on the nine layers of Hell, and every house bound by its own contracts. The full peerage, the great families of Westcrown and the fallen houses are in [[Chelish Nobility]].
-
-<div class="thl-heraldry thl-houses">
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Thrune"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">T</span></span><span class="thl-flag-name">Thrune</span><span class="thl-flag-sub">The Thrice-Damned crown</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Narikopolus"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">N</span></span><span class="thl-flag-name">Narikopolus</span><span class="thl-flag-sub">Archdukes of Menador, Kantaria</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Charthagnion"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">C</span></span><span class="thl-flag-name">Charthagnion</span><span class="thl-flag-sub">Archdukes of Longmarch</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Henderthane"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">H</span></span><span class="thl-flag-name">Henderthane</span><span class="thl-flag-sub">Archdukes of Sirmium</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Elliendo"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">E</span></span><span class="thl-flag-name">Elliendo</span><span class="thl-flag-sub">Rising at court</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Sarini"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">S</span></span><span class="thl-flag-name">Sarini</span><span class="thl-flag-sub">The crown's jesters</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Napaciza"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">N</span></span><span class="thl-flag-name">Napaciza</span><span class="thl-flag-sub">Hunters and archers</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Vasvion"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">V</span></span><span class="thl-flag-name">Vasvion</span><span class="thl-flag-sub">Hunters of traitors</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Jeggare"><span class="thl-flag-frame"><img src="./assets/paizo/house-jeggare.png" alt="Jeggare crest" loading="lazy"/></span><span class="thl-flag-name">Jeggare</span><span class="thl-flag-sub">Wealth and learning</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Leroung"><span class="thl-flag-frame"><img src="./assets/paizo/house-leroung.png" alt="Leroung crest" loading="lazy"/></span><span class="thl-flag-name">Leroung</span><span class="thl-flag-sub">Masters of the University</span></a>
 </div>
 
 ## The Lamplighters
@@ -116,32 +85,32 @@ More in [[Hellknights]].
 </div>
 </div>
 
-## Faces of the Empire
+## Heraldry
 
-<div class="thl-faces">
-<a href="./04-People/Cheliax/Abrogail-Thrune-II"><img src="./assets/paizo/abrogail-thrune-ii-fullbody.jpg" alt="Queen Abrogail II" loading="lazy"/><span>Queen Abrogail II</span></a>
-<a href="./04-People/Cheliax/Abrogail-Thrune-I"><img src="./assets/paizo/abrogail-thrune-i.jpg" alt="Abrogail Thrune I" loading="lazy"/><span>Abrogail I</span></a>
-<a href="./04-People/Cheliax/Barzillai-Thrune"><img src="./assets/paizo/barzillai-thrune.jpg" alt="Barzillai Thrune" loading="lazy"/><span>Barzillai Thrune</span></a>
-<a href="./04-People/Cheliax/Toulon-Vidoc"><img src="./assets/paizo/toulon-vidoc.jpg" alt="Toulon Vidoc" loading="lazy"/><span>Toulon Vidoc</span></a>
-<a href="./04-People/Cheliax/Varian-Jeggare"><img src="./assets/paizo/varian-jeggare.jpg" alt="Varian Jeggare" loading="lazy"/><span>Varian Jeggare</span></a>
-<a href="./06-Factions/Hellknight-Orders/Order-of-the-Torrent"><img src="./assets/paizo/lictor-octavio-sabinus.jpg" alt="A lictor of the Order of the Torrent" loading="lazy"/><span>The Torrent</span></a>
+<div class="thl-heraldry">
+<a class="thl-banner-flag" href="./05-Places/Cheliax/Cheliax"><span class="thl-flag-frame"><img src="./assets/paizo/cheliax-flag.webp" alt="Cheliax symbol" loading="lazy"/></span><span class="thl-flag-name">Cheliax</span><span class="thl-flag-sub">The Infernal Empire</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Nations/Andoran"><span class="thl-flag-frame"><img src="./assets/paizo/andoran.png" alt="Andoran symbol" loading="lazy"/></span><span class="thl-flag-name">Andoran</span><span class="thl-flag-sub">The enemy</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Nations/Isger"><span class="thl-flag-frame"><img src="./assets/paizo/isger-symbol.webp" alt="Isger symbol" loading="lazy"/></span><span class="thl-flag-name">Isger</span><span class="thl-flag-sub">Free, for now</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Nations/Nidal"><span class="thl-flag-frame"><img src="./assets/paizo/nidal-symbol.webp" alt="Nidal symbol" loading="lazy"/></span><span class="thl-flag-name">Nidal</span><span class="thl-flag-sub">The shadow ally</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Nations/Ravounel"><span class="thl-flag-frame"><img src="./assets/paizo/ravounel-symbol.jpg" alt="Ravounel symbol" loading="lazy"/></span><span class="thl-flag-name">Ravounel</span><span class="thl-flag-sub">The silver rebel</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Nations/Molthune"><span class="thl-flag-frame"><img src="./assets/paizo/molthune-symbol.webp" alt="Molthune symbol" loading="lazy"/></span><span class="thl-flag-name">Molthune</span><span class="thl-flag-sub">The hired ally</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Nations/Druma"><span class="thl-flag-frame"><img src="./assets/paizo/druma-symbol.webp" alt="Druma symbol" loading="lazy"/></span><span class="thl-flag-name">Druma</span><span class="thl-flag-sub">The money</span></a>
 </div>
 
-## The Long Road to Now
+The great houses of Cheliax, bound by their own contracts. The full peerage is in [[Chelish Nobility]].
 
-<div class="thl-timeline">
-<a href="./08-History/Death-of-Aroden"><span class="thl-year">4606</span><span class="thl-event">Aroden dies. The prophecy breaks, and civil war follows.</span></a>
-<a href="./08-History/Thrune-Ascendancy"><span class="thl-year">4640</span><span class="thl-event">House Thrune takes the throne with Hell's backing.</span></a>
-<a href="./04-People/Cheliax/Abrogail-Thrune-II"><span class="thl-year">4709</span><span class="thl-event">The young Abrogail II is crowned.</span></a>
-<a href="./08-History/Glorious-Reclamation"><span class="thl-year">4715</span><span class="thl-event">The Glorious Reclamation rises, and is crushed.</span></a>
-<a href="./06-Factions/Nations/Ravounel"><span class="thl-year">4717</span><span class="thl-event">Ravounel breaks free through a flaw in the contract.</span></a>
-<a href="./08-History/Emancipation-Edict"><span class="thl-year">4722</span><span class="thl-event">The Emancipation Edict frees the enslaved, into the army.</span></a>
-<a href="./08-History/Godsrain"><span class="thl-year">4724</span><span class="thl-event">Gorum dies. Blood and warshards rain on Golarion.</span></a>
-<a href="./05-Places/Neighbors/Breachill"><span class="thl-year">4725</span><span class="thl-event">Breachill. Cheliax and Andoran go to war.</span></a>
-<a href="./06-Factions/Nations/Isger"><span class="thl-year">4726</span><span class="thl-event">Isger declares itself free. The story begins.</span></a>
+<div class="thl-heraldry thl-houses">
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Thrune"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">T</span></span><span class="thl-flag-name">Thrune</span><span class="thl-flag-sub">The Thrice-Damned crown</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Narikopolus"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">N</span></span><span class="thl-flag-name">Narikopolus</span><span class="thl-flag-sub">Archdukes of Menador, Kantaria</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Charthagnion"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">C</span></span><span class="thl-flag-name">Charthagnion</span><span class="thl-flag-sub">Archdukes of Longmarch</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Henderthane"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">H</span></span><span class="thl-flag-name">Henderthane</span><span class="thl-flag-sub">Archdukes of Sirmium</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Elliendo"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">E</span></span><span class="thl-flag-name">Elliendo</span><span class="thl-flag-sub">Rising at court</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Sarini"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">S</span></span><span class="thl-flag-name">Sarini</span><span class="thl-flag-sub">The crown's jesters</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Napaciza"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">N</span></span><span class="thl-flag-name">Napaciza</span><span class="thl-flag-sub">Hunters and archers</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Vasvion"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">V</span></span><span class="thl-flag-name">Vasvion</span><span class="thl-flag-sub">Hunters of traitors</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Jeggare"><span class="thl-flag-frame"><img src="./assets/paizo/house-jeggare.png" alt="Jeggare crest" loading="lazy"/></span><span class="thl-flag-name">Jeggare</span><span class="thl-flag-sub">Wealth and learning</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Leroung"><span class="thl-flag-frame"><img src="./assets/paizo/house-leroung.png" alt="Leroung crest" loading="lazy"/></span><span class="thl-flag-name">Leroung</span><span class="thl-flag-sub">Masters of the University</span></a>
 </div>
-
-The full record is in the [[Timeline]].
 
 ## The Lands
 
@@ -157,37 +126,7 @@ The full record is in the [[Timeline]].
 <button class="thl-land thl-random" type="button" title="Open a random page of lore"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/><circle cx="12" cy="7" r="1" fill="currentColor"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></svg><span class="thl-land-name">Random Lore</span><span class="thl-land-desc">Let the dice choose a page.</span></button>
 </div>
 
-## Scenes of the Inner Sea
-
-<div class="thl-panorama"><a class="thl-scene" href="./05-Places/Heartlands/Egorian"><img src="./assets/paizo/egorian-chase.webp" alt="Egorian, the Thrune capital" loading="lazy"/><span>Egorian, the Thrune capital</span></a></div>
-
-<div class="thl-scenes">
-<a class="thl-scene" href="./05-Places/Cheliax/Cheliax"><img src="./assets/paizo/cheliax-the-infernal-empire.jpg" alt="Cheliax, the Infernal Empire" loading="lazy"/><span>Cheliax, the Infernal Empire</span></a>
-<a class="thl-scene" href="./05-Places/Cheliax/Westcrown"><img src="./assets/paizo/westcrown.jpg" alt="Westcrown, the old capital" loading="lazy"/><span>Westcrown, the old capital</span></a>
-<a class="thl-scene" href="./05-Places/Cheliax/Citadel-Rivad"><img src="./assets/paizo/citadel-rivad.jpg" alt="Citadel Rivad" loading="lazy"/><span>Citadel Rivad</span></a>
-<a class="thl-scene" href="./04-People/Cheliax/Abrogail-Thrune-II"><img src="./assets/paizo/thrune-throneroom.jpg" alt="The Thrune throne room" loading="lazy"/><span>The Thrune throne room</span></a>
-<a class="thl-scene" href="./06-Factions/Hellknight-Orders/Order-of-the-Rack"><img src="./assets/paizo/chelish-executions.jpg" alt="Justice, Chelish style" loading="lazy"/><span>Justice, Chelish style</span></a>
-<a class="thl-scene" href="./05-Places/Cheliax/Arch-of-Aroden"><img src="./assets/paizo/arch-of-aroden.jpg" alt="The Arch of Aroden" loading="lazy"/><span>The Arch of Aroden</span></a>
-<a class="thl-scene" href="./08-History/Hellfire-Crisis"><img src="./assets/paizo/hellknight-vs-eagle-knight.jpg" alt="Hellknight and Eagle Knight" loading="lazy"/><span>Hellknight and Eagle Knight</span></a>
-<a class="thl-scene" href="./08-History/Glorious-Reclamation"><img src="./assets/paizo/glorious-reclamation.jpg" alt="The Glorious Reclamation" loading="lazy"/><span>The Glorious Reclamation</span></a>
-<a class="thl-scene" href="./06-Factions/Nations/Ravounel"><img src="./assets/paizo/kintargo-skyline.jpg" alt="Kintargo, the Silver City" loading="lazy"/><span>Kintargo, the Silver City</span></a>
-<a class="thl-scene" href="./07-Religion/Diabolism"><img src="./assets/paizo/chelaxian-devil-binder.jpg" alt="A Chelish devil-binder" loading="lazy"/><span>A Chelish devil-binder</span></a>
-</div>
-
-<div class="thl-panorama"><a class="thl-scene" href="./06-Factions/Nations/Nidal"><img src="./assets/paizo/pangolais.webp" alt="Pangolais, in Nidal" loading="lazy"/><span>Pangolais, in Nidal</span></a></div>
-
-## Explore the Codex
-
-<div class="thl-grid">
-<a class="thl-card" href="./05-Places/Cheliax/Cheliax"><span class="thl-card-title">Cheliax</span><span class="thl-card-desc">The Infernal Empire: its history, law and war.</span></a>
-<a class="thl-card" href="./05-Places/Kantaria/Kantaria"><span class="thl-card-title">Kantaria</span><span class="thl-card-desc">Iomedae's town, and the party's home.</span></a>
-<a class="thl-card" href="./06-Factions/"><span class="thl-card-title">Factions</span><span class="thl-card-desc">Hellknight orders, noble houses, guilds and nations.</span></a>
-<a class="thl-card" href="./04-People/"><span class="thl-card-title">People</span><span class="thl-card-desc">Notable figures, allies and adversaries.</span></a>
-<a class="thl-card" href="./05-Places/"><span class="thl-card-title">Places</span><span class="thl-card-desc">Nations, cities, wilds and landmarks.</span></a>
-<a class="thl-card" href="./07-Religion/"><span class="thl-card-title">Religion</span><span class="thl-card-desc">Asmodeus and the gods who live in his shadow.</span></a>
-<a class="thl-card" href="./11-Rumors/"><span class="thl-card-title">Rumors</span><span class="thl-card-desc">What people whisper. None of it confirmed.</span></a>
-<a class="thl-card" href="./02-Sessions/"><span class="thl-card-title">Sessions</span><span class="thl-card-desc">Recaps of each session, newest first.</span></a>
-</div>
+<p class="thl-more"><a href="./08-History/Timeline">The Timeline</a> ✦ <a href="./00-Home/Gallery">The Gallery</a> ✦ <a href="./06-Factions/">Factions</a> ✦ <a href="./04-People/">People</a> ✦ <a href="./05-Places/">Places</a> ✦ <a href="./11-Rumors/">Rumors</a></p>
 
 ---
 

@@ -23,8 +23,8 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Cinzel",
-        body: "EB Garamond",
+        header: "Marcellus SC",
+        body: "Libre Caslon Text",
         code: "IBM Plex Mono",
       },
       colors: {
