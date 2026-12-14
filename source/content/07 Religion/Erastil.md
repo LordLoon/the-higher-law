@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Erastil"
 first_seen: ""
-image: ""
+image: "assets/paizo/erastil-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "One of the oldest human gods still worshiped, a god of farmers and
 ---
 
 > [!infobox] Erastil
+> ![[erastil-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

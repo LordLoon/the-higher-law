@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Thrune"
 first_seen: ""
-image: ""
+image: "assets/paizo/thrune-agent.jpg"
 tags: []
 hidden: false
 publish: true
@@ -27,6 +27,9 @@ description: "The ruling house of Cheliax, called the Thrice-Damned House."
 ---
 
 > [!infobox] House Thrune
+> ![[thrune-agent.jpg]]
+> <span class="thl-art-credit">Art: Roberto Pitturru, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hellknight"
 first_seen: ""
-image: ""
+image: "assets/paizo/hellknights-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "Hellknights are not paladins."
 ---
 
 > [!infobox] Hellknights
+> ![[hellknights-symbol.webp]]
+> <span class="thl-art-credit">Art: Rogier van de Beek, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

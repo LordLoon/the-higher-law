@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/strix.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "Winged people of the Archduchy of Hellcoast and Ravounel Forest, w
 ---
 
 > [!infobox] Strix
+> ![[strix.jpg]]
+> <span class="thl-art-credit">Art: Eric Belisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | concept |

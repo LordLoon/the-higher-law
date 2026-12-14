@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Pike"
 first_seen: ""
-image: ""
+image: "assets/paizo/order-of-the-pike-hellknight.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "A minor order of monster hunters."
 ---
 
 > [!infobox] Order of the Pike
+> ![[order-of-the-pike-hellknight.jpg]]
+> <span class="thl-art-credit">Art: Kent Hamilton, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

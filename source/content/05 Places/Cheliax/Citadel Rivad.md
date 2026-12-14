@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Rivad"
 first_seen: ""
-image: ""
+image: "assets/paizo/citadel-rivad.jpg"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The oldest Hellknight citadel, a storm-swept fortress of black and
 ---
 
 > [!infobox] Citadel Rivad
+> ![[citadel-rivad.jpg]]
+> <span class="thl-art-credit">Art: Maichol Quinto, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

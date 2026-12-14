@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Torrent"
 first_seen: ""
-image: ""
+image: "assets/paizo/lictor-octavio-sabinus.jpg"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 ---
 
 > [!infobox] Order of the Torrent
+> ![[lictor-octavio-sabinus.jpg]]
+> <span class="thl-art-credit">Art: Ekaterina Burmak, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

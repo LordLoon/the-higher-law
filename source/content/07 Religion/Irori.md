@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Irori"
 first_seen: ""
-image: ""
+image: "assets/paizo/irori-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The god of enlightenment, self-perfection, knowledge and inner str
 ---
 
 > [!infobox] Irori
+> ![[irori-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

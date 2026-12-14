@@ -12,13 +12,17 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Noble_houses_of_Cheliax"
 first_seen: ""
-image: ""
+image: "assets/paizo/thrune-throneroom.jpg"
 tags: []
 hidden: false
 publish: true
 draft: false
 description: "House Thrune sits above everyone."
 ---
+
+> [!infobox] Chelish Nobility
+> ![[thrune-throneroom.jpg]]
+> <span class="thl-art-credit">Art: Roberto Pitturru, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span
 
 [[House Thrune]] sits above everyone. Below it, the nobility is arranged in **nine ranks modeled on the nine layers of Hell**, in three broad tiers of dukes, counts and barons. At the top are the archdukes, fixed at one per archduchy, a hereditary title that has barely changed hands since the [[Chelaxian Civil War|civil war]].
 

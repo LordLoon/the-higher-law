@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Gate"
 first_seen: ""
-image: ""
+image: "assets/paizo/order-of-the-gate.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 ---
 
 > [!infobox] Order of the Gate
+> ![[order-of-the-gate.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

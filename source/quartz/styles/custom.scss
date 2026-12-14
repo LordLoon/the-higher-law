@@ -891,3 +891,153 @@ a.thl-card, a.thl-front, ol.thl-code li {
   a.thl-land.tall { grid-row: span 1; }
   .thl-hero-art { background-position: 30% 30%; }
 }
+
+// ======================================================================
+// Pathfinder art. Paizo's policy forbids changing color, design or
+// proportion, so these images are never cropped or filtered: always
+// object-fit: contain, scaled whole.
+// ======================================================================
+
+.callout[data-callout="infobox"] {
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0.2rem 0 0.1rem;
+    border-radius: 4px;
+  }
+}
+
+.thl-art-credit {
+  display: block;
+  font-size: 0.7rem;
+  font-style: italic;
+  line-height: 1.25;
+  color: var(--gray);
+  margin-bottom: 0.3rem;
+}
+
+// Kingdom and house banners
+.thl-heraldry {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.2rem;
+
+  &.thl-houses { grid-template-columns: repeat(auto-fill, minmax(118px, 140px)); justify-content: center; }
+}
+
+a.thl-banner-flag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: var(--darkgray) !important;
+
+  .thl-flag-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    padding: 0.7rem 0.6rem 1.4rem;
+    background:
+      radial-gradient(ellipse at 50% 30%, var(--highlight), transparent 70%),
+      color-mix(in srgb, var(--light) 85%, var(--lightgray));
+    border: 1px solid var(--lightgray);
+    border-top: 3px solid var(--tertiary);
+    clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    margin: 0;
+  }
+  .thl-flag-name {
+    font-family: var(--headerFont);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--secondary);
+    margin-top: 0.45rem;
+    font-size: 0.9rem;
+  }
+  .thl-flag-sub { font-size: 0.8rem; color: var(--gray); font-style: italic; }
+  &:hover .thl-flag-frame { transform: translateY(-3px); }
+}
+
+// Portraits
+.thl-faces {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 2rem;
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--darkgray) !important;
+    text-align: center;
+  }
+  img {
+    height: 230px;
+    width: 100%;
+    object-fit: contain;
+    margin: 0;
+    padding: 0.4rem;
+    background: radial-gradient(ellipse at 50% 35%, var(--highlight), transparent 75%), var(--thl-ink);
+    border: 1px solid var(--lightgray);
+    border-radius: 6px 6px 50% 50% / 6px 6px 12% 12%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  span {
+    font-family: var(--headerFont);
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    margin-top: 0.4rem;
+    color: var(--secondary);
+  }
+  a:hover img { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); }
+}
+
+// Scenes: a masonry wall of whole images
+.thl-scenes {
+  columns: 3 240px;
+  column-gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+a.thl-scene {
+  display: block;
+  break-inside: avoid;
+  margin-bottom: 0.8rem;
+  background: var(--thl-ink);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  overflow: hidden;
+  color: #e6dccb !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
+  span {
+    display: block;
+    padding: 0.45rem 0.7rem 0.55rem;
+    font-family: var(--headerFont);
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    color: #f0c27a;
+  }
+  &:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); }
+}
+
+.thl-panorama {
+  margin: 1rem 0;
+  a.thl-scene { margin: 0; }
+}
+
+@media #{$mobile} {
+  .thl-scenes { columns: 2 140px; }
+  .thl-faces img { height: 180px; }
+}

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gozreh"
 first_seen: ""
-image: ""
+image: "assets/paizo/gozreh-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The dual god of nature, storm and sky and goddess of wave and surf
 ---
 
 > [!infobox] Gozreh
+> ![[gozreh-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

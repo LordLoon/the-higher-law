@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Asmodeus"
 first_seen: ""
-image: ""
+image: "assets/paizo/asmodeus-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The most powerful of Hell's nine archdevils, and the only one to c
 ---
 
 > [!infobox] Asmodeus
+> ![[asmodeus-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

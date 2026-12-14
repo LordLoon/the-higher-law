@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Garund"
 first_seen: ""
-image: ""
+image: "assets/paizo/magaambya-landscape.webp"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The southern continent across the Inner Sea."
 ---
 
 > [!infobox] Garund
+> ![[magaambya-landscape.webp]]
+> <span class="thl-art-credit">Art: Tomasz Chistowski, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

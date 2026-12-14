@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Pyre"
 first_seen: ""
-image: ""
+image: "assets/paizo/orderofthepyre.jpg"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "Founded in Kuthona of 4609 AR, the Order of the Pyre hunts fanatic
 ---
 
 > [!infobox] Order of the Pyre
+> ![[orderofthepyre.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

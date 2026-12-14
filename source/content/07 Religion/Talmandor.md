@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Talmandor"
 first_seen: ""
-image: ""
+image: "assets/paizo/talmandor-statue.jpg"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The avoral celestial patron of Andoran."
 ---
 
 > [!infobox] Talmandor
+> ![[talmandor-statue.jpg]]
+> <span class="thl-art-credit">Art: Florian Stitz, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

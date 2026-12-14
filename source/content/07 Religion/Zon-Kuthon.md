@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Zon-Kuthon"
 first_seen: ""
-image: ""
+image: "assets/paizo/zon-kuthon-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The Midnight Lord, god of pain, darkness and envy."
 ---
 
 > [!infobox] Zon-Kuthon
+> ![[zon-kuthon-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

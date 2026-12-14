@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Umbral_Court"
 first_seen: ""
-image: ""
+image: "assets/paizo/nidal-symbol.webp"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The ruling council of Nidal, under the Black Triune."
 ---
 
 > [!infobox] Umbral Court
+> ![[nidal-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

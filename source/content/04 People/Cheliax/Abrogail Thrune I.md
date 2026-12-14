@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Abrogail_Thrune_I"
 first_seen: ""
-image: ""
+image: "assets/paizo/abrogail-thrune-i.jpg"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The first Thrune queen of Cheliax."
 ---
 
 > [!infobox] Abrogail Thrune I
+> ![[abrogail-thrune-i.jpg]]
+> <span class="thl-art-credit">Art: Suzanne Helmigh, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

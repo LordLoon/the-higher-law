@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Cayden_Cailean"
 first_seen: ""
-image: ""
+image: "assets/paizo/cayden-cailean-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The Drunken Hero, a sellsword from Absalom who passed the Test of 
 ---
 
 > [!infobox] Cayden Cailean
+> ![[cayden-cailean-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

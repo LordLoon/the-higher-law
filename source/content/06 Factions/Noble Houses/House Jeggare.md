@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Jeggare"
 first_seen: ""
-image: ""
+image: "assets/paizo/house-jeggare.png"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "An ancient house spread across all of Avistan but centered in Chel
 ---
 
 > [!infobox] House Jeggare
+> ![[house-jeggare.png]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

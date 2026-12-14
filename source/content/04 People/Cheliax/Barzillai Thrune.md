@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Barzillai_Thrune"
 first_seen: ""
-image: ""
+image: "assets/paizo/barzillai-thrune.jpg"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "A distant cousin of Queen Abrogail Thrune II and a High Inquisitor
 ---
 
 > [!infobox] Barzillai Thrune
+> ![[barzillai-thrune.jpg]]
+> <span class="thl-art-credit">Art: Ekaterina Burmak, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

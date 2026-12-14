@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Enferac"
 first_seen: ""
-image: ""
+image: "assets/paizo/order-of-the-gate.jpg"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The stronghold of the Order of the Gate, on the slopes of Mount Ny
 ---
 
 > [!infobox] Citadel Enferac
+> ![[order-of-the-gate.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

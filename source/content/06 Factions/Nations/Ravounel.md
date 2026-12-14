@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Ravounel"
 first_seen: ""
-image: ""
+image: "assets/paizo/ravounel-symbol.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "Nine years independent."
 ---
 
 > [!infobox] Ravounel
+> ![[ravounel-symbol.jpg]]
+> <span class="thl-art-credit">Art: Rogier van de Beek, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Tar-Baphon"
 first_seen: ""
-image: ""
+image: "assets/paizo/whispering-tyrant.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "The Whispering Tyrant, an ancient lich-king of terrible power who 
 ---
 
 > [!infobox] Tar-Baphon
+> ![[whispering-tyrant.jpg]]
+> <span class="thl-art-credit">Art: Kurt Jakobi, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

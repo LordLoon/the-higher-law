@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/cheliax-flag.webp"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "Cheliax is still the most powerful nation in southwestern Avistan,
 ---
 
 > [!infobox] Cheliax
+> ![[cheliax-flag.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

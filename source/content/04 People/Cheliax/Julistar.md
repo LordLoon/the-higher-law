@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Julistar"
 first_seen: ""
-image: ""
+image: "assets/paizo/her-majestrix-s-expeditionary.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "A curator of the Grand Athenaeum in Egorian and a scholar of ancie
 ---
 
 > [!infobox] Julistar
+> ![[her-majestrix-s-expeditionary.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

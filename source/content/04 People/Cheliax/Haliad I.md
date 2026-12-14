@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Haliad_I"
 first_seen: ""
-image: ""
+image: "assets/paizo/vidrian.webp"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "A Chelish prince of the 42nd century AR, still remembered today."
 ---
 
 > [!infobox] Haliad I
+> ![[vidrian.webp]]
+> <span class="thl-art-credit">Art: Maichol Quinto, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

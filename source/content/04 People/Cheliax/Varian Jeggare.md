@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Varian_Jeggare"
 first_seen: ""
-image: ""
+image: "assets/paizo/varian-jeggare.jpg"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "Count Varian Jeggare is a Chelish noble of House Jeggare and a ven
 ---
 
 > [!infobox] Varian Jeggare
+> ![[varian-jeggare.jpg]]
+> <span class="thl-art-credit">Art: Eric Belisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

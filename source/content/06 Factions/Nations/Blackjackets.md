@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Blackjackets"
 first_seen: ""
-image: ""
+image: "assets/paizo/farnick.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The black-uniformed soldiers of Druma's Mercenary League."
 ---
 
 > [!infobox] Blackjackets
+> ![[farnick.jpg]]
+> <span class="thl-art-credit">Art: Dion Harris, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

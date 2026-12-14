@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gorthoklek"
 first_seen: ""
-image: ""
+image: "assets/paizo/thrune-throneroom.jpg"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "General Gorthoklek is a powerful nessari who serves House Thrune i
 ---
 
 > [!infobox] Gorthoklek
+> ![[thrune-throneroom.jpg]]
+> <span class="thl-art-credit">Art: Roberto Pitturru, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

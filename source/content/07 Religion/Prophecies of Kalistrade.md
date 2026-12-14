@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Prophecies_of_Kalistrade"
 first_seen: ""
-image: ""
+image: "assets/paizo/prophecies-of-kalistrade-symbol.png"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "The philosophy most of Druma follows, which treats wealth as a sig
 ---
 
 > [!infobox] Prophecies of Kalistrade
+> ![[prophecies-of-kalistrade-symbol.png]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | concept |

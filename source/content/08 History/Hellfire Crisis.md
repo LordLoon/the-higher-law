@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/hellknight-vs-eagle-knight.jpg"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "The war began in Isger."
 ---
 
 > [!infobox] Hellfire Crisis
+> ![[hellknight-vs-eagle-knight.jpg]]
+> <span class="thl-art-credit">Art: Eric Belisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | event |

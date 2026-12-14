@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/khari.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "Cheliax's province at the southern end of the Arch of Aroden, in G
 ---
 
 > [!infobox] Kharijite
+> ![[khari.jpg]]
+> <span class="thl-art-credit">Art: Tomasz Chistowski, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

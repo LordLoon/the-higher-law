@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Arazni"
 first_seen: ""
-image: ""
+image: "assets/paizo/arazni-2024.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The goddess of the abused, of dignity and of unwilling undeath."
 ---
 
 > [!infobox] Arazni
+> ![[arazni-2024.webp]]
+> <span class="thl-art-credit">Art: Kendal Gates, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

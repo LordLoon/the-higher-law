@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Gheradesca"
 first_seen: ""
-image: ""
+image: "assets/paizo/citadel-gheradesca.jpg"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "Headquarters of the Order of the Chain, near Corentyn, on a spit o
 ---
 
 > [!infobox] Citadel Gheradesca
+> ![[citadel-gheradesca.jpg]]
+> <span class="thl-art-credit">Art: Daniel López, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

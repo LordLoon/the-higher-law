@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/arch-of-aroden.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "The great arch over the Hespereth Strait, the only western entranc
 ---
 
 > [!infobox] Arch of Aroden
+> ![[arch-of-aroden.jpg]]
+> <span class="thl-art-credit">Art: Caio Maciel Monteiro, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

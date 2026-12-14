@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Zenderholm"
 first_seen: ""
-image: ""
+image: "assets/paizo/house-zenderholm.png"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "The first noble house of Korvosa that did not come from the city's
 ---
 
 > [!infobox] House Zenderholm
+> ![[house-zenderholm.png]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

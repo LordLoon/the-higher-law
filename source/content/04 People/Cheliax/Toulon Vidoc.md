@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Toulon_Vidoc"
 first_seen: ""
-image: ""
+image: "assets/paizo/toulon-vidoc.jpg"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "Lictor of the Order of the Scourge, and once a captain of Egorian'
 ---
 
 > [!infobox] Toulon Vidoc
+> ![[toulon-vidoc.jpg]]
+> <span class="thl-art-credit">Art: Sarunas Macijauskas, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/brastlewark.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "A gnome city whose builders worked on the Aspodean Wall for decade
 ---
 
 > [!infobox] Brastlewark
+> ![[brastlewark.jpg]]
+> <span class="thl-art-credit">Art: Christopher Burdett, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Nirmathas"
 first_seen: ""
-image: ""
+image: "assets/paizo/nirmathas-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "A proud, struggling forest nation on the western shore of Lake Enc
 ---
 
 > [!infobox] Nirmathas
+> ![[nirmathas-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

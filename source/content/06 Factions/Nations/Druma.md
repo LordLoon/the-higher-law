@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Druma"
 first_seen: ""
-image: ""
+image: "assets/paizo/druma-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "A small, enormously rich merchant nation north of Isger, ruled fro
 ---
 
 > [!infobox] Druma
+> ![[druma-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Iomedae"
 first_seen: ""
-image: ""
+image: "assets/paizo/iomedae-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The goddess of righteous valor, justice and honor."
 ---
 
 > [!infobox] Iomedae
+> ![[iomedae-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

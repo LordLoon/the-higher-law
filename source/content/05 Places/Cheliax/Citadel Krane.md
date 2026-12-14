@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Krane"
 first_seen: ""
-image: ""
+image: "assets/paizo/orderofthepyre.jpg"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The seaside fortress of the Order of the Pyre, on Cape Erebus sout
 ---
 
 > [!infobox] Citadel Krane
+> ![[orderofthepyre.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

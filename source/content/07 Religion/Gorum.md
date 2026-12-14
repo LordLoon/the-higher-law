@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gorum"
 first_seen: ""
-image: ""
+image: "assets/paizo/gorum-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The god of battle, Our Lord in Iron, whose faithful believed he wa
 ---
 
 > [!infobox] Gorum
+> ![[gorum-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

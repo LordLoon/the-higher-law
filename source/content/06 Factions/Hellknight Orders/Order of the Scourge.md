@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Scourge"
 first_seen: ""
-image: ""
+image: "assets/paizo/orderofthescourge.jpg"
 tags: []
 hidden: false
 publish: true
@@ -26,6 +26,9 @@ description: "The Order of the Scourge fights the lawlessness in mortal hearts w
 ---
 
 > [!infobox] Order of the Scourge
+> ![[orderofthescourge.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

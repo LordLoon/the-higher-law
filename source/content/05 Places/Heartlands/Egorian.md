@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Egorian"
 first_seen: ""
-image: ""
+image: "assets/paizo/egorian-chase.webp"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "The capital of Cheliax, on the southeastern shore of Lake Sorrow, 
 ---
 
 > [!infobox] Egorian
+> ![[egorian-chase.webp]]
+> <span class="thl-art-credit">Art: Tomasz Chistowski, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Andoran"
 first_seen: ""
-image: ""
+image: "assets/paizo/andoran.png"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "Andoran broke from Cheliax after House Thrune took the throne, and
 ---
 
 > [!infobox] Andoran
+> ![[andoran.png]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

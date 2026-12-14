@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Pharasma"
 first_seen: ""
-image: ""
+image: "assets/paizo/pharasma-religious-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The Lady of Graves, goddess of birth, death, fate and prophecy, wh
 ---
 
 > [!infobox] Pharasma
+> ![[pharasma-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

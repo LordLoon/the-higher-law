@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Abrogail_Thrune_II"
 first_seen: ""
-image: ""
+image: "assets/paizo/abrogail-thrune-ii-fullbody.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "Queen Abrogail II of the Thrice-Damned House of Thrune, great-gran
 ---
 
 > [!infobox] Abrogail Thrune II
+> ![[abrogail-thrune-ii-fullbody.jpg]]
+> <span class="thl-art-credit">Art: Sarunas Macijauskas, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Sarini"
 first_seen: ""
-image: ""
+image: "assets/paizo/sarini-estate.jpg"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "One of the better-known noble families of Cheliax, called the \"Fo
 ---
 
 > [!infobox] House Sarini
+> ![[sarini-estate.jpg]]
+> <span class="thl-art-credit">Art: Ian Perks, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

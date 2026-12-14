@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Leroung"
 first_seen: ""
-image: ""
+image: "assets/paizo/house-leroung.png"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "An ancient and respected house of teachers and scholars, admired f
 ---
 
 > [!infobox] House Leroung
+> ![[house-leroung.png]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Rack"
 first_seen: ""
-image: ""
+image: "assets/paizo/orderoftherack.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "The Hellknight order the public most loathes."
 ---
 
 > [!infobox] Order of the Rack
+> ![[orderoftherack.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

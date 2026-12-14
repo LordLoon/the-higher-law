@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/kintargo-skyline.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "The capital of Ravounel, the Silver City, an Arcadian port known f
 ---
 
 > [!infobox] Kintargo
+> ![[kintargo-skyline.jpg]]
+> <span class="thl-art-credit">Art: Shen Fei, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/nessari.jpg"
 tags: []
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "A powerful kind of devil, from the lowest layer of Hell."
 ---
 
 > [!infobox] Nessari
+> ![[nessari.jpg]]
+> <span class="thl-art-credit">Art: Tyler Walpole, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | creature |

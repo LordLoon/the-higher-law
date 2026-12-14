@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Varisia"
 first_seen: ""
-image: ""
+image: "assets/paizo/varisia-symbol.webp"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "A frontier land north of Nidal, home of the city of Korvosa and th
 ---
 
 > [!infobox] Varisia
+> ![[varisia-symbol.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

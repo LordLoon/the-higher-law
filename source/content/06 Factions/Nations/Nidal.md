@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Nidal"
 first_seen: ""
-image: ""
+image: "assets/paizo/nidal-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "The oldest continuous civilization in Avistan."
 ---
 
 > [!infobox] Nidal
+> ![[nidal-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

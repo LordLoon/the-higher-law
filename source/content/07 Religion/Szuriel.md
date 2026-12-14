@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Szuriel"
 first_seen: ""
-image: ""
+image: "assets/paizo/apocalypse-riders.jpg"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The Rider of War, one of the four Horsemen of the Apocalypse who r
 ---
 
 > [!infobox] Szuriel
+> ![[apocalypse-riders.jpg]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

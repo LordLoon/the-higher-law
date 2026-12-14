@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Nail"
 first_seen: ""
-image: ""
+image: "assets/paizo/order-of-the-nail.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "One of the original Hellknight orders, now based at Citadel Vraid 
 ---
 
 > [!infobox] Order of the Nail
+> ![[order-of-the-nail.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

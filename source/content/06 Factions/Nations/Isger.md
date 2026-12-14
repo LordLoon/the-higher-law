@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Isger"
 first_seen: ""
-image: ""
+image: "assets/paizo/isger-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "A narrow nation between mountains that controls the Conerica Strai
 ---
 
 > [!infobox] Isger
+> ![[isger-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

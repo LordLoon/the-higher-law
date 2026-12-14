@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/westcrown.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "The old capital of Cheliax, on Gemcrown Bay."
 ---
 
 > [!infobox] Westcrown
+> ![[westcrown.jpg]]
+> <span class="thl-art-credit">Art: Kevin Yan, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | place |

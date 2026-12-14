@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/eagle-knight.jpg"
 tags: []
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "Andoran's elite knights, who work in small groups to undermine tyr
 ---
 
 > [!infobox] Eagle Knights
+> ![[eagle-knight.jpg]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

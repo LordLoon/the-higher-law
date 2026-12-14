@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Torag"
 first_seen: ""
-image: ""
+image: "assets/paizo/torag-symbol.png"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "The stern god of the forge, protection and strategy, and father of
 ---
 
 > [!infobox] Torag
+> ![[torag-symbol.png]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

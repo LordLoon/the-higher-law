@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Molthune"
 first_seen: ""
-image: ""
+image: "assets/paizo/molthune-symbol.webp"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "A military nation on the southern shore of Lake Encarthan, ruled f
 ---
 
 > [!infobox] Molthune
+> ![[molthune-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Lrilatha"
 first_seen: ""
-image: ""
+image: "assets/paizo/thrune-throneroom.jpg"
 tags: []
 hidden: false
 publish: true
@@ -24,6 +24,9 @@ description: "Contessa Lrilatha is an erinys sent by Asmodeus himself to serve H
 ---
 
 > [!infobox] Lrilatha
+> ![[thrune-throneroom.jpg]]
+> <span class="thl-art-credit">Art: Roberto Pitturru, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | person |

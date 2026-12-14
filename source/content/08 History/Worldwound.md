@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Worldwound"
 first_seen: ""
-image: ""
+image: "assets/paizo/worldwound-symbol.webp"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -21,6 +21,9 @@ description: "The demon-infested wasteland that once tore open in Sarkoris, far 
 ---
 
 > [!infobox] Worldwound
+> ![[worldwound-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | concept |

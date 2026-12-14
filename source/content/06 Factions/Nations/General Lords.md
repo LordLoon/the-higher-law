@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/General_Lords"
 first_seen: ""
-image: ""
+image: "assets/paizo/francyne-magga.jpg"
 tags: ["stub"]
 hidden: false
 publish: true
@@ -22,6 +22,9 @@ description: "The nine generals who rule Molthune alongside its Imperial Governo
 ---
 
 > [!infobox] General Lords
+> ![[francyne-magga.jpg]]
+> <span class="thl-art-credit">Art: Lewis Jones, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Desna"
 first_seen: ""
-image: ""
+image: "assets/paizo/desna-religious-symbol-2.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,6 +23,9 @@ description: "An ancient goddess of dreams, luck, stars, travelers and freedom, 
 ---
 
 > [!infobox] Desna
+> ![[desna-religious-symbol-2.webp]]
+> <span class="thl-art-credit">Art: Paizo, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | deity |

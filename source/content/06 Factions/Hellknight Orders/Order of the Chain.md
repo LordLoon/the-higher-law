@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Chain"
 first_seen: ""
-image: ""
+image: "assets/paizo/order-of-the-chain.jpg"
 tags: []
 hidden: false
 publish: true
@@ -25,6 +25,9 @@ description: "Cheliax's premier manhunters."
 ---
 
 > [!infobox] Order of the Chain
+> ![[order-of-the-chain.jpg]]
+> <span class="thl-art-credit">Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+>
 > | | |
 > |---|---|
 > | **Type** | faction |
