@@ -66,6 +66,76 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 - **Left out on purpose (adventure secrets):** Vordris's true identity; Reiner Davaulus; the Council of Thieves membership of Oberigo and Drovenge; the devil behind Einmarch Henderthane's death; Lencia Visserene's fate.
 - **No wiki page found:** Hrothar Sea-Wiles.
 
+## Art sourcing
+
+Pages and page sections that still need art, from most to least important. 74 notes already have Pathfinder art (see [[Art Credits]]).
+
+**How to add art:**
+- **Where files go:** put the image in `assets/` (`assets/art` for your own or public-domain art, `assets/paizo` for Paizo art).
+- **In a note:** add `![[file.jpg]]` on the line under `> [!infobox] …`, with a credit line under it.
+- **Or:** send the file and the page name to Claude.
+- **Paizo art rules:** only use images whose PathfinderWiki file page says "Paizo CUP". Use them whole and uncropped, and never use photos of miniatures.
+
+### 1. Campaign originals (the wiki has nothing; these define the campaign)
+
+- [ ] **Guild emblem** for [[The Lamplighters]]: a lantern sigil. Used on the guild pages, the home page's Lamplighters section and possibly the site icon.
+- [ ] **Regional map** of Cheliax and its neighbors, with Kantaria marked. Used on the home page and [[Setting Overview]]. Also listed under Before Session 1.
+- [ ] [[Kantaria]]: a town view, and a town map showing the districts and landmarks.
+- [ ] [[Kantaria Outpost]]: the rented building with the lantern over the door.
+- [ ] [[Kantaria Board]] and [[The Board Is Full]]: the posting board, crowded with notices.
+- [ ] [[Order of the Yoke]]: the order's symbol, and a knight in Yoke armor. The symbol also goes in the home page's Hellknight table, which has a blank slot for it.
+- [ ] [[Citadel Vadum]]
+- [ ] [[Magnus Brightburn]]
+- [ ] [[Guy Beaumont]] and the [[Mother Chapter]] chapterhouse in Egorian
+- [ ] The founders: [[Charles Logshure]], [[Vesper Voidwhisper]], [[Tim and Arnie]]
+- [ ] [[Promise of the Unyielding]], the Yoke's patron saint
+- [ ] [[Player Introduction]]: one header image each for Setting Overview, Cheliax, Neighboring Kingdoms, The Lamplighters and Character Creation.
+- [ ] **Home page, Lands tile for Kantaria:** it uses a stand-in painting (Friedrich's ruined abbey). Swap it for real Kantaria art when you have some.
+
+### 2. Kantaria, the party's home
+
+- [ ] Places: [[Iomedae's Home]], [[Inheritor's Square]], [[The Sword Towers]], [[Valor's Fastness]], [[Kantaria Historicum]], [[Narikopolus Manor]], [[Hardship's Hearth]], [[Oathday Market]], [[Kantaria Docks]], [[Muster Field]], [[Shrine of the Hammer]], [[The Day]], [[The Blooming Caves]], [[Little Uskwood]]
+- [ ] People: [[Mirela Dask]], [[Sabine Hollis]], [[Halvard Rusk]], [[Corisande Vell]], [[Silvio Arcan]], [[Anselm Coile]], [[Bertrand Oszek]], [[Danilo Ferrante]], [[Rurik Haldane]], [[Mags Tellerin]], [[Loredana]], [[Old Hobb]], [[Tamsin]], [[Teo]], [[Vey]]
+- [ ] Local groups: [[House Narikopolus]], [[Graylance Company]], [[Hollis Company]], [[Labor Guild]], [[Fenwick's Four]], [[Sedna Pikes]], [[Taggun Hold Mining Families]]
+
+### 3. Menador and the road out of Kantaria
+
+- [ ] [[Archduchy of Menador]], [[Menador Mountains]], [[Taggun Hold]], [[Indra Taggun]], [[Saint Ilnea's Fountain]], [[Ilnea]], [[Sedna River]], [[Menador Gap]], [[Enwar Shokneir]], [[Citadel Gheisteno]], [[Ganderhal]], [[Segruchen the Iron Gargoyle]]
+
+### 4. Major powers of Cheliax without art
+
+- [ ] Church and court: [[Aspexia Rugatonn]], [[Church of Asmodeus]], [[Midnight Temple]], [[Infernal Inquisition]], [[Kholas]], [[Velenne Thrune]], [[Druvalia Thrune]], [[Grachius Alazario]], [[Levisvia Vasvion]]. [[Gorthoklek]] and [[Lrilatha]] only have the shared throne-room scene and need portraits of their own.
+- [ ] Hellknights: [[Ivo Elliendo]], [[Uro Adom]], [[Lesheir Remsaine]], [[Citadel Demain]], [[Order of the Scar]], [[Order of the Glyph]], [[Hellknight Ranks]]
+- [ ] The war: [[Breachill]], [[Reginald Cormoth]], [[Hellbreakers League]], [[Hedvend VI]], [[Chelaxian Navy]], [[Bellflower Network]]
+- [ ] Places: [[Archduchy of the Heartlands]], [[Archduchy of Hellcoast]], [[Pezzack]], [[Corentyn]], [[Ostenso]], [[Senara]], [[Whisperwood]], [[Barrowood]], [[Lake Sorrow]], [[Aspodean Wall]]
+
+### 5. Lamplighter chapters
+
+- [ ] [[Chapters and Outposts]], [[Almas Chapter]], [[Corentyn Chapter]], [[Elidir Chapter]], [[Kintargo Chapter]], [[Ostenso Outpost]], [[Senara Outpost]], [[Nisroch Contact]], [[The Code]]
+
+### 6. History, religion and ideas
+
+- [ ] History: [[Chelaxian Civil War]], [[Thrune Ascendancy]], [[Three Damnations]], [[Death of Aroden]], [[Godsrain]], [[Warshard]], [[Emancipation Edict]], [[Goblinblood Wars]], [[Council of Thieves]], [[Kintargo Contract]], [[Battle of a Hundred Kings]], [[Clarity Pyre]], [[Timeline]]
+- [ ] Religion: [[Religion in Cheliax]], [[Archdevils]], [[Aroden]], [[Asmodean Disciplines]], [[Cult of Szuriel]], [[Sisters of the Golden Erinyes]]
+
+### 7. Rumors and bestiary
+
+- [ ] [[The Gray Griffon]], [[The Fall of Citadel Darvhage]], [[Citadel Darvhage]], [[The Scourge's Hidden Road]], [[The Changed Goblins]], [[Fey of the Western Wood]], [[The Winter Grove Pact]], [[Winter Grove]], [[Cambion]], [[Erinys]], [[Faceless Stalker]]
+
+### 8. Noble house crests
+
+The wiki has crests for only three houses. Original crests in a shared style would fill the home page's banner row.
+
+- [ ] Houses tied to the campaign or the war: [[House Narikopolus]], [[House Charthagnion]], [[House Henderthane]], [[House Melesiva]], [[House Vasvion]], [[House Fex]], [[House Elliendo]], [[House Davian]], [[House Ivici]], [[House Junianis]]
+- [ ] Westcrown's twelve, Ravounel's and Korvosa's houses: see [[Chelish Nobility]]
+- [ ] All other noble house pages
+
+### 9. Everything else
+
+- [ ] Other people of Cheliax: the Thrune monarchs (Antoninus, Terthule, Carellia, Infrexus), Gaspodar, Aspex, Haliad III, the Westcrown house heads, Heartlands mayors and officials
+- [ ] Neighbors' people and places: Andira Marusek, Jilia Bainilus, Kelldor, Markwin Teldas, Azaersi, Iriatykis, Almas, Elidir, Korvosa, Absalom and the rest
+- [ ] Stubs: add art when each stub is written up
+
 ## Pages to review
 
 Read these for canon and tone. Tick each one off, or tell Claude what to change.
