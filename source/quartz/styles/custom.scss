@@ -1041,3 +1041,23 @@ a.thl-scene {
   .thl-scenes { columns: 2 140px; }
   .thl-faces img { height: 180px; }
 }
+
+// Wax-seal monogram for houses with no published crest (original design).
+.thl-seal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  font-family: var(--thl-title-font);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #f3d9b0;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.5);
+  background: radial-gradient(circle at 35% 30%, #c2412f, #7a1810 60%, #4a0d08);
+  box-shadow:
+    inset 0 0 0 4px rgba(255, 255, 255, 0.08),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.35),
+    0 3px 8px rgba(0, 0, 0, 0.35);
+}

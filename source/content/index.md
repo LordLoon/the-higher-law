@@ -42,14 +42,24 @@ Cheliax is powerful but cornered. Since the Hellknights executed an Andoren gene
 <a class="thl-banner-flag" href="./06-Factions/Nations/Nidal"><span class="thl-flag-frame"><img src="./assets/paizo/nidal-symbol.webp" alt="Nidal symbol" loading="lazy"/></span><span class="thl-flag-name">Nidal</span><span class="thl-flag-sub">The shadow ally</span></a>
 <a class="thl-banner-flag" href="./06-Factions/Nations/Ravounel"><span class="thl-flag-frame"><img src="./assets/paizo/ravounel-symbol.jpg" alt="Ravounel symbol" loading="lazy"/></span><span class="thl-flag-name">Ravounel</span><span class="thl-flag-sub">The silver rebel</span></a>
 <a class="thl-banner-flag" href="./06-Factions/Nations/Molthune"><span class="thl-flag-frame"><img src="./assets/paizo/molthune-symbol.webp" alt="Molthune symbol" loading="lazy"/></span><span class="thl-flag-name">Molthune</span><span class="thl-flag-sub">The hired ally</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Nations/Nirmathas"><span class="thl-flag-frame"><img src="./assets/paizo/nirmathas-symbol.webp" alt="Nirmathas symbol" loading="lazy"/></span><span class="thl-flag-name">Nirmathas</span><span class="thl-flag-sub">The forest rebels</span></a>
 <a class="thl-banner-flag" href="./06-Factions/Nations/Druma"><span class="thl-flag-frame"><img src="./assets/paizo/druma-symbol.webp" alt="Druma symbol" loading="lazy"/></span><span class="thl-flag-name">Druma</span><span class="thl-flag-sub">The money</span></a>
 </div>
 
+## Noble Families of Cheliax
+
+Nine ranks of nobility, modeled on the nine layers of Hell, and every house bound by its own contracts. The full peerage, the great families of Westcrown and the fallen houses are in [[Chelish Nobility]].
+
 <div class="thl-heraldry thl-houses">
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Jeggare"><span class="thl-flag-frame"><img src="./assets/paizo/house-jeggare.png" alt="Jeggare symbol" loading="lazy"/></span><span class="thl-flag-name">Jeggare</span><span class="thl-flag-sub">Noble house</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Leroung"><span class="thl-flag-frame"><img src="./assets/paizo/house-leroung.png" alt="Leroung symbol" loading="lazy"/></span><span class="thl-flag-name">Leroung</span><span class="thl-flag-sub">Noble house</span></a>
-<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/Korvosan-Houses/House-Zenderholm"><span class="thl-flag-frame"><img src="./assets/paizo/house-zenderholm.png" alt="Zenderholm symbol" loading="lazy"/></span><span class="thl-flag-name">Zenderholm</span><span class="thl-flag-sub">House of Korvosa</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Thrune"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">T</span></span><span class="thl-flag-name">Thrune</span><span class="thl-flag-sub">The Thrice-Damned crown</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Narikopolus"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">N</span></span><span class="thl-flag-name">Narikopolus</span><span class="thl-flag-sub">Archdukes of Menador, Kantaria</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Charthagnion"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">C</span></span><span class="thl-flag-name">Charthagnion</span><span class="thl-flag-sub">Archdukes of Longmarch</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Henderthane"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">H</span></span><span class="thl-flag-name">Henderthane</span><span class="thl-flag-sub">Archdukes of Sirmium</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Elliendo"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">E</span></span><span class="thl-flag-name">Elliendo</span><span class="thl-flag-sub">Rising at court</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Sarini"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">S</span></span><span class="thl-flag-name">Sarini</span><span class="thl-flag-sub">The crown's jesters</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Napaciza"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">N</span></span><span class="thl-flag-name">Napaciza</span><span class="thl-flag-sub">Hunters and archers</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Vasvion"><span class="thl-flag-frame"><span class="thl-seal" aria-hidden="true">V</span></span><span class="thl-flag-name">Vasvion</span><span class="thl-flag-sub">Hunters of traitors</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Jeggare"><span class="thl-flag-frame"><img src="./assets/paizo/house-jeggare.png" alt="Jeggare crest" loading="lazy"/></span><span class="thl-flag-name">Jeggare</span><span class="thl-flag-sub">Wealth and learning</span></a>
+<a class="thl-banner-flag" href="./06-Factions/Noble-Houses/House-Leroung"><span class="thl-flag-frame"><img src="./assets/paizo/house-leroung.png" alt="Leroung crest" loading="lazy"/></span><span class="thl-flag-name">Leroung</span><span class="thl-flag-sub">Masters of the University</span></a>
 </div>
 
 ## The Lamplighters
