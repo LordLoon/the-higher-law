@@ -1,0 +1,29 @@
+---
+title: "Promise of the Unyielding"
+aliases: []
+type: "deity"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "regional"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+description: "The herald of Arazni, and patron saint of the Order of the Yoke."
+---
+
+> [!infobox] Promise of the Unyielding
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Knowledge** | regional |
+
+The herald of [[Arazni]], and patron saint of the [[Order of the Yoke]].

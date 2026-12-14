@@ -1,0 +1,32 @@
+---
+title: "Adivian River"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "Flows south from Lake Sorrow past Westpool and East Rikkan into Gemcrown Bay at Westcrown."
+---
+
+> [!infobox] Adivian River
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+Flows south from [[Lake Sorrow]] past [[Westpool]] and [[East Rikkan]] into [[Gemcrown Bay]] at [[Westcrown]].
+
+> [!stub] Stub
+> More to come.

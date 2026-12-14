@@ -1,0 +1,23 @@
+---
+title: "Home"
+description: "\"Start here: the current date, the opening of the campaign and the latest session.\""
+---
+
+> [!date] In-world date
+> **Lamashan 4726 AR**, early autumn. Days ago, [[Isger]] declared its independence from [[Cheliax]].
+
+## Start here
+
+- [[The Board Is Full]]: the opening words of the campaign.
+- [[Setting Overview]]: the world in one page.
+- [[Character Creation]]: the rules for making a Lamplighter.
+- [[The Lamplighters]]: the guild the party has joined.
+- [[Kantaria]]: the town the party calls home.
+
+## Latest session
+
+No sessions have been played yet. Recaps will appear in [[02 Sessions/index|Sessions]].
+
+## Map
+
+A map of the region will be added here.

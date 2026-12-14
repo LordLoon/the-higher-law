@@ -1,0 +1,39 @@
+---
+title: "Arazni"
+aliases: []
+type: "deity"
+titles: ["The Unyielding"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Arazni"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["The abused", "dignity", "unwilling undeath"]
+standing: "Little known in Cheliax"
+description: "The goddess of the abused, of dignity and of unwilling undeath."
+---
+
+> [!infobox] Arazni
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | The Unyielding |
+> | **Knowledge** | common |
+> | **Areas of concern** | The abused, dignity, unwilling undeath |
+> | **Standing** | Little known in Cheliax |
+
+The goddess of the abused, of dignity and of unwilling undeath. Once a mortal adventurer, then the herald of a god who abandoned her, and then the captive lich-queen of the nation of Geb, she broke free in 4719 AR. She scorns those who venerate her, and teaches survival at any cost and never forgiving those who hurt you.
+
+Her herald, [[Promise of the Unyielding]], is the patron saint of the [[Order of the Yoke]].
+
+---
+*Adapted for this campaign from [PathfinderWiki: Arazni](https://pathfinderwiki.com/wiki/Arazni). Where they differ, this codex is canon for The Higher Law.*

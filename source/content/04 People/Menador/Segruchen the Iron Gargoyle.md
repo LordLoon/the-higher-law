@@ -1,0 +1,33 @@
+---
+title: "Segruchen the Iron Gargoyle"
+aliases: []
+type: "person"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: "dead"
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The self-styled King of Barrowood, brought down over the Barrowood by Iomedae."
+---
+
+> [!infobox] Segruchen the Iron Gargoyle
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Status** | dead |
+> | **Knowledge** | common |
+
+The self-styled King of Barrowood, brought down over the [[Barrowood]] by [[Iomedae]].
+
+> [!stub] Stub
+> More to come.

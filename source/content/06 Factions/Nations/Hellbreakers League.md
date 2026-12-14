@@ -1,0 +1,41 @@
+---
+title: "Hellbreakers League"
+aliases: ["Hellbreaker's League"]
+type: "faction"
+titles: []
+region: "Isger"
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Hellbreaker's_League"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "major"
+leader: "Alceo and Phoebe Demetrias"
+goals: "Free Isger from Cheliax"
+description: "Revolutionaries who fought to end Cheliax's rule over Isger, led by Alceo and Phoebe Demetrias."
+---
+
+> [!infobox] Hellbreakers League
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Region** | Isger |
+> | **Knowledge** | common |
+> | **Faction tier** | major |
+> | **Leader** | Alceo and Phoebe Demetrias |
+> | **Goals** | Free Isger from Cheliax |
+
+Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], led by Alceo and Phoebe Demetrias. After the [[Godsrain]] they hunted [[Warshard|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
+
+In 4726, with [[Andoran]]'s support, the League defeated the Hellknights and declared Isger independent.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Hellbreaker's League](https://pathfinderwiki.com/wiki/Hellbreaker's_League). Where they differ, this codex is canon for The Higher Law.*

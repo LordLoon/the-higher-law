@@ -1,0 +1,32 @@
+---
+title: "Aspodean Wall"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The wall along Cheliax's eastern border."
+---
+
+> [!infobox] Aspodean Wall
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+The wall along [[Cheliax]]'s eastern border. [[Brastlewark]]'s gnomes built it slowly for decades, often changing the design, until Cheliax completed it with infernal labor.
+
+> [!stub] Stub
+> More to come.

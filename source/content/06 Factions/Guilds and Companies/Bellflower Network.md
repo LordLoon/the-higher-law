@@ -1,0 +1,39 @@
+---
+title: "Bellflower Network"
+aliases: []
+type: "faction"
+titles: []
+region: "Cheliax"
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Bellflower_Network"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "moderate"
+symbol: "A blue bellflower"
+description: "A secret society of halfling smugglers of people, long devoted to freeing halfling slaves, above all in Cheliax."
+---
+
+> [!infobox] Bellflower Network
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Region** | Cheliax |
+> | **Knowledge** | common |
+> | **Faction tier** | moderate |
+> | **Symbol** | A blue bellflower |
+
+A secret society of halfling smugglers of people, long devoted to freeing halfling slaves, above all in [[Cheliax]]. It uses its own coded language and a blue bellflower as its sign, and its members know only their immediate contacts, so no captured member can betray many. Its routes run to [[Andoran]] and beyond.
+
+Since the [[Emancipation Edict]], it moves conscripts and the wanted.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Bellflower Network](https://pathfinderwiki.com/wiki/Bellflower_Network). Where they differ, this codex is canon for The Higher Law.*

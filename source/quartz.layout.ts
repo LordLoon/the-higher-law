@@ -28,7 +28,15 @@ export const defaultContentPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.DesktopOnly(Component.Explorer()),
+    Component.DesktopOnly(Component.Explorer({
+      // keep the numbered folders (00 Home, 01 Campaign...) in number order while showing their titles
+      sortFn: (a, b) => {
+        if ((!a.file && !b.file) || (a.file && b.file)) {
+          return a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" })
+        }
+        return a.file && !b.file ? 1 : -1
+      },
+    })),
   ],
   right: [
     Component.Graph(),
@@ -45,7 +53,15 @@ export const defaultListPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.DesktopOnly(Component.Explorer()),
+    Component.DesktopOnly(Component.Explorer({
+      // keep the numbered folders (00 Home, 01 Campaign...) in number order while showing their titles
+      sortFn: (a, b) => {
+        if ((!a.file && !b.file) || (a.file && b.file)) {
+          return a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" })
+        }
+        return a.file && !b.file ? 1 : -1
+      },
+    })),
   ],
   right: [],
 }

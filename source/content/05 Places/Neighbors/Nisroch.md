@@ -1,0 +1,32 @@
+---
+title: "Nisroch"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "A port in Nidal, where the Lamplighters keep their only contact."
+---
+
+> [!infobox] Nisroch
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+A port in [[Nidal]], where the Lamplighters keep their only contact.
+
+> [!stub] Stub
+> More to come.

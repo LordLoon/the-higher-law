@@ -1,0 +1,37 @@
+---
+title: "Gozreh"
+aliases: []
+type: "deity"
+titles: ["The Wind and the Waves"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Gozreh"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Nature", "the sea", "weather"]
+standing: "Sailors' and farmers' god"
+description: "The dual god of nature, storm and sky and goddess of wave and surf, fickle as weather."
+---
+
+> [!infobox] Gozreh
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | The Wind and the Waves |
+> | **Knowledge** | common |
+> | **Areas of concern** | Nature, the sea, weather |
+> | **Standing** | Sailors' and farmers' god |
+
+The dual god of nature, storm and sky and goddess of wave and surf, fickle as weather. Sailors and those who live by the land pray to Gozreh for fair winds.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Gozreh](https://pathfinderwiki.com/wiki/Gozreh). Where they differ, this codex is canon for The Higher Law.*

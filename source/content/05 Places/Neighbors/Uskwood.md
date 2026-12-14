@@ -1,0 +1,32 @@
+---
+title: "Uskwood"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "A lightless forest in Nidal."
+---
+
+> [!infobox] Uskwood
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+A lightless forest in [[Nidal]].
+
+> [!stub] Stub
+> More to come.

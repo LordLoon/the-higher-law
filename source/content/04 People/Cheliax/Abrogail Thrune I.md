@@ -1,0 +1,44 @@
+---
+title: "Abrogail Thrune I"
+aliases: ["Abrogail I"]
+type: "person"
+titles: ["Queen of Cheliax", "Her Infernal Majestrix"]
+region: "Cheliax"
+location: ""
+factions: ["[[House Thrune]]"]
+connections: []
+status: "dead"
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Abrogail_Thrune_I"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+ancestry: "Human"
+house: "[[House Thrune]]"
+description: "The first Thrune queen of Cheliax."
+---
+
+> [!infobox] Abrogail Thrune I
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Titles** | Queen of Cheliax, Her Infernal Majestrix |
+> | **Region** | Cheliax |
+> | **Factions** | [[House Thrune]] |
+> | **Status** | dead |
+> | **Knowledge** | common |
+> | **Ancestry** | Human |
+> | **House** | [[House Thrune]] |
+
+The first Thrune queen of [[Cheliax]]. She was born in [[Westcrown]], then the capital, in 4598 AR.
+
+After [[Aroden]]'s death in 4606, Cheliax fell into the [[Chelaxian Civil War|civil war]]. When King [[Gaspodar]] died in 4622 the throne stood empty, and noble after noble tried and failed to seize it. Abrogail Thrune turned to Hell. With devils as soldiers and advisors, House Thrune crushed its rivals, and in 4640 AR she took the throne. Her pact made diabolism the official way of Cheliax. It was the first of the [[Three Damnations]], the three contracts she made on her way to power. The third is still unknown.
+
+She moved the capital to [[Egorian]]. Her great-granddaughter, [[Abrogail Thrune II]], rules today.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Abrogail Thrune I](https://pathfinderwiki.com/wiki/Abrogail_Thrune_I). Where they differ, this codex is canon for The Higher Law.*

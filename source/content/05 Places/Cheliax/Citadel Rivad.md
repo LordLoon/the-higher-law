@@ -1,0 +1,36 @@
+---
+title: "Citadel Rivad"
+aliases: []
+type: "place"
+titles: []
+region: "Archduchy of Longmarch"
+location: ""
+factions: ["[[Order of the Rack]]"]
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Citadel_Rivad"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+place_type: "Hellknight citadel"
+description: "The oldest Hellknight citadel, a storm-swept fortress of black and gray granite in the Turanian Hills northwest of Westcrown."
+---
+
+> [!infobox] Citadel Rivad
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Region** | Archduchy of Longmarch |
+> | **Factions** | [[Order of the Rack]] |
+> | **Knowledge** | common |
+> | **Place type** | Hellknight citadel |
+
+The oldest Hellknight citadel, a storm-swept fortress of black and gray granite in the Turanian Hills northwest of [[Westcrown]]. It is a prison for heretical books and banned lore, guarded by the [[Order of the Rack]], which has held it since 4639 AR.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Citadel Rivad](https://pathfinderwiki.com/wiki/Citadel_Rivad). Where they differ, this codex is canon for The Higher Law.*

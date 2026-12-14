@@ -1,0 +1,35 @@
+---
+title: "Chelaxian Civil War"
+aliases: ["the civil war"]
+type: "event"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+date: "4606–4640 AR"
+outcome: "House Thrune takes the throne"
+description: "With no god and no clear successor after the Death of Aroden, the noble houses of Cheliax spent about thirty years tearing the country apart."
+---
+
+> [!infobox] Chelaxian Civil War
+> | | |
+> |---|---|
+> | **Type** | event |
+> | **Knowledge** | common |
+> | **Date** | 4606–4640 AR |
+> | **Outcome** | House Thrune takes the throne |
+
+With no god and no clear successor after the [[Death of Aroden]], the noble houses of [[Cheliax]] spent about thirty years tearing the country apart. Small tyrants rose and fell, disease spread, and people looked for a savior. They found it in Hell. King [[Gaspodar]] died in 4622, leaving the throne empty. [[Molthune]] broke away in 4632. The war ended in 4640 with the [[Thrune Ascendancy]].
+
+[[The Lamplighters]] formed shortly afterward.

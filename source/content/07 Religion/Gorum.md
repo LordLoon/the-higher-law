@@ -1,0 +1,38 @@
+---
+title: "Gorum"
+aliases: []
+type: "deity"
+titles: ["Our Lord in Iron"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: "dead"
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Gorum"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Battle", "strength", "weapons"]
+standing: "Dead since 4724"
+description: "The god of battle, Our Lord in Iron, whose faithful believed he was present in every iron weapon forged."
+---
+
+> [!infobox] Gorum
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Our Lord in Iron |
+> | **Status** | dead |
+> | **Knowledge** | common |
+> | **Areas of concern** | Battle, strength, weapons |
+> | **Standing** | Dead since 4724 |
+
+The god of battle, Our Lord in Iron, whose faithful believed he was present in every iron weapon forged. He was slain in 4724 AR. His death fell on the world as the [[Godsrain]], a shower of divine blood and shattered living armor; the fragments are called [[Warshard|warshards]].
+
+---
+*Adapted for this campaign from [PathfinderWiki: Gorum](https://pathfinderwiki.com/wiki/Gorum). Where they differ, this codex is canon for The Higher Law.*

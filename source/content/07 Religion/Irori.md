@@ -1,0 +1,37 @@
+---
+title: "Irori"
+aliases: []
+type: "deity"
+titles: ["Master of Masters"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Irori"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Enlightenment", "self-perfection", "knowledge"]
+standing: "Honored by the Yoke"
+description: "The god of enlightenment, self-perfection, knowledge and inner strength, said to have been a mortal who reached perfection of body and mind and so became a god."
+---
+
+> [!infobox] Irori
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Master of Masters |
+> | **Knowledge** | common |
+> | **Areas of concern** | Enlightenment, self-perfection, knowledge |
+> | **Standing** | Honored by the Yoke |
+
+The god of enlightenment, self-perfection, knowledge and inner strength, said to have been a mortal who reached perfection of body and mind and so became a god. He asks his faithful for humility and discipline. The [[Order of the Yoke]] honors him.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Irori](https://pathfinderwiki.com/wiki/Irori). Where they differ, this codex is canon for The Higher Law.*

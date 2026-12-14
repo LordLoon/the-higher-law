@@ -1,0 +1,37 @@
+---
+title: "Abadar"
+aliases: []
+type: "deity"
+titles: ["Master of the First Vault", "The Gold-Fisted", "Judge of the Gods"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Abadar"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Cities", "law", "merchants", "wealth"]
+standing: "Popular"
+description: "The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order."
+---
+
+> [!infobox] Abadar
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Master of the First Vault, The Gold-Fisted, Judge of the Gods |
+> | **Knowledge** | common |
+> | **Areas of concern** | Cities, law, merchants, wealth |
+> | **Standing** | Popular |
+
+The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order. His faithful are told to bring civilization to the frontier, earn wealth through work and trade, and obey the law; theft is anathema. He is popular in [[Cheliax]]. [[Mags Tellerin]] follows him, and the [[Order of the Yoke]] honors him.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Abadar](https://pathfinderwiki.com/wiki/Abadar). Where they differ, this codex is canon for The Higher Law.*

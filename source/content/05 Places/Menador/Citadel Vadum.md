@@ -1,0 +1,35 @@
+---
+title: "Citadel Vadum"
+aliases: []
+type: "place"
+titles: []
+region: "Archduchy of Menador"
+location: ""
+factions: ["[[Order of the Yoke]]"]
+connections: []
+status: ""
+knowledge: "regional"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+place_type: "Hellknight citadel"
+travel: "A day's ride"
+description: "The fortress of the Order of the Yoke, in Menador, a day's ride from Kantaria."
+---
+
+> [!infobox] Citadel Vadum
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Region** | Archduchy of Menador |
+> | **Factions** | [[Order of the Yoke]] |
+> | **Knowledge** | regional |
+> | **Place type** | Hellknight citadel |
+> | **Travel from Kantaria** | A day's ride |
+
+The fortress of the [[Order of the Yoke]], in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].

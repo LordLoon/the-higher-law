@@ -1,0 +1,43 @@
+---
+title: "Toulon Vidoc"
+aliases: []
+type: "person"
+titles: ["Lictor"]
+region: "Cheliax"
+location: ""
+factions: ["[[Order of the Scourge]]"]
+connections: ["[[Ivo Elliendo]]"]
+status: "alive"
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Toulon_Vidoc"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+ancestry: "Human"
+house: "[[Order of the Scourge]]"
+description: "Lictor of the Order of the Scourge, and once a captain of Egorian's dottari, with a reputation as one of the best detectives in Cheliax."
+---
+
+> [!infobox] Toulon Vidoc
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Titles** | Lictor |
+> | **Region** | Cheliax |
+> | **Factions** | [[Order of the Scourge]] |
+> | **Connections** | [[Ivo Elliendo]] |
+> | **Status** | alive |
+> | **Knowledge** | common |
+> | **Ancestry** | Human |
+> | **House** | [[Order of the Scourge]] |
+
+Lictor of the [[Order of the Scourge]], and once a captain of [[Egorian]]'s [[Dottari|dottari]], with a reputation as one of the best detectives in [[Cheliax]]. He was born to a prosperous merchant family and has spent his whole life in Egorian.
+
+He was the most political of the lictors, often at court despite hating both court and politics, and fiercely guarded the independence of every Hellknight order. In 4726 Queen [[Abrogail Thrune II]] declared him an outlaw. He has gone into hiding with a sizable following, and is now a rebel against the crown.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Toulon Vidoc](https://pathfinderwiki.com/wiki/Toulon_Vidoc). Where they differ, this codex is canon for The Higher Law.*

@@ -1,0 +1,32 @@
+---
+title: "Chitterwood"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "A forest in Isger."
+---
+
+> [!infobox] Chitterwood
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+A forest in [[Isger]]. Goblinoid tribes poured out of it in the [[Goblinblood Wars]], and the victors burned much of it.
+
+> [!stub] Stub
+> More to come.

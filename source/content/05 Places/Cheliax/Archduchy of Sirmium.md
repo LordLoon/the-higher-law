@@ -1,0 +1,32 @@
+---
+title: "Archduchy of Sirmium"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The Aspodell Mountains and the Keld River form Cheliax's eastern border here."
+---
+
+> [!infobox] Archduchy of Sirmium
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+The [[Aspodell Mountains]] and the [[Keld River]] form [[Cheliax]]'s eastern border here.
+
+> [!stub] Stub
+> More to come.

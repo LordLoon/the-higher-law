@@ -1,0 +1,32 @@
+---
+title: "Gemcrown Bay"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The bay at Westcrown where the Adivian River meets the sea."
+---
+
+> [!infobox] Gemcrown Bay
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+The bay at [[Westcrown]] where the [[Adivian River]] meets the sea.
+
+> [!stub] Stub
+> More to come.

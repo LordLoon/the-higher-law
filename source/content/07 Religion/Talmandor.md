@@ -1,0 +1,36 @@
+---
+title: "Talmandor"
+aliases: []
+type: "deity"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Talmandor"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Patron of Andoran"]
+standing: "Andoran's patron"
+description: "The avoral celestial patron of Andoran."
+---
+
+> [!infobox] Talmandor
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Knowledge** | common |
+> | **Areas of concern** | Patron of Andoran |
+> | **Standing** | Andoran's patron |
+
+The avoral celestial patron of [[Andoran]]. He is said to speak for three of its largest faiths, [[Iomedae]], [[Erastil]] and [[Shelyn]]. He is associated with birds of prey and with the [[Eagle Knights]]. He is revered, though not worshiped as a god.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Talmandor](https://pathfinderwiki.com/wiki/Talmandor). Where they differ, this codex is canon for The Higher Law.*

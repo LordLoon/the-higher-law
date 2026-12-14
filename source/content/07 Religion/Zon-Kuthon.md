@@ -1,0 +1,37 @@
+---
+title: "Zon-Kuthon"
+aliases: []
+type: "deity"
+titles: ["The Midnight Lord", "The Prince of Pain"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Zon-Kuthon"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Darkness", "envy", "loss", "pain"]
+standing: "The god of Nidal"
+description: "The Midnight Lord, god of pain, darkness and envy."
+---
+
+> [!infobox] Zon-Kuthon
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | The Midnight Lord, The Prince of Pain |
+> | **Knowledge** | common |
+> | **Areas of concern** | Darkness, envy, loss, pain |
+> | **Standing** | The god of Nidal |
+
+The Midnight Lord, god of pain, darkness and envy. Once he was Dou-Bral, a good god and brother to [[Shelyn]]; he left for the dark places beyond the world and came back changed. Nearly ten thousand years ago, the chieftains of [[Nidal]] gave their land to him in exchange for survival, and his faith has ruled it ever since.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Zon-Kuthon](https://pathfinderwiki.com/wiki/Zon-Kuthon). Where they differ, this codex is canon for The Higher Law.*

@@ -1,0 +1,37 @@
+---
+title: "Shelyn"
+aliases: []
+type: "deity"
+titles: ["The Eternal Rose"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Shelyn"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Art", "beauty", "love", "music"]
+standing: "Tolerated"
+description: "The Eternal Rose, goddess of art, beauty, love and music, who teaches that true beauty is found within."
+---
+
+> [!infobox] Shelyn
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | The Eternal Rose |
+> | **Knowledge** | common |
+> | **Areas of concern** | Art, beauty, love, music |
+> | **Standing** | Tolerated |
+
+The Eternal Rose, goddess of art, beauty, love and music, who teaches that true beauty is found within. She is the half-sister of [[Zon-Kuthon]], whom she still hopes to redeem.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Shelyn](https://pathfinderwiki.com/wiki/Shelyn). Where they differ, this codex is canon for The Higher Law.*

@@ -1,0 +1,32 @@
+---
+title: "Aspodell Mountains"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The mountains on Cheliax's eastern border with Andoran."
+---
+
+> [!infobox] Aspodell Mountains
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+The mountains on [[Cheliax]]'s eastern border with [[Andoran]].
+
+> [!stub] Stub
+> More to come.

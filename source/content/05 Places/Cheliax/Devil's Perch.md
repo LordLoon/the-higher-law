@@ -1,0 +1,32 @@
+---
+title: "Devil's Perch"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The hills of the Archduchy of Hellcoast, home of the strix."
+---
+
+> [!infobox] Devil's Perch
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+The hills of the [[Archduchy of Hellcoast]], home of the [[Strix|strix]].
+
+> [!stub] Stub
+> More to come.

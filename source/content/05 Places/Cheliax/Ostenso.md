@@ -1,0 +1,32 @@
+---
+title: "Ostenso"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "A naval town near Citadel Krane, headquarters of the Aspis Consortium and home of the Ostenso Outpost."
+---
+
+> [!infobox] Ostenso
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+A naval town near [[Citadel Krane]], headquarters of the [[Aspis Consortium]] and home of the [[Ostenso Outpost]].
+
+> [!stub] Stub
+> More to come.

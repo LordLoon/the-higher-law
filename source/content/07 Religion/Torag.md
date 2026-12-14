@@ -1,0 +1,39 @@
+---
+title: "Torag"
+aliases: []
+type: "deity"
+titles: ["Father of Creation", "Father of Dwarvenkind"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Torag"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["The forge", "protection", "strategy"]
+standing: "The dwarves' god"
+description: "The stern god of the forge, protection and strategy, and father of the dwarves, who believe he hammered the world into shape."
+---
+
+> [!infobox] Torag
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Father of Creation, Father of Dwarvenkind |
+> | **Knowledge** | common |
+> | **Areas of concern** | The forge, protection, strategy |
+> | **Standing** | The dwarves' god |
+
+The stern god of the forge, protection and strategy, and father of the dwarves, who believe he hammered the world into shape. He values honor, planning and well-made steel, and his faithful keep their word and serve their people.
+
+The [[Glorious Reclamation]] gave Kantaria's Asmodean shrine to Torag; his anvil is still in the floor of the [[Shrine of the Hammer]]. The [[Order of the Yoke]] honors him.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Torag](https://pathfinderwiki.com/wiki/Torag). Where they differ, this codex is canon for The Higher Law.*

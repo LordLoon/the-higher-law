@@ -1,0 +1,33 @@
+---
+title: "Thrune Ascendancy"
+aliases: []
+type: "event"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+date: "4640 AR"
+description: "In 4640 AR Abrogail Thrune I signed a pact with Hell."
+---
+
+> [!infobox] Thrune Ascendancy
+> | | |
+> |---|---|
+> | **Type** | event |
+> | **Knowledge** | common |
+> | **Date** | 4640 AR |
+
+In 4640 AR [[Abrogail Thrune I]] signed a pact with Hell. Devils came as soldiers and advisors, and [[House Thrune]] crushed every rival. The [[Treaty of Egorian]] was signed on 19 Calistril 4640, now kept as Loyalty Day. The price was making [[Diabolism|diabolism]] the official way of [[Cheliax]]. It was the first of the [[Three Damnations]].
+
+House Thrune moved the capital from [[Westcrown]] to [[Egorian]], enshrined [[Asmodeus]] as the state god, and called every province to swear loyalty. [[Andoran]] and [[Galt]] refused and broke away.

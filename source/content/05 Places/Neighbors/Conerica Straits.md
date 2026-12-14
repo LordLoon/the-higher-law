@@ -1,0 +1,32 @@
+---
+title: "Conerica Straits"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "The trade link between Cheliax and Druma, controlled by Isger."
+---
+
+> [!infobox] Conerica Straits
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+The trade link between [[Cheliax]] and [[Druma]], controlled by [[Isger]].
+
+> [!stub] Stub
+> More to come.

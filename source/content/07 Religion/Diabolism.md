@@ -1,0 +1,28 @@
+---
+title: "Diabolism"
+aliases: []
+type: "concept"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Diabolism"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+description: "The philosophy of Cheliax: that Hell is the most ordered and rational society there is, and the right model for mortal society."
+---
+
+The philosophy of [[Cheliax]]: that Hell is the most ordered and rational society there is, and the right model for mortal society. Diabolists study and copy Hell's hierarchies and structures rather than worshiping any one devil, and the philosophy grants no divine power by itself. Many who start as diabolists end as worshipers of [[Asmodeus]] or the [[Archdevils|archdevils]].
+
+[[House Thrune]] made diabolism the official way of Cheliax in 4640 AR.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Diabolism](https://pathfinderwiki.com/wiki/Diabolism). Where they differ, this codex is canon for The Higher Law.*

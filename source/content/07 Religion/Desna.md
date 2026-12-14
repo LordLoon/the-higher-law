@@ -1,0 +1,37 @@
+---
+title: "Desna"
+aliases: []
+type: "deity"
+titles: ["Song of the Spheres", "Lady Luck"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Desna"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Dreams", "luck", "stars", "travel"]
+standing: "Tolerated in Cheliax; hunted in Nidal"
+description: "An ancient goddess of dreams, luck, stars, travelers and freedom, said to have built the heavens while the other gods built the world."
+---
+
+> [!infobox] Desna
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Song of the Spheres, Lady Luck |
+> | **Knowledge** | common |
+> | **Areas of concern** | Dreams, luck, stars, travel |
+> | **Standing** | Tolerated in Cheliax; hunted in Nidal |
+
+An ancient goddess of dreams, luck, stars, travelers and freedom, said to have built the heavens while the other gods built the world. Her faithful help fellow travelers and explore new places. Her worship is hunted in [[Nidal]], where an underground called the Whispered Song survives.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Desna](https://pathfinderwiki.com/wiki/Desna). Where they differ, this codex is canon for The Higher Law.*

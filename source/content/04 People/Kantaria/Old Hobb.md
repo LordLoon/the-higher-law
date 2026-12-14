@@ -1,0 +1,36 @@
+---
+title: "Old Hobb"
+aliases: []
+type: "person"
+titles: []
+region: "Archduchy of Menador"
+location: "[[Kantaria]]"
+factions: ["[[Sedna Pikes]]", "[[The Lamplighters]]"]
+connections: ["[[Mirela Dask]]", "[[Teo]]"]
+status: "alive"
+knowledge: "regional"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+faith: "[[Erastil]]"
+description: "A member of the Sedna Pikes."
+---
+
+> [!infobox] Old Hobb
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Region** | Archduchy of Menador |
+> | **Location** | [[Kantaria]] |
+> | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
+> | **Connections** | [[Mirela Dask]], [[Teo]] |
+> | **Status** | alive |
+> | **Knowledge** | regional |
+> | **Faith** | [[Erastil]] |
+
+A member of the [[Sedna Pikes]]. He has a ruined knee.

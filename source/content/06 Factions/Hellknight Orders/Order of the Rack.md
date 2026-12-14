@@ -1,0 +1,47 @@
+---
+title: "Order of the Rack"
+aliases: ["the Rack"]
+type: "faction"
+titles: []
+region: "Cheliax"
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "regional"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Order_of_the_Rack"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "moderate"
+citadel: "[[Citadel Rivad]]"
+focus: "Suppressing dissent"
+stance: "Loyal to the crown"
+description: "The Hellknight order the public most loathes."
+---
+
+> [!infobox] Order of the Rack
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Region** | Cheliax |
+> | **Knowledge** | regional |
+> | **Faction tier** | moderate |
+> | **Citadel** | [[Citadel Rivad]] |
+> | **Focus** | Suppressing dissent |
+> | **Stance** | Loyal to the crown |
+
+The Hellknight order the public most loathes. Founded in 4638 AR, it took [[Citadel Rivad]] near [[Westcrown]] in 4639.
+
+The Rack raids the homes of those who speak against the order of things and breaks up groups of malcontents before they can become guilds, unions or revolutionaries. It is the enemy of foreign ideas and innovations. Any hint of rebellion in a noble house brings the Rack to murder the bloodline and erase it from the histories.
+
+Every three months the Rack delivers the new official edition of Chelish history to libraries and archives and burns the old ones in [[Clarity Pyre|clarity pyres]], as it does at [[Inheritor's Square]] in [[Kantaria]]. It often interrupts Lamplighters on contract.
+
+The Rack occupied the Isgeri town of [[Breachill]] in 4725 and executed General [[Reginald Cormoth]], the act that started the [[Hellfire Crisis]].
+
+---
+*Adapted for this campaign from [PathfinderWiki: Order of the Rack](https://pathfinderwiki.com/wiki/Order_of_the_Rack). Where they differ, this codex is canon for The Higher Law.*

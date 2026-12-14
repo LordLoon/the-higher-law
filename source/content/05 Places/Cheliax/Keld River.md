@@ -1,0 +1,32 @@
+---
+title: "Keld River"
+aliases: []
+type: "place"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: ["stub"]
+hidden: false
+publish: true
+draft: false
+description: "A river on Cheliax's eastern border, in the Archduchy of Sirmium."
+---
+
+> [!infobox] Keld River
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Knowledge** | common |
+
+A river on [[Cheliax]]'s eastern border, in the [[Archduchy of Sirmium]].
+
+> [!stub] Stub
+> More to come.

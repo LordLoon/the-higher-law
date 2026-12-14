@@ -1,0 +1,45 @@
+---
+title: "Asmodeus"
+aliases: ["Prince of Darkness"]
+type: "deity"
+titles: ["Prince of Darkness", "The Dark Prince", "King of Hell", "Lord of Darkness and Law"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Asmodeus"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Contracts", "pride", "slavery", "tyranny"]
+standing: "State god of Cheliax"
+description: "The most powerful of Hell's nine archdevils, and the only one to claim full godhood."
+---
+
+> [!infobox] Asmodeus
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Prince of Darkness, The Dark Prince, King of Hell, Lord of Darkness and Law |
+> | **Knowledge** | common |
+> | **Areas of concern** | Contracts, pride, slavery, tyranny |
+> | **Standing** | State god of Cheliax |
+
+The most powerful of Hell's nine archdevils, and the only one to claim full godhood. He is credited with writing the contract of creation that every god agreed to; his faithful believe it hides the means of his eventual rise above them all. When the gods caged [[Rovagug]], they trusted him with the only key.
+
+He can take any form, but art shows him as a tall, red-skinned man with cloven hooves, black hair and horns, wreathed in pale flame and holding a contract.
+
+## In Cheliax
+
+Asmodeus is the state god of [[Cheliax]], enshrined by [[House Thrune]]. His faithful worship him for his credibility, impartiality and devotion to order. Chelish law is built on the [[Asmodean Disciplines]]. His clergy teach followers to negotiate contracts to their best advantage, to rule the weak and to bow to their betters. Breaking a contract is the gravest sin.
+
+See [[Church of Asmodeus]] and [[Religion in Cheliax]].
+
+---
+*Adapted for this campaign from [PathfinderWiki: Asmodeus](https://pathfinderwiki.com/wiki/Asmodeus). Where they differ, this codex is canon for The Higher Law.*

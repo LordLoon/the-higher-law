@@ -1,0 +1,39 @@
+---
+title: "Erastil"
+aliases: []
+type: "deity"
+titles: ["Old Deadeye", "Elk Father"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Erastil"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+areas: ["Family", "farming", "hunting", "community"]
+standing: "Popular in the country"
+description: "One of the oldest human gods still worshiped, a god of farmers and hunters who leads by example rather than fine words."
+---
+
+> [!infobox] Erastil
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | Old Deadeye, Elk Father |
+> | **Knowledge** | common |
+> | **Areas of concern** | Family, farming, hunting, community |
+> | **Standing** | Popular in the country |
+
+One of the oldest human gods still worshiped, a god of farmers and hunters who leads by example rather than fine words. His faithful care for their homes and families, keep the peace and protect the community, and never abandon home in time of need.
+
+He is popular across [[Cheliax]], and especially around the [[Barrowood]]. The [[Sedna Pikes]] follow him.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Erastil](https://pathfinderwiki.com/wiki/Erastil). Where they differ, this codex is canon for The Higher Law.*

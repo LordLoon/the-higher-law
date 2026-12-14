@@ -105,14 +105,14 @@ export default ((userOpts?: Partial<Options>) => {
           </div>
         </div>
         <div class="thl-actions">
-          <a class="thl-btn primary" href="./Player-Guide/">
-            Player Guide
+          <a class="thl-btn primary" href="./00-Home/The-Board-Is-Full">
+            The Board Is Full
           </a>
-          <a class="thl-btn" href="./Setting/">
+          <a class="thl-btn" href="./01-Campaign/Setting-Overview">
             Explore the World
           </a>
-          <a class="thl-btn" href="./Sessions/">
-            Session Recaps
+          <a class="thl-btn" href="./01-Campaign/Character-Creation">
+            Make a Character
           </a>
         </div>
       </div>

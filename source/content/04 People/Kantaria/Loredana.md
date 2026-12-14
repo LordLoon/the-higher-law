@@ -1,0 +1,34 @@
+---
+title: "Loredana"
+aliases: []
+type: "person"
+titles: []
+region: "Archduchy of Menador"
+location: "[[The Day]]"
+factions: []
+connections: []
+status: "alive"
+knowledge: "regional"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+profession: "Innkeeper"
+description: "Innkeeper of The Day."
+---
+
+> [!infobox] Loredana
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Region** | Archduchy of Menador |
+> | **Location** | [[The Day]] |
+> | **Status** | alive |
+> | **Knowledge** | regional |
+> | **Profession** | Innkeeper |
+
+Innkeeper of [[The Day]]. The Narikopolus steward made her paint out the first words of her sign, *A Year and a Day*.

@@ -1,0 +1,60 @@
+---
+title: "Hellknights"
+aliases: ["Hellknight"]
+type: "faction"
+titles: []
+region: "Cheliax"
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "regional"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Hellknight"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "moderate"
+description: "Hellknights are not paladins."
+---
+
+> [!infobox] Hellknights
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Region** | Cheliax |
+> | **Knowledge** | regional |
+> | **Faction tier** | moderate |
+
+Hellknights are not paladins. They do not care about good or evil, only law and order. If people will not obey out of decency, they will obey out of fear. They model themselves on the disciplined armies of Hell and care for results, not methods.
+
+Hellknights do not worship devils. An armiger must slay a fiend to become a Hellknight. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknight Ranks]].
+
+## The orders
+
+| Order | Citadel | Focus |
+|---|---|---|
+| [[Order of the Rack]] | [[Citadel Rivad]], near [[Westcrown]] | Suppresses dissent and erases disloyal bloodlines |
+| [[Order of the Chain]] | [[Citadel Gheradesca]], near [[Corentyn]] | Bounty hunting and prisons |
+| [[Order of the Gate]] | [[Citadel Enferac]], near [[Pezzack]] | Magic and fiend summoning |
+| [[Order of the Yoke]] | [[Citadel Vadum]], Menador | Religious zeal and lawful crusade |
+| [[Order of the Pyre]] | [[Citadel Krane]], near [[Ostenso]] | Hunts cultists and witches |
+| [[Order of the Scourge]] | [[Citadel Demain]], near [[Egorian]] | Hunts corruption and theft |
+| [[Order of the Nail]] | [[Citadel Vraid]], near [[Korvosa]] | Hunts savagery and brings civilization |
+
+The lesser orders include the [[Order of the Scar]], assassin-hunting mercenaries; the [[Order of the Torrent]], who hunt kidnappers; the [[Order of the Pike]], monster hunters; and the secretive [[Order of the Glyph]].
+
+## The orders and the war
+
+When the [[Eagle Knights]] intervened in [[Isger]], Queen [[Abrogail Thrune II]] declared all Hellknight orders part of Cheliax's army. Not all obeyed.
+
+- The [[Order of the Nail]] refused to be used as a pawn.
+- The [[Order of the Torrent]] rejected her outright.
+- The [[Order of the Scourge]] has split: Paralictor [[Ivo Elliendo]] has risen in the queen's favor, while Lictor [[Toulon Vidoc]] has become a rebel against the crown.
+- The [[Order of the Yoke]] alone has yet to give its answer.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Hellknight](https://pathfinderwiki.com/wiki/Hellknight). Where they differ, this codex is canon for The Higher Law.*
