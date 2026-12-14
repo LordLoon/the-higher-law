@@ -28,4 +28,4 @@ description: "A Pathfinder 2e campaign setting."
 
 ---
 
-<p class="thl-quote">"The law of kings is written in ink. The Higher Law is written in what remains when the ink is gone."<cite>Placeholder epigraph</cite></p>
+<p class="thl-quote">"The law of empires is written in ink. The law of men is written in blood."</p>
