@@ -1,6 +1,6 @@
 ---
 title: "Hellknights"
-aliases: ["Hellknight"]
+aliases: ["Hellknight", "Hellknight Ranks", "Hellknight Signifer"]
 type: "faction"
 titles: []
 region: "Cheliax"
@@ -34,7 +34,7 @@ description: "Hellknights are not paladins."
 
 Hellknights are not paladins. They do not care about good or evil, only law and order. If people will not obey out of decency, they will obey out of fear. They model themselves on the disciplined armies of Hell and care for results, not methods.
 
-Hellknights do not worship devils. An armiger must slay a fiend to become a Hellknight. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknight Ranks]].
+Hellknights do not worship devils. An armiger must slay a fiend to become a Hellknight. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknights#Hellknight Ranks|Hellknight Ranks]].
 
 ## The orders
 
@@ -58,6 +58,27 @@ When the [[Eagle Knights]] intervened in [[Isger]], Queen [[Abrogail Thrune II]]
 - The [[Order of the Torrent]] rejected her outright.
 - The [[Order of the Scourge]] has split: Paralictor [[Ivo Elliendo]] has risen in the queen's favor, while Lictor [[Toulon Vidoc]] has become a rebel against the crown.
 - The [[Order of the Yoke]] alone has yet to give its answer.
+
+## Hellknight Ranks
+
+Hellknights keep a strict hierarchy. The main ranks, from the top:
+
+- **Lictor:** the general of an order. A lictor promoted from the signifers is called a **vicarius**.
+- **Master, mistress or myx of blades:** a colonel, answering only to the lictor.
+- **Paravicar:** leader of the order's signifers, equal to a master of blades.
+- **Paralictor:** a senior commander below the lictor.
+- **Signifer:** a masked spellcaster of the order. See [[Hellknights#Hellknight Signifer|Hellknight Signifer]].
+- **Armiger:** a squire in training, not yet a Hellknight. An armiger must slay a fiend to earn the title.
+
+See [[Hellknights]].
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Hellknight_ranks)*
+
+## Hellknight Signifer
+
+A signifer is a masked, spellcasting member of a Hellknight order. Signifers usually wear lighter Hellknight half plate or breastplate in place of full plate. Some sing dirges; some etch searing curse-brands onto the head or forearm of those they judge. The [[Order of the Gate]] has three signifers for every armored knight.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Hellknight_signifer)*
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Hellknight](https://pathfinderwiki.com/wiki/Hellknight). Where they differ, this codex is canon for The Higher Law.*

@@ -120,7 +120,7 @@ export default ((userOpts?: Partial<Options>) => {
           <a class="thl-btn" href="./00-Home/The-Board-Is-Full">
             The Board Is Full
           </a>
-          <a class="thl-btn" href="./01-Campaign/Character-Creation">
+          <a class="thl-btn" href="./01-Campaign/Player-Introduction#character-creation">
             Make a Character
           </a>
           <button class="thl-btn thl-random" type="button" title="Open a random page of lore">

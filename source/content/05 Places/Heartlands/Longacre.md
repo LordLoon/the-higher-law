@@ -1,6 +1,6 @@
 ---
 title: "Longacre"
-aliases: []
+aliases: ["Gerya Rohalendi"]
 type: "place"
 titles: []
 region: "Archduchy of the Heartlands"
@@ -34,9 +34,15 @@ description: "A town on the Fields of Chelam near the western edge of the Whispe
 > | **Population** | About 1,590 |
 > | **Ruler** | Vacant since 4716 |
 
-A town on the [[Fields of Chelam]] near the western edge of the [[Whisperwood]], and the seat of the Archbarony of Longacre. Its archbaron, [[Darellus Fex]], was stripped of his titles in 4716. Doctor [[Gerya Rohalendi]] runs a hospice for veterans here.
+A town on the [[Fields of Chelam]] near the western edge of the [[Whisperwood]], and the seat of the Archbarony of Longacre. Its archbaron, [[Darellus Fex]], was stripped of his titles in 4716. Doctor [[Longacre#Gerya Rohalendi|Gerya Rohalendi]] runs a hospice for veterans here.
 
 It is said, quietly, that Longacre is where Chelish veterans go when they have been censured for criticizing the government, openly or not.
+
+## Gerya Rohalendi
+
+A doctor in [[Longacre]] who runs a hospice for the town's veterans, of whom there are many more since the [[Hellfire Crisis]] began.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Gerya_Rohalendi)*
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Longacre](https://pathfinderwiki.com/wiki/Longacre). Where they differ, this codex is canon for The Higher Law.*

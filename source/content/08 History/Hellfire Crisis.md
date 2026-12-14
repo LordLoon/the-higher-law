@@ -43,7 +43,7 @@ Because the Hellknights are not technically a state army, Andoran sent the equal
 
 - **The Wall.** [[Cheliax]] has finished the [[Aspodean Wall]] along its eastern border. [[Brastlewark]]'s gnomes built it slowly for decades, often changing the design, until Cheliax completed it with infernal labor.
 - **The Arch.** Cheliax has sealed the [[Arch of Aroden]] and blockaded the [[Hespereth Strait]], the only western entrance to the Inner Sea. [[Corentyn]]'s merchants suffer for it.
-- **The allies.** [[Nidal]] has recalled its soldiers to face a horselord rebellion at home. [[Molthune]] is bogged down in its own war with [[Nirmathas]], driven by militias that worship [[Szuriel]].
+- **The allies.** [[Nidal]] has recalled its soldiers to face a horselord rebellion at home. [[Molthune]] is bogged down in its own war with [[Molthune#Nirmathas|Nirmathas]], driven by militias that worship [[Szuriel]].
 - **Isger.** Steward [[Hedvend VI]] has been assassinated. Days ago the Hellbreakers League defeated the Hellknights and declared Isger independent, with Andoran's support. Cheliax has not responded.
 - **The Hellknights.** Abrogail declared every Hellknight order part of Cheliax's army. Not all obeyed (see [[Hellknights]]).
 - **The sea.** Andoran openly funds privateers against the [[Chelaxian Navy|Chelish navy]].

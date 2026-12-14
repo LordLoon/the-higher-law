@@ -1,6 +1,6 @@
 ---
 title: "Brastlewark"
-aliases: []
+aliases: ["Midnight Flock", "Zarzu Greenspun"]
 type: "place"
 titles: []
 region: ""
@@ -33,3 +33,17 @@ A gnome city whose builders worked on the [[Aspodean Wall]] for decades.
 
 > [!stub] Stub
 > More to come.
+
+## Midnight Flock
+
+> [!rumor] This is rumor
+
+A secret network said to smuggle gnomes out of [[Brastlewark]], away from [[House Thrune]].
+
+## Zarzu Greenspun
+
+> [!rumor] This is rumor
+
+They say a gnome called "the Crow" runs the black market in [[Brastlewark]], and the [[Brastlewark#Midnight Flock|Midnight Flock]], which smuggles out gnomes who want to escape [[House Thrune]]. Some say his name is Zarzu Greenspun. He will buy or sell any gnomish object for the right price.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Zarzu_Greenspun)*

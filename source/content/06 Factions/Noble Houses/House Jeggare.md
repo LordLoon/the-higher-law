@@ -1,6 +1,6 @@
 ---
 title: "House Jeggare"
-aliases: []
+aliases: ["Pontia Jeggare"]
 type: "faction"
 titles: []
 region: ""
@@ -19,7 +19,7 @@ publish: true
 draft: false
 tier: "moderate"
 known_for: "Enormous wealth"
-notable_members: "[[Pontia Jeggare]]"
+notable_members: "[[House Jeggare#Pontia Jeggare|Pontia Jeggare]]"
 description: "An ancient house spread across all of Avistan but centered in Cheliax, and one of the wealthiest families on the continent."
 ---
 
@@ -33,11 +33,17 @@ description: "An ancient house spread across all of Avistan but centered in Chel
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 > | **Known for** | Enormous wealth |
-> | **Notable members** | [[Pontia Jeggare]] |
+> | **Notable members** | [[House Jeggare#Pontia Jeggare|Pontia Jeggare]] |
 
 An ancient house spread across all of Avistan but centered in [[Cheliax]], and one of the wealthiest families on the continent. It helped [[House Thrune]] raise the great temple of [[Asmodeus]] in [[Westcrown]] between 4639 and 4677.
 
 Its Korvosan branch descends from a nephew of the philanthropist Montlarion Jeggare. It owns the second-largest share of that city's docks and nearly a quarter of its private wealth, and keeps a line of credit open for the monarch and every other house worth knowing. Rivers and streets in Korvosa carry the family name.
+
+## Pontia Jeggare
+
+A countess of [[House Jeggare]] in [[Egorian]], and mother of Count [[Varian Jeggare]], whom she bore at nineteen. She never married and refused to have more children, which strained her relationship with her father. She died early in the 47th century AR.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Pontia_Jeggare)*
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Jeggare](https://pathfinderwiki.com/wiki/House_Jeggare). Where they differ, this codex is canon for The Higher Law.*

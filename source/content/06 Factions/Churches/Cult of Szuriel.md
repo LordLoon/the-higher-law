@@ -28,4 +28,4 @@ description: "Since the Godsrain, worship of Szuriel, the Rider of War, has spre
 > | **Knowledge** | common |
 > | **Faction tier** | major |
 
-Since the [[Godsrain]], worship of [[Szuriel]], the Rider of War, has spread fast among soldiers. Militias that worship her drive [[Molthune]]'s renewed war on [[Nirmathas]], and some Molthuni soldiers have broken from command to raid [[Nidal]], [[Druma]] and [[Isger]] in her name.
+Since the [[Godsrain]], worship of [[Szuriel]], the Rider of War, has spread fast among soldiers. Militias that worship her drive [[Molthune]]'s renewed war on [[Molthune#Nirmathas|Nirmathas]], and some Molthuni soldiers have broken from command to raid [[Nidal]], [[Druma]] and [[Isger]] in her name.

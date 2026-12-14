@@ -32,4 +32,4 @@ description: "Andoran's elite knights, who work in small groups to undermine tyr
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 
-[[Andoran]]'s elite knights, who work in small groups to undermine tyrants. Because the [[Hellknights]] are not technically a state army, Andoran sent the equally independent Eagle Knights into [[Isger]] in 4725, and they drove the Hellknights out of [[Breachill]]. Their secretive branch is the [[Twilight Talons]]. They watch the Lamplighters' [[Almas Chapter]] for Chelish spies.
+[[Andoran]]'s elite knights, who work in small groups to undermine tyrants. Because the [[Hellknights]] are not technically a state army, Andoran sent the equally independent Eagle Knights into [[Isger]] in 4725, and they drove the Hellknights out of [[Breachill]]. Their secretive branch is the [[Andoran#Twilight Talons|Twilight Talons]]. They watch the Lamplighters' [[Almas Chapter]] for Chelish spies.

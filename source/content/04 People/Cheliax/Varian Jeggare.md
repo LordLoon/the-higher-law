@@ -6,7 +6,7 @@ titles: ["Count", "Venture-Captain"]
 region: "Archduchy of the Heartlands"
 location: "[[Egorian]]"
 factions: ["[[House Jeggare]]", "[[Pathfinder Society]]"]
-connections: ["[[Pontia Jeggare]]"]
+connections: ["[[House Jeggare#Pontia Jeggare|Pontia Jeggare]]"]
 status: "alive"
 knowledge: "common"
 canon: "wiki-edited"
@@ -33,13 +33,13 @@ description: "Count Varian Jeggare is a Chelish noble of House Jeggare and a ven
 > | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Jeggare]], [[Pathfinder Society]] |
-> | **Connections** | [[Pontia Jeggare]] |
+> | **Connections** | [[House Jeggare#Pontia Jeggare|Pontia Jeggare]] |
 > | **Status** | alive |
 > | **Knowledge** | common |
 > | **Ancestry** | Aiuvarin |
 > | **Profession** | Wizard, investigator |
 
-Count Varian Jeggare is a Chelish noble of [[House Jeggare]] and a venture-captain of the [[Pathfinder Society]], perhaps the most famous Pathfinder in [[Cheliax]]. Son of [[Pontia Jeggare]], he has elven blood. With his hellspawn bodyguard, Radovan, he has a reputation for solving mysterious deaths among the aristocracy. He keeps an estate in [[Egorian]] called Greensteeples, staffed by halfling servants who are said to be fiercely loyal to him.
+Count Varian Jeggare is a Chelish noble of [[House Jeggare]] and a venture-captain of the [[Pathfinder Society]], perhaps the most famous Pathfinder in [[Cheliax]]. Son of [[House Jeggare#Pontia Jeggare|Pontia Jeggare]], he has elven blood. With his hellspawn bodyguard, Radovan, he has a reputation for solving mysterious deaths among the aristocracy. He keeps an estate in [[Egorian]] called Greensteeples, staffed by halfling servants who are said to be fiercely loyal to him.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Varian Jeggare](https://pathfinderwiki.com/wiki/Varian_Jeggare). Where they differ, this codex is canon for The Higher Law.*

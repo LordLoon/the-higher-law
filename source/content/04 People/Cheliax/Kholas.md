@@ -5,7 +5,7 @@ type: "person"
 titles: []
 region: "Archduchy of the Heartlands"
 location: "[[Egorian]]"
-factions: ["[[Black Triune]]"]
+factions: ["[[Nidal#Black Triune|Black Triune]]"]
 connections: []
 status: "alive"
 knowledge: "common"
@@ -28,7 +28,7 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 > | **Type** | person |
 > | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Egorian]] |
-> | **Factions** | [[Black Triune]] |
+> | **Factions** | [[Nidal#Black Triune|Black Triune]] |
 > | **Status** | alive |
 > | **Knowledge** | common |
 > | **Faith** | [[Zon-Kuthon]] |

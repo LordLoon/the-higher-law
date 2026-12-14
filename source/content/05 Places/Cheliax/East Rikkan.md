@@ -1,6 +1,6 @@
 ---
 title: "East Rikkan"
-aliases: []
+aliases: ["Mishel Fishersmith"]
 type: "place"
 titles: []
 region: ""
@@ -30,3 +30,9 @@ A town on the [[Adivian River]] between [[Lake Sorrow]] and [[Westcrown]].
 
 > [!stub] Stub
 > More to come.
+
+## Mishel Fishersmith
+
+Owner of the most successful ferry business in [[East Rikkan]] on the [[Adivian River]], and the town's unofficial leader. People bring him their problems; he has thirty years at sea behind him. In 4715 a wave of [[Cambion|cambions]] arrived in town, and locals who took them for spies pressed him to drive them out.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Mishel_Fishersmith)*

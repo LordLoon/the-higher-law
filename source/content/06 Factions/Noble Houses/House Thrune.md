@@ -1,6 +1,6 @@
 ---
 title: "House Thrune"
-aliases: ["Thrice-Damned House of Thrune", "Thrune"]
+aliases: ["Thrice-Damned House of Thrune", "Thrune", "Antoninus Thrune", "Terthule Thrune", "Carellia Thrune", "Infrexus Thrune", "Astran Thrune"]
 type: "faction"
 titles: []
 region: "Cheliax"
@@ -49,6 +49,42 @@ After more than thirty years of [[Chelaxian Civil War|civil war]], House Thrune 
 House Thrune moved the capital to [[Egorian]], enshrined [[Asmodeus]] as the state god, and called every province to swear loyalty. Generations of iron order followed, though Thrune monarchs regularly met strange ends, poisoned, drowned or vanished, each death smoothed over and struck from the record.
 
 The house's agents are everywhere: Queen [[Abrogail Thrune II]], her advisors [[Gorthoklek]] and [[Lrilatha]], and kin such as [[Barzillai Thrune]].
+
+## Line of monarchs
+
+The Thrune monarchs between the first Abrogail and the second, few of whom died in bed.
+
+### Antoninus Thrune
+
+The second Thrune to sit on the throne. He took it in 4672 AR by murdering his mother, [[Abrogail Thrune I]]. Two years later he died of a badly prepared dinner of safu'u fish. His cousin [[House Thrune#Terthule Thrune|Terthule Thrune]] succeeded him.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Antoninus_Thrune)*
+
+### Terthule Thrune
+
+The third Thrune monarch. He took the throne in 4674 AR after his cousin [[House Thrune#Antoninus Thrune|Antoninus Thrune]]'s fatal dinner, and in 4682 he simply disappeared. His niece [[House Thrune#Carellia Thrune|Carellia Thrune]] succeeded him.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Terthule_Thrune)*
+
+### Carellia Thrune
+
+The fourth Thrune monarch, who inherited the throne from her uncle [[House Thrune#Terthule Thrune|Terthule Thrune]] in 4682 AR. In 4696 she drowned in circumstances nobody was allowed to investigate properly. Her cousin [[House Thrune#Infrexus Thrune|Infrexus Thrune]] succeeded her.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Carellia_Thrune)*
+
+### Infrexus Thrune
+
+The fifth Thrune monarch, who took the throne when his cousin [[House Thrune#Carellia Thrune|Carellia Thrune]] drowned. He died, by what everyone agrees was irony, after slipping under the ice of the [[Adivian River]]. Queen [[Abrogail Thrune II]] followed him in 4709 AR.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Infrexus_Thrune)*
+
+## Thrunes of note
+
+### Astran Thrune
+
+A high admiral of the [[Chelaxian Navy]], based in [[Westcrown]] as of 4708 AR. His post in the war is not publicly known.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Astran_Thrune)*
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Thrune](https://pathfinderwiki.com/wiki/House_Thrune). Where they differ, this codex is canon for The Higher Law.*

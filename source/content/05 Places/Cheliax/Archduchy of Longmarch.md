@@ -1,6 +1,6 @@
 ---
 title: "Archduchy of Longmarch"
-aliases: []
+aliases: ["Halmyris", "Enfaria Weltrax", "Kronthus"]
 type: "place"
 titles: []
 region: ""
@@ -30,3 +30,19 @@ The southern coast of [[Cheliax]] on the Inner Sea, with port cities built on bl
 
 > [!stub] Stub
 > More to come.
+
+## Halmyris and its governor
+
+### Halmyris
+
+A town of the [[Archduchy of Longmarch]], ruled by Lord-Mayor [[Archduchy of Longmarch#Enfaria Weltrax|Enfaria Weltrax]].
+
+### Enfaria Weltrax
+
+A retired admiral of the [[Chelaxian Navy]] who rules the town of [[Archduchy of Longmarch#Halmyris|Halmyris]] as lord-mayor and warden, efficiently and coldly. She has asked to be released from a post she finds tedious. In 4723 AR rumor said she had been assassinated by [[Archduchy of Longmarch#Kronthus|Kronthus]], a famous retired gladiator; nothing was confirmed.
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Enfaria_Weltrax)*
+
+### Kronthus
+
+A celebrated retired gladiator. In 4723 AR rumor said he had assassinated Admiral [[Archduchy of Longmarch#Enfaria Weltrax|Enfaria Weltrax]]. Nothing was confirmed.

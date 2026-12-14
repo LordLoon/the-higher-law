@@ -79,7 +79,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 ### 1. Campaign originals (the wiki has nothing; these define the campaign)
 
 - [ ] **Guild emblem** for [[The Lamplighters]]: a lantern sigil. Used on the guild pages, the home page's Lamplighters section and possibly the site icon.
-- [ ] **Regional map** of Cheliax and its neighbors, with Kantaria marked. Used on the home page and [[Setting Overview]]. Also listed under Before Session 1.
+- [ ] **Regional map** of Cheliax and its neighbors, with Kantaria marked. Used on the home page and [[Player Introduction#Setting Overview|Setting Overview]]. Also listed under Before Session 1.
 - [ ] [[Kantaria]]: a town view, and a town map showing the districts and landmarks.
 - [ ] [[Kantaria Outpost]]: the rented building with the lantern over the door.
 - [ ] [[Kantaria Board]] and [[The Board Is Full]]: the posting board, crowded with notices.
@@ -100,12 +100,12 @@ Pages and page sections that still need art, from most to least important. 74 no
 
 ### 3. Menador and the road out of Kantaria
 
-- [ ] [[Archduchy of Menador]], [[Menador Mountains]], [[Taggun Hold]], [[Indra Taggun]], [[Saint Ilnea's Fountain]], [[Ilnea]], [[Sedna River]], [[Menador Gap]], [[Enwar Shokneir]], [[Citadel Gheisteno]], [[Ganderhal]], [[Segruchen the Iron Gargoyle]]
+- [ ] [[Archduchy of Menador]], [[Menador Mountains]], [[Taggun Hold]], [[Indra Taggun]], [[Saint Ilnea's Fountain]], [[Ilnea]], [[Sedna River]], [[Menador Gap]], [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]], [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]], [[Ganderhal]], [[Segruchen the Iron Gargoyle]]
 
 ### 4. Major powers of Cheliax without art
 
-- [ ] Church and court: [[Aspexia Rugatonn]], [[Church of Asmodeus]], [[Midnight Temple]], [[Infernal Inquisition]], [[Kholas]], [[Velenne Thrune]], [[Druvalia Thrune]], [[Grachius Alazario]], [[Levisvia Vasvion]]. [[Gorthoklek]] and [[Lrilatha]] only have the shared throne-room scene and need portraits of their own.
-- [ ] Hellknights: [[Ivo Elliendo]], [[Uro Adom]], [[Lesheir Remsaine]], [[Citadel Demain]], [[Order of the Scar]], [[Order of the Glyph]], [[Hellknight Ranks]]
+- [ ] Church and court: [[Aspexia Rugatonn]], [[Church of Asmodeus]], [[Midnight Temple]], [[Church of Asmodeus#Infernal Inquisition|Infernal Inquisition]], [[Kholas]], [[Velenne Thrune]], [[Druvalia Thrune]], [[Grachius Alazario]], [[Levisvia Vasvion]]. [[Gorthoklek]] and [[Lrilatha]] only have the shared throne-room scene and need portraits of their own.
+- [ ] Hellknights: [[Ivo Elliendo]], [[Uro Adom]], [[Lesheir Remsaine]], [[Citadel Demain]], [[Order of the Scar]], [[Order of the Glyph]], [[Hellknights#Hellknight Ranks|Hellknight Ranks]]
 - [ ] The war: [[Breachill]], [[Reginald Cormoth]], [[Hellbreakers League]], [[Hedvend VI]], [[Chelaxian Navy]], [[Bellflower Network]]
 - [ ] Places: [[Archduchy of the Heartlands]], [[Archduchy of Hellcoast]], [[Pezzack]], [[Corentyn]], [[Ostenso]], [[Senara]], [[Whisperwood]], [[Barrowood]], [[Lake Sorrow]], [[Aspodean Wall]]
 
@@ -116,7 +116,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 ### 6. History, religion and ideas
 
 - [ ] History: [[Chelaxian Civil War]], [[Thrune Ascendancy]], [[Three Damnations]], [[Death of Aroden]], [[Godsrain]], [[Warshard]], [[Emancipation Edict]], [[Goblinblood Wars]], [[Council of Thieves]], [[Kintargo Contract]], [[Battle of a Hundred Kings]], [[Clarity Pyre]], [[Timeline]]
-- [ ] Religion: [[Religion in Cheliax]], [[Archdevils]], [[Aroden]], [[Asmodean Disciplines]], [[Cult of Szuriel]], [[Sisters of the Golden Erinyes]]
+- [ ] Religion: [[Religion in Cheliax]], [[Archdevils]], [[Aroden]], [[Church of Asmodeus#Asmodean Disciplines|Asmodean Disciplines]], [[Cult of Szuriel]], [[Sisters of the Golden Erinyes]]
 
 ### 7. Rumors and bestiary
 
@@ -142,7 +142,7 @@ Read these for canon and tone. Tick each one off, or tell Claude what to change.
 
 **Batch 0: the codex (Part 4)**
 
-- [ ] [[Setting Overview]], [[Sandbox and Tone]], [[Character Creation]], [[Calendar]]
+- [ ] [[Player Introduction#Setting Overview|Setting Overview]], [[Sandbox and Tone]], [[Player Introduction#Character Creation|Character Creation]], [[Calendar]]
 - [ ] [[The Lamplighters]], [[The Code]], [[Chapters and Outposts]], [[Kantaria Outpost]], [[Kantaria Board]]
 - [ ] [[Kantaria]] and its places
 - [ ] [[Cheliax]], [[House Thrune]], [[Abrogail Thrune II]]
@@ -155,17 +155,17 @@ Read these for canon and tone. Tick each one off, or tell Claude what to change.
 
 - [ ] [[Chelish Nobility]]
 - [ ] [[House Charthagnion]], [[House Henderthane]], [[House Elliendo]], [[House Sarini]], [[House Fex]]
-- [ ] [[06 Factions/Noble Houses/Westcrown Houses/index|Great Families of Westcrown]]
-- [ ] [[06 Factions/Noble Houses/Ravounel Houses/index|Houses of Ravounel]], [[06 Factions/Noble Houses/Korvosan Houses/index|Houses of Korvosa]]
+- [ ] [[Great Families of Westcrown]]
+- [ ] [[Houses of Ravounel]], Korvosan houses (removed)
 
 **Batch 2: people of Cheliax**
 
-- [ ] The Thrune monarchs: [[Antoninus Thrune]], [[Terthule Thrune]], [[Carellia Thrune]], [[Infrexus Thrune]]
-- [ ] Thrunes at war: [[Barzillai Thrune]], [[Velenne Thrune]], [[Druvalia Thrune]], [[Astran Thrune]], [[Vedra Sawndannac]]
+- [ ] The Thrune monarchs: [[House Thrune#Antoninus Thrune|Antoninus Thrune]], [[House Thrune#Terthule Thrune|Terthule Thrune]], [[House Thrune#Carellia Thrune|Carellia Thrune]], [[House Thrune#Infrexus Thrune|Infrexus Thrune]]
+- [ ] Thrunes at war: [[Barzillai Thrune]], [[Velenne Thrune]], [[Druvalia Thrune]], [[House Thrune#Astran Thrune|Astran Thrune]], [[Vedra Sawndannac]]
 - [ ] Egorian: [[Aspexia Rugatonn]], [[Grachius Alazario]], [[Marcellano Ratarion]], [[Kholas]], [[Levisvia Vasvion]], [[Julistar]], [[Varian Jeggare]]
-- [ ] The Heartlands and Hellcoast: [[Lesheir Remsaine]], [[Marcellus Thurivan]], [[Lalita Jireen]], [[Longacre]], [[Belde]], [[Archduchy of Hellcoast]], [[Pezzack]]
-- [ ] Menador legends: [[Enwar Shokneir]], [[Ganderhal]]
-- [ ] History: [[Gaspodar]], [[Aspex the Even-Tongued]], [[Haliad I]], [[Haliad III]]
+- [ ] The Heartlands and Hellcoast: [[Lesheir Remsaine]], [[Marcellus Thurivan]], [[Dekarium#Lalita Jireen|Lalita Jireen]], [[Longacre]], [[Belde]], [[Archduchy of Hellcoast]], [[Pezzack]]
+- [ ] Menador legends: [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]], [[Ganderhal]]
+- [ ] History: [[Gaspodar]], [[Timeline#Aspex the Even-Tongued|Aspex the Even-Tongued]], [[Timeline#Haliad I|Haliad I]], [[Timeline#Haliad III|Haliad III]]
 
 ## Wiki porting progress
 

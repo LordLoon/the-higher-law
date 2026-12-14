@@ -1,6 +1,6 @@
 ---
 title: "Chelish Nobility"
-aliases: ["Noble houses of Cheliax"]
+aliases: ["Noble houses of Cheliax", "House Cemaine", "House Chillarth", "House Doreset", "House Imvius", "House Jentis", "House Lorialn", "House Seidraith", "House Starnon", "House Xerysis"]
 type: "concept"
 titles: []
 region: "Cheliax"
@@ -50,9 +50,8 @@ Three ruling families from before the [[Thrune Ascendancy]] still hold their arc
 - **At court:** [[House Elliendo]], rising with Paralictor [[Ivo Elliendo]]; [[House Sarini]], the crown's jesters.
 - **Hunters and archers:** [[House Narikopolus]] and [[House Napaciza]].
 - **Wealth and learning:** [[House Jeggare]], [[House Leroung]].
-- **The great families of the old capital:** see [[06 Factions/Noble Houses/Westcrown Houses/index|Great Families of Westcrown]].
-- **Houses of free Ravounel:** see [[06 Factions/Noble Houses/Ravounel Houses/index|Houses of Ravounel]].
-- **Houses of far Korvosa:** see [[06 Factions/Noble Houses/Korvosan Houses/index|Houses of Korvosa]].
+- **The great families of the old capital:** see [[Great Families of Westcrown]].
+- **Houses of free Ravounel:** see [[Houses of Ravounel]].
 
 ## Fallen houses
 
@@ -62,6 +61,26 @@ Three ruling families from before the [[Thrune Ascendancy]] still hold their arc
 - [[House Moragatalli]], burned out around 4656.
 - [[House Fex]], stripped of its titles in 4716.
 - [[House Melesiva]], whose patriarch was executed.
+
+## Minor houses
+
+- **House Cemaine**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Chillarth**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Doreset**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Imvius**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Jentis**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Lorialn**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Seidraith**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Starnon**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
+
+- **House Xerysis**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Noble houses of Cheliax](https://pathfinderwiki.com/wiki/Noble_houses_of_Cheliax). Where they differ, this codex is canon for The Higher Law.*

@@ -1,6 +1,6 @@
 ---
 title: "Dekarium"
-aliases: []
+aliases: ["Lalita Jireen"]
 type: "place"
 titles: []
 region: "Archduchy of the Heartlands"
@@ -31,3 +31,9 @@ description: "A fishing town on Lake Sorrow at the Barrowood's eastern edge."
 > | **Place type** | Fishing town |
 
 A fishing town on [[Lake Sorrow]] at the [[Barrowood]]'s eastern edge.
+
+## Lalita Jireen
+
+Mayor of [[Dekarium]], on [[Lake Sorrow]]. She manages the town's tithes to [[House Thrune]], and the rumors about it. Dekarium has a reputation for being fey-touched, and it is said that many of its fishers pray to [[Gozreh]] more often than to [[Asmodeus]].
+
+*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Lalita_Jireen)*

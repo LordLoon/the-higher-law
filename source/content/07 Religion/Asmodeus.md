@@ -40,7 +40,7 @@ He can take any form, but art shows him as a tall, red-skinned man with cloven h
 
 ## In Cheliax
 
-Asmodeus is the state god of [[Cheliax]], enshrined by [[House Thrune]]. His faithful worship him for his credibility, impartiality and devotion to order. Chelish law is built on the [[Asmodean Disciplines]]. His clergy teach followers to negotiate contracts to their best advantage, to rule the weak and to bow to their betters. Breaking a contract is the gravest sin.
+Asmodeus is the state god of [[Cheliax]], enshrined by [[House Thrune]]. His faithful worship him for his credibility, impartiality and devotion to order. Chelish law is built on the [[Church of Asmodeus#Asmodean Disciplines|Asmodean Disciplines]]. His clergy teach followers to negotiate contracts to their best advantage, to rule the weak and to bow to their betters. Breaking a contract is the gravest sin.
 
 See [[Church of Asmodeus]] and [[Religion in Cheliax]].
 

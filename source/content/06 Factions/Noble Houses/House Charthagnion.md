@@ -1,6 +1,6 @@
 ---
 title: "House Charthagnion"
-aliases: ["House Carthagnian", "Charthagnion"]
+aliases: ["House Carthagnian", "Charthagnion", "Isair Charthagnion"]
 type: "faction"
 titles: []
 region: "Archduchy of Longmarch"
@@ -22,7 +22,7 @@ seat: "[[Corentyn]]"
 rank: "Archducal house"
 archduchy: "[[Archduchy of Longmarch]]"
 known_for: "Superhuman insight, bought from Hell"
-notable_members: "[[Isair Charthagnion]]"
+notable_members: "[[House Charthagnion#Isair Charthagnion|Isair Charthagnion]]"
 diabolic_patron: "An infernal pact, its terms unknown"
 description: "One of three ruling families from before the Thrune Ascendancy that still hold an archduchy."
 ---
@@ -39,14 +39,18 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 > | **Rank** | Archducal house |
 > | **Archduchy** | [[Archduchy of Longmarch]] |
 > | **Known for** | Superhuman insight, bought from Hell |
-> | **Notable members** | [[Isair Charthagnion]] |
+> | **Notable members** | [[House Charthagnion#Isair Charthagnion|Isair Charthagnion]] |
 > | **Diabolic patron** | An infernal pact, its terms unknown |
 
 One of three ruling families from before the [[Thrune Ascendancy]] that still hold an archduchy. House Charthagnion rules the [[Archduchy of Longmarch]] from [[Corentyn]]. The name is also spelled Carthagnian, and the family is particular about which spelling you use.
 
 Generations ago the house made a pact with the powers of Hell that gave its members superhuman insight and wisdom. Everyone in Cheliax knows the other half of the bargain: the house can look forward to centuries of servitude below. Its members are famously hard to fool, and famously in no hurry to die.
 
-Its best-known member is Lord-Admiral [[Isair Charthagnion]]. One branch of the family, under Kettermaul Charthagnion, is estranged from the rest. The minor [[House Ciucci]] keeps close ties to it.
+Its best-known member is Lord-Admiral [[House Charthagnion#Isair Charthagnion|Isair Charthagnion]]. One branch of the family, under Kettermaul Charthagnion, is estranged from the rest. The minor [[Great Families of Westcrown#Lesser houses|House Ciucci]] keeps close ties to it.
+
+## Isair Charthagnion
+
+Lord-Admiral of [[House Charthagnion]], the house that rules the [[Archduchy of Longmarch]].
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Charthagnion](https://pathfinderwiki.com/wiki/House_Charthagnion). Where they differ, this codex is canon for The Higher Law.*

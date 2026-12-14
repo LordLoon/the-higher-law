@@ -1,6 +1,6 @@
 ---
 title: "House Melesiva"
-aliases: []
+aliases: ["Raaven Melesiva"]
 type: "faction"
 titles: []
 region: ""
@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 tier: "minor"
-leader: "[[Raaven Melesiva]]"
+leader: "[[House Melesiva#Raaven Melesiva|Raaven Melesiva]]"
 known_for: "A patriarch executed for overstepping"
 description: "A house that fell hard when its patriarch was executed for opening diplomatic relations with the Umbral Court of Nidal without telling House Thrune first."
 ---
@@ -29,10 +29,14 @@ description: "A house that fell hard when its patriarch was executed for opening
 > | **Type** | faction |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Leader** | [[Raaven Melesiva]] |
+> | **Leader** | [[House Melesiva#Raaven Melesiva|Raaven Melesiva]] |
 > | **Known for** | A patriarch executed for overstepping |
 
 A house that fell hard when its patriarch was executed for opening diplomatic relations with the Umbral Court of [[Nidal]] without telling [[House Thrune]] first. Its members have wanted revenge for years. They are watched accordingly.
+
+## Raaven Melesiva
+
+Duke of [[House Melesiva]], the house whose patriarch was executed for dealing with [[Nidal]] without the crown's leave.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Melesiva](https://pathfinderwiki.com/wiki/House_Melesiva). Where they differ, this codex is canon for The Higher Law.*

@@ -32,4 +32,4 @@ description: "A Nidalese shadow-master stuck in Little Uskwood for a month with 
 > | **Home** | [[Nidal]] |
 > | **Profession** | Shadow-master |
 
-A Nidalese shadow-master stuck in [[Little Uskwood]] for a month with a caravan bound for [[Egorian]] and no escort. Hers was recalled to fight the horselords of the [[Atteran Ranches]].
+A Nidalese shadow-master stuck in [[Little Uskwood]] for a month with a caravan bound for [[Egorian]] and no escort. Hers was recalled to fight the horselords of the [[Nidal#Atteran Ranches|Atteran Ranches]].
