@@ -62,3 +62,33 @@ document.addEventListener("nav", () => {
     carousel.removeEventListener("keydown", onKey)
   })
 })
+
+// Random lore: any .thl-random button opens a random published page.
+document.addEventListener("nav", () => {
+  const buttons = Array.from(document.querySelectorAll<HTMLElement>(".thl-random"))
+  if (buttons.length === 0) return
+
+  const skip = (slug: string) =>
+    slug === "index" ||
+    slug.endsWith("/index") ||
+    slug.startsWith("tags/") ||
+    slug.startsWith("Misc/") ||
+    slug.startsWith("templates/")
+
+  async function go() {
+    const data: Record<string, unknown> = await fetchData
+    const here = document.body.dataset.slug ?? ""
+    const pool = Object.keys(data).filter((s) => !skip(s) && s !== here)
+    if (pool.length === 0) return
+    const target = pool[Math.floor(Math.random() * pool.length)]
+    const depth = here.split("/").length - 1
+    const root = depth > 0 ? "../".repeat(depth) : "./"
+    const url = new URL(root + target, window.location.href)
+    const nav = (window as unknown as { spaNavigate?: (u: URL) => void }).spaNavigate
+    if (nav) nav(url)
+    else window.location.href = url.toString()
+  }
+
+  buttons.forEach((b) => b.addEventListener("click", go))
+  window.addCleanup(() => buttons.forEach((b) => b.removeEventListener("click", go)))
+})

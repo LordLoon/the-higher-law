@@ -105,15 +105,19 @@ export default ((userOpts?: Partial<Options>) => {
           </div>
         </div>
         <div class="thl-actions">
-          <a class="thl-btn primary" href="./00-Home/The-Board-Is-Full">
-            The Board Is Full
+          <a class="thl-btn primary" href="./01-Campaign/Player-Introduction">
+            Player Introduction
           </a>
-          <a class="thl-btn" href="./01-Campaign/Setting-Overview">
-            Explore the World
+          <a class="thl-btn" href="./00-Home/The-Board-Is-Full">
+            The Board Is Full
           </a>
           <a class="thl-btn" href="./01-Campaign/Character-Creation">
             Make a Character
           </a>
+          <button class="thl-btn thl-random" type="button" title="Open a random page of lore">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/><circle cx="12" cy="7" r="1" fill="currentColor"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></svg>
+            Random Lore
+          </button>
         </div>
       </div>
     )
