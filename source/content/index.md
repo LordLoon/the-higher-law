@@ -22,6 +22,8 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 
 ## The Realm at War
 
+<figure class="thl-banner"><img src="./assets/art/hero-destruction.jpg" alt="An empire burning" loading="lazy"/><figcaption>Thomas Cole, The Course of Empire: Destruction (1836)</figcaption></figure>
+
 Cheliax is powerful but cornered. Since the Hellknights executed an Andoren general at [[Breachill]], the empire and [[Andoran]] have fought in the open, and every power in the region has been pulled in after them. With the soldiers gone, the roads at home belong to bandits and worse.
 
 <div class="thl-fronts">
@@ -101,6 +103,20 @@ More in [[Hellknights]].
 
 The full record is in the [[Timeline]].
 
+## The Lands
+
+<div class="thl-lands">
+<a class="thl-land wide tall" href="./05-Places/Heartlands/Archduchy-of-the-Heartlands"><img src="./assets/art/heartlands-arcadian.jpg" alt="" loading="lazy"/><span class="thl-land-name">The Heartlands</span><span class="thl-land-desc">Farms, vineyards and quiet roads, with the young men marched away.</span></a>
+<a class="thl-land" href="./05-Places/Heartlands/Egorian"><img src="./assets/art/egorian-consummation.jpg" alt="" loading="lazy"/><span class="thl-land-name">Egorian</span><span class="thl-land-desc">The Thrune capital on Lake Sorrow.</span></a>
+<a class="thl-land" href="./05-Places/Menador/Archduchy-of-Menador"><img src="./assets/art/menador-bard.jpg" alt="" loading="lazy"/><span class="thl-land-name">Menador</span><span class="thl-land-desc">Mountains of citadels and Hellknights.</span></a>
+<a class="thl-land" href="./05-Places/Kantaria/Kantaria"><img src="./assets/art/kantaria-abbey.jpg" alt="" loading="lazy"/><span class="thl-land-name">Kantaria</span><span class="thl-land-desc">Iomedae's holy ground. Your outpost.</span></a>
+<a class="thl-land" href="./07-Religion/Asmodeus"><img src="./assets/art/hell-pandemonium.jpg" alt="" loading="lazy"/><span class="thl-land-name">Hell's Order</span><span class="thl-land-desc">Asmodeus, and the law of the pit.</span></a>
+<a class="thl-land" href="./06-Factions/Nations/Nidal"><img src="./assets/art/nidal-isle.jpg" alt="" loading="lazy"/><span class="thl-land-name">Nidal</span><span class="thl-land-desc">Ten thousand years of shadow.</span></a>
+<a class="thl-land" href="./06-Factions/Nations/Isger"><img src="./assets/art/isger-hannibal.jpg" alt="" loading="lazy"/><span class="thl-land-name">Isger</span><span class="thl-land-desc">Free for days. Burning still.</span></a>
+<a class="thl-land" href="./08-History/Timeline"><img src="./assets/art/erasure-desolation.jpg" alt="" loading="lazy"/><span class="thl-land-name">The Record</span><span class="thl-land-desc">What Thrune remembers, and what it burned.</span></a>
+<button class="thl-land thl-random" type="button" title="Open a random page of lore"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/><circle cx="12" cy="7" r="1" fill="currentColor"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></svg><span class="thl-land-name">Random Lore</span><span class="thl-land-desc">Let the dice choose a page.</span></button>
+</div>
+
 ## Explore the Codex
 
 <div class="thl-grid">
@@ -114,8 +130,8 @@ The full record is in the [[Timeline]].
 <a class="thl-card" href="./02-Sessions/"><span class="thl-card-title">Sessions</span><span class="thl-card-desc">Recaps of each session, newest first.</span></a>
 </div>
 
-<div class="thl-random-wrap"><button class="thl-btn thl-random" type="button">Open a Random Page of Lore</button></div>
-
 ---
 
 <p class="thl-quote">"The law of empires is written in ink. The law of men is written in blood."</p>
+
+<p class="thl-credit">Paintings by Thomas Cole, John Martin, Caspar David Friedrich, Arnold Böcklin and J. M. W. Turner, in the public domain. See <a href="./Misc/Art-Credits">art credits</a>.</p>

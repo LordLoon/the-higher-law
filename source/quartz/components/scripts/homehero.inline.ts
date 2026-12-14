@@ -92,3 +92,84 @@ document.addEventListener("nav", () => {
   buttons.forEach((b) => b.addEventListener("click", go))
   window.addCleanup(() => buttons.forEach((b) => b.removeEventListener("click", go)))
 })
+
+// Hero atmosphere: the opening veil, drifting embers, and the painting fading on scroll.
+document.addEventListener("nav", () => {
+  const hero = document.querySelector<HTMLElement>(".thl-hero")
+  if (!hero) return
+  const art = hero.querySelector<HTMLElement>(".thl-hero-art")
+  const veil = hero.querySelector<HTMLElement>(".thl-veil")
+  const canvas = hero.querySelector<HTMLCanvasElement>(".thl-embers")
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+
+  // The long veil plays once per visit; later returns to the home page are quick.
+  if (veil) {
+    if (reduceMotion || sessionStorage.getItem("thl-veil-seen")) hero.classList.add("thl-quick")
+    sessionStorage.setItem("thl-veil-seen", "1")
+  }
+
+  const onScroll = () => {
+    if (!art) return
+    const t = Math.min(window.scrollY / (window.innerHeight * 0.9), 1)
+    art.style.opacity = String(1 - t * 0.82)
+  }
+  window.addEventListener("scroll", onScroll, { passive: true })
+  onScroll()
+
+  let raf = 0
+  const ctx = canvas?.getContext("2d")
+  type Ember = { x: number; y: number; r: number; vy: number; vx: number; life: number; max: number; hue: number }
+  let embers: Ember[] = []
+  const resize = () => {
+    if (!canvas) return
+    canvas.width = window.innerWidth
+    canvas.height = window.innerHeight
+  }
+  const spawn = (): Ember => ({
+    x: Math.random() * (canvas?.width ?? 0),
+    y: (canvas?.height ?? 0) + Math.random() * 40,
+    r: 0.6 + Math.random() * 1.8,
+    vy: 0.35 + Math.random() * 0.9,
+    vx: (Math.random() - 0.5) * 0.3,
+    life: 0,
+    max: 260 + Math.random() * 320,
+    hue: 18 + Math.random() * 26,
+  })
+  const tick = () => {
+    if (!canvas || !ctx) return
+    ctx.clearRect(0, 0, canvas.width, canvas.height)
+    const fade = art ? Number(art.style.opacity || 1) : 1
+    for (const e of embers) {
+      e.life++
+      e.y -= e.vy
+      e.x += e.vx + Math.sin((e.life + e.max) / 40) * 0.25
+      const a = Math.sin((e.life / e.max) * Math.PI) * 0.85 * fade
+      ctx.beginPath()
+      ctx.fillStyle = `hsla(${e.hue}, 95%, 60%, ${a})`
+      ctx.shadowColor = `hsla(${e.hue}, 100%, 55%, ${a})`
+      ctx.shadowBlur = 8
+      ctx.arc(e.x, e.y, e.r, 0, Math.PI * 2)
+      ctx.fill()
+    }
+    embers = embers.map((e) => (e.life >= e.max ? spawn() : e))
+    raf = requestAnimationFrame(tick)
+  }
+  if (canvas && ctx && !reduceMotion) {
+    resize()
+    const count = Math.round(Math.min(70, window.innerWidth / 22))
+    embers = Array.from({ length: count }, () => {
+      const e = spawn()
+      e.y = Math.random() * canvas.height
+      e.life = Math.random() * e.max
+      return e
+    })
+    window.addEventListener("resize", resize)
+    raf = requestAnimationFrame(tick)
+  }
+
+  window.addCleanup(() => {
+    cancelAnimationFrame(raf)
+    window.removeEventListener("scroll", onScroll)
+    window.removeEventListener("resize", resize)
+  })
+})

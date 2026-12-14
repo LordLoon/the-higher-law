@@ -9,11 +9,13 @@ interface Options {
   quotesSlug: string
   /** seconds each quote stays on screen */
   intervalSeconds: number
+  artPath: string
 }
 
 const defaultOptions: Options = {
   quotesSlug: "Misc/Homepage-Quotes",
   intervalSeconds: 10,
+  artPath: "./assets/art/erasure-desolation.jpg",
 }
 
 interface Quote {
@@ -52,6 +54,13 @@ export default ((userOpts?: Partial<Options>) => {
 
     return (
       <div class="thl-hero">
+        <div
+          class="thl-hero-art"
+          aria-hidden="true"
+          style={`--thl-art: url("${opts.artPath}")`}
+        />
+        <canvas class="thl-embers" aria-hidden="true" />
+        <div class="thl-veil" aria-hidden="true" />
         <svg
           class="thl-sigil"
           viewBox="0 0 64 64"
