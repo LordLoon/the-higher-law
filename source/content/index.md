@@ -3,33 +3,6 @@ title: The Higher Law
 description: "A Pathfinder 2e campaign setting."
 ---
 
-<div class="thl-hero">
-<svg class="thl-sigil" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<circle cx="32" cy="9" r="3"/>
-<path d="M32 12v42"/>
-<path d="M22 54h20"/>
-<path d="M12 18h40"/>
-<path d="M12 18l-7 16h14z"/>
-<path d="M52 18l-7 16h14z"/>
-<path d="M5 34a7 4 0 0 0 14 0"/>
-<path d="M45 34a7 4 0 0 0 14 0"/>
-</svg>
-<p class="thl-kicker">A Pathfinder Second Edition Campaign</p>
-<h1 class="thl-title">The Higher Law</h1>
-<div class="thl-tagline thl-rotator" aria-live="off">
-<p style="--i:0">Every realm has its laws. Above them all stands one that no court can amend.</p>
-<p style="--i:1">Kings write decrees. Gods write commandments. Something older wrote the rest.</p>
-<p style="--i:2">A verdict can be bought. Judgment cannot.</p>
-<p style="--i:3">Break the law of the land and you answer to a magistrate. Break the Higher Law and you answer to everything.</p>
-<p style="--i:4">Mercy is not the absence of law. It is the law remembering why it exists.</p>
-</div>
-<div class="thl-actions">
-<a class="thl-btn primary" href="./Player-Guide/">Player Guide</a>
-<a class="thl-btn" href="./Setting/">Explore the World</a>
-<a class="thl-btn" href="./Sessions/">Session Recaps</a>
-</div>
-</div>
-
 ## The World
 
 <div class="thl-grid">

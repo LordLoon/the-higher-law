@@ -1,87 +1,64 @@
-name: Build and Test
+name: Build and Deploy
 
 on:
   push:
     branches: ["main"]
   workflow_dispatch:
 
+# never cancel a deploy halfway, but queue newer pushes behind it
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  build-and-test:
+  build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
+          cache: npm
+          cache-dependency-path: source/package-lock.json
 
-      - name: Cache dependencies
-        uses: actions/cache@v4
+      - name: Install dependencies
+        run: npm ci
+        working-directory: ./source
+
+      - name: Build Quartz
+        run: npx quartz build
+        working-directory: ./source
+
+      - name: Copy raw HTML folder
+        run: cp -r raw_html/* public/ || true
+        working-directory: ./source
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      # the site is uploaded once here, so re-running only the deploy job never makes a duplicate
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v4
         with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
-
-      - run: npm install
-        working-directory: ./source
-
-      - name: chmod
-        run: chmod +x ./quartz/bootstrap-cli.mjs
-        working-directory: ./source
-
-      - name: Ensure Quartz builds
-        run: npx quartz build --bundleInfo
-        working-directory: ./source
+          path: ./source/public
+          retention-days: 1
 
   deploy:
-    needs: build-and-test
+    needs: build
+    runs-on: ubuntu-latest
     permissions:
-      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Build Quartz
-        run: |
-          npm install
-          npx quartz build
-        working-directory: ./source
-
-      - name: Copy raw HTML folder
-        run: |
-          ls -la
-          cp -r raw_html/* public/ || true
-          echo "Contents of public directory:"
-          ls -la public/
-        working-directory: ./source
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v4
-
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./source/public
-          retention-days: 1
-
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
