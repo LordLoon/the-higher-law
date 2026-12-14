@@ -2,32 +2,39 @@
 title: "Gaspodar"
 aliases: []
 type: "person"
-titles: []
+titles: ["King of Cheliax"]
 region: ""
 location: ""
 factions: []
 connections: []
 status: "dead"
 knowledge: "common"
-canon: "table"
-source: "The Higher Law"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Gaspodar"
 first_seen: ""
 image: ""
-tags: ["stub"]
+tags: []
 hidden: false
 publish: true
 draft: false
-description: "King of Cheliax in the years around the Death of Aroden."
+ancestry: "Human"
+description: "The last king of the old Chelish Empire before the civil war."
 ---
 
 > [!infobox] Gaspodar
 > | | |
 > |---|---|
 > | **Type** | person |
+> | **Titles** | King of Cheliax |
 > | **Status** | dead |
 > | **Knowledge** | common |
+> | **Ancestry** | Human |
 
-King of [[Cheliax]] in the years around the [[Death of Aroden]]. He founded the [[Order of the Scar]] and died in 4622, leaving the throne empty.
+The last king of the old Chelish Empire before the [[Chelaxian Civil War|civil war]]. A believer in the [[Starfall Doctrine]], he was ready to hand his crown to [[Aroden]] when the god returned.
 
-> [!stub] Stub
-> More to come.
+It was Gaspodar who, in 4576 AR, commanded the founding of the knightly orders later called the [[Hellknights]], and he funded the restoration of Fort Rivad, now [[Citadel Rivad]], as their home. In the war's early years he founded the [[Order of the Scar]] to hunt the assassins coming for him.
+
+When Aroden died in 4606, the throne he had kept ready had no one to receive it. Gaspodar died in 4622, leaving no clear heir, and the noble houses tore the country apart for the eighteen years that followed.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Gaspodar](https://pathfinderwiki.com/wiki/Gaspodar). Where they differ, this codex is canon for The Higher Law.*

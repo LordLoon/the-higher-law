@@ -2,32 +2,40 @@
 title: "Barzillai Thrune"
 aliases: []
 type: "person"
-titles: []
+titles: ["High Inquisitor", "Paracount"]
 region: ""
 location: ""
-factions: []
+factions: ["[[House Thrune]]"]
 connections: []
 status: "unknown"
 knowledge: "common"
-canon: "table"
-source: "The Higher Law"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Barzillai_Thrune"
 first_seen: ""
 image: ""
-tags: ["stub"]
+tags: []
 hidden: false
 publish: true
 draft: false
-description: "A member of House Thrune."
+house: "[[House Thrune]]"
+faith: "[[Asmodeus]]"
+description: "A distant cousin of Queen Abrogail Thrune II and a High Inquisitor of Asmodeus."
 ---
 
 > [!infobox] Barzillai Thrune
 > | | |
 > |---|---|
 > | **Type** | person |
+> | **Titles** | High Inquisitor, Paracount |
+> | **Factions** | [[House Thrune]] |
 > | **Status** | unknown |
 > | **Knowledge** | common |
+> | **House** | [[House Thrune]] |
+> | **Faith** | [[Asmodeus]] |
 
-A member of [[House Thrune]]. As lord-mayor of [[Kintargo]] he outlawed the [[Order of the Torrent]], and he turned [[Jilia Bainilus]] into a vampire against her will. His status in 4726 is unknown.
+A distant cousin of Queen [[Abrogail Thrune II]] and a High Inquisitor of [[Asmodeus]]. In 4715 AR the crown made him lord-mayor of [[Kintargo]]. His rule was a disaster: he outlawed the [[Order of the Torrent]], burned [[House Victocora]] out on the Night of Ashes, and turned Lord-Mayor [[Jilia Bainilus]] into a vampire against her will. The rebellion he provoked ended with the [[Kintargo Contract]] broken and [[Ravounel]] free.
 
-> [!stub] Stub
-> More to come.
+What became of him after Kintargo is not publicly known. In [[Cheliax]], his name is not said fondly at court.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Barzillai Thrune](https://pathfinderwiki.com/wiki/Barzillai_Thrune). Where they differ, this codex is canon for The Higher Law.*

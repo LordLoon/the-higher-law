@@ -1,0 +1,32 @@
+---
+title: "House Moragatalli"
+aliases: []
+type: "faction"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: "destroyed"
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "minor"
+description: "A minor house of Longmarch that stayed neutral in the civil war."
+---
+
+> [!infobox] House Moragatalli
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Status** | destroyed |
+> | **Knowledge** | common |
+> | **Faction tier** | minor |
+
+A minor house of Longmarch that stayed neutral in the [[Chelaxian Civil War|civil war]]. Around 4656 AR it was mostly wiped out by a fire that nobody calls an accident. [[House Thrune]] gave its lands to [[House Fex]].

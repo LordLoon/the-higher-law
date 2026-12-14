@@ -18,6 +18,7 @@ hidden: false
 publish: true
 draft: false
 tier: "minor"
+lictor: "[[Lesheir Remsaine]]"
 focus: "Hunting monsters"
 stance: "Neutral"
 description: "A minor order of monster hunters."
@@ -29,10 +30,11 @@ description: "A minor order of monster hunters."
 > | **Type** | faction |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
+> | **Lictor** | [[Lesheir Remsaine]] |
 > | **Focus** | Hunting monsters |
 > | **Stance** | Neutral |
 
-A minor order of monster hunters. It was founded before the [[Chelaxian Civil War|civil war]], disbanded in one of the reorganizations after it, and recognized again in 4688 AR. Its knights study their prey like naturalists and keep an impressive library on strange and dangerous creatures. It ignored the queen's call to arms and stays neutral.
+A minor order of monster hunters. It was founded before the [[Chelaxian Civil War|civil war]], disbanded in one of the reorganizations after it, and recognized again in 4688 AR. Its knights study their prey like naturalists and keep an impressive library on strange and dangerous creatures. It ignored the queen's call to arms and stays neutral. It is led by Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Pike](https://pathfinderwiki.com/wiki/Order_of_the_Pike). Where they differ, this codex is canon for The Higher Law.*

@@ -3,7 +3,7 @@ title: "Ostenso Outpost"
 aliases: []
 type: "faction"
 titles: []
-region: "Archduchy of Longmarch"
+region: "Archduchy of Sirmium"
 location: "[[Ostenso]]"
 factions: ["[[The Lamplighters]]"]
 connections: []
@@ -25,7 +25,7 @@ description: "An outpost in the naval town of Ostenso, near Citadel Krane and un
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Longmarch |
+> | **Region** | Archduchy of Sirmium |
 > | **Location** | [[Ostenso]] |
 > | **Factions** | [[The Lamplighters]] |
 > | **Knowledge** | common |

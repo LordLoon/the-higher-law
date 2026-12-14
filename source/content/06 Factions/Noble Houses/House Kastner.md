@@ -1,0 +1,36 @@
+---
+title: "House Kastner"
+aliases: []
+type: "faction"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/House_Kastner"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "minor"
+known_for: "A family feud across borders"
+description: "A house with two branches, one in Cheliax and one in Taldor, each famous for despising the other."
+---
+
+> [!infobox] House Kastner
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Knowledge** | common |
+> | **Faction tier** | minor |
+> | **Known for** | A family feud across borders |
+
+A house with two branches, one in [[Cheliax]] and one in Taldor, each famous for despising the other. The Taldan Kastners define themselves against their Chelish cousins: instead of dealing with devils, they are known as priests, healers and negotiators. The Chelish Kastners find this hilarious.
+
+---
+*Adapted for this campaign from [PathfinderWiki: House Kastner](https://pathfinderwiki.com/wiki/House_Kastner). Where they differ, this codex is canon for The Higher Law.*

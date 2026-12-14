@@ -1,9 +1,9 @@
 ---
 title: "Archduchy of Hellcoast"
-aliases: []
+aliases: ["Hellcoast"]
 type: "place"
 titles: []
-region: ""
+region: "Cheliax"
 location: ""
 factions: []
 connections: []
@@ -13,20 +13,26 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["stub"]
+tags: []
 hidden: false
 publish: true
 draft: false
-description: "The hills of Devil's Perch and the town of Pezzack."
+place_type: "Archduchy (in revolt)"
+ruler: "[[Marcellus Thurivan]]"
+notable_places: ["[[Pezzack]]", "[[Devil's Perch]]", "[[Belde]]"]
+description: "The hills of Devil's Perch and the town of Pezzack, in the far west of Cheliax."
 ---
 
 > [!infobox] Archduchy of Hellcoast
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Region** | Cheliax |
 > | **Knowledge** | common |
+> | **Place type** | Archduchy (in revolt) |
+> | **Ruler** | [[Marcellus Thurivan]] |
+> | **Notable places** | [[Pezzack]], [[Devil's Perch]], [[Belde]] |
 
-The hills of [[Devil's Perch]] and the town of [[Pezzack]]. Home of the [[Strix|strix]], winged people who guard their homeland from any foreign rule as much as from [[House Thrune]].
+The hills of [[Devil's Perch]] and the town of [[Pezzack]], in the far west of [[Cheliax]]. Home of the [[Strix|strix]], winged people who guard their homeland from any foreign rule as much as from [[House Thrune]].
 
-> [!stub] Stub
-> More to come.
+Hellcoast is the least obedient corner of the empire. Pezzack, its capital, has been in open rebellion since 4710 AR and has been under a naval blockade by [[Vedra Sawndannac]] ever since. The crown governs the archduchy, on paper, from [[Belde]] in the Heartlands, through its appointed Paraduke [[Marcellus Thurivan]], whose laws are ignored even there.

@@ -3,7 +3,7 @@ title: "Citadel Krane"
 aliases: []
 type: "place"
 titles: []
-region: "Archduchy of Longmarch"
+region: "Archduchy of Sirmium"
 location: "[[Ostenso]]"
 factions: ["[[Order of the Pyre]]"]
 connections: []
@@ -25,7 +25,7 @@ description: "The seaside fortress of the Order of the Pyre, on Cape Erebus sout
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Longmarch |
+> | **Region** | Archduchy of Sirmium |
 > | **Location** | [[Ostenso]] |
 > | **Factions** | [[Order of the Pyre]] |
 > | **Knowledge** | common |

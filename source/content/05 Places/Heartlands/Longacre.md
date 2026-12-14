@@ -1,0 +1,42 @@
+---
+title: "Longacre"
+aliases: []
+type: "place"
+titles: []
+region: "Archduchy of the Heartlands"
+location: "[[Fields of Chelam]]"
+factions: []
+connections: []
+status: ""
+knowledge: "regional"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Longacre"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+place_type: "Town, seat of an archbarony"
+population: "About 1,590"
+ruler: "Vacant since 4716"
+description: "A town on the Fields of Chelam near the western edge of the Whisperwood, and the seat of the Archbarony of Longacre."
+---
+
+> [!infobox] Longacre
+> | | |
+> |---|---|
+> | **Type** | place |
+> | **Region** | Archduchy of the Heartlands |
+> | **Location** | [[Fields of Chelam]] |
+> | **Knowledge** | regional |
+> | **Place type** | Town, seat of an archbarony |
+> | **Population** | About 1,590 |
+> | **Ruler** | Vacant since 4716 |
+
+A town on the [[Fields of Chelam]] near the western edge of the [[Whisperwood]], and the seat of the Archbarony of Longacre. Its archbaron, [[Darellus Fex]], was stripped of his titles in 4716. Doctor [[Gerya Rohalendi]] runs a hospice for veterans here.
+
+It is said, quietly, that Longacre is where Chelish veterans go when they have been censured for criticizing the government, openly or not.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Longacre](https://pathfinderwiki.com/wiki/Longacre). Where they differ, this codex is canon for The Higher Law.*

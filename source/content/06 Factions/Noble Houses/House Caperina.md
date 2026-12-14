@@ -1,0 +1,40 @@
+---
+title: "House Caperina"
+aliases: []
+type: "faction"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/House_Caperina"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+tier: "minor"
+leader: "[[Annalia Caperina]]"
+seat: "Absalom"
+known_for: "Narrow eyes, high cheekbones"
+description: "A Chelish house with a strong presence in Absalom, where it keeps a mansion in the Petal District."
+---
+
+> [!infobox] House Caperina
+> | | |
+> |---|---|
+> | **Type** | faction |
+> | **Knowledge** | common |
+> | **Faction tier** | minor |
+> | **Leader** | [[Annalia Caperina]] |
+> | **Seat** | Absalom |
+> | **Known for** | Narrow eyes, high cheekbones |
+
+A Chelish house with a strong presence in [[Absalom]], where it keeps a mansion in the Petal District. It is led by its matriarch, [[Annalia Caperina]]. The family face, narrow eyes and high cheekbones, is easy to spot.
+
+---
+*Adapted for this campaign from [PathfinderWiki: House Caperina](https://pathfinderwiki.com/wiki/House_Caperina). Where they differ, this codex is canon for The Higher Law.*

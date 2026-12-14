@@ -1,0 +1,36 @@
+---
+title: "Aspex the Even-Tongued"
+aliases: []
+type: "person"
+titles: ["King of Cheliax"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: "dead"
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Aspex_the_Even-Tongued"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+ancestry: "Human"
+description: "The first king of independent Cheliax."
+---
+
+> [!infobox] Aspex the Even-Tongued
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Titles** | King of Cheliax |
+> | **Status** | dead |
+> | **Knowledge** | common |
+> | **Ancestry** | Human |
+
+The first king of independent [[Cheliax]]. He began as the Taldan governor of the province, gathered Taldor's armies under his own command, and in 4081 AR declared Cheliax free of the empire. His first act was to destroy the Taldan garrison at [[Westcrown]]. In the following years he took [[Galt]] and [[Isger]] by force. Chelish schoolchildren learn his name as the founder of the nation.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Aspex the Even-Tongued](https://pathfinderwiki.com/wiki/Aspex_the_Even-Tongued). Where they differ, this codex is canon for The Higher Law.*
