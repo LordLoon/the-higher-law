@@ -188,3 +188,42 @@ a.thl-card {
   .thl-hero { padding: 2rem 0.75rem 1.5rem; }
   .thl-grid { grid-template-columns: 1fr; }
 }
+
+// ---------- Hero quote carousel (CSS only, works with SPA navigation) ----------
+$thl-quote-count: 5;
+$thl-quote-time: 6s;
+
+.thl-hero .thl-rotator {
+  display: grid;
+  margin-bottom: 1.5rem;
+
+  p {
+    grid-area: 1 / 1;
+    margin: 0;
+    opacity: 0;
+    animation: thl-quote-cycle #{$thl-quote-count * $thl-quote-time} infinite;
+    animation-delay: calc(var(--i) * #{$thl-quote-time});
+  }
+
+  &:hover p {
+    animation-play-state: paused;
+  }
+}
+
+// each quote is visible for 1/5 of the cycle, with a short cross-fade
+@keyframes thl-quote-cycle {
+  0% { opacity: 0; transform: translateY(6px); }
+  3% { opacity: 1; transform: translateY(0); }
+  17% { opacity: 1; transform: translateY(0); }
+  20% { opacity: 0; transform: translateY(-6px); }
+  100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thl-hero .thl-rotator p {
+    animation: none;
+  }
+  .thl-hero .thl-rotator p:first-child {
+    opacity: 1;
+  }
+}
