@@ -18,6 +18,7 @@ hidden: false
 publish: true
 draft: false
 place_type: "Archduchy"
+ruler: "[[Abrogail Thrune II]]"
 notable_places: ["[[Egorian]]", "[[Lake Sorrow]]", "[[Barrowood]]", "[[Whisperwood]]", "[[Fields of Chelam]]"]
 description: "The largest of Cheliax's archduchies, often just called the Heartlands."
 ---
@@ -29,9 +30,10 @@ description: "The largest of Cheliax's archduchies, often just called the Heartl
 > | **Region** | Cheliax |
 > | **Knowledge** | regional |
 > | **Place type** | Archduchy |
+> | **Ruler** | Her Infernal Majestrix, Queen [[Abrogail Thrune II]] |
 > | **Notable places** | [[Egorian]], [[Lake Sorrow]], [[Barrowood]], [[Whisperwood]], [[Fields of Chelam]] |
 
-The largest of [[Cheliax]]'s archduchies, often just called the Heartlands. It holds the central plains, the [[Whisperwood]] and the [[Barrowood]], and it is the nation's breadbasket. The capital, [[Egorian]], stands here on [[Lake Sorrow]].
+The largest of [[Cheliax]]'s archduchies, often just called the Heartlands. It holds the central plains, the [[Whisperwood]] and the [[Barrowood]], and it is the nation's breadbasket. The capital, [[Egorian]], stands here on [[Lake Sorrow]]. The Heartlands have no archduke: Her Infernal Majestrix, Queen [[Abrogail Thrune II]] of [[House Thrune]], rules them directly from the capital.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Archduchy of the Heartlands](https://pathfinderwiki.com/wiki/Archduchy_of_the_Heartlands). Where they differ, this codex is canon for The Higher Law.*

@@ -34,7 +34,7 @@ Chelish culture frames all of this as a meritocracy: anyone with talent and ambi
 
 ## The ruling houses of the archduchies
 
-Three ruling families from before the [[Thrune Ascendancy]] still hold their archduchies.
+Three ruling families from before the [[Thrune Ascendancy]] still hold their archduchies. The crown rules the Heartlands itself.
 
 | Archduchy | House | Seat |
 |---|---|---|
@@ -42,7 +42,7 @@ Three ruling families from before the [[Thrune Ascendancy]] still hold their arc
 | [[Archduchy of Menador]] | [[House Narikopolus]] | [[Kantaria]] |
 | [[Archduchy of Longmarch]] | [[House Charthagnion]] | [[Corentyn]] |
 | [[Archduchy of Sirmium]] | [[House Henderthane]] | [[Ostenso]] |
-| [[Archduchy of the Heartlands]] | Not yet recorded | |
+| [[Archduchy of the Heartlands]] | Ruled directly by the crown, Queen [[Abrogail Thrune II]] of [[House Thrune]] | [[Egorian]] |
 | [[Archduchy of Hellcoast]] | Paraduke [[Marcellus Thurivan]], appointed by the crown | [[Belde]] ([[Pezzack]] is in revolt) |
 
 ## Houses of note

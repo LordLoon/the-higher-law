@@ -19,7 +19,7 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 
 - [ ] **Read-aloud guild age:** I changed "older than the Thrune pact" to "born in the ashes of the civil war". Check [[The Board Is Full]].
 - [ ] **Charles Logshure:** "declared dead for centuries", but the guild is about 85 years old. Change one of them in [[Charles Logshure]].
-- [ ] **Heartlands ruling house:** not found on PathfinderWiki. Name it, or leave "not yet recorded" in [[Chelish Nobility]]. (Hellcoast is governed by a crown-appointed paraduke from Belde.)
+- [x] **Heartlands ruling house:** ruled directly by Queen Abrogail II (decided 4726 setup). (Hellcoast is governed by a crown-appointed paraduke from Belde.)
 
 ## Character approvals
 
