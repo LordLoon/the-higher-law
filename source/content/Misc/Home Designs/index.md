@@ -3,7 +3,7 @@ title: "Home Page Designs"
 description: "Five previews of a new home page, each built on a theme of the campaign."
 ---
 
-Five previews of a new home page. Each is a short mock-up, built on one theme of the campaign. Pick one, or a mix, and it will replace the current home page.
+The home page is now design 1, the Lamplighters' Board. The other previews stay here for reference, and [[0 - Original Home]] keeps the old home page in case we want it back.
 
 1. [[1 - The Lamplighters' Board]]: abandonment and the guild
 2. [[2 - The Writ]]: the higher law

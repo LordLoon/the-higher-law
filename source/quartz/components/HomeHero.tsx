@@ -10,12 +10,15 @@ interface Options {
   /** seconds each quote stays on screen */
   intervalSeconds: number
   artPath: string
+  /** "board": the Lamplighters' notice board. "painting": the original painted hero. */
+  variant: "board" | "painting"
 }
 
 const defaultOptions: Options = {
   quotesSlug: "Misc/Homepage-Quotes",
   intervalSeconds: 10,
   artPath: "./assets/art/erasure-desolation.jpg",
+  variant: "board",
 }
 
 interface Quote {
@@ -52,36 +55,7 @@ export default ((userOpts?: Partial<Options>) => {
       quotes.push({ text: "Add quotes as bullet points in Misc/Homepage Quotes." })
     }
 
-    return (
-      <div class="thl-hero">
-        <div
-          class="thl-hero-art"
-          aria-hidden="true"
-          style={`--thl-art: url("${opts.artPath}")`}
-        />
-        <canvas class="thl-embers" aria-hidden="true" />
-        <div class="thl-veil" aria-hidden="true" />
-        <svg
-          class="thl-sigil"
-          viewBox="0 0 64 64"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <circle cx="32" cy="9" r="3" />
-          <path d="M32 12v42" />
-          <path d="M22 54h20" />
-          <path d="M12 18h40" />
-          <path d="M12 18l-7 16h14z" />
-          <path d="M52 18l-7 16h14z" />
-          <path d="M5 34a7 4 0 0 0 14 0" />
-          <path d="M45 34a7 4 0 0 0 14 0" />
-        </svg>
-        <p class="thl-kicker">A Pathfinder Second Edition Campaign</p>
-        <h1 class="thl-title">The Higher Law</h1>
+    const carousel = (
         <div
           class="thl-carousel"
           data-interval={String(opts.intervalSeconds * 1000)}
@@ -113,6 +87,60 @@ export default ((userOpts?: Partial<Options>) => {
             ))}
           </div>
         </div>
+    )
+
+    if (opts.variant === "board") {
+      return (
+        <div class="thl-board-hero">
+          <div class="thl-intro-veil" aria-hidden="true" />
+          <div class="thl-fly-lantern" aria-hidden="true">
+            <span class="thl-flame" />
+          </div>
+          <div class="thl-hang" aria-hidden="true">
+            <span class="thl-hang-chain" />
+            <span class="thl-hang-lantern">
+              <span class="thl-flame" />
+            </span>
+          </div>
+          <p class="thl-board-kicker">A Pathfinder Second Edition Campaign</p>
+          <h1 class="thl-board-title">The Higher Law</h1>
+          <p class="thl-board-sub">The Lamplighters ✦ Kantaria Outpost ✦ We Light the Way</p>
+          {carousel}
+        </div>
+      )
+    }
+
+    return (
+      <div class="thl-hero">
+        <div
+          class="thl-hero-art"
+          aria-hidden="true"
+          style={`--thl-art: url("${opts.artPath}")`}
+        />
+        <canvas class="thl-embers" aria-hidden="true" />
+        <div class="thl-veil" aria-hidden="true" />
+        <svg
+          class="thl-sigil"
+          viewBox="0 0 64 64"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="32" cy="9" r="3" />
+          <path d="M32 12v42" />
+          <path d="M22 54h20" />
+          <path d="M12 18h40" />
+          <path d="M12 18l-7 16h14z" />
+          <path d="M52 18l-7 16h14z" />
+          <path d="M5 34a7 4 0 0 0 14 0" />
+          <path d="M45 34a7 4 0 0 0 14 0" />
+        </svg>
+        <p class="thl-kicker">A Pathfinder Second Edition Campaign</p>
+        <h1 class="thl-title">The Higher Law</h1>
+        {carousel}
         <div class="thl-actions">
           <a class="thl-btn primary" href="./01-Campaign/Player-Introduction">
             Player Introduction

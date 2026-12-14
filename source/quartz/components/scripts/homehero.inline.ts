@@ -383,3 +383,22 @@ document.addEventListener("nav", () => {
   dark.addEventListener("pointermove", move)
   window.addCleanup(() => dark.removeEventListener("pointermove", move))
 })
+
+// Lamplighters' Board load-in: aim the rising lantern at the hanging one,
+// and keep repeat visits in a session short.
+document.addEventListener("nav", () => {
+  const hero = document.querySelector<HTMLElement>(".thl-board-hero")
+  if (!hero) return
+  const fly = hero.querySelector<HTMLElement>(".thl-fly-lantern")
+  const hang = hero.querySelector<HTMLElement>(".thl-hang-lantern")
+  if (sessionStorage.getItem("thl-board-seen")) {
+    document.body.classList.add("thl-quick-intro")
+  } else if (fly && hang) {
+    window.scrollTo(0, 0)
+    const r = hang.getBoundingClientRect()
+    fly.style.setProperty("--tx", `${r.left + r.width / 2}px`)
+    fly.style.setProperty("--ty", `${r.top + r.height / 2}px`)
+  }
+  sessionStorage.setItem("thl-board-seen", "1")
+  window.addCleanup(() => document.body.classList.remove("thl-quick-intro"))
+})

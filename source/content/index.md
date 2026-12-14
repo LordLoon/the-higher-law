@@ -3,45 +3,21 @@ title: The Higher Law
 description: "A Pathfinder Second Edition campaign in the Infernal Empire of Cheliax, Lamashan 4726 AR."
 ---
 
-<div class="thl-status">
-<span class="thl-status-date">Lamashan 4726 AR</span>
-<span class="thl-status-sep">✦</span>
-<span>The <a href="./08-History/Hellfire-Crisis">Hellfire Crisis</a> rages on many fronts</span>
-<span class="thl-status-sep">✦</span>
-<span>Days ago, <a href="./06-Factions/Nations/Isger">Isger</a> declared itself free. <a href="./05-Places/Cheliax/Cheliax">Cheliax</a> has not responded.</span>
+<div class="thl-d1 thl-board">
+<div class="thl-d1-board">
+<a class="thl-d1-note n1" style="--r:-2.5deg;--i:0" href="./01-Campaign/Player-Introduction"><b>Read First</b>New members: the realm, the guild and the rules of the table. Ask the clerk if you cannot read.</a>
+<a class="thl-d1-note n2" style="--r:1.5deg;--i:1" href="./01-Campaign/Player-Introduction#character-creation"><b>Members Wanted</b>Level 2. Free Archetype. 30 gp, item level 1, and a reason to be here.</a>
+<a class="thl-d1-note n3 wax" style="--r:-1deg;--i:2" href="./09-Lamplighters/Kantaria-Board"><b>Contracts Posted</b>Escorts, bounties, clearings and stranger work. Pay rises with risk. Half on signing for some.</a>
+<a class="thl-d1-note n4" style="--r:2deg;--i:3" href="./05-Places/Kantaria/Kantaria"><b>Kantaria</b>Iomedae's holy town, a day's ride from Citadel Vadum. The garrison is larger than the town needs.</a>
+<a class="thl-d1-broadsheet" style="--r:0.8deg;--i:4" href="./08-History/Hellfire-Crisis"><b>THE WAR</b><i>Lamashan 4726 AR</i>Isger declares itself free; Cheliax has not answered. The Wall is finished. The Arch is sealed. Nidal calls its soldiers home. Molthune fights Nirmathas.</a>
+<a class="thl-d1-note n5" style="--r:-1.5deg;--i:5" href="./09-Lamplighters/The-Code"><b>The Code</b>I. Take the work, finish the work.<br/>II. Carry light, not banners.<br/>III. What the chapter knows, the chapter keeps.</a>
+<a class="thl-d1-note n6" style="--r:2.5deg;--i:6" href="./11-Rumors/"><b>Heard in the Taproom</b>None of it confirmed. All of it repeated.</a>
+<a class="thl-d1-note n7 crown" style="--r:-0.5deg;--i:7" href="./06-Factions/Hellknight-Orders/Order-of-the-Rack"><b>By Order of the Rack</b>All travelers must carry papers. Report the unlicensed, the unregistered and the unrepentant.</a>
+<a class="thl-d1-note n8" style="--r:1deg;--i:8" href="./00-Home/Your-Journey-So-Far"><b>Your Journey So Far</b>A map of where the road has taken you.</a>
+<a class="thl-d1-note n9" style="--r:-2deg;--i:9" href="./00-Home/Gallery"><b>Faces and Scenes</b>Portraits and paintings of the empire and its neighbors.</a>
+<button class="thl-d1-note n10 thl-random" style="--r:-2.5deg;--i:10" type="button"><b>Odd Job</b>Pull a notice at random.</button>
 </div>
-
-## Begin Here
-
-<div class="thl-grid">
-<a class="thl-card" href="./01-Campaign/Player-Introduction"><span class="thl-card-kicker">Read first</span><span class="thl-card-title">Player Introduction</span><span class="thl-card-desc">The empire, its neighbors, the guild and the rules of the table, in one page.</span></a>
-<a class="thl-card" href="./01-Campaign/Player-Introduction#character-creation"><span class="thl-card-kicker">Level 2 · Free Archetype</span><span class="thl-card-title">Make a Character</span><span class="thl-card-desc">30 gp, item level 1, and a story that ends at the Kantaria outpost.</span></a>
-<a class="thl-card" href="./00-Home/The-Board-Is-Full"><span class="thl-card-kicker">Session 1</span><span class="thl-card-title">The Board Is Full</span><span class="thl-card-desc">The opening words, and the lantern above the door.</span></a>
-<a class="thl-card" href="./09-Lamplighters/Kantaria-Board"><span class="thl-card-kicker">Now posting</span><span class="thl-card-title">The Kantaria Board</span><span class="thl-card-desc">The contracts pinned in the outpost's common room.</span></a>
 </div>
-
-## The Realm at War
-
-Cheliax is powerful but cornered. Since the Hellknights executed an Andoren general at [[Breachill]], the empire and [[Andoran]] have fought in the open, and every power in the region has been pulled in after them. With the soldiers gone, the roads at home belong to bandits and worse.
-
-<div class="thl-fronts">
-<a class="thl-front" href="./05-Places/Cheliax/Aspodean-Wall"><span class="thl-front-name">The Wall</span><span class="thl-front-desc">The Aspodean Wall is finished at last along the eastern border, completed with infernal labor.</span></a>
-<a class="thl-front" href="./05-Places/Cheliax/Arch-of-Aroden"><span class="thl-front-name">The Arch</span><span class="thl-front-desc">The Arch of Aroden is sealed and the Hespereth Strait blockaded. Corentyn's merchants suffer.</span></a>
-<a class="thl-front" href="./08-History/Hellfire-Crisis"><span class="thl-front-name">The Allies</span><span class="thl-front-desc">Nidal has called its soldiers home. Molthune is mired in its own war with Nirmathas.</span></a>
-<a class="thl-front" href="./06-Factions/Nations/Isger"><span class="thl-front-name">Isger</span><span class="thl-front-desc">The Steward is dead. The Hellbreakers League has beaten the Hellknights and declared Isger free.</span></a>
-</div>
-
-## The Lamplighters
-
-<div class="thl-motto">We Light the Way</div>
-
-You are a Lamplighter now. When a road goes bad, when something crawls out of a wood the local lord can't handle, someone hangs a lantern over their door and posts the work, and the guild answers. Most people call it "Light for Hire." See [[The Lamplighters]], [[Chapters and Outposts]] and the [[Mother Chapter]].
-
-<ol class="thl-code">
-<li><a href="./09-Lamplighters/The-Code"><strong>Take the work, finish the work.</strong></a> Once your name is on a posting, the job is yours until it's done.</li>
-<li><a href="./09-Lamplighters/The-Code"><strong>Carry light, not banners.</strong></a> The guild takes contracts, not sides.</li>
-<li><a href="./09-Lamplighters/The-Code"><strong>What the chapter knows, the chapter keeps.</strong></a> Clients buy discretion along with everything else.</li>
-</ol>
 
 ## Quick Reference
 
