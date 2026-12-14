@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" font-family="Georgia, 'Times New Roman', serif">
+  <!-- Schematic map of southwest Avistan for The Higher Law. Not to scale.
+       Replace with painted art later: keep the 1000x700 viewBox so journey
+       coordinates still line up. -->
+  <defs>
+    <pattern id="waves" width="40" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 9 q10 -6 20 0 t20 0" fill="none" stroke="#5f7480" stroke-width="0.8" opacity="0.35"/>
+    </pattern>
+    <filter id="rough"><feTurbulence baseFrequency="0.04" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#2a1c10" stop-opacity="0.45"/></radialGradient>
+  </defs>
+  <rect width="1000" height="700" fill="#9fb0b0"/>
+  <rect width="1000" height="700" fill="url(#waves)"/>
+  <!-- Avistan -->
+  <path filter="url(#rough)" fill="#e6d6b0" stroke="#6b5434" stroke-width="2"
+    d="M110 0 L95 60 L70 120 L85 170 L55 230 L60 290 L40 330 L65 380 L90 430 L120 480 L150 530 L185 575 L215 620 L240 652 L262 622 L300 578 L350 560 L388 540 L372 506 L398 490 L422 520 L452 546 L520 560 L600 556 L650 546 L700 566 L760 556 L830 572 L900 560 L1000 576 L1000 0 Z"/>
+  <!-- Garund -->
+  <path filter="url(#rough)" fill="#e3cf9f" stroke="#6b5434" stroke-width="2" d="M120 700 L170 684 L215 672 L262 676 L310 692 L330 700 Z"/>
+  <!-- Lakes -->
+  <ellipse cx="432" cy="296" rx="34" ry="16" fill="#9fb0b0" stroke="#6b5434" stroke-width="1.5"/>
+  <ellipse cx="770" cy="18" rx="120" ry="34" fill="#9fb0b0" stroke="#6b5434" stroke-width="1.5"/>
+  <!-- Rivers -->
+  <g fill="none" stroke="#7b98a0" stroke-width="2.2" stroke-linecap="round">
+    <path d="M425 311 C415 360 440 400 410 440 S395 480 390 500"/>
+    <path d="M640 170 C650 260 630 330 655 420 S660 520 662 548"/>
+    <path d="M300 205 C305 240 290 270 305 300 S330 340 345 370"/>
+  </g>
+  <!-- Borders -->
+  <g fill="none" stroke="#7a2a1c" stroke-width="1.6" stroke-dasharray="7 5" opacity="0.75">
+    <path d="M78 150 C140 150 200 138 260 132 S420 126 600 128"/>
+    <path d="M70 230 C120 228 160 215 205 175 S240 140 250 132"/>
+    <path d="M600 128 C620 220 610 300 640 380 S650 470 655 548"/>
+    <path d="M640 380 C720 372 820 380 1000 372"/>
+    <path d="M600 128 C700 140 800 130 1000 150"/>
+    <path d="M845 150 C850 200 860 240 880 372"/>
+  </g>
+  <!-- Mountains -->
+  <g fill="#c9b48a" stroke="#5a4528" stroke-width="1.2">
+    <path d="M150 215 l14 -26 l14 26 z M175 205 l16 -30 l16 30 z M205 196 l14 -26 l14 26 z M232 186 l16 -30 l16 30 z M262 178 l14 -26 l14 26 z M290 172 l16 -30 l16 30 z M318 168 l14 -24 l14 24 z"/>
+    <path d="M612 220 l12 -22 l12 22 z M618 260 l14 -26 l14 26 z M610 300 l12 -22 l12 22 z M622 340 l14 -26 l14 26 z M614 380 l12 -22 l12 22 z M626 420 l14 -24 l14 24 z"/>
+    <path d="M700 200 l12 -22 l12 22 z M726 194 l14 -26 l14 26 z M752 200 l12 -22 l12 22 z"/>
+  </g>
+  <!-- Forests -->
+  <g fill="#8f9a6a" opacity="0.75">
+    <ellipse cx="440" cy="246" rx="52" ry="22"/>
+    <ellipse cx="535" cy="352" rx="46" ry="30"/>
+    <ellipse cx="262" cy="70" rx="70" ry="26"/>
+  </g>
+  <!-- Region labels -->
+  <g fill="#4a3620" text-anchor="middle" letter-spacing="6" font-variant="small-caps">
+    <text x="380" y="410" font-size="34" opacity="0.55">CHELIAX</text>
+    <text x="400" y="90" font-size="22" opacity="0.6">NIDAL</text>
+    <text x="118" y="110" font-size="16" opacity="0.6">RAVOUNEL</text>
+    <text x="760" y="290" font-size="22" opacity="0.6">ISGER</text>
+    <text x="830" y="470" font-size="22" opacity="0.6">ANDORAN</text>
+    <text x="925" y="230" font-size="16" opacity="0.6">DRUMA</text>
+    <text x="700" y="100" font-size="16" opacity="0.6">MOLTHUNE</text>
+  </g>
+  <g fill="#3d4f58" text-anchor="middle" font-style="italic" letter-spacing="3">
+    <text x="640" y="640" font-size="24" opacity="0.7">Inner Sea</text>
+    <text x="38" y="520" font-size="15" opacity="0.7" transform="rotate(-80 38 520)">Arcadian Ocean</text>
+    <text x="300" y="665" font-size="12" opacity="0.8">Arch of Aroden</text>
+    <text x="225" y="695" font-size="12" opacity="0.8">Garund</text>
+  </g>
+  <g fill="#5a4528" font-size="11" font-style="italic" text-anchor="middle" opacity="0.8">
+    <text x="235" y="155">Menador Mountains</text>
+    <text x="440" y="250">Barrowood</text>
+    <text x="535" y="356">Whisperwood</text>
+    <text x="432" y="330">Lake Sorrow</text>
+    <text x="96" y="296">Devil's Perch</text>
+    <text x="650" y="474" transform="rotate(-84 650 474)">Aspodell Mts.</text>
+  </g>
+  <!-- Reference cities -->
+  <g fill="#2a1c10" font-size="12">
+    <g><rect x="406" y="276" width="9" height="9" transform="rotate(45 410 280)" fill="#7a2a1c"/><text x="372" y="272">Egorian</text></g>
+    <circle cx="388" cy="502" r="4"/><text x="396" y="500">Westcrown</text>
+    <circle cx="232" cy="600" r="4"/><text x="240" y="598">Corentyn</text>
+    <circle cx="66" cy="348" r="4"/><text x="74" y="352">Pezzack</text>
+    <circle cx="616" cy="530" r="4"/><text x="560" y="528">Ostenso</text>
+    <circle cx="860" cy="520" r="4"/><text x="868" y="524">Almas</text>
+    <circle cx="745" cy="320" r="4"/><text x="753" y="324">Elidir</text>
+    <circle cx="700" cy="230" r="4"/><text x="708" y="234">Breachill</text>
+    <circle cx="232" cy="404" r="4"/><text x="240" y="408">Belde</text>
+  </g>
+  <rect width="1000" height="700" fill="url(#vignette)" pointer-events="none"/>
+  <!-- Compass -->
+  <g transform="translate(940 640)" fill="#4a3620" stroke="#4a3620">
+    <path d="M0 -30 L7 0 L0 30 L-7 0 Z" fill="none" stroke-width="1.2"/><path d="M0 -30 L7 0 L-7 0 Z"/>
+    <text x="0" y="-36" font-size="12" text-anchor="middle" stroke="none">N</text>
+  </g>
+</svg>

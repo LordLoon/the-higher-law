@@ -173,3 +173,213 @@ document.addEventListener("nav", () => {
     window.removeEventListener("resize", resize)
   })
 })
+
+// ---------------------------------------------------------------------
+// Your Journey So Far: builds an interactive map and timeline from the
+// two markdown tables on the page ("Places on the map", "The journey"),
+// so the journey is extended by editing the tables in Obsidian.
+// ---------------------------------------------------------------------
+document.addEventListener("nav", () => {
+  const host = document.querySelector<HTMLElement>("[data-journey]")
+  if (!host) return
+  const article = host.closest("article") ?? document.body
+  const SVGNS = "http://www.w3.org/2000/svg"
+
+  const tableAfter = (id: string): { head: HTMLElement; nodes: HTMLElement[]; table: HTMLTableElement } | null => {
+    const head = article.querySelector<HTMLElement>(`h2#${id}`)
+    if (!head) return null
+    const nodes: HTMLElement[] = [head]
+    let el = head.nextElementSibling as HTMLElement | null
+    while (el && el.tagName !== "H2") {
+      nodes.push(el)
+      const t = el.tagName === "TABLE" ? (el as HTMLTableElement) : el.querySelector("table")
+      if (t) return { head, nodes, table: t }
+      el = el.nextElementSibling as HTMLElement | null
+    }
+    return null
+  }
+  const rows = (t: HTMLTableElement) =>
+    Array.from(t.querySelectorAll("tbody tr")).map((tr) => Array.from(tr.querySelectorAll("td")))
+
+  const placesT = tableAfter("places-on-the-map")
+  const eventsT = tableAfter("the-journey")
+  if (!placesT || !eventsT) return
+
+  type Place = { name: string; x: number; y: number; link: string }
+  const places = new Map<string, Place>()
+  for (const c of rows(placesT.table)) {
+    if (c.length < 3) continue
+    const name = c[0].textContent!.trim()
+    places.set(name.toLowerCase(), {
+      name,
+      x: Number(c[1].textContent),
+      y: Number(c[2].textContent),
+      link: c[3]?.innerHTML ?? "",
+    })
+  }
+  type Ev = { i: number; date: string; text: string; place: string; who: string; links: string }
+  const events: Ev[] = rows(eventsT.table)
+    .filter((c) => c.length >= 4)
+    .map((c, i) => ({
+      i,
+      date: c[0].textContent!.trim(),
+      text: c[1].textContent!.trim(),
+      place: c[2].textContent!.trim(),
+      who: c[3].textContent!.trim(),
+      links: c[4]?.innerHTML ?? "",
+    }))
+
+  // Hide the raw tables behind a toggle; they stay the source of truth.
+  const data = [...placesT.nodes, ...eventsT.nodes]
+  data.forEach((n) => n.classList.add("thl-journey-data"))
+
+  const palette = ["#c0472f", "#3d7ca8", "#7a9a3d", "#9c5fb8", "#2f9c8c"]
+  const partyColor = "#e0a64e"
+  const people = Array.from(new Set(events.map((e) => e.who).filter((w) => w.toLowerCase() !== "party")))
+  const colorOf = (w: string) => (w.toLowerCase() === "party" ? partyColor : palette[people.indexOf(w) % palette.length])
+
+  host.innerHTML = ""
+  const frame = document.createElement("div")
+  frame.className = "thl-journey-frame"
+  const svg = document.createElementNS(SVGNS, "svg")
+  svg.setAttribute("viewBox", "0 0 1000 700")
+  svg.setAttribute("role", "img")
+  svg.setAttribute("aria-label", "Map of the party's journey")
+  const img = document.createElementNS(SVGNS, "image")
+  img.setAttribute("href", host.dataset.map ?? "")
+  img.setAttribute("width", "1000")
+  img.setAttribute("height", "700")
+  svg.appendChild(img)
+
+  // Trails: each character's events plus the party's, in order.
+  const trails = [...people, "Party"]
+  for (const w of trails) {
+    const seq = events
+      .filter((e) => e.who === w || e.who.toLowerCase() === "party")
+      .map((e) => places.get(e.place.toLowerCase()))
+      .filter((p): p is Place => !!p)
+      .filter((p, k, a) => k === 0 || a[k - 1] !== p)
+    if (w === "Party" && seq.length < 2) continue
+    if (seq.length < 2) continue
+    let d = `M${seq[0].x} ${seq[0].y}`
+    for (let k = 1; k < seq.length; k++) {
+      const a = seq[k - 1], b = seq[k]
+      const mx = (a.x + b.x) / 2 + (b.y - a.y) * 0.18
+      const my = (a.y + b.y) / 2 - (b.x - a.x) * 0.18
+      d += ` Q${mx} ${my} ${b.x} ${b.y}`
+    }
+    const path = document.createElementNS(SVGNS, "path")
+    path.setAttribute("d", d)
+    path.setAttribute("class", "thl-trail")
+    path.setAttribute("stroke", colorOf(w))
+    path.dataset.who = w
+    svg.appendChild(path)
+  }
+
+  // Markers, one per place with events.
+  const byPlace = new Map<string, Ev[]>()
+  events.forEach((e) => {
+    const k = e.place.toLowerCase()
+    if (!byPlace.has(k)) byPlace.set(k, [])
+    byPlace.get(k)!.push(e)
+  })
+  const markers = new Map<string, SVGGElement>()
+  for (const [k, evs] of byPlace) {
+    const p = places.get(k)
+    if (!p) continue
+    const g = document.createElementNS(SVGNS, "g") as SVGGElement
+    g.setAttribute("class", "thl-marker")
+    g.setAttribute("transform", `translate(${p.x} ${p.y})`)
+    g.setAttribute("tabindex", "0")
+    const party = evs.some((e) => e.who.toLowerCase() === "party")
+    const ring = document.createElementNS(SVGNS, "circle")
+    ring.setAttribute("r", party ? "16" : "12")
+    ring.setAttribute("class", "thl-marker-ring")
+    ring.setAttribute("stroke", colorOf(evs[evs.length - 1].who))
+    const dot = document.createElementNS(SVGNS, "circle")
+    dot.setAttribute("r", party ? "11" : "8")
+    dot.setAttribute("fill", colorOf(evs[evs.length - 1].who))
+    const num = document.createElementNS(SVGNS, "text")
+    num.setAttribute("text-anchor", "middle")
+    num.setAttribute("dy", "4")
+    num.setAttribute("class", "thl-marker-num")
+    num.textContent = evs.map((e) => e.i + 1).join(",")
+    const label = document.createElementNS(SVGNS, "text")
+    label.setAttribute("text-anchor", "middle")
+    label.setAttribute("y", party ? "32" : "27")
+    label.setAttribute("class", "thl-marker-label")
+    label.textContent = p.name
+    g.append(ring, dot, num, label)
+    g.addEventListener("click", () => select(k))
+    g.addEventListener("keydown", (ev) => {
+      if ((ev as KeyboardEvent).key === "Enter") select(k)
+    })
+    svg.appendChild(g)
+    markers.set(k, g)
+  }
+  frame.appendChild(svg)
+
+  const legend = document.createElement("div")
+  legend.className = "thl-journey-legend"
+  legend.innerHTML = trails
+    .map((w) => `<span><i style="background:${colorOf(w)}"></i>${w === "Party" ? "The party" : w}</span>`)
+    .join("")
+  const panel = document.createElement("div")
+  panel.className = "thl-journey-panel"
+
+  const tl = document.createElement("ol")
+  tl.className = "thl-tl"
+  const cards = events.map((e) => {
+    const li = document.createElement("li")
+    li.className = "thl-tl-item"
+    li.style.setProperty("--who", colorOf(e.who))
+    li.innerHTML = `<span class="thl-tl-num">${e.i + 1}</span><span class="thl-tl-date">${e.date}</span><span class="thl-tl-text">${e.text}</span><span class="thl-tl-who">${e.who}</span>${e.links ? `<span class="thl-tl-links">${e.links}</span>` : ""}`
+    li.addEventListener("click", (ev) => {
+      if ((ev.target as HTMLElement).closest("a")) return
+      select(e.place.toLowerCase())
+    })
+    tl.appendChild(li)
+    return li
+  })
+
+  function select(k: string) {
+    markers.forEach((g, key) => g.classList.toggle("active", key === k))
+    cards.forEach((c, n) => c.classList.toggle("active", events[n].place.toLowerCase() === k))
+    const p = places.get(k)
+    const evs = byPlace.get(k) ?? []
+    panel.innerHTML = `<div class="thl-panel-place">${p?.link || p?.name || ""}</div>` +
+      evs.map((e) => `<div class="thl-panel-ev"><b>${e.date}</b> · ${e.text}${e.links ? ` <span class="thl-tl-links">${e.links}</span>` : ""}</div>`).join("")
+    cards.find((c) => c.classList.contains("active"))?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" })
+  }
+
+  const toggle = document.createElement("button")
+  toggle.type = "button"
+  toggle.className = "thl-btn thl-journey-toggle"
+  toggle.textContent = "Show the record"
+  const onToggle = () => {
+    const shown = article.classList.toggle("thl-journey-show-data")
+    toggle.textContent = shown ? "Hide the record" : "Show the record"
+  }
+  toggle.addEventListener("click", onToggle)
+
+  const tlHead = document.createElement("h2")
+  tlHead.className = "thl-tl-head"
+  tlHead.textContent = "Timeline"
+  host.append(frame, legend, panel, tlHead, tl, toggle)
+  const last = events[events.length - 1]
+  if (last) select(last.place.toLowerCase())
+  window.addCleanup(() => toggle.removeEventListener("click", onToggle))
+})
+
+// Lantern-in-the-dark preview: the light follows the pointer.
+document.addEventListener("nav", () => {
+  const dark = document.querySelector<HTMLElement>(".thl-lantern-dark")
+  if (!dark) return
+  const move = (e: PointerEvent) => {
+    const r = dark.getBoundingClientRect()
+    dark.style.setProperty("--lx", `${e.clientX - r.left}px`)
+    dark.style.setProperty("--ly", `${e.clientY - r.top}px`)
+  }
+  dark.addEventListener("pointermove", move)
+  window.addCleanup(() => dark.removeEventListener("pointermove", move))
+})

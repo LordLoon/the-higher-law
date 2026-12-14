@@ -1079,3 +1079,263 @@ h1.article-title, .thl-hero .thl-title { letter-spacing: 0.03em; }
   margin: 1.5rem 0;
   a { margin: 0 0.3rem; }
 }
+
+// ======================================================================
+// Your Journey So Far
+// ======================================================================
+.thl-journey-data { display: none !important; }
+article.thl-journey-show-data .thl-journey-data { display: revert !important; }
+.thl-journey-note { font-size: 0.85rem; color: var(--gray); font-style: italic; text-align: center; }
+
+.thl-journey-frame {
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.25);
+  background: #9fb0b0;
+  svg { display: block; width: 100%; height: auto; }
+}
+
+.thl-trail {
+  fill: none;
+  stroke-width: 3.5;
+  stroke-dasharray: 9 7;
+  stroke-linecap: round;
+  opacity: 0.9;
+  animation: thl-march 1.6s linear infinite;
+}
+@keyframes thl-march { to { stroke-dashoffset: -32; } }
+
+.thl-marker {
+  cursor: pointer;
+  outline: none;
+  .thl-marker-ring { fill: rgba(255, 245, 225, 0.85); stroke-width: 3; transition: r 0.2s ease; }
+  .thl-marker-num { font: 700 10px Georgia, serif; fill: #fff; pointer-events: none; }
+  .thl-marker-label {
+    font: 600 14px Georgia, serif;
+    fill: #2a1c10;
+    paint-order: stroke;
+    stroke: rgba(240, 228, 200, 0.95);
+    stroke-width: 4px;
+  }
+  &:hover .thl-marker-ring, &:focus .thl-marker-ring { stroke-width: 5; }
+  &.active .thl-marker-ring { stroke-width: 6; filter: drop-shadow(0 0 6px rgba(224, 166, 78, 0.9)); }
+}
+
+.thl-journey-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  justify-content: center;
+  margin: 0.7rem 0;
+  font-size: 0.9rem;
+  i { display: inline-block; width: 22px; height: 4px; border-radius: 2px; margin-right: 0.4rem; vertical-align: middle; }
+}
+
+.thl-journey-panel {
+  margin: 0.6rem 0 1rem;
+  padding: 0.8rem 1rem;
+  border-left: 3px solid var(--tertiary);
+  background: var(--highlight);
+  border-radius: 6px;
+  .thl-panel-place { font-family: var(--headerFont); font-size: 1.15rem; color: var(--secondary); margin-bottom: 0.3rem; }
+  .thl-panel-ev { margin: 0.2rem 0; }
+}
+
+.thl-tl-head { margin-top: 1.5rem; }
+ol.thl-tl {
+  list-style: none;
+  display: flex;
+  gap: 0.8rem;
+  overflow-x: auto;
+  padding: 1.6rem 0.2rem 0.8rem;
+  margin: 0;
+  position: relative;
+  scroll-snap-type: x proximity;
+  background: linear-gradient(var(--tertiary), var(--tertiary)) 0 1.15rem / 100% 2px no-repeat;
+}
+li.thl-tl-item {
+  flex: 0 0 210px;
+  scroll-snap-align: center;
+  position: relative;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--lightgray);
+  border-top: 3px solid var(--who);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--light) 85%, var(--highlight));
+  cursor: pointer;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  &::before {
+    content: "";
+    position: absolute;
+    top: -1.05rem;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    border-radius: 50%;
+    background: var(--who);
+    box-shadow: 0 0 0 3px var(--light);
+  }
+  &:hover { transform: translateY(-2px); }
+  &.active { box-shadow: 0 0 0 2px var(--who), 0 6px 16px rgba(0, 0, 0, 0.2); }
+  span { display: block; }
+  .thl-tl-num { float: right; font-family: var(--headerFont); color: var(--gray); }
+  .thl-tl-date { font-family: var(--headerFont); color: var(--secondary); }
+  .thl-tl-text { margin: 0.25rem 0; }
+  .thl-tl-who { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gray); }
+  .thl-tl-links { font-size: 0.82rem; margin-top: 0.3rem; }
+}
+.thl-journey-toggle { margin: 1rem auto; display: flex; }
+
+// ======================================================================
+// Home design previews
+// ======================================================================
+// 1. The Lamplighters' Board
+.thl-d1 {
+  position: relative;
+  padding: 3.2rem 1.4rem 2rem;
+  border-radius: 10px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 190, 90, 0.45), transparent 55%),
+    repeating-linear-gradient(90deg, #4a2f1c 0 120px, #432a19 120px 122px),
+    #4a2f1c;
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.7);
+}
+.thl-d1-lantern {
+  position: absolute; top: -6px; left: 50%; width: 26px; height: 38px; margin-left: -13px;
+  border: 2px solid #2a1a0e; border-radius: 4px 4px 10px 10px;
+  background: radial-gradient(circle at 50% 60%, #ffe2a0, #f0a23c 55%, #7a3d10);
+  box-shadow: 0 0 40px 18px rgba(255, 180, 80, 0.45);
+  animation: thl-flicker 3s ease-in-out infinite;
+}
+@keyframes thl-flicker { 0%, 100% { opacity: 1; } 45% { opacity: 0.85; } 55% { opacity: 0.95; } }
+.thl-d1-sign {
+  text-align: center; font-family: var(--thl-title-font); font-size: 1.6rem; color: #f2d79a;
+  text-shadow: 0 2px 4px #000; margin-bottom: 1.4rem;
+  small { display: block; font-family: var(--headerFont); font-size: 0.8rem; letter-spacing: 0.3em; color: #d9b06a; }
+}
+.thl-d1-board { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+.thl-d1-note, .thl-d1-broadsheet {
+  position: relative; display: block; width: 190px; padding: 1.1rem 0.9rem 0.9rem;
+  background: #efe2c2; color: #2a1c10 !important; font-size: 0.9rem; line-height: 1.35; text-align: left;
+  font-family: var(--bodyFont); border: none; cursor: pointer;
+  box-shadow: 2px 6px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease;
+  b { display: block; font-family: var(--headerFont); font-size: 1rem; color: #7e1d16; margin-bottom: 0.3rem; }
+  &::before {
+    content: ""; position: absolute; top: 6px; left: 50%; width: 12px; height: 12px; margin-left: -6px;
+    border-radius: 50%; background: radial-gradient(circle at 35% 35%, #e5584a, #7a1810); box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+  }
+  &:hover { transform: rotate(0deg) scale(1.04) !important; z-index: 2; }
+}
+.thl-d1-note.n1 { transform: rotate(-2deg); } .thl-d1-note.n2 { transform: rotate(1.5deg); }
+.thl-d1-note.n3 { transform: rotate(-1deg); background: #f3e6cb; } .thl-d1-note.n4 { transform: rotate(2.5deg); background: #e8dbb8; }
+.thl-d1-note.n5 { transform: rotate(-1.5deg); width: 240px; } .thl-d1-note.n6 { transform: rotate(1deg); }
+.thl-d1-note.n7 { transform: rotate(-2.5deg); background: #e4d3ad; }
+.thl-d1-broadsheet {
+  width: 260px; transform: rotate(0.8deg); background: #e9e1cf;
+  b { font-family: var(--thl-title-font); font-size: 1.6rem; text-align: center; border-bottom: 2px solid #2a1c10; color: #2a1c10; }
+  i { display: block; text-align: center; font-size: 0.75rem; margin-bottom: 0.4rem; }
+}
+
+// 2. The Writ
+.thl-d2 {
+  position: relative; padding: 2.2rem 2.4rem 2rem; color: #2a1c10;
+  background: radial-gradient(ellipse at 50% 40%, #f4e8cc, #e2cfa2 85%, #cdb27a);
+  border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 0 60px rgba(120, 80, 30, 0.35);
+  a { color: #7e1d16 !important; }
+}
+.thl-d2-head {
+  text-align: center; font-family: var(--headerFont); letter-spacing: 0.08em; font-size: 0.95rem; line-height: 1.6;
+  b { display: block; font-family: var(--thl-title-font); font-size: 2rem; font-weight: 400; color: #7e1d16; }
+  small { display: block; font-style: italic; font-family: var(--bodyFont); }
+}
+.thl-d2-arch { display: block; font-size: 1.8rem; color: #7e1d16; }
+.thl-d2-pre { font-style: italic; text-align: center; margin: 1.2rem 0; }
+ol.thl-d2-clauses {
+  list-style: upper-roman; padding-left: 2.4rem;
+  li { position: relative; margin-bottom: 0.9rem; padding-right: 8rem; }
+}
+.thl-d2-margin {
+  position: absolute; right: 0; top: 0; width: 7.4rem; font-family: "IM Fell English SC", serif;
+  color: #b0281c; transform: rotate(-4deg); font-size: 0.95rem; line-height: 1.1;
+}
+.thl-d2-seals { display: flex; gap: 1.2rem; justify-content: center; margin: 1.6rem 0; flex-wrap: wrap; }
+.thl-d2-seal {
+  display: flex; align-items: center; justify-content: center; width: 84px; height: 84px; border-radius: 50%;
+  font-family: var(--headerFont); font-size: 0.78rem; letter-spacing: 0.06em; color: #f5dcb3 !important; border: none; cursor: pointer;
+  background: radial-gradient(circle at 35% 30%, #c2412f, #7a1810 60%, #4a0d08);
+  box-shadow: inset 0 0 0 5px rgba(255, 255, 255, 0.08), 0 4px 8px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease;
+  &:hover { transform: rotate(-8deg) scale(1.06); }
+}
+.thl-d2-sign {
+  text-align: right; font-style: italic; border-top: 1px solid #7a5a30; padding-top: 0.6rem;
+  span { display: block; font-family: var(--thl-title-font); color: #7e1d16; }
+}
+@media #{$mobile} { ol.thl-d2-clauses li { padding-right: 0; } .thl-d2-margin { position: static; display: block; } }
+
+// 3. The Revised History
+.thl-d3 { position: relative; display: grid; grid-template-columns: 2fr 1fr; gap: 1.2rem; align-items: start; }
+.thl-d3-card, .thl-d3-index {
+  background: #f1ead9; color: #2a2318; padding: 1.4rem 1.4rem 1rem; border-radius: 3px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  background-image: repeating-linear-gradient(transparent 0 27px, rgba(80, 110, 160, 0.18) 27px 28px);
+  a { color: #233f6e !important; }
+  h3 { margin-top: 0.4rem; color: #2a2318; }
+}
+.thl-d3-tab { font-family: monospace; font-size: 0.78rem; letter-spacing: 0.08em; color: #7a6a50; border-bottom: 1px solid #b9a98a; padding-bottom: 0.3rem; }
+.thl-d3-x { text-decoration: line-through; text-decoration-color: #9b1c12; text-decoration-thickness: 2px; color: #8a7d68; }
+.thl-d3-redact {
+  background: #15110c; color: transparent; border-radius: 2px; padding: 0 0.2rem; cursor: help; transition: all 0.3s ease;
+  &:hover, &:focus { background: transparent; color: #9b1c12; outline: 1px dashed #9b1c12; }
+}
+.thl-d3-hint { font-size: 0.8rem; font-style: italic; color: #7a6a50; }
+.thl-d3-index { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.92rem; b { font-family: var(--headerFont); } }
+.thl-d3-stamp {
+  position: absolute; z-index: 2; top: -0.8rem; right: 34%; transform: rotate(-8deg);
+  border: 3px double #b0281c; color: #b0281c; padding: 0.3rem 0.8rem; font-family: var(--headerFont); letter-spacing: 0.15em;
+  text-transform: uppercase; background: rgba(241, 234, 217, 0.6); mix-blend-mode: multiply;
+  small { display: block; font-size: 0.65rem; letter-spacing: 0.1em; text-align: center; }
+}
+@media #{$mobile} { .thl-d3 { grid-template-columns: 1fr; } .thl-d3-stamp { right: 5%; } }
+
+// 4. The Map Table
+.thl-d4 {
+  position: relative; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  img { display: block; width: 100%; margin: 0; border-radius: 0; }
+}
+a.thl-d4-spot {
+  position: absolute; transform: translate(-50%, -50%); z-index: 1;
+  i { display: block; width: 18px; height: 18px; border-radius: 50%; background: #c0472f; border: 3px solid #f3e6cb; box-shadow: 0 0 0 2px rgba(0,0,0,0.3); transition: transform 0.2s ease; }
+  i.lantern { background: radial-gradient(circle, #ffe2a0, #f0a23c); box-shadow: 0 0 18px 8px rgba(255, 180, 80, 0.7); animation: thl-flicker 3s ease-in-out infinite; }
+  span {
+    position: absolute; left: 50%; bottom: 150%; transform: translateX(-50%); width: 190px; padding: 0.5rem 0.7rem;
+    background: rgba(20, 14, 10, 0.92); color: #e6dccb; font-size: 0.82rem; line-height: 1.3; border-radius: 6px;
+    border-top: 2px solid #e0a64e; opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+    b { display: block; font-family: var(--headerFont); color: #f0c27a; font-weight: 400; }
+  }
+  &:hover, &:focus { z-index: 3; i { transform: scale(1.3); } span { opacity: 1; } }
+}
+
+// 5. Lantern in the Dark
+.thl-lantern-dark {
+  --lx: 50%; --ly: 40%;
+  position: relative; min-height: 460px; border-radius: 10px; overflow: hidden; cursor: none;
+  background: #050403;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  &::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(circle 170px at var(--lx) var(--ly), rgba(255, 200, 120, 0) 0%, rgba(255, 170, 80, 0.08) 45%, rgba(5, 4, 3, 0.97) 100%);
+  }
+}
+.thl-d5-inner { position: relative; z-index: 0; padding: 2rem; color: #e9dcc4; }
+.thl-d5-kicker { font-family: var(--headerFont); letter-spacing: 0.25em; font-size: 0.8rem; color: #c9a46a; }
+.thl-d5-title { font-family: var(--thl-title-font); font-size: 3rem; margin: 0.4rem 0 1rem; color: #f3e6cb; border: none; background: none; &::before { display: none; } }
+.thl-d5-line { font-style: italic; margin: 0.3rem 0; }
+.thl-d5-nav { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; margin-top: 1.6rem;
+  a, button { font-family: var(--headerFont); letter-spacing: 0.12em; color: #f0c27a !important; background: none; border: none; font-size: 1rem; cursor: none; }
+}

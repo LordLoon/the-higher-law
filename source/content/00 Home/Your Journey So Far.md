@@ -1,0 +1,33 @@
+---
+title: "Your Journey So Far"
+description: "An interactive map and timeline of the party's journey through southwest Avistan."
+tags: ["journey"]
+---
+
+Where the Lamplighters of Kantaria came from, and where the road has taken them. Click a marker on the map, or an entry on the timeline, to follow the trail.
+
+<div class="thl-journey" data-journey data-map="../assets/maps/southwest-avistan.svg"></div>
+
+<p class="thl-journey-note">Schematic map, not to scale. Dates marked <em>about</em> are reckoned from what is known.</p>
+
+## Places on the map
+
+The map is 1000 wide and 700 tall, with 0,0 at the top left. Add a row here for each new place the party reaches.
+
+| Place | X | Y | Page |
+| --- | --- | --- | --- |
+| Kantaria | 302 | 258 | [[Kantaria]] |
+| Kintargo | 128 | 196 | [[Kintargo]] |
+| Korvosa | 212 | 14 | [[Korvosa]] |
+| Hellcoast hills | 128 | 372 | [[Archduchy of Hellcoast]] |
+
+## The journey
+
+One row per event, oldest first. *Who* is a character's name, or *Party* for everyone. Each character's events are joined by a line on the map, and so are the party's.
+
+| Date | Event | Place | Who | Links |
+| --- | --- | --- | --- | --- |
+| About 4698 AR | Wyatt is born in Korvosa | Korvosa | Wyatt | [[Korvosa]] |
+| 4700 AR | Na'amah is born in Kintargo | Kintargo | Na'amah | [[Kintargo]] |
+| About 4704 AR | Astoria is born in a small town of the Hellcoast hills | Hellcoast hills | Astoria | [[Archduchy of Hellcoast]] |
+| Early Lamashan 4726 AR | The party is formed at the Lamplighters' Kantaria outpost | Kantaria | Party | [[Kantaria Outpost]], [[The Board Is Full]] |

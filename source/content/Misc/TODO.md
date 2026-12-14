@@ -66,6 +66,13 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 - **Left out on purpose (adventure secrets):** Vordris's true identity; Reiner Davaulus; the Council of Thieves membership of Oberigo and Drovenge; the devil behind Einmarch Henderthane's death; Lencia Visserene's fate.
 - **No wiki page found:** Hrothar Sea-Wiles.
 
+## Home design and journey map
+
+- [ ] Pick a home page design: [[Home Page Designs]] (five previews).
+- [ ] [[Your Journey So Far]]: confirm the birth details. Na'amah (Kintargo, 4700) and Wyatt (Korvosa, about 4698, from "28") come from the character docs. Astoria's hometown and age are not in her doc, so "a small town of the Hellcoast hills, about 4704" is inferred.
+- [ ] [[Your Journey So Far]] is public. Na'amah's birthplace could hint at her hidden past to the other players. Hide it or change it if needed.
+- [ ] Replace the schematic map in `assets/maps/southwest-avistan.svg` with painted art (keep a 1000×700 frame so markers line up).
+
 ## Art sourcing
 
 Pages and page sections that still need art, from most to least important. 74 notes already have Pathfinder art (see [[Art Credits]]).
