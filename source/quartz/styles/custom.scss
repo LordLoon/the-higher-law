@@ -1,3 +1,190 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
-// put your custom CSS here!
+// ---------- Global polish ----------
+body {
+  font-size: 1.12rem;
+}
+
+h1, h2, h3, h4, .page-title {
+  letter-spacing: 0.04em;
+}
+
+.page-title a {
+  color: var(--secondary);
+}
+
+article h2 {
+  border-bottom: 1px solid var(--lightgray);
+  padding-bottom: 0.25rem;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--tertiary), transparent);
+  margin: 2.5rem 0;
+}
+
+// ---------- Home page ----------
+body[data-slug="index"] {
+  .article-title,
+  .content-meta,
+  .breadcrumb-container {
+    display: none;
+  }
+}
+
+.thl-hero {
+  text-align: center;
+  padding: 2.5rem 1rem 2rem;
+  margin: 0 0 2rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  background:
+    radial-gradient(ellipse at top, var(--highlight), transparent 70%),
+    var(--light);
+  position: relative;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--tertiary), transparent);
+  }
+  &::before { top: 10px; }
+  &::after { bottom: 10px; }
+
+  .thl-sigil {
+    width: 84px;
+    height: 84px;
+    color: var(--tertiary);
+    margin: 0 auto 0.5rem;
+    display: block;
+  }
+
+  .thl-kicker {
+    font-family: var(--headerFont);
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    font-size: 0.75rem;
+    color: var(--gray);
+    margin: 0;
+  }
+
+  .thl-title {
+    font-family: var(--headerFont);
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0.25rem 0 0.5rem;
+    letter-spacing: 0.08em;
+    border: none;
+  }
+
+  .thl-tagline {
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--darkgray);
+    max-width: 34rem;
+    margin: 0 auto 1.5rem;
+  }
+
+  .thl-actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+.thl-btn {
+  font-family: var(--headerFont);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid var(--secondary);
+  color: var(--secondary) !important;
+  background: transparent;
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background: var(--secondary);
+    color: var(--light) !important;
+  }
+
+  &.primary {
+    background: var(--secondary);
+    color: var(--light) !important;
+    &:hover { filter: brightness(1.1); }
+  }
+}
+
+.thl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+a.thl-card {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--lightgray);
+  border-left: 3px solid var(--tertiary);
+  border-radius: 8px;
+  background: var(--highlight);
+  color: var(--darkgray) !important;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-left-color: var(--secondary);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  }
+
+  .thl-card-title {
+    display: block;
+    font-family: var(--headerFont);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--secondary);
+    margin-bottom: 0.3rem;
+  }
+
+  .thl-card-desc {
+    display: block;
+    font-size: 0.98rem;
+    line-height: 1.4;
+  }
+}
+
+.thl-quote {
+  text-align: center;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--darkgray);
+  max-width: 36rem;
+  margin: 2rem auto;
+
+  cite {
+    display: block;
+    font-style: normal;
+    font-family: var(--headerFont);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-top: 0.5rem;
+  }
+}
+
+@media #{$mobile} {
+  .thl-hero { padding: 2rem 0.75rem 1.5rem; }
+  .thl-grid { grid-template-columns: 1fr; }
+}
