@@ -4,21 +4,63 @@ World-building notes for a Pathfinder 2e campaign, written in Obsidian and publi
 
 - Site: https://lordloon.github.io/the-higher-law
 - Vault: open `source/content` as an Obsidian vault.
-- Publishing: commit and push with the Obsidian Git plugin. GitHub Actions builds and deploys every push to `main` in about 2 to 3 minutes. If a change doesn't show up, check the Actions tab for a failed run.
+- Publishing: commit and push (see task 4 below). GitHub Actions builds and deploys every push to `main` in about 2 to 3 minutes. If a change doesn't show up, check the Actions tab for a failed run.
 
 All paths below are relative to `source/content` unless they start with `source/`.
 
-## Pages
+## Most common tasks
 
-**Add a page:** copy a note from `templates/` (Person, Place, Faction and so on) into the right folder and fill it in. Keep the `> [!infobox]` block at the top; it becomes the box on the right.
+### 1. Create a page
 
-**Hide a page from the site:** set `draft: true` in its frontmatter. It stays in the vault but is not published. Don't link to a hidden page from a public one: the link shows up as a dead link and gives the name away.
+1. In Obsidian, copy a note from `templates/` (Person, Place, Faction and so on) into the right folder.
+2. Rename it to the page title and fill it in. Keep the `> [!infobox]` block at the top; it becomes the box on the right.
+3. Link to it from other pages with `[[Page Name]]`.
 
-**Rename or move a page:** do it inside Obsidian, which updates every link to it.
+To keep it off the site while you work on it, set `draft: true` in its frontmatter.
 
-**Link to a page:** `[[Page Name]]`. To show different text, use `[[Page Name|shown text]]`. To link to a heading, use `[[Page Name#Heading]]`.
+### 2. Edit a page
 
-**The to-do list:** `Misc/TODO.md`. It is hidden from the site.
+- Open the note in Obsidian and edit it. The site matches the vault after the next push.
+- Links: `[[Page Name]]`, `[[Page Name|shown text]]`, or `[[Page Name#Heading]]` for a heading.
+- Rename or move a page inside Obsidian, which updates every link to it.
+- Hide a page: set `draft: true`. Don't link to a hidden page from a public one: the link shows up dead and gives the name away.
+
+### 3. Update the home board
+
+Open `index.md` (the home page).
+
+**Change a notice's text:** each notice is one line starting `<a class="thl-notice`. The title is between `<b>` and `</b>`; the text after it is the body. Change `href="./..."` to point it at a different page, using the page's web address without the site part, for example `./05-Places/Kantaria/Kantaria`.
+
+**Replace a notice:** copy an existing notice line, then change its `href`, title and text. Keep the board to about 10 notices.
+
+**Change how a notice looks:**
+- Size: `sz-s` (small), `sz-m` (tall), `sz-w` (wide), `sz-l` (large).
+- Nail: `pin-red`, `pin-black`, `pin-brass` or `pin-iron`. Mix them; the colour means nothing.
+- Stamp, placed right after the opening tag:
+  - `<span class="thl-stamp thrune"></span>` for the crown's writings.
+  - `<span class="thl-stamp lantern"></span>` for Lamplighter notices.
+  - `<span class="thl-stamp unverified"></span>` for rumors.
+- Inside `style="..."`:
+  - `--r`: tilt.
+  - `--dx` and `--dy`: nudge.
+  - `--w`: width.
+  - `--js` and `--al`: where the notice sits in its space.
+  - `--i`: the order it gets pinned in (0, 1, 2…).
+
+**"Currently at" line:** edit the line with `thl-quest-kicker`, for example `Currently at Kantaria Outpost ✦ Forming a Party`.
+
+### 4. Commit and publish from the terminal
+
+From the repo folder (the one with this README):
+
+```sh
+git pull                        # get any changes made elsewhere first
+git add -A                      # stage everything you changed
+git commit -m "Add House Vasvion page"
+git push                        # the site rebuilds in 2 to 3 minutes
+```
+
+To see what you changed before committing, run `git status`. If the site doesn't update, run `gh run list -L 1` or check the Actions tab on GitHub for a failed build.
 
 ## Pictures
 
@@ -31,25 +73,7 @@ All paths below are relative to `source/content` unless they start with `source/
 
 **The journey map:** `assets/maps/southwest-avistan.svg` is a rough stand-in. A painted map can replace it if it keeps the same 1000 × 700 shape, so the markers still line up.
 
-## Home page
-
-The home page is `index.md`.
-
-**"Currently at" line:** edit the line with `thl-quest-kicker`, for example `Currently at Kantaria Outpost ✦ Forming a Party`.
-
-**Board notices:** each notice is one `<a class="thl-notice ...">` line. You can change these parts:
-- `href`: the page it opens.
-- `<b>...</b>`: the title. The text after it is the body.
-- Size: `sz-s` (small), `sz-m` (tall), `sz-w` (wide), `sz-l` (large).
-- Nail colour: `pin-red`, `pin-black`, `pin-brass` or `pin-iron`. The colour has no meaning.
-- Stamp: add `<span class="thl-stamp thrune"></span>` for the crown's writings, `lantern` for Lamplighter notices, or `unverified` for rumors.
-- `style`:
-  - `--r`: tilt.
-  - `--dx` and `--dy`: nudge.
-  - `--w`: width.
-  - `--js` and `--al`: where the notice sits in its space.
-  - `--i`: the order it gets pinned in.
-- Keep the board to about 10 notices.
+## More home page settings
 
 **Quote carousel:** add a bullet to `Misc/Homepage Quotes.md`. For a quote with a speaker, write `Quote text -- Who said it`.
 
