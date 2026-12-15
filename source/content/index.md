@@ -120,5 +120,3 @@ The great houses of Cheliax, bound by their own contracts. The full peerage is i
 ---
 
 <p class="thl-quote">"The law of empires is written in ink. The law of men is written in blood."</p>
-
-<p class="thl-credit">Paintings by Thomas Cole, John Martin, Caspar David Friedrich, Arnold Böcklin and J. M. W. Turner, in the public domain. Pathfinder art © Paizo Inc., used under Paizo's Fan Content Policy. See <a href="./Misc/Art-Credits">art credits</a>.</p>

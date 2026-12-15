@@ -32,6 +32,3 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 </div>
 
 <div class="thl-panorama"><a class="thl-scene" href="../06-Factions/Nations/Nidal"><img src="../assets/paizo/pangolais.webp" alt="Pangolais, in Nidal" loading="lazy"/><span>Pangolais, in Nidal</span></a></div>
-
-
-<p class="thl-credit">Pathfinder art © Paizo Inc., used under Paizo's Fan Content Policy. See <a href="../Misc/Art-Credits">art credits</a>.</p>

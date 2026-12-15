@@ -7,11 +7,7 @@ export const sharedPageComponents: SharedLayout = {
   header: [],
   // the full page list, shown only on 00 Home/All Pages
   afterBody: [Component.AllPages()],
-  footer: Component.Footer({
-    links: {
-      "Source on GitHub": "https://github.com/LordLoon/the-higher-law",
-    },
-  }),
+  footer: Component.Footer(),
 }
 
 // components for pages that display a single page (e.g. a single note)
