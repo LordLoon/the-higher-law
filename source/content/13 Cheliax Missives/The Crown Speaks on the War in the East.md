@@ -7,14 +7,14 @@ voice: "The crown of Cheliax"
 ---
 
 > [!missive] BY ORDER OF THE CROWN
-> *Orated in Egorian by her Grand Infernal Majestrix, Lamashan 4726 AR. To be posted in every square, read aloud at every temple of the Asmodeus. Defacement of this lawful document will result in charges of treason and espionage.*
+> *Orated in Egorian by her Grand Infernal Majestrix, Lamashan 4726 AR. To be posted in every square, read aloud at every temple of Asmodeus. Defacement of this lawful document will result in charges of treason and espionage.*
 >
 > **ABROGAIL THE SECOND, HER INFERNAL MAJESTRIX, QUEEN OF CHELIAX BY THE GRACE OF ASMODEUS, TO HER LOYAL SUBJECTS, ON THE MATTER OF THE WAR IN THE EAST**
 >
 > Subjects of the empire, hear the truth from the crown, so that no lie of the enemy finds an unshielded ear.
 >
 > **Article the First: Of Isger.**
-> In 4725 the lawful representatives of Isger came before the crown and begged for aid against a minor faction of bandits that had taken over the town of Breachhill. The crown answered, as a good neighbor and landlord. The Order of the Rack entered Breachill and restored order there, and Breachill has been at peace since.
+> In 4725 the lawful representatives of Isger came before the crown and begged for aid against a minor faction of bandits that had taken over the town of Breachill. The crown answered, as a good neighbor and landlord. The Order of the Rack entered Breachill and restored order there, and Breachill has been at peace since.
 >
 > Into that peace Andoran sent armed men under the cover of night and struck at the crown's peacemakers. Her Majestrix has justly named this an act of war.
 >
