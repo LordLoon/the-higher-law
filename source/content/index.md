@@ -115,7 +115,7 @@ The great houses of Cheliax, bound by their own contracts. The full peerage is i
 <button class="thl-land thl-random" type="button" title="Open a random page of lore"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/><circle cx="12" cy="7" r="1" fill="currentColor"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></svg><span class="thl-land-name">Random Lore</span><span class="thl-land-desc">Let the dice choose a page.</span></button>
 </div>
 
-<p class="thl-more"><a href="./00-Home/Your-Journey-So-Far">Your Journey So Far</a> ✦ <a href="./00-Home/The-Web">The Web</a> ✦ <a href="./08-History/Timeline">The Timeline</a> ✦ <a href="./00-Home/Gallery">The Gallery</a> ✦ <a href="./06-Factions/">Factions</a> ✦ <a href="./04-People/">People</a> ✦ <a href="./05-Places/">Places</a> ✦ <a href="./11-Rumors/">Rumors</a></p>
+<p class="thl-more"><a href="./00-Home/Your-Journey-So-Far">Your Journey So Far</a> ✦ <a href="./08-History/Timeline">The Timeline</a> ✦ <a href="./00-Home/Gallery">The Gallery</a> ✦ <a href="./06-Factions/">Factions</a> ✦ <a href="./04-People/">People</a> ✦ <a href="./05-Places/">Places</a> ✦ <a href="./11-Rumors/">Rumors</a></p>
 
 ---
 
