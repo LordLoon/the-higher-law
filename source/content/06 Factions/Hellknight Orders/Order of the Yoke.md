@@ -42,7 +42,7 @@ description: "The Order of the Yoke operates from Citadel Vadum in Menador, a da
 
 The Order of the Yoke operates from [[Citadel Vadum]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
 
-[[Magnus Brightburn]], a renowned veteran of the Mendevian Crusades, founded it from the remnants of the forgotten Order of the Godclaw and a band of elite, loyal crusaders known as the Mazebreakers.
+[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the forgotten Order of the Godclaw and a band of elite, loyal crusaders known as the Mazebreakers.
 
 > *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*
 

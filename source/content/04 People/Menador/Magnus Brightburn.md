@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 profession: "Hellknight, founder of the Order of the Yoke"
-description: "A renowned veteran of the Mendevian Crusades who founded the Order of the Yoke from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers."
+description: "A veteran of the Mendevian Crusades who founded the Order of the Yoke from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers."
 ---
 
 > [!infobox] Magnus Brightburn
@@ -33,4 +33,4 @@ description: "A renowned veteran of the Mendevian Crusades who founded the Order
 > | **Knowledge** | regional |
 > | **Profession** | Hellknight, founder of the Order of the Yoke |
 
-A renowned veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers.
+A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers.
