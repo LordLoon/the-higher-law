@@ -35,7 +35,7 @@ description: "The war began in Isger."
 > | **Sides** | Cheliax, Andoran, and their allies |
 > | **Outcome** | Ongoing |
 
-The war began in [[Isger]]. In 4725 AR the Isgeri government, convinced the rebel [[Hellbreakers League]] was gathering [[Warshard|warshards]], asked the crown for help. Hellknights of the [[Order of the Rack]] occupied the town of [[Breachill]] under martial law, with house arrests and public executions. [[Andoran]] sent [[Eagle Knights]] and diplomats to plead for leniency, and the Hellknights publicly executed the mission's leader, retired General [[Reginald Cormoth]].
+The war began in [[Isger]]. In 4725 AR the Isgeri government, convinced the rebel [[Hellbreakers League]] was gathering [[Warshards|warshards]], asked the crown for help. Hellknights of the [[Order of the Rack]] occupied the town of [[Breachill]] under martial law, with house arrests and public executions. [[Andoran]] sent [[Eagle Knights]] and diplomats to plead for leniency, and the Hellknights publicly executed the mission's leader, retired General [[Reginald Cormoth]].
 
 Because the Hellknights are not technically a state army, Andoran sent the equally independent Eagle Knights into Isger, and they drove the Hellknights out of Breachill. Queen [[Abrogail Thrune II]] declared the incursion an act of war. The two nations have fought openly since, each pulling in allies.
 

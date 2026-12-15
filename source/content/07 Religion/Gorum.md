@@ -35,7 +35,7 @@ description: "The god of battle, Our Lord in Iron, whose faithful believed he wa
 > | **Areas of concern** | Battle, strength, weapons |
 > | **Standing** | Dead since 4724 |
 
-The god of battle, Our Lord in Iron, whose faithful believed he was present in every iron weapon forged. He was slain in 4724 AR. His death fell on the world as the [[Godsrain]], a shower of divine blood and shattered living armor; the fragments are called [[Warshard|warshards]].
+The god of battle, Our Lord in Iron, whose faithful believed he was present in every iron weapon forged. He was slain in 4724 AR. His death fell on the world as the [[Godsrain]], a shower of divine blood and shattered living armor; the fragments are called [[Warshards|warshards]].
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Gorum](https://pathfinderwiki.com/wiki/Gorum). Where they differ, this codex is canon for The Higher Law.*

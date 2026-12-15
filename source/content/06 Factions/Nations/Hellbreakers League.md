@@ -35,7 +35,7 @@ description: "Revolutionaries who fought to end Cheliax's rule over Isger, led b
 > | **Leader** | Alceo and Phoebe Demetrias |
 > | **Goals** | Free Isger from Cheliax |
 
-Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], led by Alceo and Phoebe Demetrias. After the [[Godsrain]] they hunted [[Warshard|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
+Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], led by Alceo and Phoebe Demetrias. After the [[Godsrain]] they hunted [[Warshards|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
 
 In 4726, with [[Andoran]]'s support, the League defeated the Hellknights and declared Isger independent.
 

@@ -40,7 +40,7 @@ description: "The oldest continuous civilization in Avistan."
 
 The oldest continuous civilization in Avistan. When the Age of Darkness fell nearly ten thousand years ago, three chieftains gave Nidal to [[Zon-Kuthon]], god of pain, darkness and envy, in exchange for survival. They became the immortal [[Nidal#Black Triune|Black Triune]] and still rule. The Umbral Court enforces the Midnight Lord's doctrine; other faiths are banned, and [[Desna]]'s worship is hunted, though an underground called the Whispered Song survives.
 
-Nidal has been [[Cheliax]]'s vassal or ally for about three centuries. In 4726 it recalled its forces from the [[Hellfire Crisis]] because the horselords of the [[Nidal#Atteran Ranches|Atteran Ranches]] have risen under Horselord [[Nidal#Iriatykis|Iriatykis]], who rose under the light of a fallen [[Warshard|warshard]]. The [[Nidal#Adamant Guard|Adamant Guard]] hunts them, and the Atteran patriarch [[Nidal#Vaide Atteran|Vaide Atteran]] was among those slaughtered at the battle of Broken Moon Ford.
+Nidal has been [[Cheliax]]'s vassal or ally for about three centuries. In 4726 it recalled its forces from the [[Hellfire Crisis]] because the horselords of the [[Nidal#Atteran Ranches|Atteran Ranches]] have risen under Horselord [[Nidal#Iriatykis|Iriatykis]], who rose under the light of a fallen [[Warshards|warshard]]. The [[Nidal#Adamant Guard|Adamant Guard]] hunts them, and the Atteran patriarch [[Nidal#Vaide Atteran|Vaide Atteran]] was among those slaughtered at the battle of Broken Moon Ford.
 
 Work in Nidal is rare and strange, often tangled with things from the lightless [[Uskwood]]. The guild keeps one discreet contact in the port of [[Nisroch]]. Nidalese shadow-masters pass through [[Kantaria]] on their way to [[Egorian]].
 
@@ -82,7 +82,7 @@ The Atteran patriarch, slaughtered at the battle of Broken Moon Ford in [[Nidal]
 
 ### Iriatykis
 
-The horselord leading the rising at the [[Nidal#Atteran Ranches|Atteran Ranches]] in [[Nidal]], who rose under the light of a fallen [[Warshard|warshard]].
+The horselord leading the rising at the [[Nidal#Atteran Ranches|Atteran Ranches]] in [[Nidal]], who rose under the light of a fallen [[Warshards|warshard]].
 
 > [!stub] Stub
 > More to come.

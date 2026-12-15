@@ -65,6 +65,13 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 - **Left out on purpose (adventure secrets):** Vordris's true identity; Reiner Davaulus; the Council of Thieves membership of Oberigo and Drovenge; the devil behind Einmarch Henderthane's death; Lencia Visserene's fate.
 - **No wiki page found:** Hrothar Sea-Wiles.
 
+## Warshards
+
+- [ ] Approve the hidden warshard rumors in `11 Rumors` (set `draft: false`, `hidden: false`, `publish: true` on the ones to publish): [[Shards Want to Be Used]], [[Shards Call to Beasts]], [[Nobody Knows Who's Buying]], [[The Bigger the Shard, the Louder the Claim]], [[The Bearer Is No Longer a Person]], [[When the Shards Go Quiet]].
+- [ ] When a session note names someone who carries or carried a warshard: give them the tag `warshard-bearer`, add "Known warshard: yes, as of `[[Session N]]`" to their infobox, and list them under "Known bearers" in [[Warshards]].
+- [ ] Add places near Menador where shards fell to "Where they fell near Menador" in [[Warshards]], from session notes only.
+- [ ] Decide warshard mechanics at the table (no stats on the site).
+
 ## Home design and journey map
 
 - [ ] Rewrite [[The Crown Speaks on the Western War]] in a more propagandistic voice: brutal and devilish, House Thrune style. The home board's War notice now reads "Andoran has broken the peace. Every traitor's debt will be collected, in this life and the next."
@@ -122,7 +129,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 
 ### 6. History, religion and ideas
 
-- [ ] History: [[Chelaxian Civil War]], [[Thrune Ascendancy]], [[Three Damnations]], [[Death of Aroden]], [[Godsrain]], [[Warshard]], [[Emancipation Edict]], [[Goblinblood Wars]], [[Council of Thieves]], [[Kintargo Contract]], [[Battle of a Hundred Kings]], [[Clarity Pyre]], [[Timeline]]
+- [ ] History: [[Chelaxian Civil War]], [[Thrune Ascendancy]], [[Three Damnations]], [[Death of Aroden]], [[Godsrain]], [[Warshards]], [[Emancipation Edict]], [[Goblinblood Wars]], [[Council of Thieves]], [[Kintargo Contract]], [[Battle of a Hundred Kings]], [[Clarity Pyre]], [[Timeline]]
 - [ ] Religion: [[Religion in Cheliax]], [[Archdevils]], [[Aroden]], [[Church of Asmodeus#Asmodean Disciplines|Asmodean Disciplines]], [[Cult of Szuriel]], [[Sisters of the Golden Erinyes]]
 
 ### 7. Rumors and bestiary

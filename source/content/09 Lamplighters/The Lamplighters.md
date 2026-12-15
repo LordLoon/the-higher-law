@@ -44,7 +44,7 @@ Many respect the guild, but people remember that some members are criminals and 
 
 ## How it works
 
-Contracts are posted to the boards in chapterhouse common rooms: [[House Thrune]] bounties, escorts, monster clearings and more. [[Warshard]] recovery jobs appear now and then and are extremely lethal. The guild takes a modest cut up front and in return gives legal backing and chapterhouse services.
+Contracts are posted to the boards in chapterhouse common rooms: [[House Thrune]] bounties, escorts, monster clearings and more. [[Warshards]] recovery jobs appear now and then and are extremely lethal. The guild takes a modest cut up front and in return gives legal backing and chapterhouse services.
 
 In Cheliax, an armed band taking money to roam the countryside is exactly what the [[Order of the Rack]] exists to strangle, so the guild keeps its charter current, its paperwork clean and its nose out of politics. The Rack still often interrupts Lamplighters on contract.
 

@@ -67,7 +67,7 @@ With the throne secured, the Thrice-Damned House Thrune set about remaking the n
 
 Around 4710 the [[Council of Thieves]], a criminal syndicate that had run rotten beneath Westcrown for generations, was exposed and torn out. Heavier blows followed. In 4715 the [[Glorious Reclamation]] rose in open revolt under the banner of [[Iomedae]] and came close to breaking the regime before Abrogail's forces crushed it the next year. In the same span of years a war fleet was lost in the pirate-held [[Shackles]] and in 4717 the northern archduchy of [[Ravounel]] found independence through a loophole in their infernal contract with Cheliax.
 
-Then, in 4724, a god died. [[Gorum]], the Lord in Iron, god of battle and strength, was slain, and his death fell on the world as the [[Godsrain]]: a shower of divine blood and the shattered metal of his living armor that rained down across the whole of Golarion. Where the rain pooled it warped magic and drew the violent and the ambitious toward it, and fragments of his armor, called [[Warshard|warshards]], landed everywhere, some no bigger than grain of rice and some the size of mountains. The rain of blood and steel left war and bloodlust in its wake, and reports have come in regarding a staggering rise in worshipers of [[Szuriel|Szuriel, the Rider of War]].
+Then, in 4724, a god died. [[Gorum]], the Lord in Iron, god of battle and strength, was slain, and his death fell on the world as the [[Godsrain]]: a shower of divine blood and the shattered metal of his living armor that rained down across the whole of Golarion. Where the rain pooled it warped magic and drew the violent and the ambitious toward it, and fragments of his armor, called [[Warshards|warshards]], landed everywhere, some no bigger than grain of rice and some the size of mountains. The rain of blood and steel left war and bloodlust in its wake, and reports have come in regarding a staggering rise in worshipers of [[Szuriel|Szuriel, the Rider of War]].
 
 ## Present Day (4726 AR)
 
@@ -81,7 +81,7 @@ An ordinary Chelaxian can often still live a normal, comfortable, even prosperou
 
 ## The Hellfire Crisis
 
-The war began in [[Isger]]. In 4725 AR, the Isgeri government, convinced that the rebel [[Hellbreakers League]] was gathering [[Warshard|warshards]], asked the crown for help. [[Hellknights]] of the [[Order of the Rack]] occupied the town of [[Breachill]] and enacted martial law with house arrests and public executions. [[Andoran]] sent [[Eagle Knights]] and diplomats to plead for leniency. The Hellknights publicly executed the mission's leader, retired General [[Reginald Cormoth]].
+The war began in [[Isger]]. In 4725 AR, the Isgeri government, convinced that the rebel [[Hellbreakers League]] was gathering [[Warshards|warshards]], asked the crown for help. [[Hellknights]] of the [[Order of the Rack]] occupied the town of [[Breachill]] and enacted martial law with house arrests and public executions. [[Andoran]] sent [[Eagle Knights]] and diplomats to plead for leniency. The Hellknights publicly executed the mission's leader, retired General [[Reginald Cormoth]].
 
 The Hellknights are not technically a state army, so the equally independent Eagle Knights were advised by Andoran to travel to Isger, where they drove the Hellknights out of Breachill. Queen [[Abrogail Thrune II|Abrogail II]] declared the incursion an act of war. The two nations have fought openly ever since, each pulling allies into the fight.
 
@@ -253,7 +253,7 @@ Your story must end with you joining the [[The Lamplighters|Lamplighters]] outpo
 
 Why did you come here?
 
-Maybe you were born in [[Isger]] and watched your home survive the [[Goblinblood Wars]] only to collapse into chaos once more. Perhaps you are a veteran of the [[Hellfire Crisis]], a scholar chasing rumors of [[Warshard|warshards]], a disgraced noble, an escaped slave, or a Cheliaxian soldier. Are you one of the many dozens who claim the bloodline of cheliaxian fiendish nobility? A spy of [[Andoran]]? Have you come from [[Nidal]], escaping or spreading the love of the god of pain? Or are you from the proud and newly founded [[Ravounel]], looking to help others? Just a dude?  Your choice bud. You get the idea.
+Maybe you were born in [[Isger]] and watched your home survive the [[Goblinblood Wars]] only to collapse into chaos once more. Perhaps you are a veteran of the [[Hellfire Crisis]], a scholar chasing rumors of [[Warshards|warshards]], a disgraced noble, an escaped slave, or a Cheliaxian soldier. Are you one of the many dozens who claim the bloodline of cheliaxian fiendish nobility? A spy of [[Andoran]]? Have you come from [[Nidal]], escaping or spreading the love of the god of pain? Or are you from the proud and newly founded [[Ravounel]], looking to help others? Just a dude?  Your choice bud. You get the idea.
 
 Whatever your reason, you found your way to the lantern hanging above the door searching for something.
 
