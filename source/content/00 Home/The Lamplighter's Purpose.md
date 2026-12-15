@@ -1,5 +1,5 @@
 ---
-title: "The Board Is Full"
+title: "The Lamplighter's Purpose"
 aliases: []
 type: "concept"
 titles: []
