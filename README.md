@@ -104,7 +104,7 @@ To see what you changed before committing, run `git status`. If the site doesn't
 
 The map and timeline redraw themselves from the two tables.
 
-**In-character crown writings:** add a page to `13 Cheliax Missives/`. Put the text in a `> [!missive]` callout, which gives it the dark parchment look. Add a "What the broadsheet leaves out" section for the facts.
+**In-character crown writings:** add a page to `13 Cheliax Missives/`. Put the text in a `> [!missive]` callout, which gives it the dark parchment look.
 
 ## Look and feel
 

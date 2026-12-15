@@ -33,12 +33,3 @@ voice: "The crown of Cheliax"
 > Order is freedom.
 >
 > **Hail Asmodeus. Long live House Thrune.**
-
-## What the proclamation leaves out
-
-- Andoran's envoys came to [[Breachill]] to plead for leniency, and the Hellknights executed the mission's leader, General [[Reginald Cormoth]]. Andoran's [[Eagle Knights]] then drove the Hellknights out.
-- Isger's steward, [[Hedvend VI]], was assassinated, and the [[Hellbreakers League]] defeated the Hellknights and declared Isger independent with Andoran's support. Cheliax has not responded.
-- The [[Aspodean Wall]] was finished with infernal labor. The Arch is sealed with a blockade of the [[Hespereth Strait]], and [[Corentyn]]'s merchants are suffering for it.
-- [[Nidal]] recalled its soldiers to put down a horselord rebellion at home. [[Molthune]] is bogged down in its own war with Nirmathas.
-
-For the full account, see [[Hellfire Crisis]].
