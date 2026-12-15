@@ -30,4 +30,4 @@ One row per event, oldest first. *Who* is a character's name, or *Party* for eve
 | About 4698 AR | Wyatt is born in Korvosa | Korvosa | Wyatt | [[Korvosa]] |
 | 4700 AR | Na'amah is born in Kintargo | Kintargo | Na'amah | [[Kintargo]] |
 | About 4704 AR | Astoria is born in a small town of the Hellcoast hills | Hellcoast hills | Astoria | [[Archduchy of Hellcoast]] |
-| Early Lamashan 4726 AR | The party is formed at the Lamplighters' Kantaria outpost | Kantaria | Party | [[Kantaria Outpost]], [[The Board Is Full]] |
+| Early Lamashan 4726 AR | The party is formed at the Lamplighters' Kantaria outpost | Kantaria | Party | [[Kantaria Outpost]], [[The Lamplighter's Purpose]] |

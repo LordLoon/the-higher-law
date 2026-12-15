@@ -8,7 +8,7 @@ description: "\"Start here: the current date, the opening of the campaign and th
 
 ## Start here
 
-- [[The Board Is Full]]: the opening words of the campaign.
+- [[The Lamplighter's Purpose]]: the opening words of the campaign.
 - [[Player Introduction#Setting Overview|Setting Overview]]: the world in one page.
 - [[Player Introduction#Character Creation|Character Creation]]: the rules for making a Lamplighter.
 - [[The Lamplighters]]: the guild the party has joined.

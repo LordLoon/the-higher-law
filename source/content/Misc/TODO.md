@@ -17,7 +17,7 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 
 ## Contradictions to settle
 
-- [ ] **Read-aloud guild age:** I changed "older than the Thrune pact" to "born in the ashes of the civil war". Check [[The Board Is Full]].
+- [ ] **Read-aloud guild age:** I changed "older than the Thrune pact" to "born in the ashes of the civil war". Check [[The Lamplighter's Purpose]].
 - [ ] **Charles Logshure:** "declared dead for centuries", but the guild is about 85 years old. Change one of them in [[Charles Logshure]].
 - [x] **Heartlands ruling house:** ruled directly by Queen Abrogail II (decided 4726 setup). (Hellcoast is governed by a crown-appointed paraduke from Belde.)
 
@@ -96,7 +96,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 - [ ] **Regional map** of Cheliax and its neighbors, with Kantaria marked. Used on the home page and [[Player Introduction#Setting Overview|Setting Overview]]. Also listed under Before Session 1.
 - [ ] [[Kantaria]]: a town view, and a town map showing the districts and landmarks.
 - [ ] [[Kantaria Outpost]]: the rented building with the lantern over the door.
-- [ ] [[The Board Is Full]]: the posting board, crowded with notices.
+- [ ] [[The Lamplighter's Purpose]]: the posting board, crowded with notices.
 - [ ] [[Order of the Yoke]]: the order's symbol, and a knight in Yoke armor. The symbol also goes in the home page's Hellknight table, which has a blank slot for it.
 - [ ] [[Citadel Vadum]]
 - [ ] [[Magnus Brightburn]]
