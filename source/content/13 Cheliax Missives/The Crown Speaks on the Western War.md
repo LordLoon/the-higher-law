@@ -6,7 +6,7 @@ date: "Lamashan 4726 AR"
 voice: "The crown of Cheliax"
 ---
 
-> [!posting] Posted by order of the crown, Lamashan 4726 AR
+> [!missive] Posted by order of the crown, Lamashan 4726 AR
 > **HER INFERNAL MAJESTRIX TO HER LOYAL SUBJECTS, ON THE WAR IN THE WEST**
 >
 > Let every subject of the empire know the truth, so that no rumor of the road may unsettle them.

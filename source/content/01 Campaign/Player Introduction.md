@@ -6,8 +6,8 @@ tags: ["player-guide"]
 
 # The Higher Law
 
-- [[#Setting Overview|**Setting Overview**]]
-- [[#Cheliax, The Infernal Empire|**Cheliax, The Infernal Empire**]]
+- **[[#Setting Overview|Setting Overview]]**
+- **[[#Cheliax, The Infernal Empire|Cheliax, The Infernal Empire]]**
 	- [[#TLDR]]
 	- [[#Long, but kinda sick version]]
 	- [[#Present Day (4726 AR)]]
@@ -18,20 +18,20 @@ tags: ["player-guide"]
 		- [[#Hellknights]]
 	- [[#Religion]]
 	- [[#Geography]]
-- [[#Neighboring Kingdoms|**Neighboring Kingdoms**]]
+- **[[#Neighboring Kingdoms|Neighboring Kingdoms]]**
 	- [[#Nidal]]
 	- [[#Ravounel]]
 	- [[#Isger]]
 	- [[#Molthune]]
 	- [[#Druma]]
 	- [[#Andoran]]
-- [[#The Lamplighters|**The Lamplighters**]]
+- **[[#The Lamplighters|The Lamplighters]]**
 	- [[#How It Works]]
 	- [[#The Code]]
 	- [[#Chapters & Outposts]]
 	- [[#Reputation]]
 	- [[#The Founders]]
-- [[#Character Creation|**Character Creation**]]
+- **[[#Character Creation|Character Creation]]**
 	- [[#Backstory]]
 
 # Setting Overview
