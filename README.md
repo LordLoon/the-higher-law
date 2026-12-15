@@ -4,7 +4,7 @@ World-building notes for a Pathfinder 2e campaign, written in Obsidian and publi
 
 - Site: https://lordloon.github.io/the-higher-law
 - Vault: open `source/content` as an Obsidian vault.
-- Publishing: commit and push (see task 4 below). GitHub Actions builds and deploys every push to `main` in about 2 to 3 minutes. If a change doesn't show up, check the Actions tab for a failed run.
+- Publishing: commit and push (see task 5 below). GitHub Actions builds and deploys every push to `main` in about 2 to 3 minutes. If a change doesn't show up, check the Actions tab for a failed run.
 
 All paths below are relative to `source/content` unless they start with `source/`.
 
@@ -36,7 +36,7 @@ Open `index.md` (the home page).
 **Change how a notice looks:**
 - Size: `sz-s` (small), `sz-m` (tall), `sz-w` (wide), `sz-l` (large).
 - Nail: `pin-red`, `pin-black`, `pin-brass` or `pin-iron`. Mix them; the colour means nothing.
-- Stamp, placed right after the opening tag:
+- Stamp, placed right after the opening tag (or none):
   - `<span class="thl-stamp thrune"></span>` for the crown's writings.
   - `<span class="thl-stamp lantern"></span>` for Lamplighter notices.
   - `<span class="thl-stamp unverified"></span>` for rumors.
@@ -49,7 +49,19 @@ Open `index.md` (the home page).
 
 **"Currently at" line:** edit the line with `thl-quest-kicker`, for example `Currently at Kantaria Outpost ✦ Forming a Party`.
 
-### 4. Commit and publish from the terminal
+### 4. Update the quote carousel
+
+The quotes under the home board come from `Misc/Homepage Quotes.md`.
+
+- **Add a quote:** add a bullet, one quote per bullet: `- The law of empires is written in ink.`
+- **Add who said it:** put ` -- ` (space, two hyphens, space) between the quote and the speaker: `- A verdict can be bought. -- Mags Tellerin`
+- **Remove a quote:** delete its bullet.
+- **Change the order:** move the bullets. They show top to bottom.
+- **Change how long each quote shows:** edit `intervalSeconds: 10` in `source/quartz.layout.ts`.
+
+Only top-level bullets count. Don't use quote marks; the page adds them.
+
+### 5. Commit and publish from the terminal
 
 From the repo folder (the one with this README):
 
@@ -74,8 +86,6 @@ To see what you changed before committing, run `git status`. If the site doesn't
 **The journey map:** `assets/maps/southwest-avistan.svg` is a rough stand-in. A painted map can replace it if it keeps the same 1000 × 700 shape, so the markers still line up.
 
 ## More home page settings
-
-**Quote carousel:** add a bullet to `Misc/Homepage Quotes.md`. For a quote with a speaker, write `Quote text -- Who said it`.
 
 **Opening animation timing:** the variables at the top of the "Home: the Lamplighters' Board" section in `source/quartz/styles/custom.scss`:
 - `$thl-ignite`: when the lantern lights.
