@@ -5,7 +5,8 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  // the full page list, shown only on 00 Home/All Pages
+  afterBody: [Component.AllPages()],
   footer: Component.Footer({
     links: {
       "Source on GitHub": "https://github.com/LordLoon/the-higher-law",

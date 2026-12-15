@@ -1,6 +1,6 @@
 ---
-title: "Draft Pages"
-description: "Every hidden draft page in the vault. Updates itself in Obsidian."
+title: Draft Pages
+description: Every hidden draft page in the vault. Updates itself in Obsidian.
 hidden: true
 publish: false
 draft: true

@@ -5,6 +5,7 @@ import NotFound from "./pages/404"
 import ArticleTitle from "./ArticleTitle"
 import Darkmode from "./Darkmode"
 import HomeHero from "./HomeHero"
+import AllPages from "./AllPages"
 import Head from "./Head"
 import PageTitle from "./PageTitle"
 import ContentMeta from "./ContentMeta"
@@ -29,6 +30,7 @@ export {
   FolderContent,
   Darkmode,
   HomeHero,
+  AllPages,
   Head,
   PageTitle,
   ContentMeta,
