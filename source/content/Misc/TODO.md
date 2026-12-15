@@ -74,7 +74,7 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 
 ## Home design and journey map
 
-- [ ] Rewrite [[The Crown Speaks on the Western War]] in a more propagandistic voice: brutal and devilish, House Thrune style. The home board's War notice now reads "Andoran has broken the peace. Every traitor's debt will be collected, in this life and the next."
+- [x] Rewrite the war proclamation: done, now [[The Crown Speaks on the War in the East]].
 - [x] Pick a home page design: the Lamplighters' Board is live. The old home is kept at [[0 - Original Home]].
 - [ ] [[Your Journey So Far]]: confirm the birth details. Na'amah (Kintargo, 4700) and Wyatt (Korvosa, about 4698, from "28") come from the character docs. Astoria's hometown and age are not in her doc, so "a small town of the Hellcoast hills, about 4704" is inferred.
 - [ ] [[Your Journey So Far]] is public. Na'amah's birthplace could hint at her hidden past to the other players. Hide it or change it if needed.

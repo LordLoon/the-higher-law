@@ -385,7 +385,7 @@ document.addEventListener("nav", () => {
 })
 
 // Lamplighters' Board load-in: move the quote carousel under the board,
-// aim the rising lantern at the hanging one, and keep repeat visits short.
+// and aim the rising lantern at the hanging one.
 document.addEventListener("nav", () => {
   const quest = document.querySelector<HTMLElement>(".thl-quest")
   if (!quest) return
@@ -400,15 +400,11 @@ document.addEventListener("nav", () => {
   if (searchSlot && search) searchSlot.appendChild(search)
   const fly = document.querySelector<HTMLElement>(".thl-fly-lantern")
   const hang = quest.querySelector<HTMLElement>(".thl-hang-lantern")
-  const seen = sessionStorage.getItem("thl-board-seen")
-  if (seen) {
-    document.body.classList.add("thl-quick-intro")
-  } else if (fly && hang) {
+  // The full opening plays on every visit to the home page.
+  if (fly && hang) {
     window.scrollTo(0, 0)
     const r = hang.getBoundingClientRect()
     fly.style.setProperty("--tx", `${r.left + r.width / 2}px`)
     fly.style.setProperty("--ty", `${r.top + r.height / 2}px`)
   }
-  sessionStorage.setItem("thl-board-seen", "1")
-  window.addCleanup(() => document.body.classList.remove("thl-quick-intro"))
 })
