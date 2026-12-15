@@ -23,7 +23,7 @@ To keep it off the site while you work on it, set `draft: true` in its frontmatt
 - Open the note in Obsidian and edit it. The site matches the vault after the next push.
 - Links: `[[Page Name]]`, `[[Page Name|shown text]]`, or `[[Page Name#Heading]]` for a heading.
 - Rename or move a page inside Obsidian, which updates every link to it.
-- Hide a page: set `draft: true`. Don't link to a hidden page from a public one: the link shows up dead and gives the name away.
+- Hide a page: set `draft: true`. `Misc/Draft Pages.md` lists every draft page; the site's All Pages page lists every published one. Don't link to a hidden page from a public one: the link shows up dead and gives the name away.
 
 ### 3. Update the home board
 
