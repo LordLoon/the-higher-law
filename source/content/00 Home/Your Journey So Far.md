@@ -6,7 +6,7 @@ tags: ["journey"]
 
 Where the Lamplighters of Kantaria came from, and where the road has taken them. Click a marker on the map, or an entry on the timeline, to follow the trail.
 
-<div class="thl-journey" data-journey data-map="../assets/maps/inner-sea-region.webp?v=2" data-map-width="3224" data-map-height="2008"></div>
+<div class="thl-journey" data-journey data-map="../assets/maps/inner-sea-region.webp?v=2" data-map-width="3224" data-map-height="2008" data-borders="../assets/maps/inner-sea-borders.svg"></div>
 
 <p class="thl-journey-note">Dates marked <em>about</em> are reckoned from what is known.</p>
 

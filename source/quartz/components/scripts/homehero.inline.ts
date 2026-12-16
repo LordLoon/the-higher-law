@@ -292,6 +292,26 @@ document.addEventListener("nav", async () => {
   }
   if (!host.isConnected) return
 
+  // Kingdom borders: an optional SVG overlay in the same map coordinates.
+  const borderLayer = document.createElementNS(SVGNS, "g")
+  borderLayer.setAttribute("class", "thl-jborders")
+  if (host.dataset.borders) {
+    try {
+      const res = await fetch(host.dataset.borders)
+      const doc = new DOMParser().parseFromString(await res.text(), "image/svg+xml")
+      doc.querySelectorAll("path, polyline, line").forEach((el) => {
+        for (const cls of ["thl-jborder-halo", "thl-jborder"]) {
+          const c = document.importNode(el, true) as SVGElement
+          c.removeAttribute("id")
+          c.setAttribute("class", cls)
+          borderLayer.appendChild(c)
+        }
+      })
+    } catch {}
+  }
+  svg.appendChild(borderLayer)
+  if (!host.isConnected) return
+
   // Trails: each character's events plus the party's, in order.
   const trailLayer = document.createElementNS(SVGNS, "g")
   const trails = [...people, "Party"]
@@ -376,6 +396,7 @@ document.addEventListener("nav", async () => {
       <button type="button" data-act="out" aria-label="Zoom out" title="Zoom out">−</button>
       <button type="button" data-act="reset" aria-label="Show the whole map" title="Show the whole map">⌂</button>
       <button type="button" data-act="full" aria-label="Full screen" title="Full screen">⛶</button>
+      <button type="button" data-act="borders" aria-label="Show borders" aria-pressed="true" title="Kingdom borders">⌗</button>
       <button type="button" data-act="pick" aria-label="Pick coordinates" aria-pressed="false" title="Pick coordinates (or Alt+click)">⌖</button>
     </div>
     <div class="thl-jmap-mini" aria-hidden="true"></div>
@@ -704,6 +725,11 @@ document.addEventListener("nav", async () => {
     if (act === "reset") flyTo(MAP_W / 2, MAP_H / 2, kFit)
     if (act === "full") setFull(!isFull())
     if (act === "pick") setPick(!pickMode)
+    if (act === "borders") {
+      const btn = ui.querySelector<HTMLButtonElement>('[data-act="borders"]')!
+      const shown = !stage.classList.toggle("no-borders")
+      btn.setAttribute("aria-pressed", String(shown))
+    }
   })
 
   // ---- pick mode: click (or Alt+click) to read map coordinates --------------

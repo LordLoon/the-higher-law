@@ -1235,9 +1235,22 @@ html.thl-jmap-lock, html.thl-jmap-lock body { overflow: hidden; }
   &.show { opacity: 1; }
 }
 
+// Kingdom borders over the painted map.
+.thl-jborders { pointer-events: none; transition: opacity 0.25s ease; }
+.thl-jmap.no-borders .thl-jborders { opacity: 0; }
+.thl-jborder-halo {
+  fill: none; stroke: rgba(250, 238, 212, 0.55); stroke-linecap: round; stroke-linejoin: round;
+  stroke-width: calc(6px * var(--s, 1));
+}
+.thl-jborder {
+  fill: none; stroke: #6e1d12; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85;
+  stroke-width: calc(2.2px * var(--s, 1));
+  stroke-dasharray: calc(12px * var(--s, 1)) calc(5px * var(--s, 1)) calc(2px * var(--s, 1)) calc(5px * var(--s, 1));
+}
+
 // Pick mode: read map coordinates for the places table.
 .thl-jmap.picking, .thl-jmap.picking .thl-jmarker { cursor: crosshair; }
-.thl-jmap-tools button[aria-pressed="true"] { background: #7a2a1c; color: #f6e9cf; border-color: #4a160d; }
+.thl-jmap-tools button[data-act="pick"][aria-pressed="true"] { background: #7a2a1c; color: #f6e9cf; border-color: #4a160d; }
 .thl-jmap-pick {
   position: absolute; left: 50%; top: 14px; transform: translateX(-50%);
   padding: 0.5rem 1rem; border-radius: 999px; background: rgba(20, 12, 6, 0.85); color: #f6e9cf;
