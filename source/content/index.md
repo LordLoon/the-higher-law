@@ -33,24 +33,24 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 </section>
 
 <section class="thl-war" aria-label="State of the War">
-<header class="thl-war-head"><span class="thl-war-live"><i></i>Dispatches</span><h2 class="thl-war-title">State of the War</h2><p class="thl-war-date">Lamashan 4726 AR ✦ <a href="./08-History/Hellfire-Crisis">The Hellfire Crisis</a></p></header>
+<header class="thl-war-head"><h2 class="thl-war-title">State of the War</h2><p class="thl-war-date">Lamashan 4726 AR ✦ <a href="./08-History/Hellfire-Crisis">The Hellfire Crisis</a></p></header>
 <ul class="thl-war-news">
-<li style="--i:0" class="hot"><span class="thl-war-ico">⚔</span><a href="./06-Factions/Nations/Isger"><b>Isger</b> Hellbreakers rout the Hellknights. Isger declares independence.</a><em>Fresh</em></li>
-<li style="--i:1"><span class="thl-war-ico">✠</span><a href="./04-People/Abroad/Hedvend-VI"><b>Isger</b> Steward Hedvend VI assassinated.</a></li>
-<li style="--i:2"><span class="thl-war-ico">⚓</span><a href="./06-Factions/Guilds-and-Companies/Chelaxian-Navy"><b>Inner Sea</b> Andoren privateers prey on the Chelish navy.</a></li>
-<li style="--i:3"><span class="thl-war-ico">⛨</span><a href="./05-Places/Cheliax/Arch-of-Aroden"><b>The Arch</b> Sealed. Hespereth Strait under blockade.</a></li>
-<li style="--i:4"><span class="thl-war-ico">⛓</span><a href="./06-Factions/Hellknight-Orders/Hellknights"><b>Hellknights</b> Orders split over the crown's call to arms.</a></li>
+<li style="--i:0"><span class="thl-war-ico">⚔</span><a href="./06-Factions/Nations/Isger"><b>Isger</b> Hellbreaker rebels proclaim a false independence. The crown calls it a disorder among vassals.</a><time>Lamashan 4726</time></li>
+<li style="--i:1"><span class="thl-war-ico">✠</span><a href="./04-People/Abroad/Hedvend-VI"><b>Isger</b> Loyal Steward Hedvend VI slain by assassins.</a><time>Rova 4726</time></li>
+<li style="--i:2"><span class="thl-war-ico">⚓</span><a href="./06-Factions/Guilds-and-Companies/Chelaxian-Navy"><b>Inner Sea</b> Andoren pirates harry the Chelish fleet.</a><time>Erastus 4726</time></li>
+<li style="--i:3"><span class="thl-war-ico">⛓</span><a href="./06-Factions/Hellknight-Orders/Hellknights"><b>Hellknights</b> The orders called to the colors. The loyal answer.</a><time>Gozran 4726</time></li>
+<li style="--i:4"><span class="thl-war-ico">⛨</span><a href="./05-Places/Cheliax/Arch-of-Aroden"><b>The Arch</b> Sealed. Hespereth Strait secured for the crown.</a><time>Pharast 4726</time></li>
 </ul>
 <div class="thl-war-board">
 <a style="--i:0" class="war" href="./05-Places/Cheliax/Cheliax"><b>Cheliax</b><span>At war</span></a>
-<a style="--i:1" class="war" href="./06-Factions/Nations/Andoran"><b>Andoran</b><span>At war</span></a>
-<a style="--i:2" class="free" href="./06-Factions/Nations/Isger"><b>Isger</b><span>Independent</span></a>
-<a style="--i:3" class="weak" href="./06-Factions/Nations/Nidal"><b>Nidal</b><span>Withdrawn</span></a>
-<a style="--i:4" class="weak" href="./06-Factions/Nations/Molthune"><b>Molthune</b><span>Bogged down</span></a>
-<a style="--i:5" class="calm" href="./06-Factions/Nations/Ravounel"><b>Ravounel</b><span>Neutral</span></a>
+<a style="--i:1" class="war" href="./06-Factions/Nations/Andoran"><b>Andoran</b><span>The aggressor</span></a>
+<a style="--i:2" class="free" href="./06-Factions/Nations/Isger"><b>Isger</b><span>Vassal in revolt</span></a>
+<a style="--i:3" class="weak" href="./06-Factions/Nations/Nidal"><b>Nidal</b><span>Recalled home</span></a>
+<a style="--i:4" class="weak" href="./06-Factions/Nations/Molthune"><b>Molthune</b><span>Fighting Nirmathas</span></a>
+<a style="--i:5" class="calm" href="./06-Factions/Nations/Ravounel"><b>Ravounel</b><span>Claims neutrality</span></a>
 <a style="--i:6" class="calm" href="./05-Places/Neighbors/Absalom"><b>Absalom</b><span>Neutral</span></a>
 </div>
-<div class="thl-war-ticker" aria-hidden="true"><div><span>Aspodean Wall complete ✦ Blockade holds at the Arch ✦ Corentyn's merchants suffer ✦ Eagle Knights freed Breachill ✦ Cheliax has not answered Isger ✦&nbsp;</span><span>Aspodean Wall complete ✦ Blockade holds at the Arch ✦ Corentyn's merchants suffer ✦ Eagle Knights freed Breachill ✦ Cheliax has not answered Isger ✦&nbsp;</span></div></div>
+<div class="thl-war-ticker" aria-hidden="true"><div><span>The Aspodean Wall stands complete ✦ The blockade holds at the Arch ✦ Corentyn bears the cost of victory ✦ Eagle Knights trespass at Breachill ✦ The crown will answer Isger in its time ✦&nbsp;</span><span>The Aspodean Wall stands complete ✦ The blockade holds at the Arch ✦ Corentyn bears the cost of victory ✦ Eagle Knights trespass at Breachill ✦ The crown will answer Isger in its time ✦&nbsp;</span></div></div>
 </section>
 
 ## Quick Reference
