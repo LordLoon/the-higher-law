@@ -376,10 +376,12 @@ document.addEventListener("nav", async () => {
       <button type="button" data-act="out" aria-label="Zoom out" title="Zoom out">−</button>
       <button type="button" data-act="reset" aria-label="Show the whole map" title="Show the whole map">⌂</button>
       <button type="button" data-act="full" aria-label="Full screen" title="Full screen">⛶</button>
+      <button type="button" data-act="pick" aria-label="Pick coordinates" aria-pressed="false" title="Pick coordinates (or Alt+click)">⌖</button>
     </div>
     <div class="thl-jmap-mini" aria-hidden="true"></div>
     <div class="thl-jmap-panel" hidden></div>
     <div class="thl-jmap-hint" aria-hidden="true">Hold Ctrl and scroll to zoom</div>
+    <div class="thl-jmap-pick" role="status" aria-live="polite" hidden></div>
     <div class="thl-jmap-dock">
       <button type="button" class="thl-jmap-dock-toggle" aria-expanded="true">Timeline</button>
       <ol class="thl-jtl"></ol>
@@ -434,6 +436,7 @@ document.addEventListener("nav", async () => {
   })
   host.appendChild(toggle)
 
+  let pickDot: SVGGElement | null = null
   // ---- camera ----------------------------------------------------------
   // k = screen pixels per map unit; (cx, cy) = map point at the stage centre.
   let cw = 1, ch = 1, kFit = 1
@@ -463,6 +466,9 @@ document.addEventListener("nav", async () => {
       const p = places.get(key)!
       g.setAttribute("transform", `translate(${p.x} ${p.y}) scale(${s})`)
     })
+    if (pickDot?.dataset.x) {
+      pickDot.setAttribute("transform", `translate(${pickDot.dataset.x} ${pickDot.dataset.y}) scale(${s})`)
+    }
     viewRect.setAttribute("x", String(Math.max(0, x)))
     viewRect.setAttribute("y", String(Math.max(0, y)))
     viewRect.setAttribute("width", String(Math.min(MAP_W, x + w) - Math.max(0, x)))
@@ -697,7 +703,60 @@ document.addEventListener("nav", async () => {
     if (act === "out") zoomAt(cw / 2, ch / 2, 1 / 1.6)
     if (act === "reset") flyTo(MAP_W / 2, MAP_H / 2, kFit)
     if (act === "full") setFull(!isFull())
+    if (act === "pick") setPick(!pickMode)
   })
+
+  // ---- pick mode: click (or Alt+click) to read map coordinates --------------
+  // The numbers are the X and Y for the "Places on the map" table, and are
+  // copied as "X | Y" so they paste straight into a row.
+  let pickMode = false
+  const pickBtn = ui.querySelector<HTMLButtonElement>('[data-act="pick"]')!
+  const pickOut = ui.querySelector<HTMLElement>(".thl-jmap-pick")!
+  pickDot = document.createElementNS(SVGNS, "g") as SVGGElement
+  pickDot.setAttribute("class", "thl-jpick-dot")
+  pickDot.innerHTML = `<circle r="9"/><path d="M-16 0H-5M5 0H16M0 -16V-5M0 5V16"/>`
+  pickDot.style.display = "none"
+  svg.appendChild(pickDot)
+  let pickTimer = 0
+  function setPick(v: boolean) {
+    pickMode = v
+    stage.classList.toggle("picking", v)
+    pickBtn.setAttribute("aria-pressed", String(v))
+    if (v) showPick("Pick mode: click the map to read X and Y")
+  }
+  function showPick(text: string) {
+    pickOut.textContent = text
+    pickOut.hidden = false
+    clearTimeout(pickTimer)
+    pickTimer = window.setTimeout(() => (pickOut.hidden = true), 6000)
+  }
+  on(window, "keydown", (e: KeyboardEvent) => {
+    if (e.key === "Alt") stage.classList.add("picking")
+  })
+  on(window, "keyup", (e: KeyboardEvent) => {
+    if (e.key === "Alt" && !pickMode) stage.classList.remove("picking")
+  })
+  on(
+    svg,
+    "click",
+    (e: MouseEvent) => {
+      if (dragged || !(pickMode || e.altKey)) return
+      e.preventDefault()
+      e.stopImmediatePropagation()
+      const r = stage.getBoundingClientRect()
+      const x = Math.round(cam.cx + (e.clientX - r.left - cw / 2) / cam.k)
+      const y = Math.round(cam.cy + (e.clientY - r.top - ch / 2) / cam.k)
+      if (x < 0 || y < 0 || x > MAP_W || y > MAP_H) return showPick("That spot is off the map")
+      pickDot.style.display = ""
+      pickDot.dataset.x = String(x)
+      pickDot.dataset.y = String(y)
+      render()
+      const text = `${x} | ${y}`
+      const done = () => showPick(`X ${x}, Y ${y}  (copied "${text}")`)
+      navigator.clipboard?.writeText(text).then(done, () => showPick(`X ${x}, Y ${y}`)) ?? showPick(`X ${x}, Y ${y}`)
+    },
+    { capture: true },
+  )
 
   // ---- selection --------------------------------------------------------
   function closePanel() {
