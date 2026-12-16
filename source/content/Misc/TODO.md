@@ -19,6 +19,8 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 
 - [ ] **Read-aloud guild age:** I changed "older than the Thrune pact" to "born in the ashes of the civil war". Check [[The Lamplighter's Purpose]].
 - [ ] **Charles Logshure:** "declared dead for centuries", but the guild is about 85 years old. Change one of them in [[Charles Logshure]].
+- [ ] **War dates on the home page:** only Hedvend VI's death (8 Abadius 4726, PathfinderWiki) and Isger's independence (Lamashan 4726) are sourced. The other months in "State of the War" were picked to fit the order of events. Confirm or change them in `index.md`.
+- [ ] **When the war began:** the codex says Breachill and the war declaration were in 4725 ([[Hellfire Crisis]], [[Timeline]]). PathfinderWiki sources put Isger's call for aid and Breachill in 4726, after Hedvend's death, and Corentyn's page dates the war 4724–4726. Keep 4725, or move to canon?
 - [x] **Heartlands ruling house:** ruled directly by Queen Abrogail II (decided 4726 setup). (Hellcoast is governed by a crown-appointed paraduke from Belde.)
 
 ## Character approvals
