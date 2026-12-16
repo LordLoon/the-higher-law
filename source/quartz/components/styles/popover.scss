@@ -15,8 +15,8 @@
 }
 
 .popover {
-  z-index: 999;
-  position: absolute;
+  z-index: 2147483000;
+  position: fixed;
   overflow: visible;
   padding: 1rem;
 
@@ -75,8 +75,7 @@
   }
 }
 
-a:hover .popover,
-.popover:hover {
+.popover.active {
   animation: dropin 0.3s ease;
   animation-fill-mode: forwards;
   animation-delay: 0.2s;
