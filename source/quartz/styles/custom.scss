@@ -1849,6 +1849,9 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
   i.k-ally { border: 2px dashed #d6c49a; border-bottom: 0; height: 0.45rem; border-radius: 0; }
 }
 @keyframes thl-war-fade { to { opacity: 1; } }
+/* badge text sits above the texture layers, with a soft shadow for legibility */
+.thl-war-row a b, .thl-war-row a span { position: relative; z-index: 2; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85), 0 0 4px rgba(0, 0, 0, 0.6); }
+.thl-war-row a.s-revolt b, .thl-war-row a.s-revolt span { text-shadow: 0 1px 2px rgba(255, 245, 225, 0.9), 0 0 4px rgba(255, 245, 225, 0.7); }
 @keyframes thl-war-draw { to { stroke-dashoffset: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
