@@ -42,23 +42,23 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 <li style="--i:4"><span class="thl-war-ico">⚓</span><a href="./06-Factions/Guilds-and-Companies/Chelaxian-Navy"><b>Inner Sea</b> Andoren pirates assault the Chelish fleet and merchants.</a><time>Kuthona 4725</time></li>
 <li style="--i:5"><span class="thl-war-ico">⚑</span><a href="./08-History/Hellfire-Crisis"><b>Andoran</b> Eagle Knights enter Isger and battle Hellknights. War declared.</a><time>Neth 4725</time></li>
 </ul>
-<div class="thl-war-front">
+<div class="thl-war-front"><div class="thl-war-front-in">
 <p class="thl-war-side">The crown and its neighbors</p>
-<svg class="thl-war-allies" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M10 10 V2 H50 V10 M30 2 V10"/></svg>
-<div class="thl-war-row"><a style="--i:0" class="s-war" href="./05-Places/Cheliax/Cheliax" title="At war"><b>Cheliax</b><span>At war</span></a><a style="--i:1" class="s-war x-isolated" href="./06-Factions/Nations/Nidal" title="At war, isolated"><b>Nidal</b><span>At war</span></a><a style="--i:2" class="s-war x-isolated" href="./06-Factions/Nations/Molthune" title="At war, isolated"><b>Molthune</b><span>At war</span></a><a style="--i:3" class="s-neutral" href="./06-Factions/Nations/Ravounel" title="Neutral"><b>Ravounel</b><span>Neutral</span></a><a style="--i:4" class="s-neutral" href="./05-Places/Neighbors/Absalom" title="Neutral"><b>Absalom</b><span>Neutral</span></a></div>
-<svg class="thl-war-lines" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><line style="--i:0" x1="10" y1="0" x2="10" y2="10" pathLength="1"/><line style="--i:1" x1="10" y1="0" x2="30" y2="10" pathLength="1"/><line style="--i:2" x1="10" y1="0" x2="50" y2="10" pathLength="1"/><line style="--i:3" x1="30" y1="0" x2="70" y2="10" pathLength="1"/><line style="--i:4" x1="50" y1="0" x2="90" y2="10" pathLength="1"/></svg>
-<div class="thl-war-row"><a style="--i:5" class="s-revolt" href="./06-Factions/Nations/Isger" title="In revolt"><b>Isger</b><span>In revolt</span></a><a style="--i:6" class="s-war" href="./06-Factions/Nations/Andoran" title="At war"><b>Andoran</b><span>At war</span></a><a style="--i:9" class="s-revolt x-isolated" href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Outlaw)" title="In revolt, isolated"><b>Outlaw Scourge</b><span>In revolt</span></a><a style="--i:7" class="s-revolt x-isolated" href="./06-Factions/Nations/Nidal#atteran-ranches" title="In revolt, isolated"><b>Atteran Horselords</b><span>In revolt</span></a><a style="--i:8" class="s-war x-isolated" href="./06-Factions/Nations/Molthune#nirmathas" title="At war, isolated"><b>Nirmathas</b><span>At war</span></a></div>
-<svg class="thl-war-allies" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M10 0 V8 H30 V0"/></svg>
+<div class="thl-war-allies"><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M21.429 10 V2 H64.286 V10 M50.0 2 V10"/></svg></div>
+<div class="thl-war-row"><a style="--i:0;grid-column:2" class="s-war" href="./05-Places/Cheliax/Cheliax"><b>Cheliax</b><span>At war</span></a><a style="--i:1;grid-column:4" class="s-war" href="./06-Factions/Nations/Nidal"><b>Nidal</b><span>At war</span></a><a style="--i:2;grid-column:5" class="s-war" href="./06-Factions/Nations/Molthune"><b>Molthune</b><span>At war</span></a><a style="--i:3;grid-column:6" class="s-neutral" href="./06-Factions/Nations/Ravounel"><b>Ravounel</b><span>Neutral</span></a><a style="--i:4;grid-column:7" class="s-neutral" href="./05-Places/Neighbors/Absalom"><b>Absalom</b><span>Neutral</span></a></div>
+<svg class="thl-war-lines" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><line style="--i:0" x1="21.429" y1="0" x2="7.143" y2="10" pathLength="1"/><line style="--i:1" x1="21.429" y1="0" x2="21.429" y2="10" pathLength="1"/><line style="--i:2" x1="21.429" y1="0" x2="35.714" y2="10" pathLength="1"/><line style="--i:3" x1="50.0" y1="0" x2="50.0" y2="10" pathLength="1"/><line style="--i:4" x1="64.286" y1="0" x2="64.286" y2="10" pathLength="1"/></svg>
+<div class="thl-war-row"><a style="--i:5;grid-column:1" class="s-revolt" href="./06-Factions/Nations/Isger"><b>Isger</b><span>In revolt</span></a><a style="--i:6;grid-column:2" class="s-war" href="./06-Factions/Nations/Andoran"><b>Andoran</b><span>At war</span></a><a style="--i:7;grid-column:3" class="s-revolt" href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Outlaw)"><b>Outlaw Scourge</b><span>In revolt</span></a><a style="--i:8;grid-column:4" class="s-revolt" href="./06-Factions/Nations/Nidal#atteran-ranches"><b>Atteran Horselords</b><span>In revolt</span></a><a style="--i:9;grid-column:5" class="s-war" href="./06-Factions/Nations/Molthune#nirmathas"><b>Nirmathas</b><span>At war</span></a></div>
+<div class="thl-war-allies"><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M7.143 0 V8 H21.429 V0"/></svg><span class="thl-war-aid" style="left:7.143%" title="Andoran sends aid to Isger">▲</span></div>
 <p class="thl-war-side">Enemies and uprisings</p>
-</div>
+</div></div>
 <ul class="thl-war-legend" aria-label="Key">
 <li><i class="s-war"></i>At war</li>
 <li><i class="s-revolt"></i>In revolt</li>
-<li><i class="x-isolated"></i>Isolated</li>
 <li><i class="s-neutral"></i>Neutral</li>
 <li><i class="x-surrendered"></i>Surrendered</li>
 <li><i class="k-fight"></i>Fighting</li>
 <li><i class="k-ally"></i>Allied</li>
+<li><b class="k-aid">▲</b>Sending aid</li>
 </ul>
 </section>
 
