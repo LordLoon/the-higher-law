@@ -38,5 +38,9 @@ A nearly defunct order of assassin hunters, founded by King [[Gaspodar]] in desp
 
 With fewer than forty knights, it judged itself too small to matter and ignored Queen [[Abrogail Thrune II]]'s call to arms.
 
+## The crown's answer
+
+Thrune has not yet responded to the Scar's disloyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Scar](https://pathfinderwiki.com/wiki/Order_of_the_Scar). Where they differ, this codex is canon for The Higher Law.*

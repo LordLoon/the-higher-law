@@ -44,7 +44,11 @@ Cheliax's premier manhunters. The Order of the Chain holds that everyone has a p
 
 Under Lictor [[Uro Adom]], the order takes in prisoners from many nations in return for hefty annual payments. Since the [[Emancipation Edict]], its knights drag runaway conscripts back to the front, and it watches the Lamplighters' [[Corentyn Chapter]] for escapees.
 
-Queen [[Abrogail Thrune II]]'s call to arms split the order. About half broke away to serve the crown directly as the Order of the Manacle, which hunts Andoren soldiers. The rest insist the order stays apolitical and are struggling to re-establish themselves in [[Corentyn]].
+Queen [[Abrogail Thrune II]]'s call to arms split the order. About half broke away to serve the crown directly as the [[Order of the Manacle]], which hunts Andoren soldiers. The rest insist the order stays apolitical and are struggling to re-establish themselves in [[Corentyn]].
+
+## The crown's answer
+
+The half that answered the queen became the [[Order of the Manacle]]. Thrune has not yet responded to the Manacle's loyalty, or to the disloyalty of the knights who stayed in the Chain.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Chain](https://pathfinderwiki.com/wiki/Order_of_the_Chain). Where they differ, this codex is canon for The Higher Law.*

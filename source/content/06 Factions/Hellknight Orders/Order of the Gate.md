@@ -46,5 +46,9 @@ The Gate believes true order comes only when crime is stopped before it is commi
 
 It was among the first orders to answer Queen [[Abrogail Thrune II]]'s call to arms. House Thrune has funded its magical and extraplanar work for decades. It now gives Cheliax divination support and strikes at [[Ravounel]]'s agents near its citadel.
 
+## The crown's answer
+
+Thrune has not yet responded to the Gate's loyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Gate](https://pathfinderwiki.com/wiki/Order_of_the_Gate). Where they differ, this codex is canon for The Higher Law.*

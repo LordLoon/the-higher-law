@@ -48,5 +48,13 @@ The Order of the Scourge fights the lawlessness in mortal hearts with constant w
 
 In 4726 the order split. Queen [[Abrogail Thrune II]] raised Paralictor [[Ivo Elliendo]] to lead it, and he accepted. Lictor [[Toulon Vidoc]], who had led it for years, was declared an outlaw and has gone into hiding with many of his followers.
 
+The two halves now act as separate orders:
+- [[Order of the Scourge (Crown)]], under Elliendo, serves the queen.
+- [[Order of the Scourge (Outlaw)]], under Vidoc, refused her.
+
+## The crown's answer
+
+The queen rewarded Elliendo by raising him to lead the order, and punished Vidoc by declaring him an outlaw. Thrune has not yet responded further to either half.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Scourge](https://pathfinderwiki.com/wiki/Order_of_the_Scourge). Where they differ, this codex is canon for The Higher Law.*

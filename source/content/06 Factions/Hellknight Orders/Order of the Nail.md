@@ -41,5 +41,9 @@ One of the original Hellknight orders, now based at [[Citadel Vraid]] near [[Kor
 
 It refused to be used as a pawn when Queen [[Abrogail Thrune II]] claimed the Hellknight orders for her army.
 
+## The crown's answer
+
+Thrune has not yet responded to the Nail's disloyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Nail](https://pathfinderwiki.com/wiki/Order_of_the_Nail). Where they differ, this codex is canon for The Higher Law.*

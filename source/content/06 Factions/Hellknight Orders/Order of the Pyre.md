@@ -44,5 +44,9 @@ It operates from [[Citadel Krane]] near [[Ostenso]], the only citadel with its o
 
 It welcomed Queen [[Abrogail Thrune II]]'s call to arms as a chance to stamp out foreign faiths and enforce Chelish and Nidalese orthodoxy.
 
+## The crown's answer
+
+Thrune has not yet responded to the Pyre's loyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Pyre](https://pathfinderwiki.com/wiki/Order_of_the_Pyre). Where they differ, this codex is canon for The Higher Law.*

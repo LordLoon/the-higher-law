@@ -38,5 +38,9 @@ A secretive lesser order that preserves the true, unrevised history of [[Cheliax
 
 Founded by House Thrune, it joined the queen's army at once, to defend Cheliax against what it calls false histories.
 
+## The crown's answer
+
+Thrune has not yet responded to the Glyph's loyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Glyph](https://pathfinderwiki.com/wiki/Order_of_the_Glyph). Where they differ, this codex is canon for The Higher Law.*

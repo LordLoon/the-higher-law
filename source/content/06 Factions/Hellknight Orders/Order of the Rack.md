@@ -46,5 +46,9 @@ Every three months the Rack delivers the new official edition of Chelish history
 
 The Rack occupied the Isgeri town of [[Breachill]] in 4725 and executed General [[Reginald Cormoth]], the act that started the [[Hellfire Crisis]].
 
+## The crown's answer
+
+Thrune has not yet responded to the Rack's loyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Rack](https://pathfinderwiki.com/wiki/Order_of_the_Rack). Where they differ, this codex is canon for The Higher Law.*

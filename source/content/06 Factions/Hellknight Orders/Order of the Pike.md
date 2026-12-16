@@ -41,5 +41,9 @@ A minor order of monster hunters. It was founded before the [[Chelaxian Civil Wa
 
 It ignored Queen [[Abrogail Thrune II]]'s call to arms and keeps to strict neutrality and its monster-hunting mandate.
 
+## The crown's answer
+
+Thrune has not yet responded to the Pike's disloyalty.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Pike](https://pathfinderwiki.com/wiki/Order_of_the_Pike). Where they differ, this codex is canon for The Higher Law.*

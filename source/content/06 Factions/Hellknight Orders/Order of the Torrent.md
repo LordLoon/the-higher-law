@@ -40,5 +40,9 @@ A small order of once-nomadic Hellknights who hunt kidnappers and rescue their v
 
 During Kintargo's rebellion, [[Barzillai Thrune]] outlawed the order, looted its citadel and put the [[Order of the Rack]] in its place. Free [[Ravounel]] evicted the Rack and gave the Torrent a new home in Castle Kintargo. It rejected Queen [[Abrogail Thrune II]]'s call to arms outright.
 
+## The crown's answer
+
+The order was outlawed in Kintargo in 4715, long before the call to arms. Thrune has not yet responded to its latest refusal.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Torrent](https://pathfinderwiki.com/wiki/Order_of_the_Torrent). Where they differ, this codex is canon for The Higher Law.*

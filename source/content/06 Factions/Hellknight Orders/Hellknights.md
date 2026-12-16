@@ -61,8 +61,8 @@ When the [[Eagle Knights]] intervened in [[Isger]], Queen [[Abrogail Thrune II]]
 - The [[Order of the Glyph]], a Thrune creation, joined the army at once.
 
 **Schism**
-- The [[Order of the Chain]] split in half. Its loyalists became the Order of the Manacle; the rest cling to neutrality in [[Corentyn]].
-- The [[Order of the Scourge]] split: Paralictor [[Ivo Elliendo]] leads the queen's faction, while Lictor [[Toulon Vidoc]] has been declared an outlaw.
+- The [[Order of the Chain]] split in half. Its loyalists became the [[Order of the Manacle]]; the rest cling to neutrality in [[Corentyn]].
+- The [[Order of the Scourge]] split: Paralictor [[Ivo Elliendo]] leads the queen's [[Order of the Scourge (Crown)|Crown Scourge]], while Lictor [[Toulon Vidoc]] leads the [[Order of the Scourge (Outlaw)|Outlaw Scourge]] in hiding.
 
 **Refused**
 - The [[Order of the Nail]] refused to be used as a pawn.
