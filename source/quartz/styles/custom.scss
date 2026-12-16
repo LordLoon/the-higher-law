@@ -1930,3 +1930,6 @@ table.thl-ho {
   th, td { white-space: nowrap; overflow-wrap: normal; word-break: normal; padding-left: 0.5rem; padding-right: 0.5rem; }
 }
 table.thl-ho.thl-ho-boxed tbody.thl-schism td:first-child { padding-left: 0.5rem; }
+/* the Hellknights page's long Focus column may wrap */
+table.thl-ho td:last-child:not(:nth-child(-n+2)) { white-space: normal; }
+table.thl-ho.thl-ho-boxed:has(th:last-child:is(:nth-child(3))) td:nth-child(3) { white-space: normal; }
