@@ -46,7 +46,6 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 <ul class="thl-war-legend" aria-label="Key">
 <li><i class="s-war"></i>At war</li>
 <li><i class="s-revolt"></i>In revolt</li>
-<li><i class="s-neutral"></i>Neutral</li>
 <li><i class="x-surrendered"></i>Surrendered</li>
 <li><i class="k-fight"></i>Fighting</li>
 <li><i class="k-ally"></i>Allied</li>
