@@ -11,7 +11,7 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 - [ ] **Portraits (item 7):** set the four portraits in your Drive folder back to Restricted, then save copies into the vault's `assets` folder.
 - [ ] **Fourth character:** still open.
 - [ ] **Astoria Degurachaff:** ancestry and class still open.
-- [ ] **Kantaria's governor (item 4):** who governs for House Narikopolus in 4726? The site says it is not publicly known.
+- [x] **Kantaria's governor (item 4):** decided. See the GM note in `private/` (kept out of the site and GitHub). The site still says it is not publicly known.
 - [ ] **Oppian Nevilindor:** port him (status unknown), or leave him out? He is the only Kantaria resident PathfinderWiki lists for 4715–4716.
 - [ ] **Citadel Dinyar (item 10):** who holds it now? The site says unknown.
 
@@ -44,7 +44,11 @@ Each character page stays hidden until its player approves the public bio. Then 
 
 These pages are thin because the codex is the only source. Send notes and Claude will write them up.
 
-- [ ] **[[Order of the Yoke]] and [[Citadel Vadum]]:** who leads the order now? What does Vadum look like? Is [[Magnus Brightburn]] alive?
+- [x] **[[Order of the Yoke]]:** led by [[Severin Narikopolus]] since about 4723; [[Magnus Brightburn]] is dead and buried at Vadum. Secrets are in the GM note in `private/`.
+- [ ] **[[Citadel Vadum]]:** what does it look like, beyond the founder's tomb?
+- [ ] **Decimus Brightburn:** his fate is still to be played at the table. Keep him off the site until then.
+- [ ] **Magnus's death:** the cause is unknown. Decide it if it ever matters.
+- [ ] Add [[Severin Narikopolus]] portrait (art).
 - [ ] **[[Promise of the Unyielding]]:** what do Yoke members know of the saint?
 - [ ] **[[Guy Beaumont]] and the [[Mother Chapter]]:** any detail on the chapterhouse, its people or its politics.
 - [ ] **[[Vesper Voidwhisper]]:** the name of her knightly order, and where it is.

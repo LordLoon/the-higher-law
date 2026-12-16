@@ -42,7 +42,7 @@ description: "The noble house that rules the Archduchy of Menador from Kantaria,
 
 The noble house that rules the [[Archduchy of Menador]] from [[Kantaria]], as it has since the 3800s AR. It was loyal to [[House Thrune]] in the [[Chelaxian Civil War|civil war]].
 
-The house is famous for its archers, who start training on powerful bows as early as age six.
+The house is famous for its archers, who start training on powerful bows as early as age six. Its third son, [[Severin Narikopolus]], is lictor of the [[Order of the Yoke]].
 
 It was a Narikopolus patriarch, heirless and away, whose absence let [[Iomedae]] rule Kantaria for a year and a day in 3830–3831 AR.
 

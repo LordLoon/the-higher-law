@@ -7,7 +7,7 @@ region: "Archduchy of Menador"
 location: ""
 factions: ["[[Order of the Yoke]]"]
 connections: []
-status: "unknown"
+status: "dead"
 knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 profession: "Hellknight, founder of the Order of the Yoke"
-description: "A veteran of the Mendevian Crusades who founded the Order of the Yoke from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers."
+description: "A veteran of the Mendevian Crusades who founded the Order of the Yoke and led it for more than eighty years."
 ---
 
 > [!infobox] Magnus Brightburn
@@ -29,8 +29,14 @@ description: "A veteran of the Mendevian Crusades who founded the Order of the Y
 > | **Type** | person |
 > | **Region** | Archduchy of Menador |
 > | **Factions** | [[Order of the Yoke]] |
-> | **Status** | unknown |
+> | **Status** | Dead (about 4723) |
 > | **Knowledge** | regional |
 > | **Profession** | Hellknight, founder of the Order of the Yoke |
 
 A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers.
+
+He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] would rule, and had no wish to fight it. In 4640 he took a Hellknight charter from the new crown and accepted [[Asmodeus]] among his order's five gods as its price. He hated demons above all things, and thought devils fair allies against them. He named the order after a word in the last letter his brother sent him.
+
+He led the Yoke for more than eighty years, long past any natural span. He died about 4723, and how is not known. He lies in a tomb beneath [[Citadel Vadum]], where each new lictor goes to claim his sword, the Yoke of Man. His successor is [[Severin Narikopolus]].
+
+> *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*

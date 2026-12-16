@@ -34,4 +34,8 @@ description: "The fortress of the Order of the Yoke, in Menador, a day's ride fr
 > | **Place type** | Hellknight citadel |
 > | **Travel from Kantaria** | A day's ride |
 
-The fortress of the [[Order of the Yoke]], in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
+The fortress of the [[Order of the Yoke]], in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]]. The order raised it after [[Magnus Brightburn]] took its charter in 4640.
+
+## The founder's tomb
+
+Magnus lies in a tomb beneath the citadel. A new lictor goes down into it alone to claim the order's relic, the sword called the Yoke of Man. Only Lictor [[Severin Narikopolus]] has done so.
