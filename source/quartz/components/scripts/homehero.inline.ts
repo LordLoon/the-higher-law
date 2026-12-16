@@ -175,17 +175,32 @@ document.addEventListener("nav", () => {
 })
 
 // ---------------------------------------------------------------------
-// Your Journey So Far: builds an interactive map and timeline from the
-// two markdown tables on the page ("Places on the map", "The journey"),
-// so the journey is extended by editing the tables in Obsidian.
+// Your Journey So Far: a full-width, zoomable, pannable vector map built
+// from the two markdown tables on the page ("Places on the map", "The
+// journey"), so the journey is extended by editing the tables in Obsidian.
 // ---------------------------------------------------------------------
-document.addEventListener("nav", () => {
+document.addEventListener("nav", async () => {
   const host = document.querySelector<HTMLElement>("[data-journey]")
   if (!host) return
   const article = host.closest("article") ?? document.body
   const SVGNS = "http://www.w3.org/2000/svg"
+  const MAP_W = 1000
+  const MAP_H = 700
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  const cleanups: (() => void)[] = []
+  const on = <K extends keyof HTMLElementEventMap>(
+    el: EventTarget,
+    type: K | string,
+    fn: (e: any) => void,
+    opts?: AddEventListenerOptions,
+  ) => {
+    el.addEventListener(type, fn, opts)
+    cleanups.push(() => el.removeEventListener(type, fn, opts))
+  }
+  window.addCleanup(() => cleanups.forEach((f) => f()))
 
-  const tableAfter = (id: string): { head: HTMLElement; nodes: HTMLElement[]; table: HTMLTableElement } | null => {
+  // ---- read the tables -------------------------------------------------
+  const tableAfter = (id: string) => {
     const head = article.querySelector<HTMLElement>(`h2#${id}`)
     if (!head) return null
     const nodes: HTMLElement[] = [head]
@@ -205,17 +220,13 @@ document.addEventListener("nav", () => {
   const eventsT = tableAfter("the-journey")
   if (!placesT || !eventsT) return
 
-  type Place = { name: string; x: number; y: number; link: string }
+  type Place = { key: string; name: string; x: number; y: number; link: string }
   const places = new Map<string, Place>()
   for (const c of rows(placesT.table)) {
     if (c.length < 3) continue
     const name = c[0].textContent!.trim()
-    places.set(name.toLowerCase(), {
-      name,
-      x: Number(c[1].textContent),
-      y: Number(c[2].textContent),
-      link: c[3]?.innerHTML ?? "",
-    })
+    const key = name.toLowerCase()
+    places.set(key, { key, name, x: Number(c[1].textContent), y: Number(c[2].textContent), link: c[3]?.innerHTML ?? "" })
   }
   type Ev = { i: number; date: string; text: string; place: string; who: string; links: string }
   const events: Ev[] = rows(eventsT.table)
@@ -228,38 +239,60 @@ document.addEventListener("nav", () => {
       who: c[3].textContent!.trim(),
       links: c[4]?.innerHTML ?? "",
     }))
+  ;[...placesT.nodes, ...eventsT.nodes].forEach((n) => n.classList.add("thl-journey-data"))
 
-  // Hide the raw tables behind a toggle; they stay the source of truth.
-  const data = [...placesT.nodes, ...eventsT.nodes]
-  data.forEach((n) => n.classList.add("thl-journey-data"))
-
-  const palette = ["#c0472f", "#3d7ca8", "#7a9a3d", "#9c5fb8", "#2f9c8c"]
+  const palette = ["#c0472f", "#3d7ca8", "#6f9a2d", "#9c5fb8", "#2f9c8c"]
   const partyColor = "#e0a64e"
-  const people = Array.from(new Set(events.map((e) => e.who).filter((w) => w.toLowerCase() !== "party")))
-  const colorOf = (w: string) => (w.toLowerCase() === "party" ? partyColor : palette[people.indexOf(w) % palette.length])
+  const isParty = (w: string) => w.toLowerCase() === "party"
+  const people = Array.from(new Set(events.map((e) => e.who).filter((w) => !isParty(w))))
+  const colorOf = (w: string) => (isParty(w) ? partyColor : palette[people.indexOf(w) % palette.length])
+  const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]!)
 
+  // ---- build the stage ------------------------------------------------
   host.innerHTML = ""
-  const frame = document.createElement("div")
-  frame.className = "thl-journey-frame"
-  const svg = document.createElementNS(SVGNS, "svg")
-  svg.setAttribute("viewBox", "0 0 1000 700")
+  const stage = document.createElement("div")
+  stage.className = "thl-jmap"
+  stage.tabIndex = 0
+  stage.setAttribute("aria-label", "Map of the party's journey. Drag to pan, scroll or pinch to zoom.")
+
+  const svg = document.createElementNS(SVGNS, "svg") as SVGSVGElement
+  svg.setAttribute("class", "thl-jmap-svg")
   svg.setAttribute("role", "img")
   svg.setAttribute("aria-label", "Map of the party's journey")
-  const img = document.createElementNS(SVGNS, "image")
-  img.setAttribute("href", host.dataset.map ?? "")
-  img.setAttribute("width", "1000")
-  img.setAttribute("height", "700")
-  svg.appendChild(img)
+  svg.setAttribute("preserveAspectRatio", "xMidYMid meet")
+  svg.setAttribute("viewBox", `0 0 ${MAP_W} ${MAP_H}`)
+
+  // Inline the base map so it stays sharp at every zoom level.
+  const base = document.createElementNS(SVGNS, "g")
+  base.setAttribute("id", "thl-jmap-base")
+  svg.appendChild(base)
+  try {
+    const res = await fetch(host.dataset.map ?? "")
+    const doc = new DOMParser().parseFromString(await res.text(), "image/svg+xml")
+    const root = doc.documentElement
+    for (const attr of ["font-family"]) {
+      const v = root.getAttribute(attr)
+      if (v) base.setAttribute(attr, v)
+    }
+    Array.from(root.childNodes).forEach((n) => base.appendChild(document.importNode(n, true)))
+  } catch {
+    const img = document.createElementNS(SVGNS, "image")
+    img.setAttribute("href", host.dataset.map ?? "")
+    img.setAttribute("width", String(MAP_W))
+    img.setAttribute("height", String(MAP_H))
+    base.appendChild(img)
+  }
+  if (!host.isConnected) return
 
   // Trails: each character's events plus the party's, in order.
+  const trailLayer = document.createElementNS(SVGNS, "g")
   const trails = [...people, "Party"]
   for (const w of trails) {
     const seq = events
-      .filter((e) => e.who === w || e.who.toLowerCase() === "party")
+      .filter((e) => e.who === w || isParty(e.who))
       .map((e) => places.get(e.place.toLowerCase()))
       .filter((p): p is Place => !!p)
       .filter((p, k, a) => k === 0 || a[k - 1] !== p)
-    if (w === "Party" && seq.length < 2) continue
     if (seq.length < 2) continue
     let d = `M${seq[0].x} ${seq[0].y}`
     for (let k = 1; k < seq.length; k++) {
@@ -268,107 +301,430 @@ document.addEventListener("nav", () => {
       const my = (a.y + b.y) / 2 - (b.x - a.x) * 0.18
       d += ` Q${mx} ${my} ${b.x} ${b.y}`
     }
-    const path = document.createElementNS(SVGNS, "path")
-    path.setAttribute("d", d)
-    path.setAttribute("class", "thl-trail")
-    path.setAttribute("stroke", colorOf(w))
-    path.dataset.who = w
-    svg.appendChild(path)
+    for (const cls of ["thl-trail-halo", "thl-trail"]) {
+      const path = document.createElementNS(SVGNS, "path")
+      path.setAttribute("d", d)
+      path.setAttribute("class", cls)
+      if (cls === "thl-trail") path.setAttribute("stroke", colorOf(w))
+      trailLayer.appendChild(path)
+    }
   }
+  svg.appendChild(trailLayer)
 
-  // Markers, one per place with events.
+  // Markers: one per place. Places with no events yet are drawn faintly.
   const byPlace = new Map<string, Ev[]>()
   events.forEach((e) => {
     const k = e.place.toLowerCase()
     if (!byPlace.has(k)) byPlace.set(k, [])
     byPlace.get(k)!.push(e)
   })
+  const markerLayer = document.createElementNS(SVGNS, "g")
   const markers = new Map<string, SVGGElement>()
-  for (const [k, evs] of byPlace) {
-    const p = places.get(k)
-    if (!p) continue
+  for (const p of places.values()) {
+    const evs = byPlace.get(p.key) ?? []
+    const party = evs.some((e) => isParty(e.who))
+    const color = evs.length ? colorOf(evs[evs.length - 1].who) : "#7a6a55"
     const g = document.createElementNS(SVGNS, "g") as SVGGElement
-    g.setAttribute("class", "thl-marker")
-    g.setAttribute("transform", `translate(${p.x} ${p.y})`)
+    g.setAttribute("class", `thl-jmarker${evs.length ? "" : " empty"}${party ? " party" : ""}`)
     g.setAttribute("tabindex", "0")
-    const party = evs.some((e) => e.who.toLowerCase() === "party")
-    const ring = document.createElementNS(SVGNS, "circle")
-    ring.setAttribute("r", party ? "16" : "12")
-    ring.setAttribute("class", "thl-marker-ring")
-    ring.setAttribute("stroke", colorOf(evs[evs.length - 1].who))
-    const dot = document.createElementNS(SVGNS, "circle")
-    dot.setAttribute("r", party ? "11" : "8")
-    dot.setAttribute("fill", colorOf(evs[evs.length - 1].who))
-    const num = document.createElementNS(SVGNS, "text")
-    num.setAttribute("text-anchor", "middle")
-    num.setAttribute("dy", "4")
-    num.setAttribute("class", "thl-marker-num")
-    num.textContent = evs.map((e) => e.i + 1).join(",")
-    const label = document.createElementNS(SVGNS, "text")
-    label.setAttribute("text-anchor", "middle")
-    label.setAttribute("y", party ? "32" : "27")
-    label.setAttribute("class", "thl-marker-label")
-    label.textContent = p.name
-    g.append(ring, dot, num, label)
-    g.addEventListener("click", () => select(k))
-    g.addEventListener("keydown", (ev) => {
-      if ((ev as KeyboardEvent).key === "Enter") select(k)
+    g.setAttribute("role", "button")
+    g.setAttribute("aria-label", `${p.name}: ${evs.length} event${evs.length === 1 ? "" : "s"}`)
+    g.style.setProperty("--c", color)
+    const inner = document.createElementNS(SVGNS, "g")
+    inner.setAttribute("class", "thl-jmarker-in")
+    const r = party ? 13 : 10
+    inner.innerHTML =
+      `<circle class="thl-jmarker-pulse" cy="${-r * 2.1}" r="${r + 4}"/>` +
+      `<path class="thl-jmarker-pin" d="M0 ${r * 2.1} C${-r * 0.5} ${r * 1.2} ${-r} ${r * 0.6} ${-r} 0 A${r} ${r} 0 1 1 ${r} 0 C${r} ${r * 0.6} ${r * 0.5} ${r * 1.2} 0 ${r * 2.1} Z" transform="translate(0 ${-r * 2.1})"/>` +
+      `<text class="thl-jmarker-num" y="${-r * 2.1 + 4}">${evs.length ? evs.map((e) => e.i + 1).join(",") : "·"}</text>` +
+      `<text class="thl-jmarker-label" y="${14}">${esc(p.name)}</text>`
+    g.appendChild(inner)
+    markerLayer.appendChild(g)
+    markers.set(p.key, g)
+    on(g, "click", (ev: MouseEvent) => {
+      ev.stopPropagation()
+      select(p.key, true)
     })
-    svg.appendChild(g)
-    markers.set(k, g)
+    on(g, "keydown", (ev: KeyboardEvent) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault()
+        select(p.key, true)
+      }
+    })
   }
-  frame.appendChild(svg)
+  svg.appendChild(markerLayer)
+  stage.appendChild(svg)
 
-  const legend = document.createElement("div")
-  legend.className = "thl-journey-legend"
-  legend.innerHTML = trails
-    .map((w) => `<span><i style="background:${colorOf(w)}"></i>${w === "Party" ? "The party" : w}</span>`)
-    .join("")
-  const panel = document.createElement("div")
-  panel.className = "thl-journey-panel"
+  // ---- overlays --------------------------------------------------------
+  const ui = document.createElement("div")
+  ui.className = "thl-jmap-ui"
+  ui.innerHTML = `
+    <div class="thl-jmap-title"><span class="thl-jmap-kicker">The Lamplighters of Kantaria</span><b>Your Journey So Far</b>
+      <div class="thl-jmap-legend">${trails
+        .map((w) => `<span><i style="background:${colorOf(w)}"></i>${isParty(w) ? "The party" : esc(w)}</span>`)
+        .join("")}</div></div>
+    <div class="thl-jmap-tools" role="toolbar" aria-label="Map controls">
+      <button type="button" data-act="in" aria-label="Zoom in" title="Zoom in">+</button>
+      <button type="button" data-act="out" aria-label="Zoom out" title="Zoom out">−</button>
+      <button type="button" data-act="reset" aria-label="Show the whole map" title="Show the whole map">⌂</button>
+      <button type="button" data-act="full" aria-label="Full screen" title="Full screen">⛶</button>
+    </div>
+    <div class="thl-jmap-mini" aria-hidden="true"></div>
+    <div class="thl-jmap-panel" hidden></div>
+    <div class="thl-jmap-hint" aria-hidden="true">Hold Ctrl and scroll to zoom</div>
+    <div class="thl-jmap-dock">
+      <button type="button" class="thl-jmap-dock-toggle" aria-expanded="true">Timeline</button>
+      <ol class="thl-jtl"></ol>
+    </div>`
+  stage.appendChild(ui)
+  host.appendChild(stage)
 
-  const tl = document.createElement("ol")
-  tl.className = "thl-tl"
+  const panel = ui.querySelector<HTMLElement>(".thl-jmap-panel")!
+  const hint = ui.querySelector<HTMLElement>(".thl-jmap-hint")!
+  const tl = ui.querySelector<HTMLOListElement>(".thl-jtl")!
+  const dock = ui.querySelector<HTMLElement>(".thl-jmap-dock")!
+  const dockToggle = ui.querySelector<HTMLButtonElement>(".thl-jmap-dock-toggle")!
+  const fullBtn = ui.querySelector<HTMLButtonElement>('[data-act="full"]')!
+
+  // Minimap: a second view of the same base map, with the viewport drawn on it.
+  const mini = ui.querySelector<HTMLElement>(".thl-jmap-mini")!
+  const miniSvg = document.createElementNS(SVGNS, "svg")
+  miniSvg.setAttribute("viewBox", `0 0 ${MAP_W} ${MAP_H}`)
+  miniSvg.innerHTML = `<use href="#thl-jmap-base"/><rect class="thl-jmap-view" x="0" y="0" width="${MAP_W}" height="${MAP_H}"/>`
+  mini.appendChild(miniSvg)
+  const viewRect = miniSvg.querySelector("rect")!
+
+  // Timeline cards.
   const cards = events.map((e) => {
     const li = document.createElement("li")
-    li.className = "thl-tl-item"
+    li.className = "thl-jtl-item"
+    li.tabIndex = 0
     li.style.setProperty("--who", colorOf(e.who))
-    li.innerHTML = `<span class="thl-tl-num">${e.i + 1}</span><span class="thl-tl-date">${e.date}</span><span class="thl-tl-text">${e.text}</span><span class="thl-tl-who">${e.who}</span>${e.links ? `<span class="thl-tl-links">${e.links}</span>` : ""}`
-    li.addEventListener("click", (ev) => {
-      if ((ev.target as HTMLElement).closest("a")) return
-      select(e.place.toLowerCase())
+    li.innerHTML = `<span class="thl-jtl-num">${e.i + 1}</span><span class="thl-jtl-date">${esc(e.date)}</span><span class="thl-jtl-text">${esc(e.text)}</span><span class="thl-jtl-who">${esc(e.who)}</span>`
+    const go = () => select(e.place.toLowerCase(), true)
+    on(li, "click", go)
+    on(li, "keydown", (ev: KeyboardEvent) => {
+      if (ev.key === "Enter") go()
     })
     tl.appendChild(li)
     return li
   })
+  on(dockToggle, "click", () => {
+    const open = !dock.classList.toggle("closed")
+    dockToggle.setAttribute("aria-expanded", String(open))
+  })
 
-  function select(k: string) {
-    markers.forEach((g, key) => g.classList.toggle("active", key === k))
-    cards.forEach((c, n) => c.classList.toggle("active", events[n].place.toLowerCase() === k))
-    const p = places.get(k)
-    const evs = byPlace.get(k) ?? []
-    panel.innerHTML = `<div class="thl-panel-place">${p?.link || p?.name || ""}</div>` +
-      evs.map((e) => `<div class="thl-panel-ev"><b>${e.date}</b> · ${e.text}${e.links ? ` <span class="thl-tl-links">${e.links}</span>` : ""}</div>`).join("")
-    cards.find((c) => c.classList.contains("active"))?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" })
-  }
-
+  // Data toggle under the map.
   const toggle = document.createElement("button")
   toggle.type = "button"
   toggle.className = "thl-btn thl-journey-toggle"
   toggle.textContent = "Show the record"
-  const onToggle = () => {
+  on(toggle, "click", () => {
     const shown = article.classList.toggle("thl-journey-show-data")
     toggle.textContent = shown ? "Hide the record" : "Show the record"
-  }
-  toggle.addEventListener("click", onToggle)
+  })
+  host.appendChild(toggle)
 
-  const tlHead = document.createElement("h2")
-  tlHead.className = "thl-tl-head"
-  tlHead.textContent = "Timeline"
-  host.append(frame, legend, panel, tlHead, tl, toggle)
+  // ---- camera ----------------------------------------------------------
+  // k = screen pixels per map unit; (cx, cy) = map point at the stage centre.
+  let cw = 1, ch = 1, kFit = 1
+  const cam = { cx: MAP_W / 2, cy: MAP_H / 2, k: 1 }
+  const goal = { cx: MAP_W / 2, cy: MAP_H / 2, k: 1 }
+  let raf = 0
+  let fly: { from: typeof cam; to: typeof cam; t0: number; dur: number } | null = null
+
+  const kMin = () => kFit
+  const kMax = () => Math.max(kFit * 9, 4)
+  const clampK = (k: number) => Math.min(kMax(), Math.max(kMin(), k))
+  function clampC(c: typeof cam) {
+    const w = cw / c.k, h = ch / c.k
+    const pad = 40
+    c.cx = w >= MAP_W ? MAP_W / 2 : Math.min(MAP_W - w / 2 + pad, Math.max(w / 2 - pad, c.cx))
+    c.cy = h >= MAP_H ? MAP_H / 2 : Math.min(MAP_H - h / 2 + pad, Math.max(h / 2 - pad, c.cy))
+    return c
+  }
+  function render() {
+    const w = cw / cam.k, h = ch / cam.k
+    const x = cam.cx - w / 2, y = cam.cy - h / 2
+    svg.setAttribute("viewBox", `${x} ${y} ${w} ${h}`)
+    // Keep markers and trails the same size on screen at every zoom.
+    const s = 1 / cam.k
+    svg.style.setProperty("--s", String(s))
+    markers.forEach((g, key) => {
+      const p = places.get(key)!
+      g.setAttribute("transform", `translate(${p.x} ${p.y}) scale(${s})`)
+    })
+    viewRect.setAttribute("x", String(Math.max(0, x)))
+    viewRect.setAttribute("y", String(Math.max(0, y)))
+    viewRect.setAttribute("width", String(Math.min(MAP_W, x + w) - Math.max(0, x)))
+    viewRect.setAttribute("height", String(Math.min(MAP_H, y + h) - Math.max(0, y)))
+    stage.classList.toggle("zoomed", cam.k > kFit * 1.05)
+  }
+  function tick(now: number) {
+    raf = 0
+    if (fly) {
+      const t = Math.min(1, (now - fly.t0) / fly.dur)
+      const e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
+      const lk = Math.log(fly.from.k) + (Math.log(fly.to.k) - Math.log(fly.from.k)) * e
+      cam.k = Math.exp(lk)
+      cam.cx = fly.from.cx + (fly.to.cx - fly.from.cx) * e
+      cam.cy = fly.from.cy + (fly.to.cy - fly.from.cy) * e
+      if (t >= 1) {
+        Object.assign(goal, fly.to)
+        fly = null
+      }
+    } else {
+      const a = reduceMotion ? 1 : 0.22
+      cam.k = Math.exp(Math.log(cam.k) + (Math.log(goal.k) - Math.log(cam.k)) * a)
+      cam.cx += (goal.cx - cam.cx) * a
+      cam.cy += (goal.cy - cam.cy) * a
+    }
+    render()
+    const settled = !fly && Math.abs(cam.k - goal.k) < goal.k * 1e-3 && Math.abs(cam.cx - goal.cx) < 0.05 && Math.abs(cam.cy - goal.cy) < 0.05
+    if (!settled) raf = requestAnimationFrame(tick)
+    else Object.assign(cam, goal), render()
+  }
+  const kick = () => {
+    if (!raf) raf = requestAnimationFrame(tick)
+  }
+  const setGoal = (g: Partial<typeof cam>, instant = false) => {
+    fly = null
+    Object.assign(goal, g)
+    goal.k = clampK(goal.k)
+    clampC(goal)
+    if (instant) Object.assign(cam, goal), render()
+    else kick()
+  }
+  function flyTo(cx: number, cy: number, k: number) {
+    const to = clampC({ cx, cy, k: clampK(k) })
+    if (reduceMotion) return setGoal(to, true)
+    const dist = Math.hypot(to.cx - cam.cx, to.cy - cam.cy) * cam.k
+    fly = { from: { ...cam }, to, t0: performance.now(), dur: Math.min(1400, 500 + dist * 0.6) }
+    kick()
+  }
+  function zoomAt(px: number, py: number, factor: number) {
+    const base = fly ? cam : goal
+    fly = null
+    const k2 = clampK(base.k * factor)
+    const mx = base.cx + (px - cw / 2) / base.k
+    const my = base.cy + (py - ch / 2) / base.k
+    setGoal({ k: k2, cx: mx - (px - cw / 2) / k2, cy: my - (py - ch / 2) / k2 })
+  }
+  function measure(first = false) {
+    const r = stage.getBoundingClientRect()
+    const oldFit = kFit
+    cw = Math.max(1, r.width)
+    ch = Math.max(1, r.height)
+    kFit = Math.min(cw / MAP_W, ch / MAP_H)
+    if (first) {
+      Object.assign(cam, { cx: MAP_W / 2, cy: MAP_H / 2, k: kFit })
+      Object.assign(goal, cam)
+    } else {
+      const ratio = kFit / oldFit
+      cam.k = clampK(cam.k * ratio)
+      goal.k = clampK(goal.k * ratio)
+      clampC(cam)
+      clampC(goal)
+    }
+    render()
+  }
+  measure(true)
+  const ro = new ResizeObserver(() => measure())
+  ro.observe(stage)
+  cleanups.push(() => ro.disconnect())
+  cleanups.push(() => raf && cancelAnimationFrame(raf))
+
+  // ---- input -----------------------------------------------------------
+  const isFull = () => document.fullscreenElement === stage || stage.classList.contains("full")
+  let hintTimer = 0
+  on(
+    stage,
+    "wheel",
+    (e: WheelEvent) => {
+      if ((e.target as HTMLElement).closest(".thl-jmap-dock, .thl-jmap-panel")) return
+      if (!isFull() && !e.ctrlKey && !e.metaKey) {
+        hint.classList.add("show")
+        clearTimeout(hintTimer)
+        hintTimer = window.setTimeout(() => hint.classList.remove("show"), 1200)
+        return
+      }
+      e.preventDefault()
+      const r = stage.getBoundingClientRect()
+      const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY
+      zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-dy * 0.0022))
+    },
+    { passive: false },
+  )
+
+  const pts = new Map<number, { x: number; y: number }>()
+  let pinch: { d: number; k: number; mx: number; my: number } | null = null
+  let dragged = false
+  let vel = { x: 0, y: 0, t: 0 }
+  on(svg, "pointerdown", (e: PointerEvent) => {
+    if (e.button !== 0) return
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    dragged = false
+    fly = null
+    Object.assign(goal, cam)
+    vel = { x: 0, y: 0, t: performance.now() }
+    if (pts.size === 2) {
+      const [a, b] = [...pts.values()]
+      const r = stage.getBoundingClientRect()
+      pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), k: cam.k, mx: (a.x + b.x) / 2 - r.left, my: (a.y + b.y) / 2 - r.top }
+    }
+    stage.classList.add("grabbing")
+  })
+  on(svg, "pointermove", (e: PointerEvent) => {
+    const prev = pts.get(e.pointerId)
+    if (!prev) return
+    const cur = { x: e.clientX, y: e.clientY }
+    pts.set(e.pointerId, cur)
+    if (pinch && pts.size === 2) {
+      const [a, b] = [...pts.values()]
+      const d = Math.hypot(a.x - b.x, a.y - b.y)
+      const k2 = clampK((pinch.k * d) / pinch.d)
+      zoomAt(pinch.mx, pinch.my, k2 / goal.k)
+      dragged = true
+      return
+    }
+    const dx = cur.x - prev.x, dy = cur.y - prev.y
+    if (!dragged && Math.abs(dx) + Math.abs(dy) > 2) {
+      dragged = true
+      // Capture only once a drag starts, so plain clicks still reach markers.
+      if (!svg.hasPointerCapture(e.pointerId)) svg.setPointerCapture(e.pointerId)
+    }
+    const now = performance.now()
+    const dt = Math.max(1, now - vel.t)
+    vel = { x: (dx / dt) * 16, y: (dy / dt) * 16, t: now }
+    goal.cx -= dx / cam.k
+    goal.cy -= dy / cam.k
+    clampC(goal)
+    Object.assign(cam, goal)
+    render()
+  })
+  const end = (e: PointerEvent) => {
+    if (!pts.has(e.pointerId)) return
+    pts.delete(e.pointerId)
+    if (pts.size < 2) pinch = null
+    if (pts.size === 0) {
+      stage.classList.remove("grabbing")
+      // A little inertia after a fling.
+      if (!reduceMotion && performance.now() - vel.t < 80 && Math.hypot(vel.x, vel.y) > 2) {
+        setGoal({ cx: goal.cx - (vel.x * 6) / cam.k, cy: goal.cy - (vel.y * 6) / cam.k })
+      }
+    }
+  }
+  on(svg, "pointerup", end)
+  on(svg, "pointercancel", end)
+  on(svg, "click", (e: MouseEvent) => {
+    if (dragged) e.stopPropagation()
+  }, { capture: true })
+  on(svg, "dblclick", (e: MouseEvent) => {
+    const r = stage.getBoundingClientRect()
+    zoomAt(e.clientX - r.left, e.clientY - r.top, e.shiftKey ? 0.5 : 2)
+  })
+
+  on(stage, "keydown", (e: KeyboardEvent) => {
+    if ((e.target as HTMLElement).closest("a, .thl-jtl-item, .thl-jmarker, button")) {
+      if (e.key !== "Escape") return
+    }
+    const step = 80 / cam.k
+    const map: Record<string, () => void> = {
+      "+": () => zoomAt(cw / 2, ch / 2, 1.5),
+      "=": () => zoomAt(cw / 2, ch / 2, 1.5),
+      "-": () => zoomAt(cw / 2, ch / 2, 1 / 1.5),
+      "0": () => flyTo(MAP_W / 2, MAP_H / 2, kFit),
+      ArrowLeft: () => setGoal({ cx: goal.cx - step }),
+      ArrowRight: () => setGoal({ cx: goal.cx + step }),
+      ArrowUp: () => setGoal({ cy: goal.cy - step }),
+      ArrowDown: () => setGoal({ cy: goal.cy + step }),
+      Escape: () => {
+        if (stage.classList.contains("full")) setFull(false)
+        else closePanel()
+      },
+    }
+    const f = map[e.key]
+    if (f) {
+      e.preventDefault()
+      f()
+    }
+  })
+
+  // Minimap: click or drag to move the view.
+  const miniMove = (e: PointerEvent) => {
+    const r = miniSvg.getBoundingClientRect()
+    setGoal({ cx: ((e.clientX - r.left) / r.width) * MAP_W, cy: ((e.clientY - r.top) / r.height) * MAP_H })
+  }
+  on(miniSvg, "pointerdown", (e: PointerEvent) => {
+    miniSvg.setPointerCapture(e.pointerId)
+    miniMove(e)
+  })
+  on(miniSvg, "pointermove", (e: PointerEvent) => {
+    if (miniSvg.hasPointerCapture(e.pointerId)) miniMove(e)
+  })
+
+  // ---- toolbar and fullscreen ------------------------------------------
+  function setFull(want: boolean) {
+    const native = !!stage.requestFullscreen
+    if (want) {
+      if (native) stage.requestFullscreen().catch(() => stage.classList.add("full"))
+      else stage.classList.add("full")
+      if (!native) document.documentElement.classList.add("thl-jmap-lock")
+    } else {
+      if (document.fullscreenElement) document.exitFullscreen()
+      stage.classList.remove("full")
+      document.documentElement.classList.remove("thl-jmap-lock")
+    }
+  }
+  on(document, "fullscreenchange", () => {
+    const f = document.fullscreenElement === stage
+    fullBtn.setAttribute("aria-label", f ? "Leave full screen" : "Full screen")
+    fullBtn.title = f ? "Leave full screen" : "Full screen"
+    stage.focus({ preventScroll: true })
+  })
+  on(ui.querySelector(".thl-jmap-tools")!, "click", (e: MouseEvent) => {
+    const act = (e.target as HTMLElement).closest<HTMLElement>("[data-act]")?.dataset.act
+    if (act === "in") zoomAt(cw / 2, ch / 2, 1.6)
+    if (act === "out") zoomAt(cw / 2, ch / 2, 1 / 1.6)
+    if (act === "reset") flyTo(MAP_W / 2, MAP_H / 2, kFit)
+    if (act === "full") setFull(!isFull())
+  })
+
+  // ---- selection --------------------------------------------------------
+  function closePanel() {
+    panel.hidden = true
+    markers.forEach((g) => g.classList.remove("active"))
+    cards.forEach((c) => c.classList.remove("active"))
+  }
+  function select(k: string, move: boolean) {
+    const p = places.get(k)
+    if (!p) return
+    markers.forEach((g, key) => g.classList.toggle("active", key === k))
+    cards.forEach((c, n) => c.classList.toggle("active", events[n].place.toLowerCase() === k))
+    const evs = byPlace.get(k) ?? []
+    panel.innerHTML =
+      `<button type="button" class="thl-jmap-close" aria-label="Close">×</button>` +
+      `<div class="thl-jmap-place">${p.link || esc(p.name)}</div>` +
+      (evs.length
+        ? evs
+            .map(
+              (e) =>
+                `<div class="thl-jmap-ev" style="--who:${colorOf(e.who)}"><span class="thl-jmap-ev-n">${e.i + 1}</span><div><b>${esc(e.date)}</b><span class="thl-jmap-ev-who">${esc(e.who)}</span><p>${esc(e.text)}</p>${e.links ? `<span class="thl-jmap-ev-links">${e.links}</span>` : ""}</div></div>`,
+            )
+            .join("")
+        : `<p class="thl-jmap-empty">Nothing has happened here yet.</p>`)
+    panel.hidden = false
+    panel.querySelector(".thl-jmap-close")!.addEventListener("click", closePanel)
+    cards.find((c) => c.classList.contains("active"))?.scrollIntoView({ block: "nearest", inline: "center", behavior: reduceMotion ? "auto" : "smooth" })
+    if (move) flyTo(p.x, p.y, Math.max(cam.k, kFit * 2.6))
+  }
+  on(svg, "click", (e: MouseEvent) => {
+    if (!(e.target as Element).closest(".thl-jmarker")) closePanel()
+  })
+
+  // Open on the latest event, without moving the camera.
   const last = events[events.length - 1]
-  if (last) select(last.place.toLowerCase())
-  window.addCleanup(() => toggle.removeEventListener("click", onToggle))
+  if (last) select(last.place.toLowerCase(), false)
 })
 
 // Lantern-in-the-dark preview: the light follows the pointer.

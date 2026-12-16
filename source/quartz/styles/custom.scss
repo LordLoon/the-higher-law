@@ -1081,109 +1081,208 @@ h1.article-title, .thl-hero .thl-title { letter-spacing: 0.03em; }
 .thl-journey-data { display: none !important; }
 article.thl-journey-show-data .thl-journey-data { display: revert !important; }
 .thl-journey-note { font-size: 0.85rem; color: var(--gray); font-style: italic; text-align: center; }
-
-.thl-journey-frame {
-  border: 1px solid var(--lightgray);
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.25);
-  background: #9fb0b0;
-  svg { display: block; width: 100%; height: auto; }
-}
-
-.thl-trail {
-  fill: none;
-  stroke-width: 3.5;
-  stroke-dasharray: 9 7;
-  stroke-linecap: round;
-  opacity: 0.9;
-  animation: thl-march 1.6s linear infinite;
-}
-@keyframes thl-march { to { stroke-dashoffset: -32; } }
-
-.thl-marker {
-  cursor: pointer;
-  outline: none;
-  .thl-marker-ring { fill: rgba(255, 245, 225, 0.85); stroke-width: 3; transition: r 0.2s ease; }
-  .thl-marker-num { font: 700 10px Georgia, serif; fill: #fff; pointer-events: none; }
-  .thl-marker-label {
-    font: 600 14px Georgia, serif;
-    fill: #2a1c10;
-    paint-order: stroke;
-    stroke: rgba(240, 228, 200, 0.95);
-    stroke-width: 4px;
-  }
-  &:hover .thl-marker-ring, &:focus .thl-marker-ring { stroke-width: 5; }
-  &.active .thl-marker-ring { stroke-width: 6; filter: drop-shadow(0 0 6px rgba(224, 166, 78, 0.9)); }
-}
-
-.thl-journey-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1.2rem;
-  justify-content: center;
-  margin: 0.7rem 0;
-  font-size: 0.9rem;
-  i { display: inline-block; width: 22px; height: 4px; border-radius: 2px; margin-right: 0.4rem; vertical-align: middle; }
-}
-
-.thl-journey-panel {
-  margin: 0.6rem 0 1rem;
-  padding: 0.8rem 1rem;
-  border-left: 3px solid var(--tertiary);
-  background: var(--highlight);
-  border-radius: 6px;
-  .thl-panel-place { font-family: var(--headerFont); font-size: 1.15rem; color: var(--secondary); margin-bottom: 0.3rem; }
-  .thl-panel-ev { margin: 0.2rem 0; }
-}
-
-.thl-tl-head { margin-top: 1.5rem; }
-ol.thl-tl {
-  list-style: none;
-  display: flex;
-  gap: 0.8rem;
-  overflow-x: auto;
-  padding: 1.6rem 0.2rem 0.8rem;
-  margin: 0;
-  position: relative;
-  scroll-snap-type: x proximity;
-  background: linear-gradient(var(--tertiary), var(--tertiary)) 0 1.15rem / 100% 2px no-repeat;
-}
-li.thl-tl-item {
-  flex: 0 0 210px;
-  scroll-snap-align: center;
-  position: relative;
-  padding: 0.7rem 0.8rem;
-  border: 1px solid var(--lightgray);
-  border-top: 3px solid var(--who);
-  border-radius: 6px;
-  background: color-mix(in srgb, var(--light) 85%, var(--highlight));
-  cursor: pointer;
-  font-size: 0.92rem;
-  line-height: 1.35;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-  &::before {
-    content: "";
-    position: absolute;
-    top: -1.05rem;
-    left: 50%;
-    width: 12px;
-    height: 12px;
-    margin-left: -6px;
-    border-radius: 50%;
-    background: var(--who);
-    box-shadow: 0 0 0 3px var(--light);
-  }
-  &:hover { transform: translateY(-2px); }
-  &.active { box-shadow: 0 0 0 2px var(--who), 0 6px 16px rgba(0, 0, 0, 0.2); }
-  span { display: block; }
-  .thl-tl-num { float: right; font-family: var(--headerFont); color: var(--gray); }
-  .thl-tl-date { font-family: var(--headerFont); color: var(--secondary); }
-  .thl-tl-text { margin: 0.25rem 0; }
-  .thl-tl-who { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gray); }
-  .thl-tl-links { font-size: 0.82rem; margin-top: 0.3rem; }
-}
 .thl-journey-toggle { margin: 1rem auto; display: flex; }
+
+// The page drops its sidebars so the map can span the whole window.
+body[data-slug="00-Home/Your-Journey-So-Far"] {
+  overflow-x: hidden;
+  .page > #quartz-body { display: block; }
+  .sidebar.left, .sidebar.right { display: none !important; }
+  .center { max-width: 52rem; margin: 0 auto; }
+}
+html.thl-jmap-lock, html.thl-jmap-lock body { overflow: hidden; }
+
+.thl-jmap {
+  --parch: rgba(242, 231, 205, 0.95);
+  --ink: #2a1c10;
+  --edge: #6b5434;
+  position: relative;
+  width: 100vw;
+  margin: 1.2rem 0 0.6rem calc(50% - 50vw);
+  height: clamp(480px, calc(100vh - 8rem), 1100px);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(20, 30, 34, 0.45) 100%),
+    #9fb0b0;
+  border-top: 3px solid var(--edge);
+  border-bottom: 3px solid var(--edge);
+  box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.25), 0 10px 30px rgba(0, 0, 0, 0.35);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  outline: none;
+  color: var(--ink);
+  &:focus-visible { box-shadow: inset 0 0 0 3px var(--tertiary), 0 10px 30px rgba(0, 0, 0, 0.35); }
+  &.grabbing { cursor: grabbing; }
+  &:fullscreen, &.full {
+    position: fixed; inset: 0; z-index: 2147482000;
+    width: 100vw; height: 100vh; margin: 0; border: 0;
+  }
+}
+.thl-jmap-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+// Trails and markers keep a constant on-screen size: --s is 1 / zoom.
+.thl-trail-halo {
+  fill: none; stroke: rgba(255, 246, 228, 0.75); stroke-linecap: round;
+  stroke-width: calc(8px * var(--s, 1));
+}
+.thl-trail {
+  fill: none; stroke-linecap: round;
+  stroke-width: calc(3.5px * var(--s, 1));
+  stroke-dasharray: calc(10px * var(--s, 1)) calc(7px * var(--s, 1));
+  animation: thl-jmarch 1.4s linear infinite;
+}
+@keyframes thl-jmarch { to { stroke-dashoffset: calc(-34px * var(--s, 1)); } }
+
+.thl-jmarker {
+  cursor: pointer; outline: none;
+  .thl-jmarker-in { transition: transform 0.18s ease; }
+  .thl-jmarker-pin {
+    fill: var(--c); stroke: #1f140a; stroke-width: 1.5;
+    filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.45));
+  }
+  .thl-jmarker-num { font: 700 10px Georgia, serif; fill: #fff; text-anchor: middle; pointer-events: none; }
+  .thl-jmarker-label {
+    font: 600 13px var(--headerFont), Georgia, serif; letter-spacing: 0.04em;
+    fill: #2a1c10; text-anchor: middle; paint-order: stroke;
+    stroke: rgba(244, 234, 210, 0.95); stroke-width: 4px; stroke-linejoin: round;
+  }
+  .thl-jmarker-pulse {
+    fill: none; stroke: var(--c); stroke-width: 2; opacity: 0;
+    transform-box: fill-box; transform-origin: center;
+  }
+  &.party .thl-jmarker-pulse, &.active .thl-jmarker-pulse { animation: thl-jpulse 2s ease-out infinite; }
+  &:hover .thl-jmarker-in, &:focus-visible .thl-jmarker-in { transform: scale(1.18); }
+  &.active .thl-jmarker-in { transform: scale(1.25); }
+  &.active .thl-jmarker-pin { stroke: #fff6e4; stroke-width: 2.5; filter: drop-shadow(0 0 6px rgba(255, 200, 110, 0.95)); }
+  &.empty { opacity: 0.6; .thl-jmarker-pin { fill: #b9a888; } }
+}
+@keyframes thl-jpulse { 0% { opacity: 0.9; transform: scale(0.7); } 100% { opacity: 0; transform: scale(1.9); } }
+
+// ---- overlays -----------------------------------------------------------
+.thl-jmap-ui {
+  position: absolute; inset: 0; pointer-events: none;
+  font-family: var(--bodyFont);
+  > * { pointer-events: auto; }
+}
+%thl-jcard {
+  background: var(--parch);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3), inset 0 0 0 3px rgba(255, 250, 235, 0.5);
+  color: var(--ink);
+}
+.thl-jmap-title {
+  @extend %thl-jcard;
+  position: absolute; top: 14px; left: 14px; max-width: min(22rem, calc(100% - 7rem));
+  padding: 0.6rem 0.9rem 0.65rem; cursor: default;
+  b { display: block; font-family: var(--headerFont); font-size: 1.35rem; font-weight: 400; line-height: 1.15; }
+  .thl-jmap-kicker { font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.7; }
+}
+.thl-jmap-legend {
+  display: flex; flex-wrap: wrap; gap: 0.15rem 0.8rem; margin-top: 0.35rem; font-size: 0.8rem;
+  i { display: inline-block; width: 18px; height: 4px; border-radius: 2px; margin-right: 0.35rem; vertical-align: middle; }
+}
+.thl-jmap-tools {
+  position: absolute; top: 14px; right: 14px; display: flex; flex-direction: column; gap: 6px;
+  button {
+    @extend %thl-jcard;
+    width: 40px; height: 40px; padding: 0; font: 600 1.25rem/1 Georgia, serif; cursor: pointer;
+    transition: transform 0.12s ease, background 0.12s ease;
+    &:hover { background: #fff6e2; transform: translateY(-1px); }
+    &:focus-visible { outline: 2px solid var(--tertiary); outline-offset: 2px; }
+  }
+}
+.thl-jmap-mini {
+  @extend %thl-jcard;
+  position: absolute; top: 14px; right: 64px; width: 190px; aspect-ratio: 10 / 7;
+  padding: 3px; cursor: pointer; overflow: hidden;
+  svg { display: block; width: 100%; height: 100%; border-radius: 5px; }
+  .thl-jmap-view { fill: rgba(255, 210, 120, 0.18); stroke: #b3261e; stroke-width: 10; vector-effect: non-scaling-stroke; stroke-width: 2; }
+}
+.thl-jmap-panel {
+  @extend %thl-jcard;
+  position: absolute; left: 14px; top: 9.5rem; width: min(22rem, calc(100% - 28px));
+  max-height: calc(100% - 9.5rem - 11rem); overflow-y: auto; overscroll-behavior: contain;
+  padding: 0.8rem 1rem; cursor: auto; user-select: text; -webkit-user-select: text;
+  animation: thl-jpanel 0.25s ease-out;
+  &[hidden] { display: none; }
+  .thl-jmap-place { font-family: var(--headerFont); font-size: 1.3rem; margin: 0 1.6rem 0.4rem 0; a { color: var(--ink) !important; } }
+  .thl-jmap-close {
+    position: absolute; top: 0.4rem; right: 0.5rem; width: 1.8rem; height: 1.8rem;
+    border: 0; background: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: var(--ink); opacity: 0.6;
+    &:hover { opacity: 1; }
+  }
+  .thl-jmap-ev {
+    display: flex; gap: 0.6rem; padding: 0.5rem 0; border-top: 1px dashed rgba(107, 84, 52, 0.4);
+    b { font-family: var(--headerFont); font-weight: 400; color: #7a2a1c; }
+    p { margin: 0.15rem 0 0; line-height: 1.35; font-size: 0.95rem; }
+  }
+  .thl-jmap-ev-n {
+    flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center;
+    background: var(--who); color: #fff; font: 700 0.75rem Georgia, serif; margin-top: 0.1rem;
+  }
+  .thl-jmap-ev-who { margin-left: 0.5rem; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.65; }
+  .thl-jmap-ev-links { display: block; font-size: 0.85rem; margin-top: 0.2rem; }
+  .thl-jmap-empty { margin: 0; font-style: italic; opacity: 0.75; }
+}
+@keyframes thl-jpanel { from { opacity: 0; transform: translateX(-8px); } }
+.thl-jmap-hint {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: 0.6rem 1.1rem; border-radius: 999px; background: rgba(20, 12, 6, 0.78); color: #f6e9cf;
+  font-size: 0.95rem; letter-spacing: 0.03em; opacity: 0; transition: opacity 0.25s ease; pointer-events: none !important;
+  &.show { opacity: 1; }
+}
+
+// Timeline dock along the bottom of the map.
+.thl-jmap-dock {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 0 14px 10px;
+  background: linear-gradient(to top, rgba(24, 14, 6, 0.82), rgba(24, 14, 6, 0.55) 70%, transparent);
+  transition: transform 0.3s ease;
+  cursor: default;
+  &.closed { transform: translateY(calc(100% - 2.2rem)); background: none; }
+}
+.thl-jmap-dock-toggle {
+  @extend %thl-jcard;
+  display: block; margin: 0 0 0.4rem; padding: 0.3rem 0.9rem; cursor: pointer;
+  font-family: var(--headerFont); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase;
+  &::after { content: " ▾"; }
+  .closed > &::after { content: " ▴"; }
+}
+ol.thl-jtl {
+  list-style: none; display: flex; gap: 0.7rem; margin: 0; padding: 0.2rem 0.1rem 0.3rem;
+  overflow-x: auto; overscroll-behavior: contain; scroll-snap-type: x proximity;
+  scrollbar-width: thin; scrollbar-color: rgba(242, 231, 205, 0.6) transparent;
+}
+li.thl-jtl-item {
+  @extend %thl-jcard;
+  flex: 0 0 15rem; scroll-snap-align: center; position: relative;
+  padding: 0.55rem 0.75rem 0.6rem; border-top: 4px solid var(--who);
+  cursor: pointer; font-size: 0.88rem; line-height: 1.3;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  &::before { content: none; }
+  &:hover { transform: translateY(-2px); }
+  &:focus-visible { outline: 2px solid var(--tertiary); outline-offset: 2px; }
+  &.active { box-shadow: 0 0 0 2px var(--who), 0 8px 18px rgba(0, 0, 0, 0.4); }
+  span { display: block; }
+  .thl-jtl-num { float: right; font-family: var(--headerFont); opacity: 0.55; }
+  .thl-jtl-date { font-family: var(--headerFont); color: #7a2a1c; }
+  .thl-jtl-text { margin: 0.2rem 0; }
+  .thl-jtl-who { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; opacity: 0.65; }
+}
+
+@media (max-width: 760px) {
+  .thl-jmap { height: clamp(460px, calc(100vh - 6rem), 900px); }
+  .thl-jmap-mini { display: none; }
+  .thl-jmap-title { max-width: calc(100% - 5rem); b { font-size: 1.1rem; } }
+  .thl-jmap-panel { top: auto; bottom: 9.5rem; max-height: 40%; }
+  li.thl-jtl-item { flex-basis: 12.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thl-trail, .thl-jmarker-pulse, .thl-jmap-panel { animation: none !important; }
+}
 
 // ======================================================================
 // Home design previews
