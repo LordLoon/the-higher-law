@@ -1922,6 +1922,6 @@ table.thl-ho {
 /* home page: schismed orders are ordinary rows inside a plain red box */
 table.thl-ho.thl-ho-boxed tbody.thl-schism {
   background: none;
-  td:first-child { padding-left: revert; }
+  td:first-child { padding-left: 0.7rem; }
   td:first-child::before { content: none; }
 }
