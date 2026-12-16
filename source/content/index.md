@@ -35,12 +35,12 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 <section class="thl-war" aria-label="State of the War">
 <header class="thl-war-head"><h2 class="thl-war-title">State of the War</h2><p class="thl-war-date">Lamashan 4726 AR ✦ <a href="./08-History/Hellfire-Crisis">The Hellfire Crisis</a></p></header>
 <ul class="thl-war-news">
-<li style="--i:0"><span class="thl-war-ico">⚔</span><a href="./06-Factions/Nations/Isger"><b>Isger</b> Hellbreaker rebels proclaim a false independence. The crown calls it a disorder among vassals.</a><time>Lamashan 4726</time></li>
-<li style="--i:1"><span class="thl-war-ico">⛓</span><a href="./06-Factions/Hellknight-Orders/Hellknights"><b>Hellknights</b> The orders called to the colors. The loyal answer.</a><time>Pharast 4726</time></li>
-<li style="--i:2"><span class="thl-war-ico">⛨</span><a href="./05-Places/Cheliax/Arch-of-Aroden"><b>The Arch</b> Sealed. Hespereth Strait secured for the crown.</a><time>Calistril 4726</time></li>
+<li style="--i:0"><span class="thl-war-ico">⚔</span><a href="./06-Factions/Nations/Isger"><b>Isger</b> Rebels claim independence.</a><time>Lamashan 4726</time></li>
+<li style="--i:1"><span class="thl-war-ico">⛓</span><a href="./06-Factions/Hellknight-Orders/Hellknights"><b>Hellknights</b> Orders called to join the war.</a><time>Pharast 4726</time></li>
+<li style="--i:2"><span class="thl-war-ico">⛨</span><a href="./05-Places/Cheliax/Arch-of-Aroden"><b>The Arch</b> Sealed by Cheliax to block Andoran's navy.</a><time>Calistril 4726</time></li>
 <li style="--i:3"><span class="thl-war-ico">✠</span><a href="./04-People/Abroad/Hedvend-VI"><b>Isger</b> Loyal Steward Hedvend VI slain by assassins in Elidir.</a><time>8 Abadius 4726</time></li>
-<li style="--i:4"><span class="thl-war-ico">⚓</span><a href="./06-Factions/Guilds-and-Companies/Chelaxian-Navy"><b>Inner Sea</b> Andoren pirates harry the Chelish fleet.</a><time>Kuthona 4725</time></li>
-<li style="--i:5"><span class="thl-war-ico">⚑</span><a href="./08-History/Hellfire-Crisis"><b>Andoran</b> Eagle Knights invade Isger. The crown declares war.</a><time>Neth 4725</time></li>
+<li style="--i:4"><span class="thl-war-ico">⚓</span><a href="./06-Factions/Guilds-and-Companies/Chelaxian-Navy"><b>Inner Sea</b> Andoren pirates assault the Chelish fleet and merchants.</a><time>Kuthona 4725</time></li>
+<li style="--i:5"><span class="thl-war-ico">⚑</span><a href="./08-History/Hellfire-Crisis"><b>Andoran</b> Eagle Knights enter Isger and battle Hellknights. War declared.</a><time>Neth 4725</time></li>
 </ul>
 <div class="thl-war-board">
 <a style="--i:0" class="war" href="./05-Places/Cheliax/Cheliax"><b>Cheliax</b><span>At war</span></a>
