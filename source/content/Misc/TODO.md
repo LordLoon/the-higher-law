@@ -414,9 +414,9 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Erinys]]
 - [ ] [[Faceless Stalker]]
 
-### Top level
+### Home page
 
-- [ ] [[index|Top level]]
+- [ ] [[index|Home page]] (Order of the Yoke icon in the Hellknight table)
 
 ## Pages to review
 
