@@ -1779,16 +1779,9 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
 }
 
 
-.thl-war-ticker {
-  margin: 0 calc(-1 * clamp(0.8rem, 3vw, 3rem)); padding: 0.4rem 0;
-  background: #2a0805; color: #f0cdb6; overflow: hidden; white-space: nowrap;
-  font-family: var(--war-sub); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase;
-  > div { display: inline-flex; animation: thl-war-scroll 32s linear infinite; }
-}
 
 @keyframes thl-war-in { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
 @keyframes thl-war-stamp { from { opacity: 0; transform: scale(1.6) rotate(-3deg); } to { opacity: 1; transform: none; } }
-@keyframes thl-war-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* front lines: two rows of five equal columns, lines join column centers */
 .thl-war-front { max-width: 60rem; margin: 0 auto 0.8rem; }
@@ -1819,29 +1812,48 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
   }
 }
 
-/* status key: colour, texture and wording */
-.s-war { background: #2a0403 !important; color: #f3d9c6; border-color: #1a0201 !important; }
-.s-revolt { background: repeating-linear-gradient(90deg, rgba(243, 217, 198, 0.22) 0 3px, transparent 3px 7px) !important; border-style: dotted !important; }
-.s-aiding { border-style: double !important; border-width: 4px !important; }
-.s-withdrawn { background: repeating-linear-gradient(-45deg, rgba(20, 0, 0, 0.4) 0 4px, transparent 4px 9px) !important; }
+/* status key: base colour (s-*) plus optional overlay texture (x-*) */
+.s-war { background: #2a0403 !important; color: #f3d9c6 !important; border-color: #1a0201 !important; }
+.s-revolt { background: #d6c49a !important; color: #2a0805 !important; border-color: #2a0805 !important; }
 .s-neutral { border-style: dashed !important; opacity: 0.8; }
-.s-surrendered { opacity: 0.5; b { text-decoration: line-through; } }
+.x-isolated, .x-surrendered { position: relative; }
+.x-isolated::after, .x-surrendered::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+}
+.x-isolated::after {
+  background: repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.35) 0 3px, rgba(255, 240, 220, 0.25) 3px 5px, transparent 5px 10px);
+}
+.x-surrendered::before {
+  z-index: 1;
+  background:
+    linear-gradient(to top right, transparent calc(50% - 2px), #d23a24 calc(50% - 2px), #d23a24 calc(50% + 2px), transparent calc(50% + 2px)),
+    linear-gradient(to bottom right, transparent calc(50% - 2px), #d23a24 calc(50% - 2px), #d23a24 calc(50% + 2px), transparent calc(50% + 2px));
+}
+.thl-war-allies {
+  display: block; width: 100%; height: 0.9rem; overflow: visible;
+  path {
+    fill: none; stroke: #d6c49a; stroke-width: 2px; stroke-dasharray: 0.02 0.015; vector-effect: non-scaling-stroke;
+    opacity: 0; animation: thl-war-fade 0.5s ease-out forwards; animation-delay: 1.6s;
+  }
+}
 .thl-war-legend {
-  list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.1rem;
-  max-width: 60rem; margin: 0 auto 1rem; padding: 0;
+  list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.2rem;
+  max-width: 60rem; margin: 0 auto; padding: 0 0 1.2rem;
   li {
-    display: flex; align-items: center; gap: 0.35rem; font-family: var(--war-sub); font-weight: 700;
+    display: flex; align-items: center; gap: 0.4rem; font-family: var(--war-sub); font-weight: 700;
     font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
     &::before { content: none; }
-    small { font-weight: 400; text-transform: none; letter-spacing: 0.02em; opacity: 0.7; }
   }
   i { display: inline-block; width: 1.4rem; height: 0.9rem; border: 2px solid var(--war-ink); border-radius: 2px; }
-  i.line { border: 0; border-top: 2px solid #f3d9c6; height: 0; transform: rotate(-20deg); }
+  i.k-fight { border: 0; border-top: 2px solid #f3d9c6; height: 0; transform: rotate(-20deg); }
+  i.k-ally { border: 2px dashed #d6c49a; border-bottom: 0; height: 0.45rem; border-radius: 0; }
 }
+@keyframes thl-war-fade { to { opacity: 1; } }
 @keyframes thl-war-draw { to { stroke-dashoffset: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   .thl-war-lines line { stroke-dashoffset: 0; }
+  .thl-war-allies path { opacity: 1; }
   .thl-war *, .thl-war-title { animation: none !important; }
 }
 @media (max-width: 600px) {
