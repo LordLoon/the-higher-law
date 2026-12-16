@@ -38,24 +38,24 @@ Hellknights do not worship devils. An armiger must slay a fiend to become a Hell
 
 ## The orders
 
-<table class="thl-ho"><thead><tr><th>Order</th><th>Citadel</th><th>Focus</th></tr></thead>
+<table class="thl-ho thl-ho-boxed"><thead><tr><th>Order</th><th>Citadel</th><th>Focus</th></tr></thead>
 <tbody>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Rack">Order of the Rack</a></td><td><a href="./05-Places/Cheliax/Citadel-Rivad">Citadel Rivad</a>, near <a href="./05-Places/Cheliax/Westcrown">Westcrown</a></td><td>Suppresses dissent and erases disloyal bloodlines</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Chain schism">
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Chain">Order of the Chain</a></td><td><a href="./05-Places/Cheliax/Citadel-Gheradesca">Citadel Gheradesca</a>, near <a href="./05-Places/Cheliax/Corentyn">Corentyn</a></td><td>Bounty hunting and prisons; stays out of the war</td></tr>
-<tr><td><span class="thl-ho-link" aria-hidden="true">⛓</span> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Manacle">Order of the Manacle</a></td><td>—</td><td>Hunts Andoren soldiers for the crown</td></tr>
+<tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Manacle">Order of the Manacle</a></td><td>—</td><td>Hunts Andoren soldiers for the crown</td></tr>
 </tbody><tbody>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Gate">Order of the Gate</a></td><td><a href="./05-Places/Menador/Citadel-Enferac">Citadel Enferac</a>, near <a href="./05-Places/Cheliax/Pezzack">Pezzack</a></td><td>Magic and fiend summoning</td></tr>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Yoke">Order of the Yoke</a></td><td><a href="./05-Places/Menador/Citadel-Vadum">Citadel Vadum</a>, Menador</td><td>Religious zeal and lawful crusade</td></tr>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Pyre">Order of the Pyre</a></td><td><a href="./05-Places/Cheliax/Citadel-Krane">Citadel Krane</a>, near <a href="./05-Places/Cheliax/Ostenso">Ostenso</a></td><td>Hunts cultists and witches</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Scourge schism">
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Crown)">Order of the Scourge (Crown)</a></td><td><a href="./05-Places/Heartlands/Citadel-Demain">Citadel Demain</a>, near <a href="./05-Places/Heartlands/Egorian">Egorian</a></td><td>Hunts corruption and theft, now for the crown</td></tr>
-<tr><td><span class="thl-ho-link" aria-hidden="true">⛓</span> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Outlaw)">Order of the Scourge (Outlaw)</a></td><td>In hiding</td><td>Lictor Vidoc's loyalists, outlawed by the crown</td></tr>
+<tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Outlaw)">Order of the Scourge (Outlaw)</a></td><td>In hiding</td><td>Lictor Vidoc's loyalists, outlawed by the crown</td></tr>
 </tbody><tbody>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Nail">Order of the Nail</a></td><td><a href="./05-Places/Neighbors/Citadel-Vraid">Citadel Vraid</a>, near <a href="./05-Places/Neighbors/Korvosa">Korvosa</a></td><td>Hunts savagery and brings civilization</td></tr>
 </tbody></table>
 
-Orders joined by a chain split in 4726 over the queen's call to arms.
+Orders boxed together in red split in 4726 over the queen's call to arms.
 
 The lesser orders include the [[Order of the Scar]], assassin-hunting mercenaries; the [[Order of the Torrent]], who hunt kidnappers; the [[Order of the Pike]], monster hunters; and the secretive [[Order of the Glyph]].
 
