@@ -33,7 +33,7 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 </section>
 
 <section class="thl-war" aria-label="State of the War">
-<header class="thl-war-head"><h2 class="thl-war-title">State of the War</h2><p class="thl-war-date">Lamashan 4726 AR ✦ <a href="./08-History/Hellfire-Crisis">The Hellfire Crisis</a></p></header>
+<header class="thl-war-head"><p class="thl-war-title" role="heading" aria-level="2">State of the War</p><p class="thl-war-date">Lamashan 4726 AR ✦ <a href="./08-History/Hellfire-Crisis">The Hellfire Crisis</a></p></header>
 <ul class="thl-war-news">
 <li style="--i:0"><span class="thl-war-ico">⚔</span><a href="./06-Factions/Nations/Isger"><b>Isger</b> Rebels claim independence.</a><time>Lamashan 4726</time></li>
 <li style="--i:1"><span class="thl-war-ico">⛓</span><a href="./06-Factions/Hellknight-Orders/Hellknights"><b>Hellknights</b> Orders called to join the war.</a><time>Pharast 4726</time></li>
@@ -42,15 +42,22 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 <li style="--i:4"><span class="thl-war-ico">⚓</span><a href="./06-Factions/Guilds-and-Companies/Chelaxian-Navy"><b>Inner Sea</b> Andoren pirates assault the Chelish fleet and merchants.</a><time>Kuthona 4725</time></li>
 <li style="--i:5"><span class="thl-war-ico">⚑</span><a href="./08-History/Hellfire-Crisis"><b>Andoran</b> Eagle Knights enter Isger and battle Hellknights. War declared.</a><time>Neth 4725</time></li>
 </ul>
-<div class="thl-war-board">
-<a style="--i:0" class="war" href="./05-Places/Cheliax/Cheliax"><b>Cheliax</b><span>At war</span></a>
-<a style="--i:1" class="war" href="./06-Factions/Nations/Andoran"><b>Andoran</b><span>The aggressor</span></a>
-<a style="--i:2" class="free" href="./06-Factions/Nations/Isger"><b>Isger</b><span>Vassal in revolt</span></a>
-<a style="--i:3" class="weak" href="./06-Factions/Nations/Nidal"><b>Nidal</b><span>Recalled home</span></a>
-<a style="--i:4" class="weak" href="./06-Factions/Nations/Molthune"><b>Molthune</b><span>Fighting Nirmathas</span></a>
-<a style="--i:5" class="calm" href="./06-Factions/Nations/Ravounel"><b>Ravounel</b><span>Claims neutrality</span></a>
-<a style="--i:6" class="calm" href="./05-Places/Neighbors/Absalom"><b>Absalom</b><span>Neutral</span></a>
+<div class="thl-war-front">
+<p class="thl-war-side">The crown and its neighbors</p>
+<div class="thl-war-row"><a style="--i:0" class="s-war" href="./05-Places/Cheliax/Cheliax"><b>Cheliax</b><span>At war</span></a><a style="--i:1" class="s-withdrawn" href="./06-Factions/Nations/Nidal"><b>Nidal</b><span>Withdrawn</span></a><a style="--i:2" class="s-war" href="./06-Factions/Nations/Molthune"><b>Molthune</b><span>At war</span></a><a style="--i:3" class="s-neutral" href="./06-Factions/Nations/Ravounel"><b>Ravounel</b><span>Neutral</span></a><a style="--i:4" class="s-neutral" href="./05-Places/Neighbors/Absalom"><b>Absalom</b><span>Neutral</span></a></div>
+<svg class="thl-war-lines" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><line style="--i:0" x1="10" y1="0" x2="10" y2="10" pathLength="1"/><line style="--i:1" x1="10" y1="0" x2="30" y2="10" pathLength="1"/><line style="--i:2" x1="30" y1="0" x2="50" y2="10" pathLength="1"/><line style="--i:3" x1="50" y1="0" x2="70" y2="10" pathLength="1"/></svg>
+<div class="thl-war-row"><a style="--i:5" class="s-revolt" href="./06-Factions/Nations/Isger"><b>Isger</b><span>In revolt</span></a><a style="--i:6" class="s-war" href="./06-Factions/Nations/Andoran"><b>Andoran</b><span>At war</span></a><a style="--i:7" class="s-revolt" href="./06-Factions/Nations/Nidal#atteran-ranches"><b>Atteran Horselords</b><span>In revolt</span></a><a style="--i:8" class="s-war" href="./06-Factions/Nations/Molthune#nirmathas"><b>Nirmathas</b><span>At war</span></a></div>
+<p class="thl-war-side">Enemies and uprisings</p>
 </div>
+<ul class="thl-war-legend" aria-label="Key">
+<li><i class="s-war"></i>At war<small>fighting in the field</small></li>
+<li><i class="s-revolt"></i>In revolt<small>rising against its rulers</small></li>
+<li><i class="s-aiding"></i>Aiding …<small>sending help to a side</small></li>
+<li><i class="s-withdrawn"></i>Withdrawn<small>pulled its armies home</small></li>
+<li><i class="s-neutral"></i>Neutral<small>takes no side</small></li>
+<li><i class="s-surrendered"></i>Surrendered<small>has laid down arms</small></li>
+<li><i class="line"></i>Fighting<small>who fights whom</small></li>
+</ul>
 <div class="thl-war-ticker" aria-hidden="true"><div><span>The Aspodean Wall stands complete ✦ The blockade holds at the Arch ✦ Corentyn bears the cost of victory ✦ Eagle Knights trespass at Breachill ✦ The crown will answer Isger in its time ✦&nbsp;</span><span>The Aspodean Wall stands complete ✦ The blockade holds at the Arch ✦ Corentyn bears the cost of victory ✦ Eagle Knights trespass at Breachill ✦ The crown will answer Isger in its time ✦&nbsp;</span></div></div>
 </section>
 
