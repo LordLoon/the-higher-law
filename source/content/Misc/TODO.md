@@ -416,7 +416,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 
 ### Home page
 
-- [ ] [[index|Home page]] (Order of the Yoke icon in the Hellknight table)
+- [ ] [[index|Home page]] (Yoke and Torrent icons in the Hellknight table)
 
 ## Pages to review
 
