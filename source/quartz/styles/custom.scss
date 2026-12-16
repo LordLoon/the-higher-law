@@ -1891,3 +1891,6 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
    stretch the scroll area with empty space, so popovers are turned off there */
 .thl-war-news .popover { display: none !important; }
 .thl-war-news li:last-child { border-bottom: 0; }
+.thl-war .thl-war-sword { color: #ffd2b0; text-decoration: none; cursor: pointer; z-index: 3; transition: box-shadow 0.15s, background 0.15s; }
+.thl-war .thl-war-sword:hover { background: #ff7a2f; color: #1a0201; box-shadow: 0 0 10px rgba(255, 120, 40, 0.9); }
+.thl-war .thl-war-sword .popover { display: none !important; }
