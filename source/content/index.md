@@ -87,19 +87,19 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 
 ### The Hellknight Orders
 
-<table class="thl-ho"><thead><tr><th>Order</th><th>Citadel</th><th>In the war</th></tr></thead>
+<table class="thl-ho thl-ho-boxed"><thead><tr><th>Order</th><th>Citadel</th><th>In the war</th></tr></thead>
 <tbody>
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/orderoftherack.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Rack">Rack</a></td><td><a href="./05-Places/Cheliax/Citadel-Rivad">Rivad</a></td><td>Accepted</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Chain schism">
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/order-of-the-chain.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Chain">Chain</a></td><td><a href="./05-Places/Cheliax/Citadel-Gheradesca">Gheradesca</a></td><td>Refused</td></tr>
-<tr><td><span class="thl-ho-link" aria-hidden="true">⛓</span> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Manacle">Manacle</a></td><td>—</td><td>Accepted</td></tr>
+<tr><td><img class="thl-ho-icon" src="./assets/placeholder.svg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Manacle">Manacle</a></td><td>—</td><td>Accepted</td></tr>
 </tbody><tbody>
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/order-of-the-gate.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Gate">Gate</a></td><td><a href="./05-Places/Menador/Citadel-Enferac">Enferac</a></td><td>Accepted</td></tr>
 <tr><td><img class="thl-ho-icon" src="./assets/placeholder.svg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Yoke">Yoke</a></td><td><a href="./05-Places/Menador/Citadel-Vadum">Vadum</a></td><td>Undecided</td></tr>
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/orderofthepyre.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Pyre">Pyre</a></td><td><a href="./05-Places/Cheliax/Citadel-Krane">Krane</a></td><td>Accepted</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Scourge schism">
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/orderofthescourge.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Crown)">Scourge (Crown)</a></td><td><a href="./05-Places/Heartlands/Citadel-Demain">Demain</a></td><td>Accepted</td></tr>
-<tr><td><span class="thl-ho-link" aria-hidden="true">⛓</span> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Outlaw)">Scourge (Outlaw)</a></td><td>In hiding</td><td>Refused</td></tr>
+<tr><td><img class="thl-ho-icon" src="./assets/paizo/orderofthescourge.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Outlaw)">Scourge (Outlaw)</a></td><td>In hiding</td><td>Refused</td></tr>
 </tbody><tbody>
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/order-of-the-nail.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Nail">Nail</a></td><td><a href="./05-Places/Neighbors/Citadel-Vraid">Vraid</a></td><td>Refused</td></tr>
 <tr><td><img class="thl-ho-icon" src="./assets/placeholder.svg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Torrent">Torrent</a></td><td></td><td>Refused</td></tr>

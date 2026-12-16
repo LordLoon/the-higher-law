@@ -1919,3 +1919,9 @@ table.thl-ho {
   }
   .thl-ho-link { display: inline-block; width: 28px; text-align: center; margin-right: 0.3rem; color: var(--schism, #8a2a1e); font-size: 1.05rem; }
 }
+/* home page: schismed orders are ordinary rows inside a plain red box */
+table.thl-ho.thl-ho-boxed tbody.thl-schism {
+  background: none;
+  td:first-child { padding-left: revert; }
+  td:first-child::before { content: none; }
+}
