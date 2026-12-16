@@ -1103,7 +1103,7 @@ html.thl-jmap-lock, html.thl-jmap-lock body { overflow: hidden; }
   overflow: hidden;
   background:
     radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(20, 30, 34, 0.45) 100%),
-    #9fb0b0;
+    var(--sea, #6a8580);
   border-top: 3px solid var(--edge);
   border-bottom: 3px solid var(--edge);
   box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.25), 0 10px 30px rgba(0, 0, 0, 0.35);
@@ -1196,7 +1196,7 @@ html.thl-jmap-lock, html.thl-jmap-lock body { overflow: hidden; }
 }
 .thl-jmap-mini {
   @extend %thl-jcard;
-  position: absolute; top: 14px; right: 64px; width: 190px; aspect-ratio: 10 / 7;
+  position: absolute; top: 14px; right: 64px; width: 210px;
   padding: 3px; cursor: pointer; overflow: hidden;
   svg { display: block; width: 100%; height: 100%; border-radius: 5px; }
   .thl-jmap-view { fill: rgba(255, 210, 120, 0.18); stroke: #b3261e; stroke-width: 10; vector-effect: non-scaling-stroke; stroke-width: 2; }

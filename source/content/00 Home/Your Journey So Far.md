@@ -6,20 +6,20 @@ tags: ["journey"]
 
 Where the Lamplighters of Kantaria came from, and where the road has taken them. Click a marker on the map, or an entry on the timeline, to follow the trail.
 
-<div class="thl-journey" data-journey data-map="../assets/maps/southwest-avistan.svg"></div>
+<div class="thl-journey" data-journey data-map="../assets/maps/inner-sea-region.webp" data-map-width="3224" data-map-height="1567"></div>
 
-<p class="thl-journey-note">Schematic map, not to scale. Dates marked <em>about</em> are reckoned from what is known.</p>
+<p class="thl-journey-note">Dates marked <em>about</em> are reckoned from what is known.</p>
 
 ## Places on the map
 
-The map is 1000 wide and 700 tall, with 0,0 at the top left. Add a row here for each new place the party reaches.
+X and Y are pixels on the map image (`assets/maps/inner-sea-region.webp`, 3224 wide and 1567 tall), with 0,0 at the top left. Add a row here for each new place the party reaches.
 
 | Place | X | Y | Page |
 | --- | --- | --- | --- |
-| Kantaria | 302 | 258 | [[Kantaria]] |
-| Kintargo | 128 | 196 | [[Kintargo]] |
-| Korvosa | 212 | 14 | [[Korvosa]] |
-| Hellcoast hills | 128 | 372 | [[Archduchy of Hellcoast]] |
+| Kantaria | 1205 | 715 | [[Kantaria]] |
+| Kintargo | 948 | 512 | [[Kintargo]] |
+| Korvosa | 1150 | 75 | [[Korvosa]] |
+| Hellcoast hills | 770 | 1010 | [[Archduchy of Hellcoast]] |
 
 ## The journey
 

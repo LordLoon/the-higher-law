@@ -184,8 +184,11 @@ document.addEventListener("nav", async () => {
   if (!host) return
   const article = host.closest("article") ?? document.body
   const SVGNS = "http://www.w3.org/2000/svg"
-  const MAP_W = 1000
-  const MAP_H = 700
+  const mapUrl = host.dataset.map ?? ""
+  const MAP_W = Number(host.dataset.mapWidth) || 1000
+  const MAP_H = Number(host.dataset.mapHeight) || 700
+  // A painted (raster) map can only be enlarged so far before it blurs.
+  const raster = !/\.svg(\?|$)/i.test(mapUrl)
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
   const cleanups: (() => void)[] = []
   const on = <K extends keyof HTMLElementEventMap>(
@@ -266,8 +269,17 @@ document.addEventListener("nav", async () => {
   const base = document.createElementNS(SVGNS, "g")
   base.setAttribute("id", "thl-jmap-base")
   svg.appendChild(base)
-  try {
-    const res = await fetch(host.dataset.map ?? "")
+  const addImage = () => {
+    const img = document.createElementNS(SVGNS, "image")
+    img.setAttribute("href", mapUrl)
+    img.setAttribute("width", String(MAP_W))
+    img.setAttribute("height", String(MAP_H))
+    img.setAttribute("preserveAspectRatio", "none")
+    base.appendChild(img)
+  }
+  if (raster) addImage()
+  else try {
+    const res = await fetch(mapUrl)
     const doc = new DOMParser().parseFromString(await res.text(), "image/svg+xml")
     const root = doc.documentElement
     for (const attr of ["font-family"]) {
@@ -276,11 +288,7 @@ document.addEventListener("nav", async () => {
     }
     Array.from(root.childNodes).forEach((n) => base.appendChild(document.importNode(n, true)))
   } catch {
-    const img = document.createElementNS(SVGNS, "image")
-    img.setAttribute("href", host.dataset.map ?? "")
-    img.setAttribute("width", String(MAP_W))
-    img.setAttribute("height", String(MAP_H))
-    base.appendChild(img)
+    addImage()
   }
   if (!host.isConnected) return
 
@@ -392,6 +400,7 @@ document.addEventListener("nav", async () => {
   miniSvg.setAttribute("viewBox", `0 0 ${MAP_W} ${MAP_H}`)
   miniSvg.innerHTML = `<use href="#thl-jmap-base"/><rect class="thl-jmap-view" x="0" y="0" width="${MAP_W}" height="${MAP_H}"/>`
   mini.appendChild(miniSvg)
+  mini.style.aspectRatio = `${MAP_W} / ${MAP_H}`
   const viewRect = miniSvg.querySelector("rect")!
 
   // Timeline cards.
@@ -434,11 +443,11 @@ document.addEventListener("nav", async () => {
   let fly: { from: typeof cam; to: typeof cam; t0: number; dur: number } | null = null
 
   const kMin = () => kFit
-  const kMax = () => Math.max(kFit * 9, 4)
+  const kMax = () => (raster ? Math.max(kFit * 1.01, 2.5) : Math.max(kFit * 9, 4))
   const clampK = (k: number) => Math.min(kMax(), Math.max(kMin(), k))
   function clampC(c: typeof cam) {
     const w = cw / c.k, h = ch / c.k
-    const pad = 40
+    const pad = (40 * MAP_W) / 1000
     c.cx = w >= MAP_W ? MAP_W / 2 : Math.min(MAP_W - w / 2 + pad, Math.max(w / 2 - pad, c.cx))
     c.cy = h >= MAP_H ? MAP_H / 2 : Math.min(MAP_H - h / 2 + pad, Math.max(h / 2 - pad, c.cy))
     return c
