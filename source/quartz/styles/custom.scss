@@ -1886,3 +1886,8 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
   .thl-war { padding: 1.2rem 1rem 0; }
   .thl-war-news li { font-size: 0.9rem; }
 }
+
+/* Quartz appends hidden link popovers inside each link; inside the scroll box they
+   stretch the scroll area with empty space, so popovers are turned off there */
+.thl-war-news .popover { display: none !important; }
+.thl-war-news li:last-child { border-bottom: 0; }
