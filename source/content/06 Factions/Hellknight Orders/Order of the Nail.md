@@ -20,7 +20,7 @@ draft: false
 tier: "moderate"
 citadel: "[[Citadel Vraid]]"
 focus: "Quelling savagery, bringing civilization"
-stance: "Refused the queen"
+stance: "Refused"
 description: "One of the original Hellknight orders, now based at Citadel Vraid near Korvosa in Varisia."
 ---
 
@@ -35,7 +35,7 @@ description: "One of the original Hellknight orders, now based at Citadel Vraid 
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Vraid]] |
 > | **Focus** | Quelling savagery, bringing civilization |
-> | **Stance** | Refused the queen |
+> | **Stance** | Refused |
 
 One of the original Hellknight orders, now based at [[Citadel Vraid]] near [[Korvosa]] in Varisia. The Nail sees civilization under siege from the wild frontier and those who live by their own rules, and it stands against what it calls savagery.
 

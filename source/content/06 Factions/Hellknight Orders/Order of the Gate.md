@@ -21,6 +21,7 @@ tier: "moderate"
 citadel: "[[Citadel Enferac]]"
 lictor: "Vicarius Giordano Torchia"
 focus: "Magic and fiend summoning"
+stance: "Accepted"
 description: "The Hellknight order that summons and bargains with fiends, work that makes even the other orders nervous."
 ---
 
@@ -37,10 +38,13 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 > | **Citadel** | [[Citadel Enferac]] |
 > | **Lictor** | Vicarius Giordano Torchia |
 > | **Focus** | Magic and fiend summoning |
+> | **Stance** | Accepted |
 
 The Hellknight order that summons and bargains with fiends, work that makes even the other orders nervous. It operates from [[Citadel Enferac]] in the western [[Menador Mountains]]. Its signifers outnumber its armored knights three to one, and it is led by a vicarius, a lictor risen from the signifers.
 
 The Gate believes true order comes only when crime is stopped before it is committed, and preferably before it is even considered.
+
+It was among the first orders to answer Queen [[Abrogail Thrune II]]'s call to arms. House Thrune has funded its magical and extraplanar work for decades. It now gives Cheliax divination support and strikes at [[Ravounel]]'s agents near its citadel.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Gate](https://pathfinderwiki.com/wiki/Order_of_the_Gate). Where they differ, this codex is canon for The Higher Law.*

@@ -21,7 +21,7 @@ tier: "moderate"
 citadel: "[[Citadel Vadum]]"
 leader: "[[Magnus Brightburn]]"
 focus: "Religious zeal and lawful crusade"
-stance: "Has not yet answered the queen"
+stance: "Undecided"
 description: "The Order of the Yoke operates from Citadel Vadum in Menador, a day's ride from Kantaria."
 ---
 
@@ -38,7 +38,7 @@ description: "The Order of the Yoke operates from Citadel Vadum in Menador, a da
 > | **Citadel** | [[Citadel Vadum]] |
 > | **Leader** | [[Magnus Brightburn]] |
 > | **Focus** | Religious zeal and lawful crusade |
-> | **Stance** | Has not yet answered the queen |
+> | **Stance** | Undecided |
 
 The Order of the Yoke operates from [[Citadel Vadum]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
 

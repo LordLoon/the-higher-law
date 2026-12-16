@@ -52,11 +52,25 @@ The lesser orders include the [[Order of the Scar]], assassin-hunting mercenarie
 
 ## The orders and the war
 
-When the [[Eagle Knights]] intervened in [[Isger]], Queen [[Abrogail Thrune II]] declared all Hellknight orders part of Cheliax's army. Not all obeyed.
+When the [[Eagle Knights]] intervened in [[Isger]], Queen [[Abrogail Thrune II]] declared all Hellknight orders part of Cheliax's army. The orders answered in three ways.
 
+**Accepted**
+- The [[Order of the Rack]] obeyed at once and rebuilt its losses with nationalist recruits.
+- The [[Order of the Gate]], long funded by House Thrune, was among the first to answer.
+- The [[Order of the Pyre]] welcomed the chance to suppress foreign faiths.
+- The [[Order of the Glyph]], a Thrune creation, joined the army at once.
+
+**Schism**
+- The [[Order of the Chain]] split in half. Its loyalists became the Order of the Manacle; the rest cling to neutrality in [[Corentyn]].
+- The [[Order of the Scourge]] split: Paralictor [[Ivo Elliendo]] leads the queen's faction, while Lictor [[Toulon Vidoc]] has been declared an outlaw.
+
+**Refused**
 - The [[Order of the Nail]] refused to be used as a pawn.
-- The [[Order of the Torrent]] rejected her outright.
-- The [[Order of the Scourge]] has split: Paralictor [[Ivo Elliendo]] has risen in the queen's favor, while Lictor [[Toulon Vidoc]] has become a rebel against the crown.
+- The [[Order of the Torrent]] rejected her outright and stands with [[Ravounel]].
+- The [[Order of the Pike]] ignored the call and stays neutral.
+- The [[Order of the Scar]], fewer than forty strong, ignored the call.
+
+**Undecided**
 - The [[Order of the Yoke]] alone has yet to give its answer.
 
 ## Hellknight Ranks

@@ -19,7 +19,7 @@ publish: true
 draft: false
 tier: "minor"
 focus: "Hunting kidnappers, rescuing captives"
-stance: "Rejected the queen"
+stance: "Refused"
 description: "A small order of once-nomadic Hellknights who hunt kidnappers and rescue their victims."
 ---
 
@@ -34,7 +34,7 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
 > | **Focus** | Hunting kidnappers, rescuing captives |
-> | **Stance** | Rejected the queen |
+> | **Stance** | Refused |
 
 A small order of once-nomadic Hellknights who hunt kidnappers and rescue their victims. It was founded in 4644 AR in [[Kintargo]].
 

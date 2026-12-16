@@ -21,7 +21,7 @@ tier: "moderate"
 citadel: "[[Citadel Demain]]"
 lictor: "[[Toulon Vidoc]] (contested)"
 focus: "Hunting corruption and theft"
-stance: "Split"
+stance: "Schism"
 description: "The Order of the Scourge fights the lawlessness in mortal hearts with constant watchfulness and brutal reminders that no crime goes unpunished."
 ---
 
@@ -38,7 +38,7 @@ description: "The Order of the Scourge fights the lawlessness in mortal hearts w
 > | **Citadel** | [[Citadel Demain]] |
 > | **Lictor** | [[Toulon Vidoc]] (contested) |
 > | **Focus** | Hunting corruption and theft |
-> | **Stance** | Split |
+> | **Stance** | Schism |
 
 > *With anonymity and no consequences, every man becomes a criminal.*
 

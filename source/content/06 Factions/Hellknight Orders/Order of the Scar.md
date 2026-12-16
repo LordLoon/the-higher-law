@@ -19,6 +19,7 @@ publish: true
 draft: false
 tier: "minor"
 focus: "Hunting assassins"
+stance: "Refused"
 description: "A nearly defunct order of assassin hunters, founded by King Gaspodar in desperation in the early years of the civil war."
 ---
 
@@ -31,8 +32,11 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
 > | **Focus** | Hunting assassins |
+> | **Stance** | Refused |
 
 A nearly defunct order of assassin hunters, founded by King [[Gaspodar]] in desperation in the early years of the [[Chelaxian Civil War|civil war]]. Fewer than forty are thought to remain, most in Taldor and Qadira. They favor the rapier and survive as mercenaries, hired by those who fear an assassin's blade.
+
+With fewer than forty knights, it judged itself too small to matter and ignored Queen [[Abrogail Thrune II]]'s call to arms.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Scar](https://pathfinderwiki.com/wiki/Order_of_the_Scar). Where they differ, this codex is canon for The Higher Law.*

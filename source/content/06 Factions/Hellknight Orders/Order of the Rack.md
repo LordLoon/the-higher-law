@@ -20,7 +20,7 @@ draft: false
 tier: "moderate"
 citadel: "[[Citadel Rivad]]"
 focus: "Suppressing dissent"
-stance: "Loyal to the crown"
+stance: "Accepted"
 description: "The Hellknight order the public most loathes."
 ---
 
@@ -36,7 +36,7 @@ description: "The Hellknight order the public most loathes."
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Rivad]] |
 > | **Focus** | Suppressing dissent |
-> | **Stance** | Loyal to the crown |
+> | **Stance** | Accepted |
 
 The Hellknight order the public most loathes. Founded in 4638 AR, it took [[Citadel Rivad]] near [[Westcrown]] in 4639.
 

@@ -19,6 +19,7 @@ publish: true
 draft: false
 tier: "moderate"
 focus: "Keeping the true history of Cheliax"
+stance: "Accepted"
 description: "A secretive lesser order that preserves the true, unrevised history of Cheliax and House Thrune, the history the Order of the Rack burns."
 ---
 
@@ -31,8 +32,11 @@ description: "A secretive lesser order that preserves the true, unrevised histor
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 > | **Focus** | Keeping the true history of Cheliax |
+> | **Stance** | Accepted |
 
 A secretive lesser order that preserves the true, unrevised history of [[Cheliax]] and [[House Thrune]], the history the [[Order of the Rack]] burns. It keeps the history that Cheliax burns.
+
+Founded by House Thrune, it joined the queen's army at once, to defend Cheliax against what it calls false histories.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Glyph](https://pathfinderwiki.com/wiki/Order_of_the_Glyph). Where they differ, this codex is canon for The Higher Law.*

@@ -60,14 +60,14 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 
 | Order | Citadel | In the war |
 | --- | --- | --- |
-| ![[orderoftherack.jpg\|28]] [[Order of the Rack\|Rack]] | [[Citadel Rivad\|Rivad]] | Loyal to the crown |
-| ![[order-of-the-chain.jpg\|28]] [[Order of the Chain\|Chain]] | [[Citadel Gheradesca\|Gheradesca]] | — |
-| ![[order-of-the-gate.jpg\|28]] [[Order of the Gate\|Gate]] | [[Citadel Enferac\|Enferac]] | — |
-| ![[placeholder.svg\|28]] [[Order of the Yoke\|Yoke]] | [[Citadel Vadum\|Vadum]] | Has not answered |
-| ![[orderofthepyre.jpg\|28]] [[Order of the Pyre\|Pyre]] | [[Citadel Krane\|Krane]] | — |
-| ![[orderofthescourge.jpg\|28]] [[Order of the Scourge\|Scourge]] | [[Citadel Demain\|Demain]] | Split |
-| ![[order-of-the-nail.jpg\|28]] [[Order of the Nail\|Nail]] | [[Citadel Vraid\|Vraid]] | Refused the queen |
-| ![[placeholder.svg\|28]] [[Order of the Torrent\|Torrent]] | | Rejected the queen |
+| ![[orderoftherack.jpg\|28]] [[Order of the Rack\|Rack]] | [[Citadel Rivad\|Rivad]] | Accepted |
+| ![[order-of-the-chain.jpg\|28]] [[Order of the Chain\|Chain]] | [[Citadel Gheradesca\|Gheradesca]] | Schism |
+| ![[order-of-the-gate.jpg\|28]] [[Order of the Gate\|Gate]] | [[Citadel Enferac\|Enferac]] | Accepted |
+| ![[placeholder.svg\|28]] [[Order of the Yoke\|Yoke]] | [[Citadel Vadum\|Vadum]] | Undecided |
+| ![[orderofthepyre.jpg\|28]] [[Order of the Pyre\|Pyre]] | [[Citadel Krane\|Krane]] | Accepted |
+| ![[orderofthescourge.jpg\|28]] [[Order of the Scourge\|Scourge]] | [[Citadel Demain\|Demain]] | Schism |
+| ![[order-of-the-nail.jpg\|28]] [[Order of the Nail\|Nail]] | [[Citadel Vraid\|Vraid]] | Refused |
+| ![[placeholder.svg\|28]] [[Order of the Torrent\|Torrent]] | | Refused |
 
 More in [[Hellknights]].
 
