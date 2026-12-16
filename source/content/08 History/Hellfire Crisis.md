@@ -69,7 +69,7 @@ Cheliax does not recognize the new nation and calls the rising a "disorder among
 
 When the queen claimed the Hellknight orders for her army, the [[Order of the Scourge]] split. She raised Paralictor [[Ivo Elliendo]] to lead it and declared Lictor [[Toulon Vidoc]] an outlaw. Vidoc and many loyal knights went into hiding as the [[Order of the Scourge (Outlaw)|Outlaw Scourge]].
 
-The crown treats them as criminals. There has been no open battle, only a hunt.
+The crown treats them as criminals, and Elliendo has put a bounty on Vidoc and his followers. There has been no open battle, only a hunt.
 
 ### Nidal and the Atteran Horselords
 

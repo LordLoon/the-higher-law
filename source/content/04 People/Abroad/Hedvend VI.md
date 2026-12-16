@@ -34,7 +34,7 @@ description: "The last Steward of Isger, who ruled from Elidir."
 > | **Knowledge** | common |
 > | **Ancestry** | Human |
 
-The last Steward of [[Isger]], who ruled from [[Elidir]]. Like his fathers before him he was beholden to [[Cheliax]], and answered House Thrune's summons to [[Egorian]] obediently. His loyalty was secured by an infernal contract that traded his soul for worldly power. He guarded the trade route and let banditry run wild elsewhere. He was assassinated in 4726.
+The last Steward of [[Isger]], who ruled from [[Elidir]]. Like his fathers before him he was beholden to [[Cheliax]], and answered House Thrune's summons to [[Egorian]] obediently. Many said his loyalty was bought with an infernal contract. He guarded the trade route and let banditry run wild elsewhere. He was assassinated in 4726.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Hedvend VI](https://pathfinderwiki.com/wiki/Hedvend_VI). Where they differ, this codex is canon for The Higher Law.*

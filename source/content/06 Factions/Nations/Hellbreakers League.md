@@ -18,9 +18,9 @@ hidden: false
 publish: true
 draft: false
 tier: "major"
-leader: "Alceo and Phoebe Demetrias"
+leader: "Not widely known"
 goals: "Free Isger from Cheliax"
-description: "Revolutionaries who fought to end Cheliax's rule over Isger, led by Alceo and Phoebe Demetrias."
+description: "Revolutionaries who fought to end Cheliax's rule over Isger, under leaders whose names are not widely known."
 ---
 
 > [!infobox] Hellbreakers League
@@ -32,10 +32,10 @@ description: "Revolutionaries who fought to end Cheliax's rule over Isger, led b
 > | **Region** | Isger |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
-> | **Leader** | Alceo and Phoebe Demetrias |
+> | **Leader** | Not widely known |
 > | **Goals** | Free Isger from Cheliax |
 
-Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], led by Alceo and Phoebe Demetrias. After the [[Godsrain]] they hunted [[Warshards|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
+Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], under leaders whose names are not widely known. After the [[Godsrain]] they hunted [[Warshards|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
 
 In 4726, with [[Andoran]]'s support, the League defeated the Hellknights and declared Isger independent.
 

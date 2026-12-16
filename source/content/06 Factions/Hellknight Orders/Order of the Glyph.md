@@ -18,9 +18,9 @@ hidden: false
 publish: true
 draft: false
 tier: "moderate"
-focus: "Keeping the true history of Cheliax"
+focus: "Guarding the vaults of Cheliax"
 stance: "Accepted"
-description: "A secretive lesser order that preserves the true, unrevised history of Cheliax and House Thrune, the history the Order of the Rack burns."
+description: "A small, secretive lesser order founded by House Thrune to guard the vaults of Cheliax."
 ---
 
 > [!infobox] Order of the Glyph
@@ -31,12 +31,12 @@ description: "A secretive lesser order that preserves the true, unrevised histor
 > | **Type** | faction |
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
-> | **Focus** | Keeping the true history of Cheliax |
+> | **Focus** | Guarding the vaults of Cheliax |
 > | **Stance** | Accepted |
 
-A secretive lesser order that preserves the true, unrevised history of [[Cheliax]] and [[House Thrune]], the history the [[Order of the Rack]] burns. It keeps the history that Cheliax burns.
+A small, secretive lesser order founded by [[House Thrune]] to guard the vaults of [[Cheliax]]. Few outside the crown's service know what those vaults hold, and the order does not say.
 
-Founded by House Thrune, it joined the queen's army at once, to defend Cheliax against what it calls false histories.
+As a Thrune creation, it joined the queen's army at once.
 
 ## The crown's answer
 

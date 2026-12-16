@@ -43,7 +43,7 @@ They hold no citadel. They have gone into hiding, and the crown names them crimi
 
 ## The crown's answer
 
-The queen declared Lictor Vidoc an outlaw and gave his order to Paralictor [[Ivo Elliendo]]. Vidoc and the many knights who followed him have gone into hiding. Thrune has not yet taken further action against them.
+The queen declared Lictor Vidoc an outlaw and gave his order to Paralictor [[Ivo Elliendo]]. Vidoc and the many knights who followed him have gone into hiding. Elliendo has since put a bounty on Vidoc and his followers, and his knights hunt them as traitors to the crown.
 
 ---
 *Based on [PathfinderWiki: Order of the Scourge](https://pathfinderwiki.com/wiki/Order_of_the_Scourge). Where they differ, this codex is canon for The Higher Law.*

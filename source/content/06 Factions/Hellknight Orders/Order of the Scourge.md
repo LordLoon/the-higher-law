@@ -54,7 +54,7 @@ The two halves now act as separate orders:
 
 ## The crown's answer
 
-The queen rewarded Elliendo by raising him to lead the order, and punished Vidoc by declaring him an outlaw. Thrune has not yet responded further to either half.
+The queen rewarded Elliendo by raising him to lead the order, and punished Vidoc by declaring him an outlaw. Elliendo has since put a bounty on Vidoc and his followers. Thrune has not yet responded further to either half.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Scourge](https://pathfinderwiki.com/wiki/Order_of_the_Scourge). Where they differ, this codex is canon for The Higher Law.*

@@ -118,7 +118,7 @@ Chelaxian culture frames all of this as a meritocracy, that anyone with talent a
 - [[Order of the Scourge]] at [[Citadel Demain]] near [[Egorian]] (Cheliax), corruption and theft
 - [[Order of the Nail]] at [[Citadel Vraid]] near [[Korvosa]] ([[Varisia]]), hunting savagery and bringing civilization
 
-There are lesser orders too, including the [[Order of the Scar]] (assassin-hunter mercenaries) and the secretive [[Order of the Glyph]], which preserves the true, un-revised history of Cheliax and House Thrune.
+There are lesser orders too, including the [[Order of the Scar]] (assassin-hunter mercenaries) and the secretive [[Order of the Glyph]], which guards the vaults of Cheliax.
 
 The Order of the Yoke operates from Citadel Vadum in [[Archduchy of Menador|Menador]], a day’s ride from Kantaria. [[Magnus Brightburn]], a renowned veteran of the Mendevian Crusades, founded it from the remnants of the forgotten Order of the Godclaw and a group of elite, loyal crusaders known as the Mazebreakers. Its creed reads: “We men are beasts of burden. We struggle, and by that struggle we are made righteous.” The order honors a pantheon of five lawful gods, [[Iomedae]], [[Irori]], [[Torag]], [[Abadar]] and Asmodeus, with [[Promise of the Unyielding]], the herald of [[Arazni]], as its patron saint. Members may worship any of the five, but all must accept Iomedae as the order’s just queen. Its tenets are Heavy is the brow that bears the sun, Plow the field, Heavier are the hands that toil, and Duel Fate. Together they cast the Yoke as the Hellknights’ burden-bearers: where other orders lay the law upon the world, the Yoke shoulders it. Chains are for the lawless; the Yoke is borne by choice.
 
