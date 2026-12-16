@@ -150,6 +150,274 @@ The wiki has crests for only three houses. Original crests in a shared style wou
 - [ ] Neighbors' people and places: Andira Marusek, Jilia Bainilus, Kelldor, Markwin Teldas, Azaersi, Iriatykis, Almas, Elidir, Korvosa, Absalom and the rest
 - [ ] Stubs: add art when each stub is written up
 
+## Placeholder art
+
+These 198 pages still use `placeholder.svg`. Replace it with real art, then tick the page off.
+
+### 04 People/Abroad
+
+- [ ] [[Andira Marusek]]
+- [ ] [[Hedvend VI]]
+- [ ] [[Jilia Bainilus]]
+- [ ] [[Reginald Cormoth]]
+
+### 04 People/Cheliax
+
+- [ ] [[Alexeara Cansellarion]]
+- [ ] [[Aspexia Rugatonn]]
+- [ ] [[Darellus Fex]]
+- [ ] [[Druvalia Thrune]]
+- [ ] [[Gaspodar]]
+- [ ] [[Grachius Alazario]]
+- [ ] [[Guy Beaumont]]
+- [ ] [[Ivo Elliendo]]
+- [ ] [[Kholas]]
+- [ ] [[Lesheir Remsaine]]
+- [ ] [[Levisvia Vasvion]]
+- [ ] [[Marcellano Ratarion]]
+- [ ] [[Marcellus Thurivan]]
+- [ ] [[Uro Adom]]
+- [ ] [[Vedra Sawndannac]]
+- [ ] [[Velenne Thrune]]
+
+### 04 People/Kantaria
+
+- [ ] [[Anselm Coile]]
+- [ ] [[Bertrand Oszek]]
+- [ ] [[Corisande Vell]]
+- [ ] [[Danilo Ferrante]]
+- [ ] [[Halvard Rusk]]
+- [ ] [[Loredana]]
+- [ ] [[Mags Tellerin]]
+- [ ] [[Mirela Dask]]
+- [ ] [[Old Hobb]]
+- [ ] [[Rurik Haldane]]
+- [ ] [[Sabine Hollis]]
+- [ ] [[Silvio Arcan]]
+- [ ] [[Tamsin]]
+- [ ] [[Teo]]
+- [ ] [[Vey]]
+
+### 04 People/Menador
+
+- [ ] [[Ganderhal]]
+- [ ] [[Indra Taggun]]
+- [ ] [[Magnus Brightburn]]
+- [ ] [[Segruchen the Iron Gargoyle]]
+
+### 05 Places/Cheliax
+
+- [ ] [[Adivian River]]
+- [ ] [[Anchor's End]]
+- [ ] [[Archduchy of Hellcoast]]
+- [ ] [[Archduchy of Longmarch]]
+- [ ] [[Archduchy of Sirmium]]
+- [ ] [[Aspodean Wall]]
+- [ ] [[Aspodell Mountains]]
+- [ ] [[Corentyn]]
+- [ ] [[Devil's Perch]]
+- [ ] [[East Rikkan]]
+- [ ] [[Gemcrown Bay]]
+- [ ] [[Hespereth Strait]]
+- [ ] [[Hinji]]
+- [ ] [[Keld River]]
+- [ ] [[Ostenso]]
+- [ ] [[Pezzack]]
+- [ ] [[Westpool]]
+
+### 05 Places/Heartlands
+
+- [ ] [[Archduchy of the Heartlands]]
+- [ ] [[Barrowood]]
+- [ ] [[Belde]]
+- [ ] [[Citadel Darvhage]]
+- [ ] [[Citadel Demain]]
+- [ ] [[Dekarium]]
+- [ ] [[Fields of Chelam]]
+- [ ] [[Grand Athenaeum]]
+- [ ] [[Lake Sorrow]]
+- [ ] [[Longacre]]
+- [ ] [[Midnight Temple]]
+- [ ] [[Senara]]
+- [ ] [[University of Egorian]]
+- [ ] [[Whisperwood]]
+- [ ] [[Winter Grove]]
+
+### 05 Places/Kantaria
+
+- [ ] [[Hardship's Hearth]]
+- [ ] [[Inheritor's Square]]
+- [ ] [[Iomedae's Home]]
+- [ ] [[Kantaria Docks]]
+- [ ] [[Kantaria Historicum]]
+- [ ] [[Kantaria]]
+- [ ] [[Little Uskwood]]
+- [ ] [[Muster Field]]
+- [ ] [[Narikopolus Manor]]
+- [ ] [[Oathday Market]]
+- [ ] [[Shrine of the Hammer]]
+- [ ] [[The Blooming Caves]]
+- [ ] [[The Day]]
+- [ ] [[The Sword Towers]]
+- [ ] [[Valor's Fastness]]
+
+### 05 Places/Menador
+
+- [ ] [[Archduchy of Menador]]
+- [ ] [[Citadel Vadum]]
+- [ ] [[Menador Gap]]
+- [ ] [[Menador Mountains]]
+- [ ] [[Saint Ilnea's Fountain]]
+- [ ] [[Sedna River]]
+- [ ] [[Taggun Hold]]
+
+### 05 Places/Neighbors
+
+- [ ] [[Absalom]]
+- [ ] [[Almas]]
+- [ ] [[Avistan]]
+- [ ] [[Breachill]]
+- [ ] [[Chitterwood]]
+- [ ] [[Citadel Dinyar]]
+- [ ] [[Citadel Vraid]]
+- [ ] [[Conerica Straits]]
+- [ ] [[Elidir]]
+- [ ] [[Korvosa]]
+- [ ] [[Nisroch]]
+- [ ] [[Numeria]]
+- [ ] [[Shackles]]
+- [ ] [[Uskwood]]
+
+### 06 Factions/Churches
+
+- [ ] [[Church of Asmodeus]]
+- [ ] [[Cult of Szuriel]]
+- [ ] [[Sisters of the Golden Erinyes]]
+
+### 06 Factions/Guilds and Companies
+
+- [ ] [[Aspis Consortium]]
+- [ ] [[Bellflower Network]]
+- [ ] [[Chelaxian Navy]]
+- [ ] [[Dottari]]
+- [ ] [[Fenwick's Four]]
+- [ ] [[Graylance Company]]
+- [ ] [[Hollis Company]]
+- [ ] [[Labor Guild]]
+- [ ] [[Mercenary League]]
+- [ ] [[Pathfinder Society]]
+- [ ] [[Sedna Pikes]]
+- [ ] [[Taggun Hold Mining Families]]
+
+### 06 Factions/Hellknight Orders
+
+- [ ] [[Order of the Glyph]]
+- [ ] [[Order of the Manacle]]
+- [ ] [[Order of the Scar]]
+- [ ] [[Order of the Scourge (Crown)]]
+- [ ] [[Order of the Scourge (Outlaw)]]
+- [ ] [[Order of the Yoke]]
+
+### 06 Factions/Nations
+
+- [ ] [[Galt]]
+- [ ] [[Hellbreakers League]]
+
+### 06 Factions/Noble Houses
+
+- [ ] [[Arthrugge Family]]
+- [ ] [[Elberwick Family]]
+- [ ] [[House Arionne]]
+- [ ] [[House Asgavan]]
+- [ ] [[House Cansellarion]]
+- [ ] [[House Caperina]]
+- [ ] [[House Cartahegn]]
+- [ ] [[House Charthagnion]]
+- [ ] [[House Davian]]
+- [ ] [[House Deckland]]
+- [ ] [[House Dralneen]]
+- [ ] [[House Dureanz]]
+- [ ] [[House Elliendo]]
+- [ ] [[House Etrovain]]
+- [ ] [[House Fex]]
+- [ ] [[House Fordyce]]
+- [ ] [[House Henderthane]]
+- [ ] [[House Ivici]]
+- [ ] [[House Junianis]]
+- [ ] [[House Kastner]]
+- [ ] [[House Melesiva]]
+- [ ] [[House Moragatalli]]
+- [ ] [[House Napaciza]]
+- [ ] [[House Narikopolus]]
+- [ ] [[House Vasvion]]
+
+### 07 Religion
+
+- [ ] [[Aroden]]
+- [ ] [[Ilnea]]
+- [ ] [[Promise of the Unyielding]]
+
+### 08 History
+
+- [ ] [[Age of Lost Omens]]
+- [ ] [[Battle of a Hundred Kings]]
+- [ ] [[Chelaxian Civil War]]
+- [ ] [[Council of Thieves]]
+- [ ] [[Death of Aroden]]
+- [ ] [[Emancipation Edict]]
+- [ ] [[Goblinblood Wars]]
+- [ ] [[Godsrain]]
+- [ ] [[Jarbati]]
+- [ ] [[Kintargo Contract]]
+- [ ] [[Order of the Crux]]
+- [ ] [[Starfall Doctrine]]
+- [ ] [[Three Damnations]]
+- [ ] [[Thrune Ascendancy]]
+- [ ] [[Treaty of Egorian]]
+- [ ] [[Warshards]]
+
+### 09 Lamplighters/Chapters
+
+- [ ] [[Almas Chapter]]
+- [ ] [[Corentyn Chapter]]
+- [ ] [[Elidir Chapter]]
+- [ ] [[Kintargo Chapter]]
+- [ ] [[Mother Chapter]]
+- [ ] [[Nisroch Contact]]
+- [ ] [[Ostenso Outpost]]
+- [ ] [[Senara Outpost]]
+
+### 09 Lamplighters/Founders
+
+- [ ] [[Charles Logshure]]
+- [ ] [[Tim and Arnie]]
+- [ ] [[Vesper Voidwhisper]]
+
+### 09 Lamplighters
+
+- [ ] [[Kantaria Outpost]]
+- [ ] [[The Lamplighters]]
+- [ ] [[Warshard recovery]]
+
+### 11 Rumors
+
+- [ ] [[Fey of the Western Wood]]
+- [ ] [[The Changed Goblins]]
+- [ ] [[The Fall of Citadel Darvhage]]
+- [ ] [[The Gray Griffon]]
+- [ ] [[The Scourge's Hidden Road]]
+- [ ] [[The Winter Grove Pact]]
+
+### 12 Bestiary
+
+- [ ] [[Cambion]]
+- [ ] [[Erinys]]
+- [ ] [[Faceless Stalker]]
+
+### Top level
+
+- [ ] [[index|Top level]]
+
 ## Pages to review
 
 Read these for canon and tone. Tick each one off, or tell Claude what to change.
