@@ -16,10 +16,10 @@ X and Y are pixels on the map image (`assets/maps/inner-sea-region.webp`, 3224 w
 
 | Place | X | Y | Page |
 | --- | --- | --- | --- |
-| Kantaria | 1205 | 904 | [[Kantaria]] |
+| Kantaria | 1120 | 939 | [[Kantaria]] |
 | Kintargo | 948 | 701 | [[Kintargo]] |
-| Korvosa | 1150 | 264 | [[Korvosa]] |
-| Hellcoast hills | 770 | 1199 | [[Archduchy of Hellcoast]] |
+| Korvosa | 1294 | 277 | [[Korvosa]] |
+| Hellcoast hills | 818 | 1094 | [[Archduchy of Hellcoast]] |
 
 ## The journey
 
