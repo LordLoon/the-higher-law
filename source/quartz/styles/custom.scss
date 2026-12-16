@@ -1807,13 +1807,28 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
   b { font-family: var(--war-font); font-weight: 400; font-size: clamp(0.62rem, 1.6vw, 0.9rem); letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.15; }
   span { font-family: var(--war-sub); font-weight: 700; font-size: clamp(0.56rem, 1.3vw, 0.68rem); letter-spacing: 0.12em; text-transform: uppercase; }
 }
+.thl-war-clash { position: relative; }
 .thl-war-lines {
-  display: block; width: 100%; height: 2.6rem; overflow: visible;
+  display: block; width: 100%; height: 3.4rem; overflow: visible;
   line {
-    stroke: #f3d9c6; stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1;
+    stroke: #ff7a2f; stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1;
+    filter: drop-shadow(0 0 3px rgba(255, 90, 20, 0.6));
     animation: thl-war-draw 0.6s ease-out forwards; animation-delay: calc(1.7s + var(--i) * 0.15s);
   }
+  line.mid {
+    stroke: rgba(236, 210, 188, 0.35); stroke-width: 1px; stroke-dasharray: 6 5; stroke-dashoffset: 0;
+    filter: none; animation: none;
+  }
 }
+.thl-war-sword {
+  position: absolute; top: 50%; transform: translate(-50%, -50%);
+  display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%;
+  background: #1a0201; border: 2px solid #ff7a2f; color: #ffd2b0; font-size: 0.85rem; line-height: 1;
+  box-shadow: 0 0 6px rgba(255, 90, 20, 0.6);
+  opacity: 0; animation: thl-war-fade 0.4s ease-out forwards; animation-delay: calc(2.1s + var(--i) * 0.15s);
+}
+/* the two sides sit on darker panels so the divide reads clearly */
+.thl-war-row { background: rgba(10, 0, 0, 0.28); padding: 0.45rem 0; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(236, 210, 188, 0.18); }
 
 /* status key: base colour (s-*) plus optional overlay texture (x-*) */
 .s-war { background: #2a0403 !important; color: #f3d9c6 !important; border-color: #1a0201 !important; }
@@ -1853,7 +1868,7 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
     &::before { content: none; }
   }
   i { display: inline-block; width: 1.4rem; height: 0.9rem; border: 2px solid var(--war-ink); border-radius: 2px; }
-  i.k-fight { border: 0; border-top: 2px solid #f3d9c6; height: 0; transform: rotate(-20deg); }
+  i.k-fight { border: 0; border-top: 3px solid #ff7a2f; height: 0; transform: rotate(-20deg); }
   i.k-ally { border: 2px dashed #d6c49a; border-bottom: 0; height: 0.45rem; border-radius: 0; }
 }
 @keyframes thl-war-fade { to { opacity: 1; } }
@@ -1864,7 +1879,7 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .thl-war-lines line { stroke-dashoffset: 0; }
-  .thl-war-allies path, .thl-war-aid { opacity: 1; }
+  .thl-war-allies path, .thl-war-aid, .thl-war-sword { opacity: 1; }
   .thl-war *, .thl-war-title { animation: none !important; }
 }
 @media (max-width: 600px) {
