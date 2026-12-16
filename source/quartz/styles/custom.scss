@@ -1890,3 +1890,32 @@ body[data-slug="00-Home/All-Pages"] .center > hr { display: none; }
 .thl-war-news li:last-child { border-bottom: 0; }
 .thl-war .thl-war-sword { color: #ffd2b0; text-decoration: none; cursor: pointer; z-index: 3; transition: box-shadow 0.15s, background 0.15s; }
 .thl-war .thl-war-sword:hover { background: #ff7a2f; color: #1a0201; box-shadow: 0 0 10px rgba(255, 120, 40, 0.9); }
+
+/* ---------- Hellknight order tables: schismed orders chained together ---------- */
+table.thl-ho {
+  border-collapse: separate; border-spacing: 0; width: 100%;
+  td { vertical-align: middle; }
+  .thl-ho-icon { width: 28px; height: 28px; object-fit: contain; vertical-align: middle; margin: 0 0.3rem 0 0; display: inline-block; }
+  tbody.thl-schism {
+    --schism: #8a2a1e;
+    background: color-mix(in srgb, var(--schism) 14%, transparent);
+    td { border-bottom: 0; }
+    td:first-child { position: relative; padding-left: 1.4rem; }
+    /* the chain: a dashed run of links down the left edge, joining the rows */
+    td:first-child::before {
+      content: ""; position: absolute; left: 0.45rem; top: 0; bottom: 0; width: 6px;
+      background: repeating-linear-gradient(to bottom, var(--schism) 0 7px, transparent 7px 10px);
+      border-radius: 3px; opacity: 0.85;
+    }
+    tr:first-child td { border-top: 2px solid var(--schism); }
+    tr:first-child td:first-child::before { top: 50%; }
+    tr:last-child td { border-bottom: 2px solid var(--schism); }
+    tr:last-child td:first-child::before { bottom: 50%; }
+    tr:first-child td:first-child { border-left: 2px solid var(--schism); border-top-left-radius: 6px; }
+    tr:last-child td:first-child { border-left: 2px solid var(--schism); border-bottom-left-radius: 6px; }
+    tr:not(:first-child):not(:last-child) td:first-child { border-left: 2px solid var(--schism); }
+    tr:first-child td:last-child { border-right: 2px solid var(--schism); border-top-right-radius: 6px; }
+    tr:last-child td:last-child { border-right: 2px solid var(--schism); border-bottom-right-radius: 6px; }
+  }
+  .thl-ho-link { display: inline-block; width: 28px; text-align: center; margin-right: 0.3rem; color: var(--schism, #8a2a1e); font-size: 1.05rem; }
+}
