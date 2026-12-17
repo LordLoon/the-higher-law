@@ -1874,6 +1874,41 @@ article h2, article h3, article blockquote, article pre { display: flow-root; }
   &.pin-brass::before { background: radial-gradient(circle at 35% 35%, #fff0b8, #b8862c 60%, #5e3f10); }
   &.pin-iron::before { background: radial-gradient(circle at 35% 35%, #b9c0c4, #4a5257 65%, #1e2326); }
 }
+// The Atlas notice: a folded map that opens out on hover, with a compass that spins.
+.thl-notice.atlas {
+  background: linear-gradient(170deg, #efe2c2, #dcc79a);
+  padding-top: 1.5rem;
+  b { margin-top: 0.1rem; }
+  .thl-fold {
+    display: flex; justify-content: center; height: clamp(90px, 9vw, 130px); margin: 0 -0.2rem 0.7rem;
+    perspective: 700px;
+    i {
+      position: relative; flex: 0 0 25%; height: 100%;
+      background-size: 400% 100%; background-position: calc(var(--n) * 33.333%) 50%;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+      transition: transform 0.55s cubic-bezier(0.3, 1.25, 0.5, 1), filter 0.55s ease, margin 0.55s ease;
+      transform-origin: left center;
+      transform: rotateY(-38deg); margin: 0 -3.6%;
+      filter: brightness(1.04);
+      &:nth-child(even) { transform-origin: right center; transform: rotateY(38deg); filter: brightness(0.72) sepia(0.25); }
+      // the crease
+      &::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.18), transparent 30%, transparent 75%, rgba(255,255,255,0.12)); transition: opacity 0.55s ease; }
+    }
+  }
+  .thl-compass {
+    position: absolute; right: 0.55rem; bottom: 0.55rem; width: 34px; height: 34px;
+    filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.4));
+    transition: transform 1.1s cubic-bezier(0.25, 1.4, 0.45, 1);
+    svg { width: 100%; height: 100%; display: block; }
+    .ring { fill: rgba(243, 231, 201, 0.9); stroke: #7e1d16; stroke-width: 1.4; }
+    .pt-a { fill: #7e1d16; } .pt-b { fill: #2a1c10; } .pt-c { fill: #b8862c; } .hub { fill: #f3e7c9; stroke: #2a1c10; stroke-width: 0.8; }
+  }
+  &:hover, &:focus-visible, &:active {
+    .thl-fold i { transform: none; margin: 0; filter: none; &::after { opacity: 0.25; } }
+    .thl-compass { transform: rotate(405deg); }
+  }
+}
+@media (prefers-reduced-motion: reduce) { .thl-notice.atlas .thl-fold i, .thl-notice.atlas .thl-compass { transition: none; } }
 @media (max-width: 1000px) { .thl-quest-board { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media #{$mobile} {
   .thl-quest-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
