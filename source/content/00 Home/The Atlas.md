@@ -38,6 +38,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Canorate | 4120 | 1199 | capital |  | Capital of Molthune. |
 | Elidir | 4512 | 1496 | capital | [[Elidir]] | Capital of Isger. |
 | Kerse | 5094 | 931 | capital |  | Capital of Druma. |
+| Highhelm | 5897 | 1230 | capital |  | Dwarven capital of the Five Kings Mountains. |
 | Almas | 5764 | 2822 | capital | [[Almas]] | Capital of Andoran. |
 | Absalom | 6140 | 3510 | capital | [[Absalom]] |  |
 | Pezzack | 1000 | 2780 | capital | [[Pezzack]] | Capital of the Hellcoast. |
@@ -53,6 +54,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Citadel Darvhage | 2260 | 2640 | capital | [[Citadel Darvhage]] | In ruins. |
 | Citadel Dinyar | 4300 | 1350 | capital | [[Citadel Dinyar]] |  |
 | Citadel Vraid | 2750 | 350 | capital | [[Citadel Vraid]] | Order of the Nail. |
+| Ravounel Forest | 1163 | 1793 | place | [[Ravounel]] | The woods west of Kintargo. |
 | Lake Sorrow | 2330 | 2680 | place | [[Lake Sorrow]] |  |
 | Dekarium | 2225 | 2700 | place | [[Dekarium]] |  |
 | Barrowood | 1950 | 2450 | place | [[Barrowood]] |  |
@@ -77,7 +79,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Hespereth Strait | 1380 | 3660 | place | [[Hespereth Strait]] |  |
 | Kharijite | 1000 | 3820 | place | [[Kharijite]] |  |
 | Aspodell Mountains | 4900 | 2300 | place | [[Aspodell Mountains]] |  |
-| Aspodean Wall | 4700 | 2450 | place | [[Aspodean Wall]] |  |
+| Aspodean Wall | 4513 | 2664 | place | [[Aspodean Wall]] |  |
 | Keld River | 4600 | 2650 | place | [[Keld River]] |  |
 | Brastlewark | 5000 | 2150 | place | [[Brastlewark]] |  |
 | Uskwood | 2560 | 1300 | place | [[Uskwood]] |  |
