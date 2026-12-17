@@ -3,6 +3,8 @@ import { toString } from "hast-util-to-string"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 // @ts-ignore
 import script from "./scripts/homehero.inline"
+// @ts-ignore
+import webScript from "./scripts/web.inline"
 
 interface Options {
   /** slug of the note whose bullet list supplies the quotes */
@@ -152,6 +154,6 @@ export default ((userOpts?: Partial<Options>) => {
     )
   }
 
-  HomeHero.afterDOMLoaded = script
+  HomeHero.afterDOMLoaded = script + "\n;(function(){" + webScript + "\n})();"
   return HomeHero
 }) satisfies QuartzComponentConstructor
