@@ -84,7 +84,7 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 - [x] Pick a home page design: the Lamplighters' Board is live. The old home is kept at [[0 - Original Home]].
 - [ ] [[Your Journey So Far]]: confirm the birth details. Na'amah (Kintargo, 4700) and Wyatt (Korvosa, about 4698, from "28") come from the character docs. Astoria's hometown and age are not in her doc, so "a small town of the Hellcoast hills, about 4704" is inferred.
 - [ ] [[Your Journey So Far]] is public. Na'amah's birthplace could hint at her hidden past to the other players. Hide it or change it if needed.
-- [x] Painted map in place for [[Your Journey So Far]] (`assets/maps/inner-sea-region.webp`). Check the marker spots for Kantaria, the Hellcoast hills and Korvosa (Korvosa sits at the map's top edge, on Conqueror's Bay).
+- [x] Painted map in place for [[Your Journey So Far]] (`assets/maps/cheliax-region.webp`).
 
 ## Art sourcing
 

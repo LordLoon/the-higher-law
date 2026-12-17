@@ -1235,18 +1235,51 @@ html.thl-jmap-lock, html.thl-jmap-lock body { overflow: hidden; }
   &.show { opacity: 1; }
 }
 
-// Kingdom borders over the painted map.
-.thl-jborders { pointer-events: none; transition: opacity 0.25s ease; }
-.thl-jmap.no-borders .thl-jborders { opacity: 0; }
-.thl-jborder-halo {
-  fill: none; stroke: rgba(250, 238, 212, 0.55); stroke-linecap: round; stroke-linejoin: round;
-  stroke-width: calc(6px * var(--s, 1));
+// ---------- The Atlas: the same viewer with ranked markers ----------
+body[data-slug="00-Home/The-Atlas"] {
+  overflow-x: hidden;
+  .page > #quartz-body { display: block; }
+  .sidebar.left, .sidebar.right { display: none !important; }
+  .center { max-width: 52rem; margin: 0 auto; }
+  .page-header { display: none; }
+  .thl-jmap { margin-top: 0; height: 100vh; height: 100dvh; border-top: 0; }
 }
-.thl-jborder {
-  fill: none; stroke: #6e1d12; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85;
-  stroke-width: calc(2.2px * var(--s, 1));
-  stroke-dasharray: calc(12px * var(--s, 1)) calc(5px * var(--s, 1)) calc(2px * var(--s, 1)) calc(5px * var(--s, 1));
+.thl-atlas {
+  .thl-jmap-dock { display: none; }
+  // Zoom tiers: kingdoms always; regions and capitals once zoomed in; places when closer still.
+  .thl-amark { transition: opacity 0.25s ease; }
+  &[data-tier="0"] .k-region, &[data-tier="0"] .k-capital,
+  &[data-tier="0"] .k-place, &[data-tier="1"] .k-place { opacity: 0; pointer-events: none; }
+  &[data-tier="2"] .k-kingdom { opacity: 0.55; }
 }
+.thl-atlas-home { text-decoration: none; color: inherit !important; &:hover { text-decoration: underline; } }
+.thl-atlas-tip { margin: 0.35rem 0 0; font-size: 0.78rem; font-style: italic; opacity: 0.75; }
+.thl-amark {
+  .thl-amark-dot { fill: #fff6e4; pointer-events: none; }
+  &.k-kingdom .thl-jmarker-pin { fill: #5a0b08; stroke: #2a0403; }
+  &.k-region .thl-jmarker-pin { fill: #7d1a12; stroke: #2a0403; }
+  &.k-capital .thl-jmarker-pin { fill: #c3261b; stroke: #4a0d08; }
+  &.k-place .thl-jmarker-pin { fill: #fbf6ec; stroke: #3a2a18; stroke-width: 1.2; }
+  &.k-place .thl-amark-dot { fill: #3a2a18; }
+  &.k-kingdom .thl-jmarker-label { font-size: 17px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; fill: #4a0806; }
+  &.k-region .thl-jmarker-label { font-size: 14px; font-style: italic; fill: #5a0b08; }
+  &.k-capital .thl-jmarker-label { font-size: 13px; }
+  &.k-place .thl-jmarker-label { font-size: 11px; font-weight: 500; }
+}
+.thl-alegend i {
+  border: 1px solid #2a0403; border-radius: 50% !important; width: 10px !important; height: 10px !important;
+  &.k-kingdom { background: #5a0b08; width: 14px !important; height: 14px !important; }
+  &.k-region { background: #7d1a12; width: 12px !important; height: 12px !important; }
+  &.k-capital { background: #c3261b; }
+  &.k-place { background: #fbf6ec; border-color: #3a2a18; width: 8px !important; height: 8px !important; }
+}
+.thl-atlas-kind {
+  display: inline-block; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+  padding: 0.1rem 0.5rem; border-radius: 999px; color: #fff6e4; background: #c3261b; margin-bottom: 0.3rem;
+  &.k-kingdom { background: #5a0b08; } &.k-region { background: #7d1a12; }
+  &.k-place { background: #fbf6ec; color: #3a2a18; border: 1px solid #3a2a18; }
+}
+.thl-atlas-note { margin: 0.2rem 0 0; font-size: 0.9rem; }
 
 // Pick mode: read map coordinates for the places table.
 .thl-jmap.picking, .thl-jmap.picking .thl-jmarker { cursor: crosshair; }

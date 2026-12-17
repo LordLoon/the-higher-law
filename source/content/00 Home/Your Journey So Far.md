@@ -12,11 +12,11 @@ Where the Lamplighters of Kantaria came from, and where the road has taken them.
 
 ## Places on the map
 
-X and Y are pixels on the map image (`assets/maps/inner-sea-region.webp`, 6364 wide and 4144 tall), with 0,0 at the top left. Add a row here for each new place the party reaches.
+X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wide and 4144 tall), with 0,0 at the top left. Add a row here for each new place the party reaches.
 
 | Place | X | Y | Page |
 | --- | --- | --- | --- |
-| Kantaria | 2220 | 2080 | [[Kantaria]] |
+| Kantaria | 2196 | 2111 | [[Kantaria]] |
 | Kintargo | 1546 | 1459 | [[Kintargo]] |
 | Korvosa | 2450 | 246 | [[Korvosa]] |
 | Hellcoast hills | 1330 | 2500 | [[Archduchy of Hellcoast]] |

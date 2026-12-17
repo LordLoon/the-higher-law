@@ -219,20 +219,32 @@ document.addEventListener("nav", async () => {
   const rows = (t: HTMLTableElement) =>
     Array.from(t.querySelectorAll("tbody tr")).map((tr) => Array.from(tr.querySelectorAll("td")))
 
-  const placesT = tableAfter("places-on-the-map")
-  const eventsT = tableAfter("the-journey")
-  if (!placesT || !eventsT) return
+  // Atlas mode ("data-atlas"): one "Markers on the map" table with a Type
+  // column (kingdom, region, capital or place) instead of a journey.
+  const atlas = "atlas" in host.dataset
+  const placesT = tableAfter(atlas ? "markers-on-the-map" : "places-on-the-map")
+  const eventsT = atlas ? null : tableAfter("the-journey")
+  if (!placesT || (!atlas && !eventsT)) return
 
-  type Place = { key: string; name: string; x: number; y: number; link: string }
+  type Kind = "kingdom" | "region" | "capital" | "place"
+  type Place = { key: string; name: string; x: number; y: number; link: string; kind: Kind; note: string }
+  const kinds: Kind[] = ["kingdom", "region", "capital", "place"]
   const places = new Map<string, Place>()
   for (const c of rows(placesT.table)) {
     if (c.length < 3) continue
     const name = c[0].textContent!.trim()
     const key = name.toLowerCase()
-    places.set(key, { key, name, x: Number(c[1].textContent), y: Number(c[2].textContent), link: c[3]?.innerHTML ?? "" })
+    const x = Number(c[1].textContent), y = Number(c[2].textContent)
+    if (!name || !isFinite(x) || !isFinite(y)) continue
+    if (atlas) {
+      const t = (c[3]?.textContent ?? "").trim().toLowerCase() as Kind
+      places.set(key, { key, name, x, y, kind: kinds.includes(t) ? t : "place", link: c[4]?.innerHTML ?? "", note: c[5]?.textContent?.trim() ?? "" })
+    } else {
+      places.set(key, { key, name, x, y, kind: "place", link: c[3]?.innerHTML ?? "", note: "" })
+    }
   }
   type Ev = { i: number; date: string; text: string; place: string; who: string; links: string }
-  const events: Ev[] = rows(eventsT.table)
+  const events: Ev[] = (eventsT ? rows(eventsT.table) : [])
     .filter((c) => c.length >= 4)
     .map((c, i) => ({
       i,
@@ -242,7 +254,7 @@ document.addEventListener("nav", async () => {
       who: c[3].textContent!.trim(),
       links: c[4]?.innerHTML ?? "",
     }))
-  ;[...placesT.nodes, ...eventsT.nodes].forEach((n) => n.classList.add("thl-journey-data"))
+  ;[...placesT.nodes, ...(eventsT?.nodes ?? [])].forEach((n) => n.classList.add("thl-journey-data"))
 
   const palette = ["#c0472f", "#3d7ca8", "#6f9a2d", "#9c5fb8", "#2f9c8c"]
   const partyColor = "#e0a64e"
@@ -254,9 +266,9 @@ document.addEventListener("nav", async () => {
   // ---- build the stage ------------------------------------------------
   host.innerHTML = ""
   const stage = document.createElement("div")
-  stage.className = "thl-jmap"
+  stage.className = atlas ? "thl-jmap thl-atlas" : "thl-jmap"
   stage.tabIndex = 0
-  stage.setAttribute("aria-label", "Map of the party's journey. Drag to pan, scroll or pinch to zoom.")
+  stage.setAttribute("aria-label", atlas ? "Map of Cheliax and its neighbors. Drag to pan, scroll or pinch to zoom." : "Map of the party's journey. Drag to pan, scroll or pinch to zoom.")
 
   const svg = document.createElementNS(SVGNS, "svg") as SVGSVGElement
   svg.setAttribute("class", "thl-jmap-svg")
@@ -290,26 +302,6 @@ document.addEventListener("nav", async () => {
   } catch {
     addImage()
   }
-  if (!host.isConnected) return
-
-  // Kingdom borders: an optional SVG overlay in the same map coordinates.
-  const borderLayer = document.createElementNS(SVGNS, "g")
-  borderLayer.setAttribute("class", "thl-jborders")
-  if (host.dataset.borders) {
-    try {
-      const res = await fetch(host.dataset.borders)
-      const doc = new DOMParser().parseFromString(await res.text(), "image/svg+xml")
-      doc.querySelectorAll("path, polyline, line").forEach((el) => {
-        for (const cls of ["thl-jborder-halo", "thl-jborder"]) {
-          const c = document.importNode(el, true) as SVGElement
-          c.removeAttribute("id")
-          c.setAttribute("class", cls)
-          borderLayer.appendChild(c)
-        }
-      })
-    } catch {}
-  }
-  svg.appendChild(borderLayer)
   if (!host.isConnected) return
 
   // Trails: each character's events plus the party's, in order.
@@ -348,7 +340,37 @@ document.addEventListener("nav", async () => {
   })
   const markerLayer = document.createElementNS(SVGNS, "g")
   const markers = new Map<string, SVGGElement>()
-  for (const p of places.values()) {
+  // Atlas markers: kingdoms first so smaller pins draw on top of them.
+  const atlasOrder = [...places.values()].sort((a, b) => kinds.indexOf(a.kind) - kinds.indexOf(b.kind))
+  if (atlas) for (const p of atlasOrder) {
+    const g = document.createElementNS(SVGNS, "g") as SVGGElement
+    g.setAttribute("class", `thl-jmarker thl-amark k-${p.kind}`)
+    g.setAttribute("tabindex", "0")
+    g.setAttribute("role", "button")
+    g.setAttribute("aria-label", `${p.name} (${p.kind})`)
+    const r = { kingdom: 11, region: 9, capital: 7.5, place: 5 }[p.kind]
+    const inner = document.createElementNS(SVGNS, "g")
+    inner.setAttribute("class", "thl-jmarker-in")
+    const big = p.kind === "kingdom" || p.kind === "region"
+    inner.innerHTML =
+      `<path class="thl-jmarker-pin" d="M0 ${r * 2.1} C${-r * 0.5} ${r * 1.2} ${-r} ${r * 0.6} ${-r} 0 A${r} ${r} 0 1 1 ${r} 0 C${r} ${r * 0.6} ${r * 0.5} ${r * 1.2} 0 ${r * 2.1} Z" transform="translate(0 ${-r * 2.1})"/>` +
+      `<circle class="thl-amark-dot" cy="${-r * 2.1}" r="${r * (big ? 0.42 : 0.36)}"/>` +
+      `<text class="thl-jmarker-label" y="${big ? 18 : 13}">${esc(p.name)}</text>`
+    g.appendChild(inner)
+    markerLayer.appendChild(g)
+    markers.set(p.key, g)
+    on(g, "click", (ev: MouseEvent) => {
+      ev.stopPropagation()
+      select(p.key, true)
+    })
+    on(g, "keydown", (ev: KeyboardEvent) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault()
+        select(p.key, true)
+      }
+    })
+  }
+  for (const p of atlas ? [] : places.values()) {
     const evs = byPlace.get(p.key) ?? []
     const party = evs.some((e) => isParty(e.who))
     const color = evs.length ? colorOf(evs[evs.length - 1].who) : "#7a6a55"
@@ -387,16 +409,19 @@ document.addEventListener("nav", async () => {
   const ui = document.createElement("div")
   ui.className = "thl-jmap-ui"
   ui.innerHTML = `
-    <div class="thl-jmap-title"><span class="thl-jmap-kicker">The Lamplighters of Kantaria</span><b>Your Journey So Far</b>
+    ${atlas
+      ? `<div class="thl-jmap-title"><a class="thl-jmap-kicker thl-atlas-home" href="../">← The Higher Law</a><b>The Atlas</b>
+      <div class="thl-jmap-legend thl-alegend"><span><i class="k-kingdom"></i>Kingdoms</span><span><i class="k-region"></i>Regions</span><span><i class="k-capital"></i>Capitals, cities and keeps</span><span><i class="k-place"></i>Places</span></div>
+      <p class="thl-atlas-tip">Zoom in to reveal more.</p></div>`
+      : `<div class="thl-jmap-title"><span class="thl-jmap-kicker">The Lamplighters of Kantaria</span><b>Your Journey So Far</b>
       <div class="thl-jmap-legend">${trails
         .map((w) => `<span><i style="background:${colorOf(w)}"></i>${isParty(w) ? "The party" : esc(w)}</span>`)
-        .join("")}</div></div>
+        .join("")}</div></div>`}
     <div class="thl-jmap-tools" role="toolbar" aria-label="Map controls">
       <button type="button" data-act="in" aria-label="Zoom in" title="Zoom in">+</button>
       <button type="button" data-act="out" aria-label="Zoom out" title="Zoom out">−</button>
       <button type="button" data-act="reset" aria-label="Show the whole map" title="Show the whole map">⌂</button>
       <button type="button" data-act="full" aria-label="Full screen" title="Full screen">⛶</button>
-      <button type="button" data-act="borders" aria-label="Show borders" aria-pressed="true" title="Kingdom borders">⌗</button>
       <button type="button" data-act="pick" aria-label="Pick coordinates" aria-pressed="false" title="Pick coordinates (or Alt+click)">⌖</button>
     </div>
     <div class="thl-jmap-mini" aria-hidden="true"></div>
@@ -408,9 +433,6 @@ document.addEventListener("nav", async () => {
       <ol class="thl-jtl"></ol>
     </div>`
   stage.appendChild(ui)
-  if (!host.dataset.borders) {
-    ui.querySelector<HTMLElement>('[data-act="borders"]')?.remove()
-  }
   host.appendChild(stage)
 
   const panel = ui.querySelector<HTMLElement>(".thl-jmap-panel")!
@@ -453,10 +475,11 @@ document.addEventListener("nav", async () => {
   const toggle = document.createElement("button")
   toggle.type = "button"
   toggle.className = "thl-btn thl-journey-toggle"
-  toggle.textContent = "Show the record"
+  const recordName = atlas ? "markers" : "record"
+  toggle.textContent = `Show the ${recordName}`
   on(toggle, "click", () => {
     const shown = article.classList.toggle("thl-journey-show-data")
-    toggle.textContent = shown ? "Hide the record" : "Show the record"
+    toggle.textContent = `${shown ? "Hide" : "Show"} the ${recordName}`
   })
   host.appendChild(toggle)
 
@@ -498,6 +521,10 @@ document.addEventListener("nav", async () => {
     viewRect.setAttribute("width", String(Math.min(MAP_W, x + w) - Math.max(0, x)))
     viewRect.setAttribute("height", String(Math.min(MAP_H, y + h) - Math.max(0, y)))
     stage.classList.toggle("zoomed", cam.k > kFit * 1.05)
+    if (atlas) {
+      const z = cam.k / kFit
+      stage.dataset.tier = z >= 3.4 ? "2" : z >= 1.7 ? "1" : "0"
+    }
   }
   function tick(now: number) {
     raf = 0
@@ -581,7 +608,7 @@ document.addEventListener("nav", async () => {
     "wheel",
     (e: WheelEvent) => {
       if ((e.target as HTMLElement).closest(".thl-jmap-dock, .thl-jmap-panel")) return
-      if (!isFull() && !e.ctrlKey && !e.metaKey) {
+      if (!atlas && !isFull() && !e.ctrlKey && !e.metaKey) {
         hint.classList.add("show")
         clearTimeout(hintTimer)
         hintTimer = window.setTimeout(() => hint.classList.remove("show"), 1200)
@@ -728,11 +755,6 @@ document.addEventListener("nav", async () => {
     if (act === "reset") flyTo(MAP_W / 2, MAP_H / 2, kFit)
     if (act === "full") setFull(!isFull())
     if (act === "pick") setPick(!pickMode)
-    if (act === "borders") {
-      const btn = ui.querySelector<HTMLButtonElement>('[data-act="borders"]')!
-      const shown = !stage.classList.toggle("no-borders")
-      btn.setAttribute("aria-pressed", String(shown))
-    }
   })
 
   // ---- pick mode: click (or Alt+click) to read map coordinates --------------
@@ -799,6 +821,19 @@ document.addEventListener("nav", async () => {
     markers.forEach((g, key) => g.classList.toggle("active", key === k))
     cards.forEach((c, n) => c.classList.toggle("active", events[n].place.toLowerCase() === k))
     const evs = byPlace.get(k) ?? []
+    if (atlas) {
+      const label = { kingdom: "Kingdom", region: "Region", capital: "Capital, city or keep", place: "Place" }[p.kind]
+      panel.innerHTML =
+        `<button type="button" class="thl-jmap-close" aria-label="Close">×</button>` +
+        `<span class="thl-atlas-kind k-${p.kind}">${label}</span>` +
+        `<div class="thl-jmap-place">${p.link || esc(p.name)}</div>` +
+        (p.note ? `<p class="thl-atlas-note">${esc(p.note)}</p>` : "")
+      panel.hidden = false
+      panel.querySelector(".thl-jmap-close")!.addEventListener("click", closePanel)
+      const zoom = { kingdom: 1.8, region: 2.2, capital: 3.6, place: 4.5 }[p.kind]
+      if (move) flyTo(p.x, p.y, Math.max(cam.k, kFit * zoom))
+      return
+    }
     panel.innerHTML =
       `<button type="button" class="thl-jmap-close" aria-label="Close">×</button>` +
       `<div class="thl-jmap-place">${p.link || esc(p.name)}</div>` +
