@@ -408,6 +408,9 @@ document.addEventListener("nav", async () => {
       <ol class="thl-jtl"></ol>
     </div>`
   stage.appendChild(ui)
+  if (!host.dataset.borders) {
+    ui.querySelector<HTMLElement>('[data-act="borders"]')?.remove()
+  }
   host.appendChild(stage)
 
   const panel = ui.querySelector<HTMLElement>(".thl-jmap-panel")!
