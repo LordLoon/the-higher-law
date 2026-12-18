@@ -40,4 +40,4 @@ Its name is old Chelish for *burden*. Every knight of the Yoke carries the weigh
 
 ## The founder's tomb
 
-Magnus lies in a tomb beneath the citadel. A new lictor goes down into it alone to claim the order's relic, the sword called the Yoke of Man. Only Lictor [[Severin Narikopolus]] has done so.
+Magnus lies in a tomb beneath the citadel. A new lictor goes down into it alone to claim the order's relic, the sword called the [[Yoke of Man]]. Only Lictor [[Severin Narikopolus]] has done so.

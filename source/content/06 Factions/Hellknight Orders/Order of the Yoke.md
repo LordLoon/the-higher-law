@@ -73,7 +73,7 @@ Keeping [[Asmodeus]] among the five gods was the price of the charter. Magnus di
 
 ## The Yoke of Man
 
-Magnus's sword is the order's great relic, called the Yoke of Man. It passes to each lictor and is carried by them alone.
+Magnus's sword is the order's great relic, called the [[Yoke of Man]]. It passes to each lictor and is carried by them alone.
 
 ## Succession
 

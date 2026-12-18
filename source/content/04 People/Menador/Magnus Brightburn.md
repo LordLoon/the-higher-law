@@ -39,6 +39,6 @@ He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Th
 
 <figure class="thl-wrap right small"><img src="./assets/art/citadel-onus.webp" alt="Citadel Onus, where he lies." loading="lazy"/><figcaption>Citadel Onus, where he lies.</figcaption></figure>
 
-He led the Yoke for more than eighty years, long past any natural span. He died about 4723, and how is not known. He lies in a tomb beneath [[Citadel Onus]], where each new lictor goes to claim his sword, the Yoke of Man. His successor is [[Severin Narikopolus]]. He was an old friend of [[Kragnak Onyxborn]], the herald of Iomedae.
+He led the Yoke for more than eighty years, long past any natural span. He died about 4723, and how is not known. He lies in a tomb beneath [[Citadel Onus]], where each new lictor goes to claim his sword, the [[Yoke of Man]]. His successor is [[Severin Narikopolus]]. He was an old friend of [[Kragnak Onyxborn]], the herald of Iomedae.
 
 > *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*

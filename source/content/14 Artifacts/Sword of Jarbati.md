@@ -1,0 +1,37 @@
+---
+title: "Sword of Jarbati"
+aliases: []
+type: item
+titles: []
+region: "Jarbati"
+location: ""
+factions: []
+connections: ["[[Magnus Brightburn]]", "[[Kragnak Onyxborn]]"]
+status: "Unknown"
+knowledge: "common"
+canon: table
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+description: "A holy bastard sword made for Magnus Brightburn by six hands from across the city of Jarbati."
+---
+
+> [!infobox] Sword of Jarbati
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | Holy sword |
+> | **Made in** | [[Jarbati]], during the [[Worldwound\|Worldwound Crisis]] |
+> | **Smith** | Brunus Onyxborn, with five others of the city |
+> | **Bearer** | [[Magnus Brightburn]] |
+> | **Status** | Unknown |
+> | **Knowledge** | common |
+
+A holy bastard sword of sovereign steel, made for [[Magnus Brightburn]] in the last days of the siege of [[Jarbati]]. It was commissioned from Brunus Onyxborn, the smith of Soot Street and father of [[Kragnak Onyxborn]], and made by six hands from across the city. The songs say every quarter of Jarbati put something of itself into the blade.
+
+Magnus carried it out of Jarbati. In Cheliax he was known for another sword, the [[Yoke of Man]], and what became of the Sword of Jarbati is not commonly known.

@@ -40,6 +40,6 @@ He did not come up through the Yoke. He earned his spurs in the [[Order of the R
 
 ## Lictor
 
-When [[Magnus Brightburn]] died, Severin was the first successor the Yoke had ever chosen. The crown approved him gladly. The order's vote is said to have been close. He went down alone into the founder's tomb beneath [[Citadel Onus]] and came back carrying the Yoke of Man.
+When [[Magnus Brightburn]] died, Severin was the first successor the Yoke had ever chosen. The crown approved him gladly. The order's vote is said to have been close. He went down alone into the founder's tomb beneath [[Citadel Onus]] and came back carrying the [[Yoke of Man]].
 
 He is gracious, cultured and generous to guests, and pays Lamplighters well. Under him the Yoke has given no answer yet to Queen [[Abrogail Thrune II]]'s call to arms.
