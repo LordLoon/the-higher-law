@@ -1253,7 +1253,8 @@ body[data-slug="00-Home/The-Atlas"] {
   &[data-tier="2"] .k-kingdom { opacity: 0.55; }
 }
 .thl-atlas-home { text-decoration: none; color: inherit !important; &:hover { text-decoration: underline; } }
-.thl-atlas-tip { margin: 0.35rem 0 0; font-size: 0.78rem; font-style: italic; opacity: 0.75; }
+.thl-atlas-tip { margin: 0.35rem 0 0; font-size: 0.78rem; font-style: italic; opacity: 0.85; }
+.thl-jmap p, .thl-jmap li, .thl-jmap span:not(.thl-atlas-kind) { color: var(--ink) !important; }
 .thl-amark {
   .thl-amark-dot { fill: #fff6e4; pointer-events: none; }
   &.k-kingdom .thl-jmarker-pin { fill: #5a0b08; stroke: #2a0403; }
