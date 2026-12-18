@@ -53,7 +53,9 @@ The Council of Enlightenment rules in his absence. Its interim leader, [[Hermea#
 
 ### Promise
 
-The only city in [[Hermea]], behind sandstone walls. All trade with outsiders happens on its docks.
+The capital and only city of [[Hermea]], in the island's southern corner, home to about 6,500 people. Its white marble domes and spires stand behind red sandstone walls, 30 feet high on the land side and 100 feet on the sea side, so that no passing ship can see in. Its twelve districts are each given to one trade and named after the twelve guises of [[Aroden]], and wide sky bridges join them.
+
+The docks are the only way in or out by sea, and the Council of Enlightenment watches every ship. Citizens give up their old nationality and faith when they arrive. Money is hardly used inside the walls, and a scholar's work counts for as much as a fisher's catch.
 
 ### Mengkare
 

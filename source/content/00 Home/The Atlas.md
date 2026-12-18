@@ -38,6 +38,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Pangolais | 2541 | 1187 | capital |  | Capital of Nidal. |
 | Canorate | 4120 | 1199 | capital |  | Capital of Molthune. |
 | Elidir | 4512 | 1496 | capital | [[Elidir]] | Capital of Isger. |
+| Promise | 158 | 973 | capital |  | Capital of Hermea. |
 | Kerse | 5094 | 931 | capital |  | Capital of Druma. |
 | Highhelm | 5897 | 1230 | capital |  | Dwarven capital of the Five Kings Mountains. |
 | Almas | 5764 | 2822 | capital | [[Almas]] | Capital of Andoran. |
