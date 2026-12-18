@@ -5,6 +5,8 @@ draft: true
 
 Your manual checklist. This page is a draft: it never appears on the site, but it is readable in the public GitHub repo.
 
+War events to come, with dates: [[GM - Events to Come]].
+
 ## Decisions from the build spec (Part 1)
 
 - [ ] **Jarbati (item 6):** should the site get a Jarbati history page, and how much do people in 4726 remember of the Halfmortals? `[[Jarbati]]` is a one-line stub until you decide.
