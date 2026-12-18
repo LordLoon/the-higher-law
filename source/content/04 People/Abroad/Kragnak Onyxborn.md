@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/kragnak-onyxborn.webp"
 tags: []
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 ---
 
 > [!infobox] Kragnak Onyxborn
-> ![[placeholder.svg]]
+> ![[kragnak-onyxborn.webp]]
 >
 > | | |
 > |---|---|
