@@ -29,7 +29,6 @@ description: "Cheliax's province at the southern end of the Arch of Aroden, in G
 > | **Type** | place |
 > | **Knowledge** | common |
 
-[[Cheliax]]'s province at the southern end of the [[Arch of Aroden]], in Garund.
+[[Cheliax]]'s province at the southern end of the [[Arch of Aroden]], in Garund. Its city, Khari, anchors the southern end of the blockade.
 
-> [!stub] Stub
-> More to come.
+Cheliax took Khari from Rahadoum in 4137. During the [[Glorious Reclamation]] in 4717, Rahadoum's Pure Legion seized it, and the Chelish navy quickly took it back and garrisoned it. It is ruled by the corrupt Lord Mayor Marsiol Giobenci. Karsakim, the Pure Legion commander called the Sword of Mortality, has sworn openly to retake it, and the city is restless.

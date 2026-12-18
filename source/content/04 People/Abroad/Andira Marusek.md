@@ -17,7 +17,7 @@ tags: ["stub"]
 hidden: false
 publish: true
 draft: false
-description: "Supreme Elect of Andoran."
+description: "Supreme Elect of Andoran since 4716, a former slave and Eagle Knight consul who hates Cheliax."
 ---
 
 > [!infobox] Andira Marusek
@@ -28,7 +28,6 @@ description: "Supreme Elect of Andoran."
 > | **Type** | person |
 > | **Knowledge** | common |
 
-Supreme Elect of [[Andoran]].
+Supreme Elect of [[Andoran]] since 4716. A noblewoman by birth, she was enslaved in her youth and freed by the Grey Corsairs. She joined the [[Eagle Knights]], served with the Steel Falcons, and rose to consul.
 
-> [!stub] Stub
-> More to come.
+She is known to hate [[Cheliax]], but she was slow to go to war, fearing what mobilization would cost and the war industry it would leave behind. Andoran stayed out of [[Ravounel]]'s secession and the [[Glorious Reclamation]]. The [[Godsrain]] forced her hand: she ordered [[Warshards|warshards]] gathered and made into weapons, while Queen [[Abrogail Thrune II]] moved troops to the border.

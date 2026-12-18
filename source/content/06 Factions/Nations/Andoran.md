@@ -42,6 +42,12 @@ Andoran broke from [[Cheliax]] after [[House Thrune]] took the throne, and the P
 
 Its elite [[Eagle Knights]] work in small groups to undermine tyrants, and their secretive branch, the [[Andoran#Twilight Talons|Twilight Talons]], specializes in espionage and sabotage. For sixty years Andoran and Cheliax traded skirmishes and spies until [[Breachill]] made the war official.
 
+## The People's Revolt
+
+Andoran was a Chelish province when [[House Thrune]] took the throne. Two years after [[Galt]]'s Red Revolution of 4667 drowned in blood, Andoran's leaders rose with the same grievances and a horror of Galt's excesses. [[Talmandor]], taken with the Galtan philosopher Darl Jubannich's *On Government*, advised them how to organize. The Associative Act founded a republic: an elected, term-limited Supreme Elect at the head of the People's Council, and the [[Eagle Knights]] beside the regular army under elected consuls.
+
+Cheliax, still weak from its civil war, blockaded Andoran by sea from 4669 to 4689. Andoran broke the blockade in a battle that sank three imperial ships, and open fighting stopped until [[Breachill]].
+
 Escaped conscripts, defectors and freed slaves flee to Andoran, and Chelish bounty hunters follow. The Lamplighters' [[Almas Chapter]] is young but already the guild's second largest.
 
 ## Twilight Talons

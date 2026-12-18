@@ -31,5 +31,9 @@ description: "The great arch over the Hespereth Strait, the only western entranc
 
 The great arch over the [[Hespereth Strait]], the only western entrance to the Inner Sea. [[Cheliax]] holds its southern end and has sealed it for the [[Hellfire Crisis]].
 
+The arch was once a great bridge between Cheliax and Rahadoum, and it has been slowly falling apart since [[Aroden]] died. The strait beneath it is about 15 miles wide. [[Corentyn]] stands at its northern end and Khari, in [[Kharijite]], at its southern.
+
+Since Kuthona 4725 only neutral and allied ships may pass. The blockade fleet is led by the flagship *Impervious* under Paracountess Vorrea Talminari, and it has beaten off every Andoren attack so far. The blockade works: [[Absalom]], Taldor and Osirion have held back their support for [[Andoran]] to keep their trade.
+
 > [!stub] Stub
 > More to come.

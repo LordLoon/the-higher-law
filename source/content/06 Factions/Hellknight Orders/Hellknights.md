@@ -36,6 +36,12 @@ Hellknights are not paladins. They do not care about good or evil, only law and 
 
 Hellknights do not worship devils. An armiger must slay a fiend to become a Hellknight. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknights#Hellknight Ranks|Hellknight Ranks]].
 
+## Origins
+
+In 4576 a demon cult killed the family of Daidian Ruel in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after a speech on law and order and ordered him to found a new order. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult. The knights made it a badge of pride.
+
+Every order follows the Measure, a shared code of law drawn from Taldan, Chelish and older laws, and the Chain, the three virtues of order, discipline and mercilessness.
+
 ## The orders
 
 <table class="thl-ho thl-ho-boxed"><thead><tr><th>Order</th><th>Citadel</th><th>Focus</th></tr></thead>

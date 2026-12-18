@@ -46,8 +46,8 @@ Because the Hellknights are not technically a state army, Andoran sent the equal
 - **The allies.** [[Nidal]] has recalled its soldiers to face a horselord rebellion at home. [[Molthune]] is bogged down in its own war with [[Molthune#Nirmathas|Nirmathas]], driven by militias that worship [[Szuriel]].
 - **Isger.** Steward [[Hedvend VI]] has been assassinated. Days ago the Hellbreakers League defeated the Hellknights and declared Isger independent, with Andoran's support. Cheliax has not responded.
 - **The Hellknights.** Abrogail declared every Hellknight order part of Cheliax's army. Not all obeyed (see [[Hellknights]]).
-- **The sea.** Andoran openly funds privateers against the [[Chelaxian Navy|Chelish navy]].
-- **The neutrals.** [[Absalom]] has declared neutrality. [[Ravounel]] is officially neutral.
+- **The sea.** In Lamashan 4725 the [[Chelaxian Navy|Chelish navy]] shelled Augustana, Andoran's greatest port. The city held. Andoran openly funds privateers, and Cheliax has hired kholo pirates from Katapesh.
+- **The neutrals.** [[Absalom]] has declared neutrality. Absalom, Taldor and Osirion all hold back support for Andoran to keep their ships passing the Arch. [[Ravounel]] is officially neutral.
 
 ## The fronts
 
