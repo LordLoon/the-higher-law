@@ -44,12 +44,12 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 
 The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the Halfmortals who held that city in the darkest hour of the [[Worldwound|Worldwound Crisis]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
 
-He took the name Dawnshield when he left Jarbati, after Saint Aurelian Dawnshield, an angel who died in the first days of the Worldwound. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of rifts held shut, demon cults broken, and a herald who would walk into the Abyss for a single life. They are less sure of the places he could not hold, and he does not speak of them. It is said he made bargains with demon lords in Jarbati's war, and has sworn never to make another.
+He took the name Dawnshield when he left Jarbati, after Saint Aurelian Dawnshield, an angel who died in the first days of the Worldwound. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of demonic legions held back, cults broken, and a herald who would walk into the Abyss for a single life - even if it cost his own. It is said he made bargains with demon lords in Jarbati's war, and has sworn never to make another.
 
-He did not make war on [[House Thrune]]. When the [[Glorious Reclamation]] rose, its knights begged him to lead them, and prayed for him to come. He refused them. When the Reclamation's leaders were beheaded in [[Kantaria]] in 4716, Lord Marshal [[Alexeara Cansellarion]] cursed his name with her last breath. The Iomedaeans of [[Cheliax]] who stood with the Reclamation curse it still.
+He did not make war on [[House Thrune]]. When the [[Glorious Reclamation]] rose, its Iomedaean knights begged him to lead them, and prayed for him to come. He refused them. When the Reclamation's leaders were beheaded in [[Kantaria]] in 4716, Lord Marshal [[Alexeara Cansellarion]] cursed his name with her last breath. The Iomedaeans of [[Cheliax]] who stood with the Reclamation curse it still.
 
-He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, and they remained friends until Magnus died.
+He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, and they remained friends until Magnus died. The first, and last sighting of Kragnak since the events of the [(Worldwound Crisis)] was at [[Citadel Vadum]] when Magnus was entombed.
 
-Those who have met him describe an old, gray, silent dwarf in a traveling cloak, who notices everything with his one eye and does not move once he has set his feet. Where he is now is not known. He has said nothing of the war between Cheliax and [[Andoran]].
+Those who have met him describe an old, gray, kind, but quiet dwarf in a traveling cloak. Where he is now is not known. He has said nothing of the war between Cheliax and [[Andoran]].
 
-> *"Stand between. Hold. Leave no one behind."*
+> *"Stand between. Hold. Leave no one behind. Be the measure."*
