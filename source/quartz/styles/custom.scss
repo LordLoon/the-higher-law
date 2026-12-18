@@ -1838,7 +1838,7 @@ body.thl-quick-intro .thl-quest-legend { animation-delay: 0.6s; }
 
 // The site search, centered under the random button on the home page.
 // Made to stand out: a parchment bar with a red-and-brass edge, a label
-// above it, a shortcut hint, and a soft glow that pulses a few times.
+// above it, a shortcut hint, and a faint steady yellow glow.
 .thl-search-slot {
   display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 40rem; margin: 2rem auto 0;
   &::before {
@@ -1850,9 +1850,8 @@ body.thl-quick-intro .thl-quest-legend { animation-delay: 0.6s; }
     position: relative; width: 100%; height: 3.6rem; padding: 0 1.4rem; justify-content: flex-start; gap: 0.8rem; border-radius: 999px;
     background: linear-gradient(180deg, #f6ecd4, #e7d5ab); color: #2a1c10;
     border: 2px solid #8a2a1c; outline: 1px solid #c9a24e; outline-offset: 3px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), 0 0 14px rgba(232, 190, 80, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.6);
     cursor: text; transition: transform 0.15s ease, box-shadow 0.2s ease;
-    animation: thl-search-glow 2.4s ease-in-out 1.2s 3;
     svg { width: 20px; height: 20px; stroke: #8a2a1c; flex: none; }
     svg .search-path { stroke: #8a2a1c; }
     p { font-size: 1.1rem; margin: 0; flex: 1 1 auto; text-align: left; color: #5a4528; font-style: italic; }
@@ -1864,11 +1863,6 @@ body.thl-quick-intro .thl-quest-legend { animation-delay: 0.6s; }
     &:hover, &:focus-visible { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32), 0 0 0 4px rgba(201, 162, 78, 0.35); }
   }
 }
-@keyframes thl-search-glow {
-  0%, 100% { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.6); }
-  50% { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), 0 0 0 6px rgba(201, 162, 78, 0.45), 0 0 26px rgba(224, 166, 78, 0.6); }
-}
-@media (prefers-reduced-motion: reduce) { .thl-search-slot .search > .search-button { animation: none; } }
 @media #{$mobile} { .thl-search-slot .search > .search-button::after { display: none; } }
 
 // A wide rule, heading line or quote shrinks beside a floated infobox
