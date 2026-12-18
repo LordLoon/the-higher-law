@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/severin-narikopolus.webp"
 tags: []
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "The third son of House Narikopolus, trained in the Order of the Ra
 ---
 
 > [!infobox] Severin Narikopolus
-> ![[placeholder.svg]]
+> ![[severin-narikopolus.webp]]
 >
 > | | |
 > |---|---|
