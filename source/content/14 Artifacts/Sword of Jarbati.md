@@ -32,6 +32,6 @@ description: "A holy bastard sword made for Magnus Brightburn by six hands from 
 > | **Status** | Unknown |
 > | **Knowledge** | common |
 
-A holy bastard sword of sovereign steel, made for [[Magnus Brightburn]] of the [[Halfmortals]] in the last days of the siege of [[Jarbati]]. It was commissioned from Brunus Onyxborn, the smith of Soot Street and father of [[Kragnak Onyxborn]], and made by six hands from across the city. The songs say every quarter of Jarbati put something of itself into the blade.
+A holy bastard sword of sovereign steel, made for [[Magnus Brightburn]] of the [[Halfmortals]] in the last days of the siege of [[Jarbati]]. It was commissioned from Brunus Onyxborn, the smith of Soot Street and father of [[Kragnak Onyxborn]], and made by six hands from across the city. The songs say every quarter of Jarbati put something of itself into the blade. The bloodstone in its pommel came from the ring of [[Zemila Hollowmore]].
 
 Magnus carried it out of Jarbati. In Cheliax he was known for another sword, the [[Yoke of Man]], and what became of the Sword of Jarbati is not commonly known.

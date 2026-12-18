@@ -1,0 +1,43 @@
+---
+title: "Penthos Irodine"
+aliases: ["Penthos Irodine the Younger", "Penthos the Younger", "Penthos"]
+type: "person"
+titles: ["The Younger"]
+region: ""
+location: ""
+factions: ["[[Cayden Cailean]]"]
+connections: ["[[Halfmortals]]"]
+status: "dead"
+knowledge: "common"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+profession: "Banker, councilor of Jarbati"
+description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who slew the dragon that ruled his family."
+---
+
+> [!infobox] Penthos Irodine
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | person |
+> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]] |
+> | **Ancestry** | Kobold, with scales of real gold |
+> | **House** | Irodine, bankers of Jarbati |
+> | **Family** | Penthos Irodine the Elder (father, dead) |
+> | **Faith** | [[Cayden Cailean]] |
+> | **Arms** | Kobold's Height, a sword taken from the dragon that ruled his family |
+> | **Status** | Dead |
+> | **Knowledge** | common |
+
+A golden kobold of the banking house of Irodine and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Worldwound|Worldwound Crisis]]. He was blessed by [[Cayden Cailean]], and called himself "the Younger" for love of the father he lost in the war.
+
+For generations a dragon had ruled the Irodines. Penthos killed it and took its sword, and gave his blood the freedom to choose its own path. Jarbati loved him for his quick wit and his jokes, and for a courage nobody expected of a kobold.
+
+After the war he went home to rebuild his house. He is thought to have died years ago. The Irodines still mint coins with his face on them.
