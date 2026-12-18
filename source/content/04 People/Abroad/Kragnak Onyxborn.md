@@ -38,7 +38,9 @@ The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[J
 
 He took the name Dawnshield when he left Jarbati, after a saint of the crusade. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of rifts held shut, demon cults broken, and a herald who would walk into the Abyss for a single life. They are less sure of the places he could not hold, and he does not speak of them.
 
-He did not make war on [[House Thrune]], and he refused to lead the [[Glorious Reclamation]]. Many of Iomedae's faithful in [[Cheliax]] have never forgiven him for either. He was an old friend of [[Magnus Brightburn]].
+He did not make war on [[House Thrune]]. When the [[Glorious Reclamation]] rose, its knights begged him to lead them, and prayed for him to come. He refused them. When the Reclamation's leaders were beheaded in [[Kantaria]] in 4716, Lord Marshal [[Alexeara Cansellarion]] cursed his name with her last breath. The Iomedaeans of [[Cheliax]] who stood with the Reclamation curse it still.
+
+He was an old friend of [[Magnus Brightburn]].
 
 Those who have met him describe an old, gray, silent dwarf in a traveling cloak, who notices everything with his one eye and does not move once he has set his feet. Where he is now is not known. He has said nothing of the war.
 

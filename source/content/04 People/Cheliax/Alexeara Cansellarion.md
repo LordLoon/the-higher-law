@@ -29,7 +29,7 @@ description: "The paladin Lord Marshal who founded and led the Glorious Reclamat
 > | **Status** | dead |
 > | **Knowledge** | common |
 
-The paladin Lord Marshal who founded and led the [[Glorious Reclamation]]. The Reclamation's leaders were publicly executed in 4716.
+The paladin Lord Marshal who founded and led the [[Glorious Reclamation]]. The Reclamation's leaders were publicly beheaded in [[Kantaria]] in 4716. She went to the block last, and with her final breath she cursed the name of [[Kragnak Onyxborn]], the herald of Iomedae, who had refused to lead them.
 
 > [!stub] Stub
 > More to come.
