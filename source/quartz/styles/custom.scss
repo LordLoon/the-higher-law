@@ -1279,7 +1279,7 @@ body[data-slug="00-Home/The-Atlas"] {
   &.k-kingdom { background: #5a0b08; } &.k-region { background: #7d1a12; }
   &.k-place { background: #fbf6ec; color: #3a2a18; border: 1px solid #3a2a18; }
 }
-.thl-atlas-note { margin: 0.2rem 0 0; font-size: 0.9rem; }
+.thl-atlas-note { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--ink) !important; }
 
 // Pick mode: read map coordinates for the places table.
 .thl-jmap.picking, .thl-jmap.picking .thl-jmarker { cursor: crosshair; }
