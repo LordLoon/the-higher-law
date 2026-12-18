@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/lamplighters-emblem.webp"
 tags: []
 hidden: false
 publish: true
@@ -26,7 +26,7 @@ description: "Over the door of every chapterhouse are carved the same words: \"W
 ---
 
 > [!infobox] The Lamplighters
-> ![[placeholder.svg]]
+> ![[lamplighters-emblem.webp]]
 >
 > | | |
 > |---|---|

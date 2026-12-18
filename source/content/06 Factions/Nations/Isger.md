@@ -40,6 +40,8 @@ A narrow nation between mountains that controls the [[Conerica Straits]], the tr
 
 When the [[Goblinblood Wars]] erupted in 4697 and goblinoid tribes poured from the [[Chitterwood]], Isger's army collapsed. It survived only because [[Andoran]]'s [[Eagle Knights]], Cheliax's [[Hellknights]] and Druma's [[Mercenary League]] stepped in together. The victors burned much of the Chitterwood, and the [[Church of Asmodeus]] took in the war's orphans, raising many in monasteries such as that of the [[Sisters of the Golden Erinyes]].
 
+<figure class="thl-wrap right"><img src="./assets/art/isger-independence.webp" alt="Isger declares itself free, 4726." loading="lazy"/><figcaption>Isger declares itself free, 4726.</figcaption></figure>
+
 In 4726 the [[Hellbreakers League]] beat back a regiment of Hellknights and declared Isger free, days before the campaign begins. Cheliax does not recognize it and calls it a "disorder among vassals," but no major battles have followed. Steward [[Hedvend VI]] was assassinated the same year. Who will govern the new nation is not yet settled.
 
 Undead and necromantic cults spread through the north and western mountains. Isger is dangerous and lawless, bounties are plentiful, and the [[Elidir Chapter]] has the largest backlog of requests.

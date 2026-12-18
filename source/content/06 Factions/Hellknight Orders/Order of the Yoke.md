@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/yoke-hellknight.webp"
 tags: []
 hidden: false
 publish: true
@@ -26,7 +26,7 @@ description: "The Order of the Yoke operates from Citadel Onus in Menador, a day
 ---
 
 > [!infobox] Order of the Yoke
-> ![[placeholder.svg]]
+> ![[yoke-hellknight.webp]]
 >
 > | | |
 > |---|---|

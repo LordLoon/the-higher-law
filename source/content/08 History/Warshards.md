@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Warshard; The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/warshard-fall.webp"
 tags: []
 hidden: false
 publish: true
@@ -21,7 +21,7 @@ description: "Fragments of Gorum's living armor, scattered across the world by t
 ---
 
 > [!infobox] Warshards
-> ![[placeholder.svg]]
+> ![[warshard-fall.webp]]
 >
 > | | |
 > |---|---|

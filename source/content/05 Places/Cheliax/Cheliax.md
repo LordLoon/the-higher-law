@@ -40,6 +40,8 @@ description: "Cheliax is still the most powerful nation in southwestern Avistan,
 
 Cheliax is still the most powerful nation in southwestern Avistan, though it was once the strongest in the world. The death of [[Aroden]] broke its golden age, and the wars and rebellions that followed nearly destroyed it. What remains is mighty, proud and in decline.
 
+<figure class="thl-wrap right"><img src="./assets/art/devil-contract.webp" alt="A contract is witnessed and sealed." loading="lazy"/><figcaption>A contract is witnessed and sealed.</figcaption></figure>
+
 Its rulers worship devils, and its laws are written partly into the contracts they signed with [[Asmodeus]] and Hell. In peacetime this works better than outsiders expect: the streets are safe, life is ordinary, the wine is good. But a neighbor may vanish in the night, taken by Hellknights of the [[Order of the Pyre]], who hunt traitors and cultists whether or not any are there to find.
 
 Cheliax is known for wine, opera, the [[Arch of Aroden]], the cruelty of its law and devils in the streets.

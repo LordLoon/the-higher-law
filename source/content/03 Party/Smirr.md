@@ -12,7 +12,7 @@ knowledge: ""
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/naamah-and-smirr.webp"
 tags: []
 hidden: false
 publish: false
@@ -22,6 +22,8 @@ description: "Companion of Na'amah Tallow."
 ---
 
 > [!infobox] Smirr
+> ![[naamah-and-smirr.webp]]
+>
 > | | |
 > |---|---|
 > | **Type** | character |

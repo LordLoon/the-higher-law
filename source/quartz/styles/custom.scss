@@ -1103,6 +1103,7 @@ html.thl-jmap-lock, html.thl-jmap-lock body { overflow: hidden; }
   overflow: hidden;
   background:
     radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(20, 30, 34, 0.45) 100%),
+    url("static/map-tile.webp") center / auto 640px repeat,
     var(--sea, #6a8580);
   border-top: 3px solid var(--edge);
   border-bottom: 3px solid var(--edge);
@@ -2236,3 +2237,16 @@ table.thl-ho {
 table.thl-ho.thl-ho-boxed tbody.thl-schism td:first-child { padding-left: 0.5rem; }
 /* the Hellknights page's long Focus column may wrap */
 table.thl-ho td:nth-child(3) { white-space: normal; }
+
+// Art wrapped into page text: <figure class="thl-wrap right|left">.
+figure.thl-wrap {
+  margin: 0.3rem 0 1rem;
+  img { display: block; width: 100%; margin: 0; border-radius: 6px; border: 1px solid var(--lightgray); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); }
+  figcaption { margin-top: 0.35rem; font-size: 0.8rem; font-style: italic; color: var(--gray); text-align: center; }
+  @media (min-width: 800px) {
+    width: min(46%, 340px);
+    &.right { float: right; margin-left: 1.4rem; clear: right; }
+    &.left { float: left; margin-right: 1.4rem; }
+  }
+}
+article h2, article h3 { clear: left; }

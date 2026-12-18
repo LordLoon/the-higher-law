@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/citadel-onus.webp"
 tags: []
 hidden: false
 publish: true
@@ -23,7 +23,7 @@ description: "The fortress of the Order of the Yoke, in Menador, a day's ride fr
 ---
 
 > [!infobox] Citadel Onus
-> ![[placeholder.svg]]
+> ![[citadel-onus.webp]]
 >
 > | | |
 > |---|---|

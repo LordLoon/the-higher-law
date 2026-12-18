@@ -35,6 +35,8 @@ description: "The largest of Cheliax's archduchies, often just called the Heartl
 > | **Ruler** | Her Infernal Majestrix, Queen [[Abrogail Thrune II]] |
 > | **Notable places** | [[Egorian]], [[Lake Sorrow]], [[Barrowood]], [[Whisperwood]], [[Fields of Chelam]] |
 
+<figure class="thl-wrap left"><img src="./assets/art/heartlands-river-road.webp" alt="The river road from Egorian to Corentyn." loading="lazy"/><figcaption>The river road from Egorian to Corentyn.</figcaption></figure>
+
 The largest of [[Cheliax]]'s archduchies, often just called the Heartlands. It holds the central plains, the [[Whisperwood]] and the [[Barrowood]], and it is the nation's breadbasket. The capital, [[Egorian]], stands here on [[Lake Sorrow]]. The Heartlands have no archduke: Her Infernal Majestrix, Queen [[Abrogail Thrune II]] of [[House Thrune]], rules them directly from the capital.
 
 ---
