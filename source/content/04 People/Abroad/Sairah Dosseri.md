@@ -5,7 +5,7 @@ type: "person"
 titles: ["Queen of Pauper's Burrow"]
 region: ""
 location: ""
-factions: ["Milani"]
+factions: ["[[Milani]]"]
 connections: ["[[Halfmortals]]"]
 status: "dead"
 knowledge: "common"
@@ -30,12 +30,12 @@ description: "An old lizardfolk rebel blessed by Milani, who spoke for the poor 
 > | **Titles** | Queen of Pauper's Burrow |
 > | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]] |
 > | **Ancestry** | Lizardfolk, white-scaled |
-> | **Faith** | Milani, the Everbloom |
+> | **Faith** | [[Milani]], the Everbloom |
 > | **Marks** | Milani's golden rose |
 > | **Status** | Dead |
 > | **Knowledge** | common |
 
-An old, white-scaled lizardfolk woman and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Worldwound|Worldwound Crisis]]. She was blessed by Milani, the Everbloom, and her golden rose drew sickness and curses out of those she healed.
+An old, white-scaled lizardfolk woman and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Worldwound|Worldwound Crisis]]. She was blessed by [[Milani]], the Everbloom, and her golden rose drew sickness and curses out of those she healed.
 
 In her youth she was a rebel. She organized uprisings in Jarbati and riots against its elite, and she never stopped being one. On the council she spoke for the poor of Pauper's Burrow, who called her their queen.
 
