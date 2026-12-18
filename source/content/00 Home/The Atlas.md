@@ -21,6 +21,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Druma | 5235 | 974 | kingdom | [[Druma]] |  |
 | Andoran | 5456 | 2628 | kingdom | [[Andoran]] |  |
 | Varisia | 1300 | 110 | kingdom | [[Varisia]] |  |
+| Hermea | 125 | 839 | kingdom | [[Hermea]] | An island nation in the Steaming Sea, founded by a gold dragon. |
 | Nirmathas | 3460 | 220 | kingdom |  |  |
 | Kyonin | 5764 | 300 | kingdom |  |  |
 | Garund | 3000 | 3950 | kingdom | [[Garund]] |  |
