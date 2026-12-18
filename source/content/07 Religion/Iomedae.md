@@ -38,6 +38,10 @@ The goddess of righteous valor, justice and honor. She was [[Aroden]]'s herald, 
 
 She was born a mortal in [[Cheliax]] around 3800 AR, and fought in the Shining Crusade against the Whispering Tyrant before passing the Test of the Starstone and becoming a god.
 
+## Her herald
+
+Her herald is a mortal, the dwarf [[Kragnak Onyxborn]], called the Dawnshield, chosen at the end of the [[Worldwound|Worldwound Crisis]]. He has walked the world as her shield for 88 years.
+
 ## In Cheliax
 
 Her faith runs deep in the land of her birth, and nowhere deeper than in [[Kantaria]], which she ruled as a mortal for a year and a day in 3830–3831 AR. Her house there, [[Iomedae's Home]], is a place of pilgrimage, as is [[Saint Ilnea's Fountain]], where her first saint, [[Ilnea]], died. Over the [[Barrowood]] she brought down [[Segruchen the Iron Gargoyle]].
