@@ -87,3 +87,9 @@ These images are © Paizo Inc. (or Paizo Publishing, LLC) and are used unaltered
 | ![[westcrown.jpg\|60]] | Kevin Yan | The Bastards of Erebus | © 2009 Paizo Publishing, LLC | [Westcrown.jpg](https://pathfinderwiki.com/wiki/File%3AWestcrown.jpg) |
 | ![[worldwound-symbol.webp\|60]] | Jeff Carlisle | Campaign Setting | © 2008 Paizo Publishing, LLC | [Worldwound symbol.webp](https://pathfinderwiki.com/wiki/File%3AWorldwound_symbol.webp) |
 | ![[zon-kuthon-religious-symbol.webp\|60]] | Jeff Carlisle | Gazetteer | © 2008 Paizo Publishing, LLC | [Zon-Kuthon religious symbol.webp](https://pathfinderwiki.com/wiki/File%3AZon-Kuthon_religious_symbol.webp) |
+
+## Other art
+
+| Used for | Artwork | Copyright |
+| --- | --- | --- |
+| Link preview image | Justin Gerard, *Downfall*, from the *Plague of Dragons* series | © Justin Gerard |
