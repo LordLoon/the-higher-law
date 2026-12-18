@@ -45,6 +45,6 @@ Queen [[Abrogail Thrune II]] holds an authority granted by Asmodeus himself: she
 
 ## Ordinary bargains
 
-Below the crown, contracts are part of daily life. Chelaxian law grows from the Asmodean scripture, and the [[Church of Asmodeus]] witnesses and records deals of every size. A merchant may sign with a devil for a good harvest of trade. A widow may sign for justice. Most get what they asked for, worded exactly as it was written.
+Below the crown, contracts are part of daily life. Chelaxian law grows from the Asmodean scripture, and the [[Church of Asmodeus]] witnesses and records deals of every size. A merchant may sign with a devil for a good trading year. A widow may sign for justice. Most get what they asked for, worded exactly as it was written.
 
 Everyone knows the price is usually the soul, and everyone knows someone who signed anyway. The common wisdom is simple: read every line, and never sign in a hurry.
