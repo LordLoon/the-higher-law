@@ -6,7 +6,7 @@ titles: []
 region: "Archduchy of Menador"
 location: ""
 factions: ["[[Order of the Yoke]]"]
-connections: []
+connections: ["[[Halfmortals]]", "[[Kragnak Onyxborn]]"]
 status: "dead"
 knowledge: "regional"
 canon: "table"
@@ -33,7 +33,7 @@ description: "A veteran of the Mendevian Crusades who founded the Order of the Y
 > | **Knowledge** | regional |
 > | **Profession** | Hellknight, founder of the Order of the Yoke |
 
-A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers.
+A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers. In his youth he was one of the [[Halfmortals]] who held [[Jarbati]].
 
 He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] would rule, and had no wish to fight it. In 4640 he took a Hellknight charter from the new crown and accepted [[Asmodeus]] among his order's five gods as its price. He hated demons above all things, and thought devils fair allies against them. He named the order after a word in the last letter his brother sent him.
 

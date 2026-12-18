@@ -6,7 +6,7 @@ titles: ["The Dawnshield", "Herald of Iomedae"]
 region: ""
 location: ""
 factions: ["[[Iomedae]]"]
-connections: ["[[Magnus Brightburn]]"]
+connections: ["[[Magnus Brightburn]]", "[[Yarrick Grundstadt]]", "[[Lystra]]", "[[Halfmortals]]"]
 status: "alive"
 knowledge: "common"
 canon: "table"
@@ -28,7 +28,7 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 > |---|---|
 > | **Type** | person |
 > | **Titles** | The Dawnshield; Herald of Iomedae; Knight of the Sun |
-> | **Formerly** | Councilor of [[Jarbati]], one of the Halfmortals; Sword Knight Onyxborn |
+> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]]; Sword Knight Onyxborn |
 > | **Ancestry** | Dwarf |
 > | **Family** | Brunus Onyxborn (father), smith of Soot Street; Arco Onyxborn (brother, dead) |
 > | **Faith** | [[Iomedae]] |
@@ -42,7 +42,7 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 > | **Knowledge** | common |
 > | **Profession** | Herald of Iomedae |
 
-The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the Halfmortals who held that city in the darkest hour of the [[Worldwound|Worldwound Crisis]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
+The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the [[Halfmortals]] who held that city in the darkest hour of the [[Worldwound|Worldwound Crisis]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
 
 He took the name Dawnshield when he left Jarbati, after Saint Aurelian Dawnshield, an angel who died in the first days of the Worldwound. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of demonic legions held back, cults broken, and a herald who would walk into the Abyss for a single life - even if it cost his own. It is said he made bargains with demon lords in Jarbati's war, and has sworn never to make another.
 

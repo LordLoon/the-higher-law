@@ -28,7 +28,7 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 > | **Type** | place |
 > | **Knowledge** | common |
 
-The holy land whose rise ended the Worldwound Crisis about 4638 AR, 88 years before the campaign.
+The holy land whose rise ended the Worldwound Crisis about 4638 AR, 88 years before the campaign. Its council in the last years of the war were the [[Halfmortals]].
 
 > [!stub] Stub
 > More to come.
