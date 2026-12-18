@@ -32,23 +32,24 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 > | **Ancestry** | Dwarf |
 > | **Family** | Brunus Onyxborn (father), smith of Soot Street; Arco Onyxborn (brother, dead) |
 > | **Faith** | [[Iomedae]] |
-> | **Alignment** | Lawful good |
-> | **Tenets** | Do no evil. Never lie. Act with honor. Respect lawful authority. Protect the innocent, even one, at any cost to yourself. |
-> | **Anathema** | Abandoning a companion in need; dishonoring yourself; refusing a challenge from an equal; bargaining with demons |
+> | **Sanctification** | Holy |
+> | **Edicts** | Fight for justice and honor; be temperate; follow the law and respect legitimate authority |
+> | **Anathema** | Abandoning a companion in need; dishonoring yourself; refusing a challenge from an equal; cheating |
+> | **Vows** | Stand between harm and any life, even one. Never again bargain with the Abyss. |
 > | **Arms** | Brightmantle, the armor of Heaven; Brightsword, a shield of swords; his brother Arco's sword |
-> | **Marks** | One eye, taken by the demon Eye-Taker; the sunburst of Iomedae |
+> | **Marks** | One eye, taken by the nabasu Eye-Taker; the sunburst of Iomedae |
 > | **Status** | Alive, a mortal herald |
 > | **Knowledge** | common |
 > | **Profession** | Herald of Iomedae |
 
-The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the Halfmortals who held that city through the last years of the [[Worldwound|Worldwound Crisis]]. When it ended, Iomedae herself chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
+The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the Halfmortals who held that city in the darkest hour of the [[Worldwound|Worldwound Crisis]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
 
-He took the name Dawnshield when he left Jarbati, after a saint of the crusade. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of rifts held shut, demon cults broken, and a herald who would walk into the Abyss for a single life. They are less sure of the places he could not hold, and he does not speak of them.
+He took the name Dawnshield when he left Jarbati, after Saint Aurelian Dawnshield, an angel who died in the first days of the Worldwound. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of rifts held shut, demon cults broken, and a herald who would walk into the Abyss for a single life. They are less sure of the places he could not hold, and he does not speak of them. It is said he made bargains with demon lords in Jarbati's war, and has sworn never to make another.
 
 He did not make war on [[House Thrune]]. When the [[Glorious Reclamation]] rose, its knights begged him to lead them, and prayed for him to come. He refused them. When the Reclamation's leaders were beheaded in [[Kantaria]] in 4716, Lord Marshal [[Alexeara Cansellarion]] cursed his name with her last breath. The Iomedaeans of [[Cheliax]] who stood with the Reclamation curse it still.
 
-He was an old friend of [[Magnus Brightburn]].
+He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, and they remained friends until Magnus died.
 
-Those who have met him describe an old, gray, silent dwarf in a traveling cloak, who notices everything with his one eye and does not move once he has set his feet. Where he is now is not known. He has said nothing of the war.
+Those who have met him describe an old, gray, silent dwarf in a traveling cloak, who notices everything with his one eye and does not move once he has set his feet. Where he is now is not known. He has said nothing of the war between Cheliax and [[Andoran]].
 
 > *"Stand between. Hold. Leave no one behind."*
