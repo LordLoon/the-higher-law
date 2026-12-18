@@ -2,7 +2,7 @@
 title: "Yarrick Grundstadt"
 aliases: ["Yarrick"]
 type: "person"
-titles: ["Hammer of Torag"]
+titles: []
 region: ""
 location: ""
 factions: ["[[Torag]]"]
@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 profession: "Undead crusader of Torag"
-description: "A dead crusader of Drezen who rose again, was claimed by Torag, and held Jarbati as one of the Halfmortals."
+description: "A dead crusader of Drezen, raised by the Whispering Way and reclaimed by Torag, who held Jarbati as one of the Halfmortals."
 ---
 
 > [!infobox] Yarrick Grundstadt
@@ -30,13 +30,13 @@ description: "A dead crusader of Drezen who rose again, was claimed by Torag, an
 > | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]]; crusader of Drezen |
 > | **Nature** | Undead |
 > | **Faith** | [[Torag]] |
-> | **Arms** | The Hammer of Torag |
+> | **Arms** | Kaglemeros, the hammer of Torag |
 > | **Marks** | Torag's hammer |
 > | **Status** | Unknown |
 > | **Knowledge** | common |
 
-A crusader who died at the founding of Drezen in the [[Worldwound|Worldwound Crisis]] and did not stay dead. He rose in black armor, raised, it is said, by Urgathoa as an insult to [[Torag]]. Torag took him back. He became one of the [[Halfmortals]] who held [[Jarbati]], and the Father of Creation gave him a hammer from his own forge.
+A crusader who died at the founding of Drezen in the [[Worldwound|Worldwound Crisis]]. The Whispering Way raised him into undeath as an insult to [[Torag]], and Torag took him back under his wing. He became one of the [[Halfmortals]] who held [[Jarbati]], and the Father of Creation granted him Kaglemeros, Torag's own hammer. In Dwarven the name means "maker of many weapons." In Yarrick's hand it became a legendary breaker of men.
 
-The songs remember him as the dead man who fought for the living. He gave years of his own life to save a fallen knight, and a memory to learn what he needed to know. He fought beside [[Kragnak Onyxborn]] and [[Magnus Brightburn]] through the siege, and helped Magnus reforge a holy sword.
+The songs remember him as the dead man who fought for the living, a man whose soul burned with such holy fire that it could not stay dead. He gave years of his own unlife to save an Asmodean Hellknight, and memories to learn what the war demanded he know. He always offered his own life before anyone else's. He fought beside [[Kragnak Onyxborn]], [[Magnus Brightburn]] and [[Lystra]] through the siege, and helped Magnus reforge a holy sword.
 
 The dead do not age. What became of him after Jarbati is not known.
