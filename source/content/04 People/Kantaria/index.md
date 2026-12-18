@@ -1,5 +1,5 @@
 ---
-title: "Kantaria"
+title: "People of Kantaria"
 description: "\"People of Kantaria.\""
 ---
 

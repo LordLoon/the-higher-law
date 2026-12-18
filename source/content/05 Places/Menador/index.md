@@ -1,5 +1,5 @@
 ---
-title: "Menador"
+title: "Places in Menador"
 description: "\"The Archduchy of Menador.\""
 ---
 

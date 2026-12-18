@@ -1,5 +1,5 @@
 ---
-title: "Abroad"
+title: "People Abroad"
 description: "\"People of other lands.\""
 ---
 

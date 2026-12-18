@@ -1,5 +1,5 @@
 ---
-title: "Cheliax"
+title: "People of Cheliax"
 description: "\"People of Cheliax beyond Menador.\""
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Heartlands"
+title: "Places in the Heartlands"
 description: "\"The Archduchy of the Heartlands.\""
 ---
 

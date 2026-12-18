@@ -1,5 +1,5 @@
 ---
-title: "Neighbors"
+title: "Neighboring Lands"
 description: "\"Cities and lands beyond Cheliax.\""
 ---
 
