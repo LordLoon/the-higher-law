@@ -35,16 +35,14 @@ description: "The infernal contracts that hold Cheliax together, from House Thru
 
 ## The great contracts
 
-- **The [[Three Damnations]].** The three pacts [[Abrogail Thrune I]] made on her way to power. The first brought Hell's legions to her side and won the civil war. The third has never been revealed. They are why Thrune is called the Thrice-Damned House.
+- **The [[Three Damnations]].** The three pacts [[Abrogail Thrune I]] made on her way to power. The first brought Hell's legions to her side and won the civil war. The second and third have never been revealed. They are why Thrune is called the Thrice-Damned House.
 - **The [[Treaty of Egorian]].** Signed on 19 Calistril 4640, it marked the [[Thrune Ascendancy]] and made the worship of [[Asmodeus]] the faith of the state. Its anniversary is Loyalty Day.
 - **The provincial contracts.** Each part of the empire is bound to the crown by its own infernal contract. In 4717 an error was found in the [[Kintargo Contract]], and [[Ravounel]] walked out of the empire through it. Every lawyer in Cheliax has been rereading the others since.
 
 ## The queen's pen
 
-Queen [[Abrogail Thrune II]] holds an authority granted by Asmodeus himself: she may make infernal contracts with other mortals. Her word binds as a devil's does, and those who sign with her learn that she reads the fine print better than they do.
+Queen [[Abrogail Thrune II]] holds an authority granted by Asmodeus himself: she may make infernal contracts with other mortals. Her word binds as a devil's does.
 
 ## Ordinary bargains
 
-Below the crown, contracts are part of daily life. Chelaxian law grows from the Asmodean scripture, and the [[Church of Asmodeus]] witnesses and records deals of every size. A merchant may sign with a devil for a good trading year. A widow may sign for justice. Most get what they asked for, worded exactly as it was written.
-
-Everyone knows the price is usually the soul, and everyone knows someone who signed anyway. The common wisdom is simple: read every line, and never sign in a hurry.
+Below the crown, contracts are part of daily life. Chelaxian law grows from the Asmodean scripture, and the [[Church of Asmodeus]] witnesses and records deals of every size.
