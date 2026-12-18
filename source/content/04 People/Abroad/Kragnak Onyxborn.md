@@ -48,7 +48,7 @@ He took the name Dawnshield when he left Jarbati, after Saint Aurelian Dawnshiel
 
 He did not make war on [[House Thrune]]. When the [[Glorious Reclamation]] rose, its Iomedaean knights begged him to lead them, and prayed for him to come. He refused them. When the Reclamation's leaders were beheaded in [[Kantaria]] in 4716, Lord Marshal [[Alexeara Cansellarion]] cursed his name with her last breath. The Iomedaeans of [[Cheliax]] who stood with the Reclamation curse it still.
 
-He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, and they remained friends until Magnus died. The first, and last sighting of Kragnak since the events of the [(Worldwound Crisis)] was at [[Citadel Onus]] when Magnus was entombed.
+He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, and they remained friends until Magnus died. The only time Kragnak has been seen since the [[Worldwound|Worldwound Crisis]] was at [[Citadel Onus]], when Magnus was entombed.
 
 Those who have met him describe an old, gray, kind, but quiet dwarf in a traveling cloak. Where he is now is not known. He has said nothing of the war between Cheliax and [[Andoran]].
 
