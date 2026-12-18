@@ -37,6 +37,8 @@ description: "Revolutionaries who fought to end Cheliax's rule over Isger, under
 
 Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], under leaders whose names are not widely known. After the [[Godsrain]] they hunted [[Warshards|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
 
+<figure class="thl-wrap right small"><img src="./assets/art/isger-independence.webp" alt="Isger declares itself free." loading="lazy"/><figcaption>Isger declares itself free.</figcaption></figure>
+
 In 4726, with [[Andoran]]'s support, the League defeated the Hellknights and declared Isger independent.
 
 ---

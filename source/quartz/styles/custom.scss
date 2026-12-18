@@ -2250,3 +2250,4 @@ figure.thl-wrap {
   }
 }
 article h2, article h3 { clear: left; }
+@media (min-width: 800px) { figure.thl-wrap.small { width: min(38%, 240px); } }

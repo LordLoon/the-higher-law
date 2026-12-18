@@ -38,6 +38,8 @@ description: "In 4724 AR Gorum, the Lord in Iron, god of battle, was slain, and 
 
 In 4724 AR [[Gorum]], the Lord in Iron, god of battle, was slain. His death fell on Golarion as a shower of divine blood and the shattered metal of his living armor. Where the blood pooled, it warped magic and drew the violent and the ambitious. The fragments of his armor, called [[Warshards|warshards]], landed everywhere.
 
+<figure class="thl-wrap right small"><img src="./assets/art/warshard-fall.webp" alt="Where a warshard fell." loading="lazy"/><figcaption>Where a warshard fell.</figcaption></figure>
+
 War and bloodlust followed. Worship of [[Szuriel]], the Rider of War, has grown sharply.
 
 ## The faithful of a dead god

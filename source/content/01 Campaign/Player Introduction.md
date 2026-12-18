@@ -120,6 +120,8 @@ Chelaxian culture frames all of this as a meritocracy, that anyone with talent a
 
 There are lesser orders too, including the [[Order of the Scar]] (assassin-hunter mercenaries) and the secretive [[Order of the Glyph]], which guards the vaults of Cheliax.
 
+<figure class="thl-wrap right small"><img src="./assets/art/yoke-hellknight.webp" alt="A knight of the Yoke." loading="lazy"/><figcaption>A knight of the Yoke.</figcaption></figure>
+
 The Order of the Yoke operates from Citadel Onus in [[Archduchy of Menador|Menador]], a day’s ride from Kantaria. [[Magnus Brightburn]], a renowned veteran of the Mendevian Crusades, founded it from the remnants of the forgotten Order of the Godclaw and a group of elite, loyal crusaders known as the Mazebreakers. Its creed reads: “We men are beasts of burden. We struggle, and by that struggle we are made righteous.” The order honors a pantheon of five lawful gods, [[Iomedae]], [[Irori]], [[Torag]], [[Abadar]] and Asmodeus, with [[Promise of the Unyielding]], the herald of [[Arazni]], as its patron saint. Members may worship any of the five, but all must accept Iomedae as the order’s just queen. Its tenets are Heavy is the brow that bears the sun, Plow the field, Heavier are the hands that toil, and Duel Fate. Together they cast the Yoke as the Hellknights’ burden-bearers: where other orders lay the law upon the world, the Yoke shoulders it. Chains are for the lawless; the Yoke is borne by choice. Magnus died about 4723, and Lictor [[Severin Narikopolus]] has led the order since.
 
 The war has strained every order. When the [[Eagle Knights]] intervened in [[Isger]] against the Order of the Rack, Abrogail declared all Hellknight orders part of Cheliax's army. Not all of them obeyed. The Order of the Nail refused to be used as a pawn, and the [[Order of the Torrent]] rejected her outright. The Order of the Scourge has split: Paralictor [[Ivo Elliendo]] has risen in the queen's favor, while Lictor [[Toulon Vidoc]] has become a rebel against the crown his order once served. The Order of the Yoke alone has yet to give its answer.
@@ -145,6 +147,8 @@ A handful of archdevils beyond Asmodeus are openly worshiped here too, which is 
 - [[Archduchy of the Heartlands]]: The [[Whisperwood]], the [[Barrowood]], and the Central Plains are the heart of Cheliax
 - [[Archduchy of Sirmium]]: The [[Aspodell Mountains]] and the [[Keld River|River Keld]] form a natural eastern border to Cheliax
 - [[Archduchy of Longmarch]]: The Inner Sea forms the southern border of Cheliax and port cities built upon bluffs dot the coast
+
+<figure class="thl-wrap right small"><img src="./assets/art/heartlands-river-road.webp" alt="The river road south from Egorian." loading="lazy"/><figcaption>The river road south from Egorian.</figcaption></figure>
 
 The current capital, [[Egorian]], rests near the center of the nation on the banks of [[Lake Sorrow]]. North of the lake stands the Barrowood, and the [[Adivian River|River Adivian]] flows south from the lake, past [[Westpool]] and [[East Rikkan]], into [[Gemcrown Bay]] past [[Westcrown]]. Cheliax maintains a foothold in [[Garund]] as well, holding the southern end of the [[Arch of Aroden]] (the province of [[Kharijite]]) and thus controlling access to the Inner Sea. Its most distant holding is [[Anchor's End]] in far-off Arcadia.
 
@@ -187,6 +191,8 @@ For adventurers, Druma is where the money is, but the complex dealings of the Ka
 For sixty years, Andoran and Cheliax traded skirmishes and spies, each hoping to topple the other, until the events of [[Breachill]] in [[Isger]] made the war official. For adventurers, Andoran is where escaped conscripts, defectors, and freed slaves run when they flee Cheliax, and where Chelaxian bounty hunters follow. The guild has a chapter in Almas, though young it has quickly grown to be the guild’s second largest base of operations.
 
 # The Lamplighters
+
+<figure class="thl-wrap right small"><img src="./assets/art/lamplighters-emblem.webp" alt="The lantern of the guild." loading="lazy"/><figcaption>The lantern of the guild.</figcaption></figure>
 
 Over the door of every chapterhouse, the same words are carved: “WE LIGHT THE WAY.”
 
