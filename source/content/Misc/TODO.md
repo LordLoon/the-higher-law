@@ -60,7 +60,7 @@ These pages are thin because the codex is the only source. Send notes and Claude
 - [ ] **[[Saint Ilnea's Fountain]]** and the Saint Ilnea road: what is on the road between [[Taggun Hold]] and Kantaria?
 - [ ] **[[Taggun Hold Mining Families]]:** family names.
 - [ ] **[[Jarbati]]:** see item 6 above.
-- [ ] **[[Kragnak Onyxborn]]:** the page is kept vague, like Magnus's. Decide privately what he did in the 88 years (his great deeds and the places he could not hold), whether Brightsword was ever given, what the eye shows now, his family's fate, and where he is in 4726.
+- [ ] **[[Kragnak Onyxborn]]:** the page is kept vague, like Magnus's. Decide privately what he did in the 88 years (his great deeds and the places he could not hold), what the eye shows now, his family's fate, and where he is in 4726.
 
 ## Deferred PathfinderWiki entries
 

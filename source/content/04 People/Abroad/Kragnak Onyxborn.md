@@ -27,16 +27,15 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Titles** | The Dawnshield; Herald of Iomedae; Shield of Iomedae, Knight of the Sun, Righteous Crusader |
+> | **Titles** | The Dawnshield; Herald of Iomedae; Knight of the Sun |
 > | **Formerly** | Councilor of [[Jarbati]], one of the Halfmortals; Sword Knight Onyxborn |
 > | **Ancestry** | Dwarf |
 > | **Family** | Brunus Onyxborn (father), smith of Soot Street; Arco Onyxborn (brother, dead) |
 > | **Faith** | [[Iomedae]] |
 > | **Alignment** | Lawful good |
-> | **Calling** | Champion of the shield; a paladin, once a redeemer |
 > | **Tenets** | Do no evil. Never lie. Act with honor. Respect lawful authority. Protect the innocent, even one, at any cost to yourself. |
 > | **Anathema** | Abandoning a companion in need; dishonoring yourself; refusing a challenge from an equal; bargaining with demons |
-> | **Armor** | Brightmantle, the armor of Heaven |
+> | **Arms** | Brightmantle, the armor of Heaven; Brightsword, a shield of swords; his brother Arco's sword |
 > | **Marks** | One eye, taken by the demon Eye-Taker; the sunburst of Iomedae |
 > | **Status** | Alive, a mortal herald |
 > | **Knowledge** | common |
