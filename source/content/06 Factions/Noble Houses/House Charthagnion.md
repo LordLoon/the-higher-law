@@ -48,7 +48,7 @@ One of three ruling families from before the [[Thrune Ascendancy]] that still ho
 
 Generations ago the house made a pact with the powers of Hell that gave its members superhuman insight and wisdom. Everyone in Cheliax knows the other half of the bargain: the house can look forward to centuries of servitude below. Its members are famously hard to fool, and famously in no hurry to die.
 
-Its best-known member is Lord-Admiral [[House Charthagnion#Isair Charthagnion|Isair Charthagnion]]. One branch of the family, under Kettermaul Charthagnion, is estranged from the rest. The minor [[Great Families of Westcrown#Lesser houses|House Ciucci]] keeps close ties to it.
+Its best-known member is Lord-Admiral [[House Charthagnion#Isair Charthagnion|Isair Charthagnion]]. One branch of the family, under Kettermaul Charthagnion, is estranged from the rest. Kettermaul is also the Archheathen, the queen's lord mayor of [[Corentyn]]. The minor [[Great Families of Westcrown#Lesser houses|House Ciucci]] keeps close ties to it.
 
 ## Isair Charthagnion
 
