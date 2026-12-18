@@ -1,5 +1,5 @@
 ---
-title: "Citadel Vadum"
+title: "Citadel Onus"
 aliases: []
 type: "place"
 titles: []
@@ -22,7 +22,7 @@ travel: "A day's ride"
 description: "The fortress of the Order of the Yoke, in Menador, a day's ride from Kantaria."
 ---
 
-> [!infobox] Citadel Vadum
+> [!infobox] Citadel Onus
 > ![[placeholder.svg]]
 >
 > | | |
@@ -35,6 +35,8 @@ description: "The fortress of the Order of the Yoke, in Menador, a day's ride fr
 > | **Travel from Kantaria** | A day's ride |
 
 The fortress of the [[Order of the Yoke]], in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]]. The order raised it after [[Magnus Brightburn]] took its charter in 4640.
+
+Its name is old Chelish for *burden*. Every knight of the Yoke carries the weight of others, and the citadel is where they take it up.
 
 ## The founder's tomb
 

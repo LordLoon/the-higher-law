@@ -78,7 +78,7 @@ You are a Lamplighter now. When a road goes bad, when something crawls out of a 
 | ![[orderoftherack.jpg\|28]] [[Order of the Rack\|Rack]] | [[Citadel Rivad\|Rivad]] | Loyal to the crown |
 | ![[order-of-the-chain.jpg\|28]] [[Order of the Chain\|Chain]] | [[Citadel Gheradesca\|Gheradesca]] | — |
 | ![[order-of-the-gate.jpg\|28]] [[Order of the Gate\|Gate]] | [[Citadel Enferac\|Enferac]] | — |
-| [[Order of the Yoke\|Yoke]] | [[Citadel Vadum\|Vadum]] | Has not answered |
+| [[Order of the Yoke\|Yoke]] | [[Citadel Onus\|Onus]] | Has not answered |
 | ![[orderofthepyre.jpg\|28]] [[Order of the Pyre\|Pyre]] | [[Citadel Krane\|Krane]] | — |
 | ![[orderofthescourge.jpg\|28]] [[Order of the Scourge\|Scourge]] | [[Citadel Demain\|Demain]] | Split |
 | ![[order-of-the-nail.jpg\|28]] [[Order of the Nail\|Nail]] | [[Citadel Vraid\|Vraid]] | Refused the queen |

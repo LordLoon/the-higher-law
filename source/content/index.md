@@ -93,7 +93,7 @@ description: "A Pathfinder Second Edition campaign in the Infernal Empire of Che
 <tr><td><img class="thl-ho-icon" src="./assets/placeholder.svg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Manacle">Manacle</a></td><td>—</td><td>Accepted</td></tr>
 </tbody><tbody>
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/order-of-the-gate.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Gate">Gate</a></td><td><a href="./05-Places/Menador/Citadel-Enferac">Enferac</a></td><td>Accepted</td></tr>
-<tr><td><img class="thl-ho-icon" src="./assets/placeholder.svg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Yoke">Yoke</a></td><td><a href="./05-Places/Menador/Citadel-Vadum">Vadum</a></td><td>Undecided</td></tr>
+<tr><td><img class="thl-ho-icon" src="./assets/placeholder.svg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Yoke">Yoke</a></td><td><a href="./05-Places/Menador/Citadel-Onus">Onus</a></td><td>Undecided</td></tr>
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/orderofthepyre.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Pyre">Pyre</a></td><td><a href="./05-Places/Cheliax/Citadel-Krane">Krane</a></td><td>Accepted</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Scourge schism">
 <tr><td><img class="thl-ho-icon" src="./assets/paizo/orderofthescourge.jpg" width="28" alt="" loading="lazy"/> <a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Crown)">Scourge (Crown)</a></td><td><a href="./05-Places/Heartlands/Citadel-Demain">Demain</a></td><td>Accepted</td></tr>

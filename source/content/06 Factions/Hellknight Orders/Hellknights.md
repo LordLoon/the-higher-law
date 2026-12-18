@@ -46,7 +46,7 @@ Hellknights do not worship devils. An armiger must slay a fiend to become a Hell
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Manacle">Order of the Manacle</a></td><td>—</td><td>Hunts Andoren soldiers for the crown</td></tr>
 </tbody><tbody>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Gate">Order of the Gate</a></td><td><a href="./05-Places/Menador/Citadel-Enferac">Citadel Enferac</a>, near <a href="./05-Places/Cheliax/Pezzack">Pezzack</a></td><td>Magic and fiend summoning</td></tr>
-<tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Yoke">Order of the Yoke</a></td><td><a href="./05-Places/Menador/Citadel-Vadum">Citadel Vadum</a>, Menador</td><td>Religious zeal and lawful crusade</td></tr>
+<tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Yoke">Order of the Yoke</a></td><td><a href="./05-Places/Menador/Citadel-Onus">Citadel Onus</a>, Menador</td><td>Religious zeal and lawful crusade</td></tr>
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Pyre">Order of the Pyre</a></td><td><a href="./05-Places/Cheliax/Citadel-Krane">Citadel Krane</a>, near <a href="./05-Places/Cheliax/Ostenso">Ostenso</a></td><td>Hunts cultists and witches</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Scourge schism">
 <tr><td><a href="./06-Factions/Hellknight-Orders/Order-of-the-Scourge-(Crown)">Order of the Scourge (Crown)</a></td><td><a href="./05-Places/Heartlands/Citadel-Demain">Citadel Demain</a>, near <a href="./05-Places/Heartlands/Egorian">Egorian</a></td><td>Hunts corruption and theft, now for the crown</td></tr>

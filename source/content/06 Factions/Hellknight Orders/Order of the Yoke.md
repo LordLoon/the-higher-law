@@ -4,7 +4,7 @@ aliases: ["the Yoke"]
 type: "faction"
 titles: []
 region: "Archduchy of Menador"
-location: "[[Citadel Vadum]]"
+location: "[[Citadel Onus]]"
 factions: []
 connections: []
 status: ""
@@ -18,11 +18,11 @@ hidden: false
 publish: true
 draft: false
 tier: "moderate"
-citadel: "[[Citadel Vadum]]"
+citadel: "[[Citadel Onus]]"
 leader: "[[Severin Narikopolus]]"
 focus: "Religious zeal and lawful crusade"
 stance: "Undecided"
-description: "The Order of the Yoke operates from Citadel Vadum in Menador, a day's ride from Kantaria."
+description: "The Order of the Yoke operates from Citadel Onus in Menador, a day's ride from Kantaria."
 ---
 
 > [!infobox] Order of the Yoke
@@ -32,15 +32,15 @@ description: "The Order of the Yoke operates from Citadel Vadum in Menador, a da
 > |---|---|
 > | **Type** | faction |
 > | **Region** | Archduchy of Menador |
-> | **Location** | [[Citadel Vadum]] |
+> | **Location** | [[Citadel Onus]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
-> | **Citadel** | [[Citadel Vadum]] |
+> | **Citadel** | [[Citadel Onus]] |
 > | **Leader** | Lictor [[Severin Narikopolus]] |
 > | **Focus** | Religious zeal and lawful crusade |
 > | **Stance** | Undecided |
 
-The Order of the Yoke operates from [[Citadel Vadum]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
+The Order of the Yoke operates from [[Citadel Onus]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
 
 [[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the forgotten Order of the Godclaw and a band of elite, loyal crusaders known as the Mazebreakers. Since about 4723 it has been led by Lictor [[Severin Narikopolus]].
 
@@ -63,13 +63,13 @@ Where other orders lay the law upon the world, the Yoke shoulders it. Chains are
 
 Keeping [[Asmodeus]] among the five gods was the price of the charter. Magnus did not mind it much. He hated demons above all things, and devils are the demons' oldest enemies.
 
-**Vadum.** The order raised [[Citadel Vadum]] in the hills of [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]], Iomedae's holy town.
+**Onus.** The order raised [[Citadel Onus]] in the hills of [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]], Iomedae's holy town.
 
 **The Reclamation converts.** When the [[Glorious Reclamation]] was crushed in 4716 and its leaders executed, its surviving knights were given a choice: death, or the Hellknights. Many of those who chose to live were sent to the Yoke, the order closest to their faith. Some have found a place in it. Those who could not bear it have been executed.
 
 **The Menador Gap.** The Yoke was at the [[Menador Gap]] in 4717 when it was destroyed, and failed to hold it. The order does not speak of it.
 
-**The founder's death.** Magnus led the order for more than eighty years. He died about 4723; how is not known. He lies in a tomb beneath [[Citadel Vadum]].
+**The founder's death.** Magnus led the order for more than eighty years. He died about 4723; how is not known. He lies in a tomb beneath [[Citadel Onus]].
 
 ## The Yoke of Man
 

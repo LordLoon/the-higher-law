@@ -37,6 +37,6 @@ A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from t
 
 He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] would rule, and had no wish to fight it. In 4640 he took a Hellknight charter from the new crown and accepted [[Asmodeus]] among his order's five gods as its price. He hated demons above all things, and thought devils fair allies against them. He named the order after a word in the last letter his brother sent him.
 
-He led the Yoke for more than eighty years, long past any natural span. He died about 4723, and how is not known. He lies in a tomb beneath [[Citadel Vadum]], where each new lictor goes to claim his sword, the Yoke of Man. His successor is [[Severin Narikopolus]]. He was an old friend of [[Kragnak Onyxborn]], the herald of Iomedae.
+He led the Yoke for more than eighty years, long past any natural span. He died about 4723, and how is not known. He lies in a tomb beneath [[Citadel Onus]], where each new lictor goes to claim his sword, the Yoke of Man. His successor is [[Severin Narikopolus]]. He was an old friend of [[Kragnak Onyxborn]], the herald of Iomedae.
 
 > *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*

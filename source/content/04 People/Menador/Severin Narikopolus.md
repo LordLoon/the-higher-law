@@ -4,7 +4,7 @@ aliases: ["Lictor Severin", "Lictor Narikopolus"]
 type: "person"
 titles: ["Lictor of the Order of the Yoke"]
 region: "Archduchy of Menador"
-location: "[[Citadel Vadum]]"
+location: "[[Citadel Onus]]"
 factions: ["[[Order of the Yoke]]", "[[House Narikopolus]]"]
 connections: ["[[Magnus Brightburn]]", "[[Order of the Rack]]"]
 status: "alive"
@@ -28,7 +28,7 @@ description: "The third son of House Narikopolus, trained in the Order of the Ra
 > |---|---|
 > | **Type** | person |
 > | **Region** | Archduchy of Menador |
-> | **Location** | [[Citadel Vadum]] |
+> | **Location** | [[Citadel Onus]] |
 > | **Factions** | [[Order of the Yoke]], [[House Narikopolus]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |
@@ -40,6 +40,6 @@ He did not come up through the Yoke. He earned his spurs in the [[Order of the R
 
 ## Lictor
 
-When [[Magnus Brightburn]] died, Severin was the first successor the Yoke had ever chosen. The crown approved him gladly. The order's vote is said to have been close. He went down alone into the founder's tomb beneath [[Citadel Vadum]] and came back carrying the Yoke of Man.
+When [[Magnus Brightburn]] died, Severin was the first successor the Yoke had ever chosen. The crown approved him gladly. The order's vote is said to have been close. He went down alone into the founder's tomb beneath [[Citadel Onus]] and came back carrying the Yoke of Man.
 
 He is gracious, cultured and generous to guests, and pays Lamplighters well. Under him the Yoke has given no answer yet to Queen [[Abrogail Thrune II]]'s call to arms.

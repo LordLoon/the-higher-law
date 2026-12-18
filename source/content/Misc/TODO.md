@@ -44,8 +44,8 @@ Each character page stays hidden until its player approves the public bio. Then 
 
 These pages are thin because the codex is the only source. Send notes and Claude will write them up.
 
-- [x] **[[Order of the Yoke]]:** led by [[Severin Narikopolus]] since about 4723; [[Magnus Brightburn]] is dead and buried at Vadum. Secrets are in the GM note in `private/`.
-- [ ] **[[Citadel Vadum]]:** what does it look like, beyond the founder's tomb?
+- [x] **[[Order of the Yoke]]:** led by [[Severin Narikopolus]] since about 4723; [[Magnus Brightburn]] is dead and buried at Onus. Secrets are in the GM note in `private/`.
+- [ ] **[[Citadel Onus]]:** what does it look like, beyond the founder's tomb?
 - [ ] **Decimus Brightburn:** his fate is still to be played at the table. Keep him off the site until then.
 - [ ] **Magnus's death:** the cause is unknown. Decide it if it ever matters.
 - [ ] Add [[Severin Narikopolus]] portrait (art).
@@ -105,7 +105,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 - [ ] [[Kantaria Outpost]]: the rented building with the lantern over the door.
 - [ ] [[The Lamplighter's Purpose]]: the posting board, crowded with notices.
 - [ ] [[Order of the Yoke]]: the order's symbol, and a knight in Yoke armor. The symbol also goes in the home page's Hellknight table, which has a blank slot for it.
-- [ ] [[Citadel Vadum]]
+- [ ] [[Citadel Onus]]
 - [ ] [[Magnus Brightburn]]
 - [ ] [[Guy Beaumont]] and the [[Mother Chapter]] chapterhouse in Egorian
 - [ ] The founders: [[Charles Logshure]], [[Vesper Voidwhisper]], [[Tim and Arnie]]
@@ -271,7 +271,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 ### 05 Places/Menador
 
 - [ ] [[Archduchy of Menador]]
-- [ ] [[Citadel Vadum]]
+- [ ] [[Citadel Onus]]
 - [ ] [[Menador Gap]]
 - [ ] [[Menador Mountains]]
 - [ ] [[Saint Ilnea's Fountain]]
