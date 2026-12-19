@@ -2251,3 +2251,9 @@ figure.thl-wrap {
 }
 article h2, article h3 { clear: left; }
 @media (min-width: 800px) { figure.thl-wrap.small { width: min(38%, 240px); } }
+
+// Gallery: smaller tiles for banners, crests and holy symbols
+.thl-faces.thl-sigils {
+  grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+  img { height: 120px; padding: 0.8rem; border-radius: 6px; }
+}
