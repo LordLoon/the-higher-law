@@ -6,7 +6,7 @@ titles: []
 region: ""
 location: ""
 factions: []
-connections: ["[[Galt]]", "[[Andoran]]", "[[Talmandor]]"]
+connections: ["[[Galt]]", "[[Andoran]]", "[[Talmandor]]", "[[Hosetter]]", "[[Final Blades]]"]
 status: "dead"
 knowledge: "common"
 canon: "wiki-edited"
@@ -17,8 +17,8 @@ tags: []
 hidden: false
 publish: true
 draft: false
-profession: "Philosopher"
-description: "A Galtan philosopher whose book On Government inspired the founders of Andoran."
+profession: "Poet and philosopher"
+description: "The poet of Woodsedge, whose book On Government inspired the founders of Andoran."
 ---
 
 > [!infobox] Darl Jubannich
@@ -28,14 +28,17 @@ description: "A Galtan philosopher whose book On Government inspired the founder
 > |---|---|
 > | **Type** | person |
 > | **Knowledge** | common |
-> | **Homeland** | [[Galt]] |
-> | **Profession** | Philosopher |
+> | **Hometown** | Woodsedge, [[Galt]] |
+> | **Profession** | Poet and philosopher |
+> | **Council** | First Revolutionary Council of Galt |
 > | **Known for** | *On Government* |
 > | **Status** | Dead |
 
-A Galtan philosopher whose book *On Government* inspired the founders of [[Andoran]].
+The poet of Woodsedge, in [[Galt]], whose book *On Government* inspired the founders of [[Andoran]].
 
-*On Government* argued that a people could rule themselves through laws they made and leaders they chose. Beside [[Hosetter]]'s angry *Imperial Betrayal*, it was one of the two books that lit the [[Red Revolution]] in 4667. Galt took Hosetter's anger and left Jubannich's hope behind.
+*On Government* attacked [[Cheliax]] and the divine right of kings, and argued that a people could rule themselves through laws they made and leaders they chose. Beside [[Hosetter]]'s angry *Imperial Betrayal*, it was one of the two books that lit the [[Red Revolution]] in 4667. Galt took Hosetter's anger and left Jubannich's hope behind.
+
+When Galt won its freedom, Jubannich and Hosetter sat on the first Revolutionary Council. One of its first decrees built the [[Final Blades|final blades]]. Within five years a new council overthrew the first and sent its members to the blades as counter-revolutionaries. Jubannich is believed to have died among them, in the machine he helped create.
 
 Andoran did the opposite. [[Talmandor]] admired the book and guided Andoran's revolutionaries by it, and the republic founded in the [[People's Revolt]] of 4669 owes much to Jubannich's ideas. Copies of *On Government* are common in [[Almas]] and banned in [[Cheliax]].
 
