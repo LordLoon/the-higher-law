@@ -18,7 +18,7 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 ## Friends and legends
 
 <div class="thl-faces">
-<a href="../03-Party/"><img src="../assets/art/naamah-and-smirr.webp" alt="Na&#x27;amah and Smirr" loading="lazy"/><span>Na'amah and Smirr</span></a>
+<a href="../03-Party/"><img src="../assets/art/naamah-tallow.webp" alt="Na&#x27;amah and Smirr" loading="lazy"/><span>Na'amah and Smirr</span></a>
 <a href="../04-People/Abroad/Kragnak-Onyxborn"><img src="../assets/art/kragnak-onyxborn.webp" alt="Kragnak Onyxborn" loading="lazy"/><span>Kragnak Onyxborn</span></a>
 <a href="../04-People/Menador/Severin-Narikopolus"><img src="../assets/art/severin-narikopolus.webp" alt="Severin Narikopolus" loading="lazy"/><span>Severin Narikopolus</span></a>
 <a href="../07-Religion/Arazni"><img src="../assets/paizo/arazni-2024.webp" alt="Arazni" loading="lazy"/><span>Arazni</span></a>
