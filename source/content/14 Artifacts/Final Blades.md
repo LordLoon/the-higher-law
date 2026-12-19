@@ -39,7 +39,7 @@ Each blade looks different, and Galtans speak of them as if they were people. Of
 
 ## The Night of the Gray Death
 
-In recent years the Night of the Gray Death broke the Gray Gardeners. Since then Galt has been taking the blades apart, but several are missing or stolen, along with whatever souls they still hold.
+In 4721 the Night of the Gray Death broke the Gray Gardeners. Since then Galt, under Citizen Camilia Drannoch, has been taking the blades apart, but several are missing or stolen, along with whatever souls they still hold.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Final blade](https://pathfinderwiki.com/wiki/Final_blade). Where they differ, this codex is canon for The Higher Law.*

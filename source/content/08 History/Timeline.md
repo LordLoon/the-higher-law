@@ -44,6 +44,7 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]].
 | 4715–4716 | The [[Glorious Reclamation]]. A war fleet is lost in the [[Shackles]]. |
 | 4716 | The Reclamation's leaders are executed. |
 | 4717 | [[Ravounel]] wins independence. The [[Menador Gap]] is destroyed. |
+| 4721 | The Night of the Gray Death ends the Gray Gardeners of [[Galt]]. |
 | 4722 | The [[Emancipation Edict]]. |
 | 4724 | The [[Godsrain]]: [[Gorum]] is slain. |
 | 4725 | The [[Hellfire Crisis]] begins at [[Breachill]]. |
