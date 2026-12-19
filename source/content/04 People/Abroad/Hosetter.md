@@ -35,7 +35,7 @@ description: "A Galtan philosopher whose furious book Imperial Betrayal set the 
 
 A Galtan philosopher whose furious book *Imperial Betrayal* set the [[Red Revolution]] alight.
 
-*Imperial Betrayal* named the nobles of [[Galt]] as thieves who had grown fat on the people's labor and sold the land to [[Cheliax]]. It demanded that they pay for it in blood. Beside [[Darl Jubannich]]'s hopeful *On Government*, it was one of the two books that sparked the revolution in 4667, and it was the one Galt chose to follow.
+*Imperial Betrayal* named the nobles of [[Galt]] as thieves who had grown fat on the people's labor and sold the land to [[Cheliax]]. It demanded that they pay for it in blood. Beside [[Darl Jubannich]]'s hopeful *On Government*, it was one of the two books that sparked the revolution in 4667, though Galt primarily followed Hosetter's teachings.
 
 The final blades and the endless purges came from Hosetter's anger. Galtans still quote him, usually just before someone is sent to the blades. In [[Andoran]] his name is a warning of what a revolution becomes when it has no plan beyond vengeance.
 
