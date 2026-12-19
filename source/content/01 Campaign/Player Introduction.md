@@ -186,7 +186,7 @@ For adventurers, Druma is where the money is, but the complex dealings of the Ka
 
 ## Andoran
 
-[[Andoran]] broke away from [[Cheliax]] after [[House Thrune]] took the throne, and the People's Revolt of 4669 AR made it the first true democracy of the Inner Sea. It is governed from [[Almas]] by the People's Council and its Supreme Elect, [[Andira Marusek]]. Its people revere [[Talmandor]], the celestial patron of Andoran. Its elite [[Eagle Knights]], in peacetime, work in small groups to undermine tyrants across the region, and their secretive branch, the [[Andoran#Twilight Talons|Twilight Talons]], specializes in espionage and sabotage.
+[[Andoran]] broke away from [[Cheliax]] after [[House Thrune]] took the throne, and the [[People's Revolt]] of 4669 AR made it the first true democracy of the Inner Sea. It is governed from [[Almas]] by the People's Council and its Supreme Elect, [[Andira Marusek]]. Its people revere [[Talmandor]], the celestial patron of Andoran. Its elite [[Eagle Knights]], in peacetime, work in small groups to undermine tyrants across the region, and their secretive branch, the [[Andoran#Twilight Talons|Twilight Talons]], specializes in espionage and sabotage.
 
 For sixty years, Andoran and Cheliax traded skirmishes and spies, each hoping to topple the other, until the events of [[Breachill]] in [[Isger]] made the war official. For adventurers, Andoran is where escaped conscripts, defectors, and freed slaves run when they flee Cheliax, and where Chelaxian bounty hunters follow. The guild has a chapter in Almas, though young it has quickly grown to be the guild’s second largest base of operations.
 

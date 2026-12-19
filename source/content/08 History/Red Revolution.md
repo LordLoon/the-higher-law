@@ -1,0 +1,47 @@
+---
+title: "Red Revolution"
+aliases: ["Galtan Revolution"]
+type: "event"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: ["[[Galt]]", "[[Darl Jubannich]]", "[[People's Revolt]]"]
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "The Higher Law"
+first_seen: ""
+image: ""
+tags: []
+hidden: false
+publish: true
+draft: false
+date: "4667 AR – present"
+outcome: "Galt overthrows its nobles; the revolution never ends"
+description: "The uprising of 4667 that overthrew the nobles of Galt and became a slaughter that has never stopped."
+---
+
+> [!infobox] Red Revolution
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | event |
+> | **Knowledge** | common |
+> | **Date** | 4667 AR, and ongoing |
+> | **Place** | [[Galt]] |
+> | **Outcome** | The nobles fall; the revolution never ends |
+
+The uprising of 4667 that overthrew the nobles of [[Galt]] and became a slaughter that has never stopped.
+
+It began with two philosophers. Hosetter's furious *Imperial Betrayal* called for the nobles to pay in blood for their greed. [[Darl Jubannich]]'s hopeful *On Government* imagined a land ruled by its own people. Galt listened to the first.
+
+The nobles went to the final blades, the great execution machines set up in every town square. Then their servants followed, then the revolution's own leaders, and then whoever the next council named a traitor. Galt has had more ruling councils since 4667 than anyone can count, and each one ends at the blades.
+
+Galtans whisper that the final blades do more than kill: that the souls of the executed never reach the afterlife.
+
+[[Andoran]]'s revolutionaries watched all of it. Two years later their [[People's Revolt]] took Jubannich's ideas and left the blades behind.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Galt](https://pathfinderwiki.com/wiki/Galt). Where they differ, this codex is canon for The Higher Law.*

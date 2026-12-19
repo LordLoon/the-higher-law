@@ -36,7 +36,8 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]].
 | About 4638 | The Worldwound Crisis ends with the rise of [[Jarbati]]. |
 | 4640 | The [[Thrune Ascendancy]]. The capital moves to [[Egorian]]. |
 | About 4640s | [[The Lamplighters]] form. |
-| 4669 | The People's Revolt makes [[Andoran]] a democracy. |
+| 4667 | The [[Red Revolution]] begins in [[Galt]]. |
+| 4669 | The [[People's Revolt]] makes [[Andoran]] a democracy. |
 | 4697 | The [[Goblinblood Wars]] erupt in Isger. |
 | 4709 | [[Abrogail Thrune II]] takes the throne. |
 | About 4710 | The [[Council of Thieves]] is exposed. |
