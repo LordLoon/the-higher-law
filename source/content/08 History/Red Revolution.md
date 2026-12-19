@@ -6,7 +6,7 @@ titles: []
 region: ""
 location: ""
 factions: []
-connections: ["[[Galt]]", "[[Darl Jubannich]]", "[[People's Revolt]]"]
+connections: ["[[Galt]]", "[[Hosetter]]", "[[Darl Jubannich]]", "[[People's Revolt]]"]
 status: ""
 knowledge: "common"
 canon: "wiki-edited"
@@ -35,7 +35,7 @@ description: "The uprising of 4667 that overthrew the nobles of Galt and became 
 
 The uprising of 4667 that overthrew the nobles of [[Galt]] and became a slaughter that has never stopped.
 
-It began with two philosophers. Hosetter's furious *Imperial Betrayal* called for the nobles to pay in blood for their greed. [[Darl Jubannich]]'s hopeful *On Government* imagined a land ruled by its own people. Galt listened to the first.
+It began with two philosophers. [[Hosetter]]'s furious *Imperial Betrayal* called for the nobles to pay in blood for their greed. [[Darl Jubannich]]'s hopeful *On Government* imagined a land ruled by its own people. Galt listened to the first.
 
 The nobles went to the final blades, the great execution machines set up in every town square. Then their servants followed, then the revolution's own leaders, and then whoever the next council named a traitor. Galt has had more ruling councils since 4667 than anyone can count, and each one ends at the blades.
 

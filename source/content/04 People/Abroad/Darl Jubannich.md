@@ -35,7 +35,7 @@ description: "A Galtan philosopher whose book On Government inspired the founder
 
 A Galtan philosopher whose book *On Government* inspired the founders of [[Andoran]].
 
-*On Government* argued that a people could rule themselves through laws they made and leaders they chose. Beside Hosetter's angry *Imperial Betrayal*, it was one of the two books that lit the [[Red Revolution]] in 4667. Galt took Hosetter's anger and left Jubannich's hope behind.
+*On Government* argued that a people could rule themselves through laws they made and leaders they chose. Beside [[Hosetter]]'s angry *Imperial Betrayal*, it was one of the two books that lit the [[Red Revolution]] in 4667. Galt took Hosetter's anger and left Jubannich's hope behind.
 
 Andoran did the opposite. [[Talmandor]] admired the book and guided Andoran's revolutionaries by it, and the republic founded in the [[People's Revolt]] of 4669 owes much to Jubannich's ideas. Copies of *On Government* are common in [[Almas]] and banned in [[Cheliax]].
 
