@@ -12,7 +12,7 @@ knowledge: ""
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/wyatt-jeggare.webp"
 tags: []
 hidden: false
 publish: false
@@ -22,6 +22,8 @@ description: "Awaiting the player's approval."
 ---
 
 > [!infobox] Wyatt Jeggare
+> ![[wyatt-jeggare.webp]]
+>
 > | | |
 > |---|---|
 > | **Type** | character |

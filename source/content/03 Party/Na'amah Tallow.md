@@ -12,7 +12,7 @@ knowledge: ""
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/art/naamah-and-smirr.webp"
+image: "assets/art/naamah-tallow.webp"
 tags: []
 hidden: false
 publish: false
@@ -22,7 +22,7 @@ description: "Awaiting the player's approval."
 ---
 
 > [!infobox] Na'amah Tallow
-> ![[naamah-and-smirr.webp]]
+> ![[naamah-tallow.webp]]
 >
 > | | |
 > |---|---|
