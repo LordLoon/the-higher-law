@@ -2317,7 +2317,7 @@ article h2, article h3 { clear: left; }
   &.grabbing { cursor: grabbing; }
 }
 .thl-tline-track {
-  display: grid; grid-template-columns: repeat(var(--n), 125px); grid-template-rows: auto minmax(9rem, auto) 2.2rem minmax(9rem, auto);
+  display: grid; grid-template-columns: repeat(var(--n), 150px); grid-template-rows: auto minmax(9rem, auto) 2.2rem minmax(9rem, auto);
   position: relative; padding: 0 1.5rem; width: max-content;
 }
 .thl-tline-era {
@@ -2346,6 +2346,7 @@ article h2, article h3 { clear: left; }
   &.camp { border-left-color: #e0a64e; background: color-mix(in srgb, #e0a64e 10%, var(--light)); }
   &.now { border-left-color: #b3261e; }
   div > p { margin: 0; }
+  a { display: inline !important; padding: 0 0.1rem !important; margin: 0 !important; white-space: normal; }
 }
 .thl-tline-date { display: block; font-family: var(--headerFont); color: var(--secondary); font-size: 0.82rem; }
 .thl-tline-tag { display: inline-block; margin: 0.1rem 0 0.15rem; padding: 0 0.45rem; border-radius: 999px; font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; background: #e0a64e; color: #2a1c10; }
@@ -2365,7 +2366,7 @@ article h2, article h3 { clear: left; }
   overflow-x: auto; padding: 0.5rem 0 0.4rem; scrollbar-width: thin;
   ul { display: flex; justify-content: center; margin: 0; padding: 1.4rem 0 0; position: relative; list-style: none; }
   > ul { padding-top: 0; min-width: max-content; margin: 0 auto; }
-  li { display: flex; flex-direction: column; align-items: center; position: relative; margin: 0; padding: 1.4rem 0.45rem 0; list-style: none; }
+  li { display: flex; flex-direction: column; align-items: center; position: relative; margin: 0; padding: 1.4rem 0.3rem 0; list-style: none; }
   li::marker { content: none; }
   // Connectors: a bar across siblings, a drop to each child, a drop from each parent.
   li::before, li::after { content: ""; position: absolute; top: 0; width: 50%; height: 1.4rem; border-top: 2px solid var(--fline); }
@@ -2381,7 +2382,7 @@ article h2, article h3 { clear: left; }
   > ul > li::before, > ul > li::after { display: none; }
 }
 .thl-fnode {
-  display: flex; flex-direction: column; align-items: center; width: 9.5rem; padding: 0.6rem 0.5rem 0.55rem;
+  display: flex; flex-direction: column; align-items: center; width: 8.4rem; padding: 0.55rem 0.4rem 0.5rem;
   text-align: center; line-height: 1.25; position: relative; z-index: 1;
   background: var(--light); border: 1px solid rgba(184, 134, 43, 0.55); border-radius: 10px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);

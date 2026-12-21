@@ -678,6 +678,9 @@ document.addEventListener("nav", async () => {
       clampC(goal)
     }
     render()
+    const title = ui.querySelector<HTMLElement>(".thl-jmap-title")
+    if (title && !window.matchMedia("(max-width: 800px)").matches) panel.style.top = `${title.offsetTop + title.offsetHeight + 10}px`
+    else panel.style.top = ""
   }
   measure(true)
   const ro = new ResizeObserver(() => measure())
@@ -907,6 +910,13 @@ document.addEventListener("nav", async () => {
     cards.forEach((c) => c.classList.remove("active"))
     warIcons.forEach((w) => w.g.classList.remove("active"))
   }
+  // "The Aspodean Wall" and a link reading "Aspodean Wall" are the same name.
+  const bare = (s: string) => s.trim().toLowerCase().replace(/^the\s+/, "")
+  function panelLinkText(html: string) {
+    const d = document.createElement("div")
+    d.innerHTML = html
+    return bare(d.textContent ?? "")
+  }
   function selectWar(n: number) {
     const w = wars[n]
     const t = warGlyph[w.type] ? w.type : "battle"
@@ -916,7 +926,7 @@ document.addEventListener("nav", async () => {
       `<button type="button" class="thl-jmap-close" aria-label="Close">×</button>` +
       `<span class="thl-atlas-kind thl-war-kind t-${t}">${warNames[t]}</span>` +
       `<div class="thl-jmap-place">${w.link || esc(w.name)}</div>` +
-      (w.link ? `<p class="thl-war-name">${esc(w.name)}</p>` : "") +
+      (w.link && panelLinkText(w.link) !== bare(w.name) ? `<p class="thl-war-name">${esc(w.name)}</p>` : "") +
       (w.date ? `<p class="thl-war-date">${esc(w.date)}</p>` : "") +
       (w.note ? `<p class="thl-atlas-note">${esc(w.note)}</p>` : "")
     panel.hidden = false
