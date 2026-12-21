@@ -70,7 +70,7 @@ Trade runs on minerals out of the mountains, merchant caravans, and Nidalese sha
 
 ## People
 
-See [[04 People/Kantaria/index|People of Kantaria]].
+See [[03 World/People/Kantaria/index|People of Kantaria]].
 
 > [!note] The governor
 > Who governs Kantaria for House Narikopolus while the family is away is not publicly known.

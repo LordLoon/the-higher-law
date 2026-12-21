@@ -15,7 +15,7 @@ places_visited: []
 ## Notable moments
 
 ## Quotes
-*Also add each quote to 10 Quotes.*
+*Also add each quote to 04 Lore/Quotes.*
 
 ## Contracts taken
 

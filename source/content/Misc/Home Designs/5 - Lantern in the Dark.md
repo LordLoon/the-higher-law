@@ -11,9 +11,9 @@ description: "Home page preview: a dark page lit by one lantern that follows the
 <p class="thl-d5-line">Someone has hung a lantern over the door.</p>
 <nav class="thl-d5-nav">
 <a href="../../01-Campaign/Player-Introduction">Introduction</a>
-<a href="../../09-Lamplighters/Kantaria-Outpost">The Board</a>
+<a href="../../02-Lamplighters/Kantaria-Outpost">The Board</a>
 <a href="../../00-Home/Your-Journey-So-Far">Your Journey</a>
-<a href="../../05-Places/Cheliax/Cheliax">Cheliax</a>
+<a href="../../03-World/Places/Cheliax/Cheliax">Cheliax</a>
 <button class="thl-random" type="button">Wander</button>
 </nav>
 </div>

@@ -49,7 +49,7 @@ Session 0 is where we agree on the game before we play it. Read the [[Player Int
 - **Pathfinder 2e Remaster.** Settle which books are allowed, plus any uncommon or rare options.
 - **Hero Points, crafting and downtime.** How each works between contracts.
 - **This wiki.** Show them search, [[The Atlas]], [[Your Journey So Far]] and the Rumors board.
-- **Recaps.** Who writes them, and where quotes go ([[10 Quotes/index|Quotes]]).
+- **Recaps.** Who writes them, and where quotes go ([[04 Lore/Quotes/index|Quotes]]).
 
 ## Open threads
 

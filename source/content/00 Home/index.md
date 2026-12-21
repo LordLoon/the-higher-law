@@ -16,7 +16,7 @@ description: "\"Start here: the current date, the opening of the campaign and th
 
 ## Latest session
 
-No sessions have been played yet. Recaps will appear in [[02 Sessions/index|Sessions]].
+No sessions have been played yet. Recaps will appear in [[01 Campaign/Sessions/index|Sessions]].
 
 ## Map
 

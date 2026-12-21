@@ -1,5 +1,5 @@
 ---
-title: "Cheliax Missives"
+title: "Letters & Missives"
 description: "Proclamations, broadsheets and decrees, as the crown of Cheliax wants them read."
 ---
 

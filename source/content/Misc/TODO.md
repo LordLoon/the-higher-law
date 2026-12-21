@@ -156,7 +156,7 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 
 ## Warshards
 
-- [ ] Approve the hidden warshard rumors in `11 Rumors` (set `draft: false`, `hidden: false`, `publish: true` on the ones to publish): [[Shards Want to Be Used]], [[Shards Call to Beasts]], [[Nobody Knows Who's Buying]], [[The Bigger the Shard, the Louder the Claim]], [[The Bearer Is No Longer a Person]], [[When the Shards Go Quiet]].
+- [ ] Approve the hidden warshard rumors in `03 World/Rumors` (set `draft: false`, `hidden: false`, `publish: true` on the ones to publish): [[Shards Want to Be Used]], [[Shards Call to Beasts]], [[Nobody Knows Who's Buying]], [[The Bigger the Shard, the Louder the Claim]], [[The Bearer Is No Longer a Person]], [[When the Shards Go Quiet]].
 - [ ] When a session note names someone who carries or carried a warshard: give them the tag `warshard-bearer`, add "Known warshard: yes, as of `[[Session N]]`" to their infobox, and list them under "Known bearers" in [[Warshards]].
 - [ ] Add places near Menador where shards fell to "Where they fell near Menador" in [[Warshards]], from session notes only.
 - [ ] Decide warshard mechanics at the table (no stats on the site).
@@ -243,14 +243,14 @@ The wiki has crests for only three houses. Original crests in a shared style wou
 
 These 198 pages still use `placeholder.svg`. Replace it with real art, then tick the page off.
 
-### 04 People/Abroad
+### 03 World/People/Abroad
 
 - [ ] [[Andira Marusek]]
 - [ ] [[Hedvend VI]]
 - [ ] [[Jilia Bainilus]]
 - [ ] [[Reginald Cormoth]]
 
-### 04 People/Cheliax
+### 03 World/People/Cheliax
 
 - [ ] [[Alexeara Cansellarion]]
 - [ ] [[Aspexia Rugatonn]]
@@ -269,7 +269,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Vedra Sawndannac]]
 - [ ] [[Velenne Thrune]]
 
-### 04 People/Kantaria
+### 03 World/People/Kantaria
 
 - [ ] [[Anselm Coile]]
 - [ ] [[Bertrand Oszek]]
@@ -287,14 +287,14 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Teo]]
 - [ ] [[Vey]]
 
-### 04 People/Menador
+### 03 World/People/Menador
 
 - [ ] [[Ganderhal]]
 - [ ] [[Indra Taggun]]
 - [ ] [[Magnus Brightburn]]
 - [ ] [[Segruchen the Iron Gargoyle]]
 
-### 05 Places/Cheliax
+### 03 World/Places/Cheliax
 
 - [ ] [[Adivian River]]
 - [ ] [[Anchor's End]]
@@ -314,7 +314,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Pezzack]]
 - [ ] [[Westpool]]
 
-### 05 Places/Heartlands
+### 03 World/Places/Heartlands
 
 - [ ] [[Archduchy of the Heartlands]]
 - [ ] [[Barrowood]]
@@ -332,7 +332,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Whisperwood]]
 - [ ] [[Winter Grove]]
 
-### 05 Places/Kantaria
+### 03 World/Places/Kantaria
 
 - [ ] [[Hardship's Hearth]]
 - [ ] [[Inheritor's Square]]
@@ -350,7 +350,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[The Sword Towers]]
 - [ ] [[Valor's Fastness]]
 
-### 05 Places/Menador
+### 03 World/Places/Menador
 
 - [ ] [[Archduchy of Menador]]
 - [ ] [[Citadel Onus]]
@@ -360,7 +360,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Sedna River]]
 - [ ] [[Taggun Hold]]
 
-### 05 Places/Neighbors
+### 03 World/Places/Neighbors
 
 - [ ] [[Absalom]]
 - [ ] [[Almas]]
@@ -377,13 +377,13 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Shackles]]
 - [ ] [[Uskwood]]
 
-### 06 Factions/Churches
+### 03 World/Factions/Churches
 
 - [ ] [[Church of Asmodeus]]
 - [ ] [[Cult of Szuriel]]
 - [ ] [[Sisters of the Golden Erinyes]]
 
-### 06 Factions/Guilds and Companies
+### 03 World/Factions/Guilds and Companies
 
 - [ ] [[Aspis Consortium]]
 - [ ] [[Bellflower Network]]
@@ -398,7 +398,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Sedna Pikes]]
 - [ ] [[Taggun Hold Mining Families]]
 
-### 06 Factions/Hellknight Orders
+### 03 World/Factions/Hellknight Orders
 
 - [ ] [[Order of the Glyph]]
 - [ ] [[Order of the Manacle]]
@@ -407,12 +407,12 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Order of the Scourge (Outlaw)]]
 - [ ] [[Order of the Yoke]]
 
-### 06 Factions/Nations
+### 03 World/Factions/Nations
 
 - [ ] [[Galt]]
 - [ ] [[Hellbreakers League]]
 
-### 06 Factions/Noble Houses
+### 03 World/Factions/Noble Houses
 
 - [ ] [[Arthrugge Family]]
 - [ ] [[Elberwick Family]]
@@ -440,13 +440,13 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[House Narikopolus]]
 - [ ] [[House Vasvion]]
 
-### 07 Religion
+### 03 World/Religion
 
 - [ ] [[Aroden]]
 - [ ] [[Ilnea]]
 - [ ] [[Promise of the Unyielding]]
 
-### 08 History
+### 03 World/History
 
 - [ ] [[Age of Lost Omens]]
 - [ ] [[Battle of a Hundred Kings]]
@@ -465,7 +465,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Treaty of Egorian]]
 - [ ] [[Warshards]]
 
-### 09 Lamplighters/Chapters
+### 02 Lamplighters/Chapters
 
 - [ ] [[Almas Chapter]]
 - [ ] [[Corentyn Chapter]]
@@ -476,19 +476,19 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Ostenso Outpost]]
 - [ ] [[Senara Outpost]]
 
-### 09 Lamplighters/Founders
+### 02 Lamplighters/Founders
 
 - [ ] [[Charles Logshure]]
 - [ ] [[Tim and Arnie]]
 - [ ] [[Vesper Voidwhisper]]
 
-### 09 Lamplighters
+### 02 Lamplighters
 
 - [ ] [[Kantaria Outpost]]
 - [ ] [[The Lamplighters]]
 - [ ] [[Warshard recovery]]
 
-### 11 Rumors
+### 03 World/Rumors
 
 - [ ] [[Fey of the Western Wood]]
 - [ ] [[The Changed Goblins]]
@@ -497,7 +497,7 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[The Scourge's Hidden Road]]
 - [ ] [[The Winter Grove Pact]]
 
-### 12 Bestiary
+### 04 Lore/Bestiary
 
 - [ ] [[Cambion]]
 - [ ] [[Erinys]]
