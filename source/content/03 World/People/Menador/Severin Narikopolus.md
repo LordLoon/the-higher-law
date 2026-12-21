@@ -22,7 +22,7 @@ description: "The third son of House Narikopolus, trained in the Order of the Ra
 ---
 
 > [!infobox] Severin Narikopolus
-> ![[severin-narikopolus.webp]]
+> ![[assets/art/severin-narikopolus.webp]]
 >
 > | | |
 > |---|---|

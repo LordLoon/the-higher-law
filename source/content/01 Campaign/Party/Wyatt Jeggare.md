@@ -22,7 +22,7 @@ description: "A Lamplighter of the Kantaria outpost."
 ---
 
 > [!infobox] Wyatt Jeggare
-> ![[wyatt-jeggare.webp]]
+> ![[assets/art/wyatt-jeggare.webp]]
 >
 > | | |
 > |---|---|
