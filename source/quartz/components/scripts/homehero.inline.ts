@@ -1034,15 +1034,18 @@ document.addEventListener("nav", () => {
       items.push({ year: yearOf(date), date, html: c[1].innerHTML, camp, now: !!c[0].querySelector("strong") })
     }
   }
+  const tableIn = (n: Element | null) => (n?.tagName === "TABLE" ? (n as HTMLTableElement) : n?.querySelector("table") ?? null)
   let el = host.nextElementSibling
-  while (el && el.tagName !== "TABLE" && el.tagName !== "H2") el = el.nextElementSibling
-  take(el?.tagName === "TABLE" ? (el as HTMLTableElement) : null, false)
+  while (el && !tableIn(el) && el.tagName !== "H2") el = el.nextElementSibling
+  const mainT = tableIn(el)
+  if (mainT) (el as HTMLElement).classList.add("thl-journey-data")
+  take(mainT, false)
   const campHead = article.querySelector<HTMLElement>("h2#the-campaign")
   if (campHead) {
     let n = campHead.nextElementSibling
     while (n && n.tagName !== "H2") {
       n.classList.add("thl-journey-data")
-      if (n.tagName === "TABLE") take(n as HTMLTableElement, true)
+      take(tableIn(n), true)
       n = n.nextElementSibling
     }
     campHead.classList.add("thl-journey-data")
@@ -1140,4 +1143,60 @@ document.addEventListener("nav", () => {
     wrap.removeEventListener("wheel", wheel)
   })
   requestAnimationFrame(() => (wrap.scrollLeft = (nowEl ?? (track.lastElementChild as HTMLElement)).offsetLeft - wrap.clientWidth / 2))
+})
+
+// ---------------------------------------------------------------------
+// Family trees: a "> [!family]" callout holding a nested list becomes a
+// top-down tree. Each item: an optional portrait embed, the name (a link
+// or bold text), then an italic role. An item that is only italic text is
+// drawn as a gap in the record.
+// ---------------------------------------------------------------------
+document.addEventListener("nav", () => {
+  for (const content of Array.from(document.querySelectorAll<HTMLElement>('.callout[data-callout="family"] .callout-content'))) {
+    const top = content.querySelector<HTMLUListElement>(":scope > ul")
+    if (!top || content.querySelector(".thl-ftree")) continue
+    const box = document.createElement("div")
+    box.className = "thl-ftree"
+    top.replaceWith(box)
+    box.appendChild(top)
+    for (const li of Array.from(top.querySelectorAll("li"))) {
+      const node = document.createElement("div")
+      node.className = "thl-fnode"
+      const parts = Array.from(li.childNodes).filter((n) => !(n instanceof HTMLUListElement))
+      // Loose lists wrap the text in <p>: unwrap it.
+      const flat = parts.flatMap((n) => (n instanceof HTMLParagraphElement ? Array.from(n.childNodes) : [n]))
+      parts.forEach((n) => n.remove())
+      li.insertBefore(node, li.firstChild)
+      const img = flat.find((n) => n instanceof HTMLImageElement) as HTMLImageElement | undefined
+      const name = flat.find((n) => n instanceof HTMLAnchorElement || (n instanceof HTMLElement && n.tagName === "STRONG")) as HTMLElement | undefined
+      const rest = flat.filter((n) => n !== img && n !== name && !(n.nodeType === 3 && !n.textContent!.trim()))
+      if (!name) {
+        node.classList.add("gap")
+        rest.forEach((n) => node.appendChild(n))
+        continue
+      }
+      const face = document.createElement(name instanceof HTMLAnchorElement ? "a" : "span")
+      face.className = "thl-fface"
+      if (name instanceof HTMLAnchorElement) {
+        ;(face as HTMLAnchorElement).href = name.href
+        face.setAttribute("tabindex", "-1")
+        face.setAttribute("aria-hidden", "true")
+      }
+      if (img) {
+        img.alt = name.textContent ?? ""
+        img.loading = "lazy"
+        face.appendChild(img)
+      } else {
+        const words = (name.textContent ?? "").replace(/\b(Lord|Lady|Queen|King|Count|Countess)\b/g, "").trim().split(/\s+/)
+        face.textContent = words.slice(0, 2).map((w) => w[0]).join("")
+        face.classList.add("mono")
+      }
+      name.classList.add("thl-fname")
+      const role = document.createElement("span")
+      role.className = "thl-frole"
+      rest.forEach((n) => role.appendChild(n))
+      node.append(face, name)
+      if (role.textContent!.trim()) node.appendChild(role)
+    }
+  }
 })

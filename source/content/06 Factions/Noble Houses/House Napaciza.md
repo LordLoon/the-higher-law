@@ -37,7 +37,7 @@ A Chelish noble house known for its bowmen, nicknamed "the archers of Cheliax," 
 
 Napaciza huntsmen wear green.
 
-*See the [[Family Trees#House Napaciza|family tree]].*
+*See the [[Napaciza Family Tree|family tree]].*
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Napaciza](https://pathfinderwiki.com/wiki/House_Napaciza). Where they differ, this codex is canon for The Higher Law.*

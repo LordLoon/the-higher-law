@@ -37,7 +37,7 @@ An ancient and respected house of teachers and scholars, admired for an impartia
 
 The house also has a strong branch in distant Korvosa, where a Leroung founded the university. It was House Leroung that began the practice of crewing trading ships with halflings, to cut costs.
 
-*See the [[Family Trees#House Leroung|family tree]].*
+*See the [[Leroung Family Tree|family tree]].*
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Leroung](https://pathfinderwiki.com/wiki/House_Leroung). Where they differ, this codex is canon for The Higher Law.*
