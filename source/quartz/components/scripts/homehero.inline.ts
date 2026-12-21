@@ -1249,7 +1249,7 @@ document.addEventListener("nav", () => {
       const vw = view.clientWidth, vh = view.clientHeight
       s = clampS(Math.min(1, (vw - 40) / w, (vh - 70) / h))
       x = (vw - w * s) / 2
-      y = 50
+      y = Math.max(20, (vh - h * s) / 2)
       apply()
     }
     const zoomAt = (px: number, py: number, f: number) => {
@@ -1335,6 +1335,7 @@ document.addEventListener("nav", () => {
         return
       }
       const target = e.target as HTMLElement
+      if (target.closest(".thl-ftools")) return
       const toggle = target.closest(".thl-ftoggle")
       if (toggle) {
         const li = toggle.closest("li")!
