@@ -38,7 +38,7 @@ description: "What is publicly known of the line of House Jeggare."
 >             - **UNKNOWN** *Generations in Korvosa*
 >                 - **UNKNOWN** *Corvin's parent*
 >                     - [[Corvin and Eve Jeggare|Corvin Jeggare]] *Of the Korvosan branch. Manages the family's dock holdings*
->                         - ![[assets/portraits/wyatt-jeggare.webp]] [[Wyatt Jeggare]] *Their only child, born in Korvosa about 4698. A Lamplighter of Kantaria; looks up to Varian, his kin through his mother*
+>                         - ![[assets/portraits/wyatt-jeggare.webp]] [[Wyatt Jeggare]] *Their only child, born in Korvosa about 4698*
 >                 - **Mercival Jeggare** *Curator of the Jeggare Museum, Korvosa*
 >     - **UNKNOWN** *Other lines*
 >         - **Lavenia Jeggare** *Commodore, lost in the Shackles in 4715*
