@@ -9,7 +9,7 @@ War events to come, with dates: [[GM - Events to Come]].
 
 ## Family tree unknowns
 
-Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the page and replace `**UNKNOWN**` with `[[Name]]` or `**Name**`. Add a portrait with `![[assets/portraits/file.webp]]` before the name. The note in brackets is the role text on the card: edit it too. Put `† ` at the start of the line to mark someone dead (the card gets a skull).
+Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the page and replace `**UNKNOWN**` with `[[Name]]` or `**Name**`. Add a portrait with `![[assets/portraits/file.webp]]` before the name. The note in brackets is the role text on the card: edit it too. Put `† ` at the start of the line to mark someone dead (the card gets a skull). To join a married couple, end the wife's or husband's line with `⚭ Spouse Name`, the spouse's name as it shows on their card.
 
 **[[Thrune Family Tree]]**
 
@@ -29,7 +29,8 @@ Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the
 - [ ] Montlarion's sibling
 - [ ] His nephew. Founder of the Korvosan branch
 - [ ] Generations in Korvosa
-- [x] Wyatt's parent: [[Corvin and Eve Jeggare]]
+- [ ] Corvin's parent
+- [x] Wyatt's parents: [[Corvin and Eve Jeggare]] (Eve is Gellius's daughter)
 - [ ] Patroclus's parent
 - [ ] Patroclus's sibling
 - [ ] Their child

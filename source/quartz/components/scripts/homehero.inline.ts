@@ -1185,6 +1185,11 @@ document.addEventListener("nav", () => {
       // A "†" anywhere in the item's own text marks the person as dead.
       let dead = false
       for (const n of flat) if (n.nodeType === 3 && n.textContent!.includes("†")) { dead = true; n.textContent = n.textContent!.replace(/†\s*/g, "") }
+      // "⚭ Name" at the end of an item marries this person to the card named Name.
+      for (const n of flat) {
+        const m = n.nodeType === 3 ? n.textContent!.match(/\s*⚭\s*(.+?)\s*$/) : null
+        if (m) { node.dataset.spouse = m[1]; n.textContent = n.textContent!.slice(0, m.index) }
+      }
       const rest = flat.filter((n) => n !== img && n !== name && !(n.nodeType === 3 && !n.textContent!.trim()))
       const unknown = !name || /^unknown$/i.test(name.textContent!.trim())
       const face = document.createElement(name instanceof HTMLAnchorElement ? "a" : "span")
@@ -1234,6 +1239,31 @@ document.addEventListener("nav", () => {
       }
     }
 
+    // ---- marriages: a ring on a line between husband and wife ----
+    const byName = new Map<string, HTMLElement>()
+    top.querySelectorAll<HTMLElement>(".thl-fnode").forEach((n) => byName.set(n.querySelector(".thl-fname")!.textContent!.trim(), n))
+    const couples: [HTMLElement, HTMLElement][] = []
+    top.querySelectorAll<HTMLElement>(".thl-fnode[data-spouse]").forEach((n) => {
+      const other = byName.get(n.dataset.spouse!)
+      if (other && other !== n) {
+        couples.push([n, other])
+        ;(n as any).thlSpouse = other
+        ;(other as any).thlSpouse = n
+      }
+    })
+    const svgNS = "http://www.w3.org/2000/svg"
+    const wed = document.createElementNS(svgNS, "svg")
+    wed.setAttribute("class", "thl-fwed")
+    const wedParts = couples.map(() => {
+      const g = document.createElementNS(svgNS, "g")
+      const line = document.createElementNS(svgNS, "path")
+      const ring = document.createElementNS(svgNS, "text")
+      ring.textContent = "⚭"
+      g.append(line, ring)
+      wed.appendChild(g)
+      return { g, line, ring }
+    })
+
     // ---- stage ----
     const view = document.createElement("div")
     view.className = "thl-fview"
@@ -1242,7 +1272,28 @@ document.addEventListener("nav", () => {
     canvas.className = "thl-ftree"
     top.replaceWith(view)
     canvas.appendChild(top)
+    if (couples.length) canvas.appendChild(wed)
     view.appendChild(canvas)
+    // Draw each marriage line from card edge to card edge, in canvas units.
+    const drawWed = () => {
+      if (!couples.length) return
+      const c = canvas.getBoundingClientRect()
+      couples.forEach(([a, b], i) => {
+        const { g, line, ring } = wedParts[i]
+        const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect()
+        const hidden = !ra.width || !rb.width
+        g.style.display = hidden ? "none" : ""
+        if (hidden) return
+        const [l, r] = ra.left < rb.left ? [ra, rb] : [rb, ra]
+        const x1 = (l.right - c.left) / s, x2 = (r.left - c.left) / s
+        const y1 = (l.top - c.top) / s + 52, y2 = (r.top - c.top) / s + 52
+        const mx = (x1 + x2) / 2, my = (y1 + y2) / 2
+        line.setAttribute("d", `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`)
+        ring.setAttribute("x", String(mx))
+        ring.setAttribute("y", String(my))
+        g.classList.toggle("lit", a.classList.contains("lit") && b.classList.contains("lit"))
+      })
+    }
     const tools = document.createElement("div")
     tools.className = "thl-ftools"
     tools.innerHTML = `<button type="button" data-f="in" title="Zoom in">+</button><button type="button" data-f="out" title="Zoom out">−</button><button type="button" data-f="fit" title="Fit the whole tree">⌂</button><button type="button" data-f="full" title="Full screen">⛶</button>`
@@ -1285,6 +1336,7 @@ document.addEventListener("nav", () => {
       x = (vw - w * s) / 2
       y = Math.max(20, (vh - h * s) / 2)
       apply()
+      drawWed()
     }
     const zoomAt = (px: number, py: number, f: number) => {
       const s2 = clampS(s * f)
@@ -1376,6 +1428,7 @@ document.addEventListener("nav", () => {
         const li = toggle.closest("li")!
         const folded = li.classList.toggle("folded")
         toggle.textContent = folded ? "+" : "−"
+        drawWed()
         return
       }
       if (target.closest("a")) return
@@ -1384,18 +1437,30 @@ document.addEventListener("nav", () => {
       canvas.querySelectorAll(".lit").forEach((n) => n.classList.remove("lit"))
       if (!node || node.classList.contains("lit-root")) {
         canvas.classList.remove("tracing")
+        drawWed()
         canvas.querySelectorAll(".lit-root").forEach((n) => n.classList.remove("lit-root"))
         return
       }
       canvas.querySelectorAll(".lit-root").forEach((n) => n.classList.remove("lit-root"))
       node.classList.add("lit-root")
-      let li: HTMLElement | null = node.closest("li")
-      while (li && canvas.contains(li)) {
-        li.classList.add("lit")
-        li.querySelector(":scope > .thl-fnode")!.classList.add("lit")
-        li = li.parentElement?.closest("li") ?? null
+      // Walk up to the root; a parent with a spouse brings the spouse's line too.
+      const climb = (from: HTMLElement, self: boolean) => {
+        let li: HTMLElement | null = from.closest("li")
+        let first = true
+        while (li && canvas.contains(li)) {
+          const n = li.querySelector<HTMLElement>(":scope > .thl-fnode")!
+          if (n.classList.contains("lit") && !first) return
+          li.classList.add("lit")
+          n.classList.add("lit")
+          const sp = (n as any).thlSpouse as HTMLElement | undefined
+          if (sp && !(first && self) && !sp.classList.contains("lit")) climb(sp, false)
+          first = false
+          li = li.parentElement?.closest("li") ?? null
+        }
       }
+      climb(node as HTMLElement, true)
       canvas.classList.add("tracing")
+      drawWed()
     }, { capture: true })
   }
 })
