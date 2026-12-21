@@ -2448,7 +2448,7 @@ body[data-slug$="-Family-Tree"] {
   .sidebar.left, .sidebar.right { display: none !important; }
   .center { max-width: 52rem; margin: 0 auto; }
   .page-header { display: none; }
-  .callout[data-callout="family"] { border: 0; padding: 0; margin: 0; background: none; box-shadow: none; }
+  .callout[data-callout="family"] { border: 0; padding: 0; margin: 0; background: none; box-shadow: none; overflow: visible !important; }
   .callout[data-callout="family"] > .callout-title { display: none; }
 }
 .thl-fview.page {
