@@ -1295,10 +1295,12 @@ document.addEventListener("nav", () => {
         const kids = [a, b].map((n) => n.closest("li")!.querySelector<HTMLElement>(":scope > ul")).find((u) => u && u.offsetParent)
         drop.style.display = kids ? "" : "none"
         if (kids) {
-          kids.classList.add("thl-fwedkids")
+          // Slide the children over so they sit centred under the couple.
+          kids.style.transform = ""
           const k = kids.getBoundingClientRect()
           const kx = (k.left + k.width / 2 - c.left) / s, ky = (k.top - c.top) / s
-          drop.setAttribute("d", `M${mx},${my} V${ky} H${kx}`)
+          kids.style.transform = `translateX(${mx - kx}px)`
+          drop.setAttribute("d", `M${mx},${my} V${ky}`)
         }
         g.classList.toggle("lit", a.classList.contains("lit") && b.classList.contains("lit"))
       })

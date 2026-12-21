@@ -2376,7 +2376,7 @@ article h2, article h3 { clear: left; }
   li:last-child::before { border-right: 2px solid var(--fline); border-radius: 0 8px 0 0; }
   li:first-child::after { border-radius: 8px 0 0 0; }
   li:only-child::before { display: none; }
-  li:only-child::after { border-radius: 0; border-top: 0; }
+  li:only-child::after { border: 0 none; border-left: 2px solid var(--fline); border-radius: 0; }
   ul ul::before { content: ""; position: absolute; top: 0; left: 50%; height: 1.4rem; border-left: 2px solid var(--fline); }
   > ul > li { padding-top: 0; }
   > ul > li::before, > ul > li::after { display: none; }
@@ -2479,7 +2479,6 @@ body[data-slug$="-Family-Tree"] {
   path { fill: none; stroke: #e0b12a; stroke-width: 3; stroke-dasharray: 0.1 7; stroke-linecap: round; }
   path.drop { stroke: var(--fline); stroke-width: 2; stroke-dasharray: none; stroke-linecap: butt; }
 }
-.thl-ftree ul.thl-fwedkids::before { display: none; }
 .thl-ftree li.thl-fwedded { padding-left: 1.6rem; padding-right: 1.6rem; }
 .thl-ftree.tracing .thl-fwed g { opacity: 0.35; }
 .thl-ftree.tracing .thl-fwed g.lit { opacity: 1; }
