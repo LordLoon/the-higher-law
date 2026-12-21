@@ -7,6 +7,72 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 
 War events to come, with dates: [[GM - Events to Come]].
 
+## Family tree unknowns
+
+Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the page and replace `**UNKNOWN**` with `[[Name]]` or `**Name**`. Add a portrait with `![[assets/portraits/file.webp]]` before the name. The note in brackets is the role text on the card: edit it too.
+
+**[[Thrune Family Tree]]**
+
+- [ ] Thrune head before the Ascendancy
+- [ ] Her child
+- [ ] Her grandchild
+- [ ] Abrogail I's sibling
+- [ ] Terthule's sibling
+- [ ] Terthule's sibling
+- [ ] A cadet branch
+- [ ] Druvalia's elder sister
+- [ ] Another line
+
+**[[Jeggare Family Tree]]**
+
+- [ ] The ancient house
+- [ ] Montlarion's sibling
+- [ ] His nephew. Founder of the Korvosan branch
+- [ ] Generations in Korvosa
+- [ ] Wyatt's parent
+- [ ] Patroclus's parent
+- [ ] Patroclus's sibling
+- [ ] Their child
+- [ ] Other lines
+
+**[[Charthagnion Family Tree]]**
+
+- [ ] Head of the house
+- [ ] The true eldest?
+- [ ] Amyas's parent
+- [ ] The estranged branch
+
+**[[Narikopolus Family Tree]]**
+
+- [ ] A patriarch of the 3800s. Heirless and away when Iomedae ruled Kantaria
+- [ ] Generations of archdukes
+- [ ] Archduke of Menador, now in Egorian
+- [ ] First son
+- [ ] Second son
+
+**[[Henderthane Family Tree]]**
+
+- [ ] Einmarch's parent
+- [ ] Einmarch's other children
+- [ ] Einmarch's sibling
+- [ ] Head of the house today
+
+**[[Leroung Family Tree]]**
+
+- [ ] The founders
+- [ ] Eliasia's parent
+
+**[[Elliendo Family Tree]]**
+
+- [ ] Head of the house
+- [ ] Ivo's sibling
+
+**[[Napaciza Family Tree]]**
+
+- [ ] Head of the house
+- [ ] Heir
+- [ ] The huntsmen of the house
+
 ## Decisions from the build spec (Part 1)
 
 - [ ] **Jarbati (item 6):** should the site get a Jarbati history page, and how much do people in 4726 remember of the Halfmortals? `[[Jarbati]]` is a one-line stub until you decide.
