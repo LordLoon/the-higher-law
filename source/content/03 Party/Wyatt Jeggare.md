@@ -27,6 +27,8 @@ description: "A Lamplighter of the Kantaria outpost."
 > | | |
 > |---|---|
 > | **Type** | character |
+> | **House** | [[House Jeggare]] |
+> | **Parents** | [[Corvin and Eve Jeggare]] |
 
 ## Public bio
 

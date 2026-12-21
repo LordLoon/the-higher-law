@@ -29,7 +29,7 @@ Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the
 - [ ] Montlarion's sibling
 - [ ] His nephew. Founder of the Korvosan branch
 - [ ] Generations in Korvosa
-- [ ] Wyatt's parent
+- [x] Wyatt's parent: [[Corvin and Eve Jeggare]]
 - [ ] Patroclus's parent
 - [ ] Patroclus's sibling
 - [ ] Their child

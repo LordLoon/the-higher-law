@@ -29,8 +29,8 @@ description: "What is publicly known of the line of House Jeggare."
 >         - **UNKNOWN** *His nephew. Founder of the Korvosan branch*
 >             - **UNKNOWN** *Generations in Korvosa*
 >                 - **Mercival Jeggare** *Curator of the Jeggare Museum, Korvosa*
->                 - **UNKNOWN** *Wyatt's parent*
->                     - ![[assets/portraits/wyatt-jeggare.webp]] [[Wyatt Jeggare]] *Born in Korvosa about 4698. A Lamplighter of Kantaria*
+>                 - [[Corvin and Eve Jeggare]] *Wyatt's parents. Manage the family's dock holdings in Korvosa*
+>                     - ![[assets/portraits/wyatt-jeggare.webp]] [[Wyatt Jeggare]] *Their only child, born in Korvosa about 4698. A Lamplighter of Kantaria; looks up to his cousin Varian*
 >     - **UNKNOWN** *Patroclus's parent*
 >         - **Patroclus Jeggare** *Patriarch of the Chelish house*
 >             - **Pontia Jeggare** *Countess in Egorian. Never married*
