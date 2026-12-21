@@ -28,7 +28,7 @@ description: "A city in Varisia near Citadel Vraid."
 > | **Type** | place |
 > | **Knowledge** | common |
 
-A city in Varisia near [[Citadel Vraid]].
+A city in Varisia near [[Citadel Vraid]]. Its streets are kept by the [[Korvosan Guard]], and its skies by the hippogriff riders of the [[Sable Company]].
 
 > [!stub] Stub
 > More to come.

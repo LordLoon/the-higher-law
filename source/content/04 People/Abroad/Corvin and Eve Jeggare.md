@@ -37,7 +37,7 @@ description: "The parents of Wyatt Jeggare, two branches of House Jeggare joined
 
 Corvin Jeggare of the Korvosan branch of [[House Jeggare]] and his wife Eve. They manage the family's holdings on the docks of [[Korvosa]], the second-largest share in the city.
 
-They are devout followers of [[Asmodeus]] and loyal to [[House Thrune]], and they celebrate the crown's victories as good Chelaxians should. They run their house the way they run the docks: strictly. Their only child, [[Wyatt Jeggare]], was sent to train with the Korvosan Guard as a youth, and came home with an officer's education and a shield bearing the archstar of Asmodeus.
+They are devout followers of [[Asmodeus]] and loyal to [[House Thrune]], and they celebrate the crown's victories as good Chelaxians should. They run their house the way they run the docks: strictly. Their only child, [[Wyatt Jeggare]], was sent to train with the [[Korvosan Guard]] as a youth, and came home with an officer's education and a shield bearing the archstar of Asmodeus.
 
 They thought little of [[The Lamplighters]], but they let Wyatt leave with the guild for [[Kantaria]]. As parting gifts they gave him a black draft horse, Vesper, and an imp named Malediktos.
 
