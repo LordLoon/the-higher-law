@@ -1273,6 +1273,16 @@ document.addEventListener("nav", () => {
       s = s2
       apply()
     }
+    // Full-window pages: line the view up with the window edges by measuring,
+    // whatever the page layout around it.
+    const bleed = () => {
+      if (!view.classList.contains("page")) return
+      view.style.marginLeft = "0px"
+      view.style.width = `${document.documentElement.clientWidth}px`
+      view.style.marginLeft = `${-view.getBoundingClientRect().left}px`
+    }
+    bleed()
+    on(window, "resize", bleed)
     requestAnimationFrame(fit)
     const ro = new ResizeObserver(() => fit())
     ro.observe(view)
