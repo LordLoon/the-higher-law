@@ -1239,7 +1239,7 @@ document.addEventListener("nav", () => {
       }
     }
 
-    // ---- marriages: a ring on a line between husband and wife ----
+    // ---- marriages: a dotted line between husband and wife; their children hang from its middle ----
     const byName = new Map<string, HTMLElement>()
     top.querySelectorAll<HTMLElement>(".thl-fnode").forEach((n) => byName.set(n.querySelector(".thl-fname")!.textContent!.trim(), n))
     const couples: [HTMLElement, HTMLElement][] = []
@@ -1247,6 +1247,8 @@ document.addEventListener("nav", () => {
       const other = byName.get(n.dataset.spouse!)
       if (other && other !== n) {
         couples.push([n, other])
+        n.closest("li")!.classList.add("thl-fwedded")
+        other.closest("li")!.classList.add("thl-fwedded")
         ;(n as any).thlSpouse = other
         ;(other as any).thlSpouse = n
       }
@@ -1257,11 +1259,11 @@ document.addEventListener("nav", () => {
     const wedParts = couples.map(() => {
       const g = document.createElementNS(svgNS, "g")
       const line = document.createElementNS(svgNS, "path")
-      const ring = document.createElementNS(svgNS, "text")
-      ring.textContent = "⚭"
-      g.append(line, ring)
+      const drop = document.createElementNS(svgNS, "path")
+      drop.setAttribute("class", "drop")
+      g.append(line, drop)
       wed.appendChild(g)
-      return { g, line, ring }
+      return { g, line, drop }
     })
 
     // ---- stage ----
@@ -1279,7 +1281,7 @@ document.addEventListener("nav", () => {
       if (!couples.length) return
       const c = canvas.getBoundingClientRect()
       couples.forEach(([a, b], i) => {
-        const { g, line, ring } = wedParts[i]
+        const { g, line, drop } = wedParts[i]
         const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect()
         const hidden = !ra.width || !rb.width
         g.style.display = hidden ? "none" : ""
@@ -1289,8 +1291,15 @@ document.addEventListener("nav", () => {
         const y1 = (l.top - c.top) / s + 52, y2 = (r.top - c.top) / s + 52
         const mx = (x1 + x2) / 2, my = (y1 + y2) / 2
         line.setAttribute("d", `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`)
-        ring.setAttribute("x", String(mx))
-        ring.setAttribute("y", String(my))
+        // The children's list sits under one of the two; draw its drop from the line's middle.
+        const kids = [a, b].map((n) => n.closest("li")!.querySelector<HTMLElement>(":scope > ul")).find((u) => u && u.offsetParent)
+        drop.style.display = kids ? "" : "none"
+        if (kids) {
+          kids.classList.add("thl-fwedkids")
+          const k = kids.getBoundingClientRect()
+          const kx = (k.left + k.width / 2 - c.left) / s, ky = (k.top - c.top) / s
+          drop.setAttribute("d", `M${mx},${my} V${ky} H${kx}`)
+        }
         g.classList.toggle("lit", a.classList.contains("lit") && b.classList.contains("lit"))
       })
     }
