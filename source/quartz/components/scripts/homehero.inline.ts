@@ -1241,6 +1241,19 @@ document.addEventListener("nav", () => {
     hint.textContent = "Drag to move · Ctrl + scroll or pinch to zoom · click a person to trace their line"
     view.appendChild(hint)
 
+    // A family tree page opens with the tree filling the window.
+    if (document.body.dataset.slug?.endsWith("-Family-Tree")) {
+      view.classList.add("page")
+      const card = document.createElement("div")
+      card.className = "thl-ftitle"
+      card.innerHTML = `<a class="thl-fback" href="./Family-Trees">← Family Trees</a><b></b>`
+      card.querySelector("b")!.textContent = document.querySelector(".article-title")?.textContent ?? ""
+      const callout = content.closest(".callout")!
+      const intro = callout.previousElementSibling
+      if (intro?.tagName === "P") card.appendChild(intro)
+      view.appendChild(card)
+    }
+
     let s = 1, x = 0, y = 0
     const apply = () => (canvas.style.transform = `translate(${x}px, ${y}px) scale(${s})`)
     const clampS = (v: number) => Math.min(2.2, Math.max(0.2, v))
@@ -1287,7 +1300,7 @@ document.addEventListener("nav", () => {
     let moved = false
     let pinch: { d: number } | null = null
     on(view, "pointerdown", (e: PointerEvent) => {
-      if ((e.target as HTMLElement).closest(".thl-ftools") || e.button !== 0) return
+      if ((e.target as HTMLElement).closest(".thl-ftools, .thl-ftitle") || e.button !== 0) return
       pts.set(e.pointerId, { x: e.clientX, y: e.clientY })
       moved = false
       if (pts.size === 2) {
@@ -1335,7 +1348,7 @@ document.addEventListener("nav", () => {
         return
       }
       const target = e.target as HTMLElement
-      if (target.closest(".thl-ftools")) return
+      if (target.closest(".thl-ftools, .thl-ftitle")) return
       const toggle = target.closest(".thl-ftoggle")
       if (toggle) {
         const li = toggle.closest("li")!
