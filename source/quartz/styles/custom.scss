@@ -2349,7 +2349,7 @@ article h2, article h3 { clear: left; }
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); user-select: text; -webkit-user-select: text; cursor: auto;
   &.up { grid-row: 2; align-self: end; margin-bottom: 0.6rem; }
   &.down { grid-row: 4; align-self: start; margin-top: 0.6rem; }
-  &::after { content: ""; position: absolute; left: 24px; width: 2px; height: 0.6rem; background: var(--lightgray); }
+  &::after { content: ""; position: absolute; left: 24px; width: 2px; height: 0.6rem; background: #fff; box-shadow: 0 0 2px rgba(0, 0, 0, 0.35); }
   &.up::after { top: 100%; } &.down::after { bottom: 100%; }
   &.camp { border-left-color: #e0a64e; background: color-mix(in srgb, #e0a64e 10%, var(--light)); }
   &.now { border-left-color: #b3261e; }
@@ -2359,6 +2359,23 @@ article h2, article h3 { clear: left; }
 .thl-tline-date { display: block; font-family: var(--headerFont); color: var(--secondary); font-size: 0.82rem; }
 .thl-tline-tag { display: inline-block; margin: 0.1rem 0 0.15rem; padding: 0 0.45rem; border-radius: 999px; font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; background: #e0a64e; color: #2a1c10; }
 .thl-tline-bar { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+
+// The Timeline page: the timeline fills the window, with the title in a card over it.
+body[data-slug="03-World/History/Timeline"] {
+  overflow-x: hidden;
+  .page > #quartz-body { display: block; }
+  .sidebar.left, .sidebar.right { display: none !important; }
+  .center { max-width: 52rem; margin: 0 auto; }
+  .page-header { display: none; }
+}
+.thl-timeline.page {
+  position: relative; display: flex; flex-direction: column; justify-content: center;
+  height: 100vh; height: 100dvh; max-width: none !important; margin: 0 0 1rem;
+  background: radial-gradient(ellipse at 50% 55%, var(--highlight), transparent 75%), var(--light);
+  .thl-tline { border: 0; border-radius: 0; margin: 0; padding: 9rem 0 1rem; background: none; }
+  .thl-tline-bar { position: absolute; right: 14px; bottom: 14px; margin: 0; z-index: 3; }
+  .thl-ttitle { max-width: min(30rem, calc(100% - 28px)); z-index: 3; }
+}
 
 // ---------- Family trees: "> [!family]" callouts drawn as top-down trees ----------
 .callout[data-callout="family"] {

@@ -1111,6 +1111,28 @@ document.addEventListener("nav", () => {
   bar.innerHTML = `<button type="button" class="thl-btn" data-go="start">⇤ The beginning</button><button type="button" class="thl-btn" data-go="now">Now ⇥</button><button type="button" class="thl-btn" data-go="table">Show the table</button>`
   host.append(wrap, bar)
 
+  // The Timeline page opens with the timeline filling the window.
+  const page = document.body.dataset.slug === "03-World/History/Timeline"
+  const bleed = () => {
+    if (!page) return
+    host.style.marginLeft = "0px"
+    host.style.width = `${document.documentElement.clientWidth}px`
+    host.style.marginLeft = `${-host.getBoundingClientRect().left}px`
+  }
+  if (page) {
+    host.classList.add("page")
+    const card = document.createElement("div")
+    card.className = "thl-ftitle thl-ttitle"
+    card.innerHTML = `<a class="thl-fback" href="./">← History</a><b></b>`
+    card.querySelector("b")!.textContent = document.querySelector(".article-title")?.textContent ?? "Timeline"
+    const intro = host.previousElementSibling
+    if (intro?.tagName === "P") card.appendChild(intro)
+    host.appendChild(card)
+    bleed()
+    window.addEventListener("resize", bleed)
+    window.addCleanup(() => window.removeEventListener("resize", bleed))
+  }
+
   const goTo = (x: number) => wrap.scrollTo({ left: x, behavior: "smooth" })
   const goNow = () => goTo((nowEl ?? track.lastElementChild as HTMLElement).offsetLeft - wrap.clientWidth / 2)
   const onBar = (e: MouseEvent) => {
@@ -1152,7 +1174,7 @@ document.addEventListener("nav", () => {
     window.removeEventListener("pointerup", up)
     wrap.removeEventListener("wheel", wheel)
   })
-  requestAnimationFrame(() => (wrap.scrollLeft = (nowEl ?? (track.lastElementChild as HTMLElement)).offsetLeft - wrap.clientWidth / 2))
+  requestAnimationFrame(() => (bleed(), (wrap.scrollLeft = (nowEl ?? (track.lastElementChild as HTMLElement)).offsetLeft - wrap.clientWidth / 2)))
 })
 
 // ---------------------------------------------------------------------
