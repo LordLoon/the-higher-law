@@ -113,7 +113,7 @@ document.addEventListener("nav", async () => {
     folders: new Set(paths),
     tags: new Set<string>(),
     search: "",
-    colorBy: "folder" as "folder" | "sub" | "tag",
+    colorBy: "sub" as "folder" | "sub" | "tag",
     showTags: false,
     hideOrphans: false,
     hubs: false,
@@ -193,11 +193,22 @@ document.addEventListener("nav", async () => {
       .map((k) => {
         const kids = treeHtml(k)
         const name = pretty(k.split("/").pop()!)
-        const dot = k.includes("/") ? "" : `<i style="background:${colorMap.get("folder:" + k)}"></i>`
-        return `<div class="thl-web-fnode${kids ? " has-kids" : ""}" data-path="${esc(k)}"><label>${kids ? `<button type="button" class="thl-web-caret" aria-label="Show subfolders">▸</button>` : `<b class="thl-web-caret"></b>`}<input type="checkbox" checked data-folder="${esc(k)}"/>${dot}${esc(name)}<span>${pathCount.get(k)}</span></label>${kids ? `<div class="thl-web-fkids" hidden>${kids}</div>` : ""}</div>`
+        const dot = k.split("/").length <= 2 ? `<i data-dot="${esc(k)}"></i>` : ""
+        return `<div class="thl-web-fnode${kids ? " has-kids" : ""}" data-path="${esc(k)}"><label>${kids ? `<button type="button" class="thl-web-caret" aria-label="Hide subfolders">▾</button>` : `<b class="thl-web-caret"></b>`}<input type="checkbox" checked data-folder="${esc(k)}"/>${dot}${esc(name)}<span>${pathCount.get(k)}</span></label>${kids ? `<div class="thl-web-fkids">${kids}</div>` : ""}</div>`
       })
       .join("")
   folderList.innerHTML = treeHtml(null)
+  // The dots beside folders show the colors in use: top folders when coloring by folder, subfolders when by subfolder.
+  const paintDots = () =>
+    folderList.querySelectorAll<HTMLElement>("i[data-dot]").forEach((i) => {
+      const k = i.dataset.dot!
+      const top = !k.includes("/")
+      const hasSubs = paths.some((q) => q.startsWith(k + "/"))
+      const show = st.colorBy === "folder" ? top : st.colorBy === "sub" ? !top || !hasSubs : false
+      i.style.visibility = show ? "visible" : "hidden"
+      if (show) i.style.background = colorOf({ kind: "page", folder: k, sub: k, tags: [] } as unknown as WNode)
+    })
+  paintDots()
   const tagList = $('[data-list="tags"]')
   tagList.innerHTML = tags.length
     ? TAG_GROUPS.map(([, label]) => {
@@ -438,7 +449,7 @@ document.addEventListener("nav", async () => {
       b.addEventListener("click", () => {
         ;(st as any)[k] = b.dataset.v
         sync()
-        if (k === "colorBy") { gN.selectAll<SVGCircleElement, WNode>("circle").attr("fill", colorOf); if (st.selected) select_(st.selected) }
+        if (k === "colorBy") { gN.selectAll<SVGCircleElement, WNode>("circle").attr("fill", colorOf); paintDots(); if (st.selected) select_(st.selected) }
         paint()
       }),
     )
