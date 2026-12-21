@@ -1074,7 +1074,7 @@ document.addEventListener("nav", () => {
   wrap.className = "thl-tline"
   const track = document.createElement("div")
   track.className = "thl-tline-track"
-  track.style.setProperty("--n", String(items.length))
+  track.style.setProperty("--n", String(items.length + 1))
   // Era bands across the top.
   let col = 1
   while (col <= items.length) {
@@ -1094,7 +1094,7 @@ document.addEventListener("nav", () => {
     const up = i % 2 === 0
     const card = document.createElement("div")
     card.className = `thl-tline-card ${up ? "up" : "down"}${it.camp ? " camp" : ""}${it.now ? " now" : ""}`
-    card.style.gridColumn = `${i + 1} / span ${i + 1 < items.length ? 2 : 1}`
+    card.style.gridColumn = `${i + 1} / span 2`
     card.innerHTML = `<span class="thl-tline-date">${esc(it.date)}</span>${it.camp ? `<span class="thl-tline-tag">The party</span>` : ""}<div>${it.html}</div>`
     const dot = document.createElement("div")
     dot.className = `thl-tline-dot${it.camp ? " camp" : ""}${it.now ? " now" : ""}`
