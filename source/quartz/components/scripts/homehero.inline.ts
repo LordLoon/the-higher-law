@@ -1255,10 +1255,19 @@ document.addEventListener("nav", () => {
       hint.textContent = "Drag to move · scroll or pinch to zoom · click a person to trace their line"
     }
 
+    // Full-window pages: line the view up with the window edges by measuring,
+    // whatever the page layout around it.
+    const bleed = () => {
+      if (!view.classList.contains("page")) return
+      view.style.marginLeft = "0px"
+      view.style.width = `${document.documentElement.clientWidth}px`
+      view.style.marginLeft = `${-view.getBoundingClientRect().left}px`
+    }
     let s = 1, x = 0, y = 0
     const apply = () => (canvas.style.transform = `translate(${x}px, ${y}px) scale(${s})`)
     const clampS = (v: number) => Math.min(2.2, Math.max(0.2, v))
     const fit = () => {
+      bleed()
       const w = canvas.offsetWidth, h = canvas.offsetHeight
       const vw = view.clientWidth, vh = view.clientHeight
       s = clampS(Math.min(1, (vw - 40) / w, (vh - 70) / h))
@@ -1273,17 +1282,8 @@ document.addEventListener("nav", () => {
       s = s2
       apply()
     }
-    // Full-window pages: line the view up with the window edges by measuring,
-    // whatever the page layout around it.
-    const bleed = () => {
-      if (!view.classList.contains("page")) return
-      view.style.marginLeft = "0px"
-      view.style.width = `${document.documentElement.clientWidth}px`
-      view.style.marginLeft = `${-view.getBoundingClientRect().left}px`
-    }
-    bleed()
     on(window, "resize", bleed)
-    requestAnimationFrame(fit)
+    requestAnimationFrame(() => (bleed(), fit()))
     const ro = new ResizeObserver(() => fit())
     ro.observe(view)
     cleanups.push(() => ro.disconnect())
