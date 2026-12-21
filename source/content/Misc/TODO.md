@@ -7,6 +7,19 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 
 War events to come, with dates: [[GM - Events to Come]].
 
+## Family tree review
+
+Check each tree for correct names, portrait images and death info (a skull means dead).
+
+- [ ] [[Thrune Family Tree]]
+- [ ] [[Jeggare Family Tree]]
+- [ ] [[Charthagnion Family Tree]]
+- [ ] [[Narikopolus Family Tree]]
+- [ ] [[Henderthane Family Tree]]
+- [ ] [[Leroung Family Tree]]
+- [ ] [[Elliendo Family Tree]]
+- [ ] [[Napaciza Family Tree]]
+
 ## Family tree unknowns
 
 Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the page and replace `**UNKNOWN**` with `[[Name]]` or `**Name**`. Add a portrait with `![[assets/portraits/file.webp]]` before the name. The note in brackets is the role text on the card: edit it too. Put `† ` at the start of the line to mark someone dead (the card gets a skull). To join a married couple, end the wife's or husband's line with `⚭ Spouse Name`, the spouse's name as it shows on their card.
