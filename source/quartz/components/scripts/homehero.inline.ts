@@ -1252,6 +1252,7 @@ document.addEventListener("nav", () => {
       const intro = callout.previousElementSibling
       if (intro?.tagName === "P") card.appendChild(intro)
       view.appendChild(card)
+      hint.textContent = "Drag to move · scroll or pinch to zoom · click a person to trace their line"
     }
 
     let s = 1, x = 0, y = 0
@@ -1289,7 +1290,7 @@ document.addEventListener("nav", () => {
       }
     })
     on(view, "wheel", (e: WheelEvent) => {
-      if (!e.ctrlKey && !e.metaKey && document.fullscreenElement !== view) return
+      if (!e.ctrlKey && !e.metaKey && document.fullscreenElement !== view && !view.classList.contains("page")) return
       e.preventDefault()
       const r = view.getBoundingClientRect()
       zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * 0.002))
