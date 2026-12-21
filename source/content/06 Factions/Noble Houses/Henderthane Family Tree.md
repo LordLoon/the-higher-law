@@ -24,13 +24,13 @@ description: "What is publicly known of the line of House Henderthane."
 
 > [!family] House Henderthane
 > - **UNKNOWN** *Einmarch's parent*
->     - **Einmarch Henderthane** *Head of the house and the crown's arms merchant. Murdered by a devil, 4709*
+>     - † **Einmarch Henderthane** *Head of the house and the crown's arms merchant. Murdered by a devil, 4709*
 >         - **Pavanna Henderthane** *His daughter. The crown sentenced his immediate family to death*
 >         - **UNKNOWN** *Einmarch's other children*
 >     - **UNKNOWN** *Einmarch's sibling*
 >         - **UNKNOWN** *Head of the house today*
 
-*Click a person to trace their line, or fold a branch with its button. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*
+*Click a person to trace their line, or fold a branch with its button. A skull marks the dead. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*
 
 ---
 *Built from this codex and [PathfinderWiki](https://pathfinderwiki.com/wiki/Category:Noble_houses). Where they differ, this codex is canon for The Higher Law.*

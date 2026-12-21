@@ -9,7 +9,7 @@ War events to come, with dates: [[GM - Events to Come]].
 
 ## Family tree unknowns
 
-Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the page and replace `**UNKNOWN**` with `[[Name]]` or `**Name**`. Add a portrait with `![[assets/portraits/file.webp]]` before the name. The note in brackets is the role text on the card: edit it too.
+Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the page and replace `**UNKNOWN**` with `[[Name]]` or `**Name**`. Add a portrait with `![[assets/portraits/file.webp]]` before the name. The note in brackets is the role text on the card: edit it too. Put `† ` at the start of the line to mark someone dead (the card gets a skull).
 
 **[[Thrune Family Tree]]**
 

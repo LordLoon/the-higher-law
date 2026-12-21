@@ -1182,6 +1182,9 @@ document.addEventListener("nav", () => {
       li.insertBefore(node, li.firstChild)
       const img = flat.find((n) => n instanceof HTMLImageElement) as HTMLImageElement | undefined
       const name = flat.find((n) => n instanceof HTMLAnchorElement || (n instanceof HTMLElement && n.tagName === "STRONG")) as HTMLElement | undefined
+      // A "†" anywhere in the item's own text marks the person as dead.
+      let dead = false
+      for (const n of flat) if (n.nodeType === 3 && n.textContent!.includes("†")) { dead = true; n.textContent = n.textContent!.replace(/†\s*/g, "") }
       const rest = flat.filter((n) => n !== img && n !== name && !(n.nodeType === 3 && !n.textContent!.trim()))
       const unknown = !name || /^unknown$/i.test(name.textContent!.trim())
       const face = document.createElement(name instanceof HTMLAnchorElement ? "a" : "span")
@@ -1212,6 +1215,14 @@ document.addEventListener("nav", () => {
       node.append(face, label)
       if (role.textContent!.trim()) node.appendChild(role)
       if (unknown) node.classList.add("gap")
+      if (dead) {
+        node.classList.add("dead")
+        const skull = document.createElement("span")
+        skull.className = "thl-fskull"
+        skull.title = "Dead"
+        skull.textContent = "\u2620\uFE0E"
+        node.appendChild(skull)
+      }
       const kids = li.querySelector(":scope > ul")
       if (kids) {
         const btn = document.createElement("button")
