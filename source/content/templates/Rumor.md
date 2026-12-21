@@ -13,7 +13,7 @@ canon: table
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/rumor"]  # also add "region/<name>" (e.g. region/cheliax) and, if true and public, "status/dead", "status/destroyed" or "status/missing"
 hidden: false
 publish: true
 draft: false

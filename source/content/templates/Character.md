@@ -1,6 +1,7 @@
 ---
 title: "{{title}}"
 type: character
+tags: ["type/party"]  # also add "region/<name>" (e.g. region/cheliax) and, if true and public, "status/dead", "status/destroyed" or "status/missing"
 player_approved: false
 ancestry: ""
 class: ""
