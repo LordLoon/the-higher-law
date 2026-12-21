@@ -23,10 +23,11 @@ description: "What is publicly known of the line of House Elliendo."
 [[House Elliendo]] of [[Egorian]], lifted high by one son.
 
 > [!family] House Elliendo
-> - *House Elliendo*
+> - **UNKNOWN** *Head of the house*
 >     - [[Ivo Elliendo]] *Paralictor of the Order of the Scourge since 4726*
+>     - **UNKNOWN** *Ivo's sibling*
 
-*Gaps in the record are drawn with dashed borders. See all the [[Family Trees]].*
+*Click a person to trace their line, or fold a branch with its button. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*
 
 ---
 *Built from this codex and [PathfinderWiki](https://pathfinderwiki.com/wiki/Category:Noble_houses). Where they differ, this codex is canon for The Higher Law.*

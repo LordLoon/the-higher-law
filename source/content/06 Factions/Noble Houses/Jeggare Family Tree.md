@@ -22,25 +22,27 @@ description: "What is publicly known of the line of House Jeggare."
 
 [[House Jeggare]] is spread across Avistan. Its Chelish line holds the title, and its Korvosan branch holds a quarter of that city's wealth.
 
-> [!family] The Chelish line
-> - **Patroclus Jeggare** *Patriarch of the house*
->     - **Pontia Jeggare** *Countess in Egorian. Never married*
->         - ![[assets/portraits/varian-jeggare.webp]] [[Varian Jeggare]] *Count. Her only child, fathered by the elf Variel Morgethai; named sole heir by his grandfather*
+> [!family] House Jeggare
+> - **UNKNOWN** *The ancient house*
+>     - **Montlarion Jeggare** *The gentleman explorer, 4331–4417*
+>     - **UNKNOWN** *Montlarion's sibling*
+>         - **UNKNOWN** *His nephew. Founder of the Korvosan branch*
+>             - **UNKNOWN** *Generations in Korvosa*
+>                 - **Mercival Jeggare** *Curator of the Jeggare Museum, Korvosa*
+>                 - **UNKNOWN** *Wyatt's parent*
+>                     - ![[assets/portraits/wyatt-jeggare.webp]] [[Wyatt Jeggare]] *Born in Korvosa about 4698. A Lamplighter of Kantaria*
+>     - **UNKNOWN** *Patroclus's parent*
+>         - **Patroclus Jeggare** *Patriarch of the Chelish house*
+>             - **Pontia Jeggare** *Countess in Egorian. Never married*
+>                 - ![[assets/portraits/varian-jeggare.webp]] [[Varian Jeggare]] *Count. Fathered by the elf Variel Morgethai; named sole heir by his grandfather*
+>         - **UNKNOWN** *Patroclus's sibling*
+>             - **UNKNOWN** *Their child*
+>                 - **Gellius Jeggare** *Varian's second cousin. Signed the Infernal Compact*
+>     - **UNKNOWN** *Other lines*
+>         - **Lavenia Jeggare** *Commodore, lost in the Shackles in 4715*
+>         - **Valix Jeggare** *A slaver of Corentyn*
 
-> [!family] The Korvosan branch
-> - **Montlarion Jeggare** *The gentleman explorer, 4331–4417*
->     - *A nephew, founder of the branch*
->         - *Generations in Korvosa*
->             - **Mercival Jeggare** *Curator of the Jeggare Museum*
->             - ![[assets/portraits/wyatt-jeggare.webp]] [[Wyatt Jeggare]] *Born in Korvosa about 4698. A Lamplighter of Kantaria*
-
-> [!family] Other Jeggares
-> - *Kin, line not public*
->     - **Gellius Jeggare** *Varian's second cousin. Signed the Infernal Compact*
->     - **Lavenia Jeggare** *Commodore, lost in the Shackles in 4715*
->     - **Valix Jeggare** *A slaver of Corentyn*
-
-*Gaps in the record are drawn with dashed borders. See all the [[Family Trees]].*
+*Click a person to trace their line, or fold a branch with its button. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*
 
 ---
 *Built from this codex and [PathfinderWiki](https://pathfinderwiki.com/wiki/Category:Noble_houses). Where they differ, this codex is canon for The Higher Law.*

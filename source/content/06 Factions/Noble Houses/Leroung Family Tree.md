@@ -22,14 +22,15 @@ description: "What is publicly known of the line of House Leroung."
 
 [[House Leroung]], the scholars. Its notable members are known by their work, not their parentage.
 
-> [!family] Notable Leroungs
-> - *House Leroung*
+> [!family] House Leroung
+> - **UNKNOWN** *The founders*
 >     - **Jessa Leroung** *Founded the University of Korvosa, 4488*
 >     - **Sheel Leroung** *Wizard and ally of Daidian Ruel, from 4581*
 >     - **Skara Leroung** *Lord Magistrate of Korvosa, 4606*
->     - **Eliasia Leroung** *Head of the house today*
+>     - **UNKNOWN** *Eliasia's parent*
+>         - **Eliasia Leroung** *Head of the house today, and headmistress of the University of Korvosa*
 
-*Gaps in the record are drawn with dashed borders. See all the [[Family Trees]].*
+*Click a person to trace their line, or fold a branch with its button. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*
 
 ---
 *Built from this codex and [PathfinderWiki](https://pathfinderwiki.com/wiki/Category:Noble_houses). Where they differ, this codex is canon for The Higher Law.*

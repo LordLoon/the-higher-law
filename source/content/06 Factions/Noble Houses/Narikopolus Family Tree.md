@@ -22,16 +22,15 @@ description: "What is publicly known of the line of House Narikopolus."
 
 [[House Narikopolus]] has ruled the [[Archduchy of Menador]] from [[Kantaria]] since the 3800s. The family is now in [[Egorian]] for the war.
 
-> [!family] The present house
-> - *The head of the house*
->     - *First son*
->     - *Second son*
->     - ![[assets/portraits/severin-narikopolus.webp]] [[Severin Narikopolus]] *Third son. Lictor of the Order of the Yoke*
+> [!family] House Narikopolus
+> - **UNKNOWN** *A patriarch of the 3800s. Heirless and away when Iomedae ruled Kantaria*
+>     - **UNKNOWN** *Generations of archdukes*
+>         - **UNKNOWN** *Archduke of Menador, now in Egorian*
+>             - **UNKNOWN** *First son*
+>             - **UNKNOWN** *Second son*
+>             - ![[assets/portraits/severin-narikopolus.webp]] [[Severin Narikopolus]] *Third son. Lictor of the Order of the Yoke*
 
-> [!family] Of old
-> - *A patriarch of the 3800s* *Heirless and away when Iomedae ruled Kantaria, 3830–3831*
-
-*Gaps in the record are drawn with dashed borders. See all the [[Family Trees]].*
+*Click a person to trace their line, or fold a branch with its button. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*
 
 ---
 *Built from this codex and [PathfinderWiki](https://pathfinderwiki.com/wiki/Category:Noble_houses). Where they differ, this codex is canon for The Higher Law.*

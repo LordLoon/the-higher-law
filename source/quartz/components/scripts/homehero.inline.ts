@@ -1156,35 +1156,34 @@ document.addEventListener("nav", () => {
 })
 
 // ---------------------------------------------------------------------
-// Family trees: a "> [!family]" callout holding a nested list becomes a
-// top-down tree. Each item: an optional portrait embed, the name (a link
-// or bold text), then an italic role. An item that is only italic text is
-// drawn as a gap in the record.
+// Family trees: a "> [!family]" callout holding one nested list becomes a
+// zoomable top-down tree. Each item: an optional portrait embed, the name
+// (a link or bold text), then an italic role. An item whose name is
+// UNKNOWN, or that is only italic text, is drawn as a gap in the record.
 // ---------------------------------------------------------------------
 document.addEventListener("nav", () => {
+  const cleanups: (() => void)[] = []
+  const on = (el: EventTarget, type: string, fn: (e: any) => void, opts?: AddEventListenerOptions) => {
+    el.addEventListener(type, fn, opts)
+    cleanups.push(() => el.removeEventListener(type, fn, opts))
+  }
+  window.addCleanup(() => cleanups.forEach((f) => f()))
   for (const content of Array.from(document.querySelectorAll<HTMLElement>('.callout[data-callout="family"] .callout-content'))) {
     const top = content.querySelector<HTMLUListElement>(":scope > ul")
-    if (!top || content.querySelector(".thl-ftree")) continue
-    const box = document.createElement("div")
-    box.className = "thl-ftree"
-    top.replaceWith(box)
-    box.appendChild(top)
+    if (!top || content.querySelector(".thl-fview")) continue
+
+    // ---- nodes ----
     for (const li of Array.from(top.querySelectorAll("li"))) {
       const node = document.createElement("div")
       node.className = "thl-fnode"
       const parts = Array.from(li.childNodes).filter((n) => !(n instanceof HTMLUListElement))
-      // Loose lists wrap the text in <p>: unwrap it.
       const flat = parts.flatMap((n) => (n instanceof HTMLParagraphElement ? Array.from(n.childNodes) : [n]))
       parts.forEach((n) => n.remove())
       li.insertBefore(node, li.firstChild)
       const img = flat.find((n) => n instanceof HTMLImageElement) as HTMLImageElement | undefined
       const name = flat.find((n) => n instanceof HTMLAnchorElement || (n instanceof HTMLElement && n.tagName === "STRONG")) as HTMLElement | undefined
       const rest = flat.filter((n) => n !== img && n !== name && !(n.nodeType === 3 && !n.textContent!.trim()))
-      if (!name) {
-        node.classList.add("gap")
-        rest.forEach((n) => node.appendChild(n))
-        continue
-      }
+      const unknown = !name || /^unknown$/i.test(name.textContent!.trim())
       const face = document.createElement(name instanceof HTMLAnchorElement ? "a" : "span")
       face.className = "thl-fface"
       if (name instanceof HTMLAnchorElement) {
@@ -1193,20 +1192,174 @@ document.addEventListener("nav", () => {
         face.setAttribute("aria-hidden", "true")
       }
       if (img) {
-        img.alt = name.textContent ?? ""
+        img.alt = name?.textContent ?? ""
         img.loading = "lazy"
+        img.draggable = false
         face.appendChild(img)
+      } else if (unknown) {
+        face.textContent = "?"
+        face.classList.add("mono")
       } else {
-        const words = (name.textContent ?? "").replace(/\b(Lord|Lady|Queen|King|Count|Countess)\b/g, "").trim().split(/\s+/)
+        const words = name!.textContent!.replace(/\b(Lord|Lady|Queen|King|Count|Countess)\b/g, "").trim().split(/\s+/)
         face.textContent = words.slice(0, 2).map((w) => w[0]).join("")
         face.classList.add("mono")
       }
-      name.classList.add("thl-fname")
+      const label = name ?? Object.assign(document.createElement("strong"), { textContent: "Unknown" })
+      label.classList.add("thl-fname")
       const role = document.createElement("span")
       role.className = "thl-frole"
       rest.forEach((n) => role.appendChild(n))
-      node.append(face, name)
+      node.append(face, label)
       if (role.textContent!.trim()) node.appendChild(role)
+      if (unknown) node.classList.add("gap")
+      const kids = li.querySelector(":scope > ul")
+      if (kids) {
+        const btn = document.createElement("button")
+        btn.type = "button"
+        btn.className = "thl-ftoggle"
+        btn.setAttribute("aria-label", "Fold or unfold this branch")
+        btn.textContent = "−"
+        node.appendChild(btn)
+      }
     }
+
+    // ---- stage ----
+    const view = document.createElement("div")
+    view.className = "thl-fview"
+    view.tabIndex = 0
+    const canvas = document.createElement("div")
+    canvas.className = "thl-ftree"
+    top.replaceWith(view)
+    canvas.appendChild(top)
+    view.appendChild(canvas)
+    const tools = document.createElement("div")
+    tools.className = "thl-ftools"
+    tools.innerHTML = `<button type="button" data-f="in" title="Zoom in">+</button><button type="button" data-f="out" title="Zoom out">−</button><button type="button" data-f="fit" title="Fit the whole tree">⌂</button><button type="button" data-f="full" title="Full screen">⛶</button>`
+    view.appendChild(tools)
+    const hint = document.createElement("div")
+    hint.className = "thl-fhint"
+    hint.textContent = "Drag to move · Ctrl + scroll or pinch to zoom · click a person to trace their line"
+    view.appendChild(hint)
+
+    let s = 1, x = 0, y = 0
+    const apply = () => (canvas.style.transform = `translate(${x}px, ${y}px) scale(${s})`)
+    const clampS = (v: number) => Math.min(2.2, Math.max(0.2, v))
+    const fit = () => {
+      const w = canvas.offsetWidth, h = canvas.offsetHeight
+      const vw = view.clientWidth, vh = view.clientHeight
+      s = clampS(Math.min(1, (vw - 40) / w, (vh - 70) / h))
+      x = (vw - w * s) / 2
+      y = 50
+      apply()
+    }
+    const zoomAt = (px: number, py: number, f: number) => {
+      const s2 = clampS(s * f)
+      x = px - ((px - x) * s2) / s
+      y = py - ((py - y) * s2) / s
+      s = s2
+      apply()
+    }
+    requestAnimationFrame(fit)
+    const ro = new ResizeObserver(() => fit())
+    ro.observe(view)
+    cleanups.push(() => ro.disconnect())
+
+    on(tools, "click", (e: MouseEvent) => {
+      const f = (e.target as HTMLElement).closest<HTMLElement>("[data-f]")?.dataset.f
+      const r = view.getBoundingClientRect()
+      if (f === "in") zoomAt(r.width / 2, r.height / 2, 1.3)
+      if (f === "out") zoomAt(r.width / 2, r.height / 2, 1 / 1.3)
+      if (f === "fit") fit()
+      if (f === "full") {
+        if (document.fullscreenElement) document.exitFullscreen()
+        else view.requestFullscreen?.().catch(() => view.classList.toggle("full"))
+      }
+    })
+    on(view, "wheel", (e: WheelEvent) => {
+      if (!e.ctrlKey && !e.metaKey && document.fullscreenElement !== view) return
+      e.preventDefault()
+      const r = view.getBoundingClientRect()
+      zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * 0.002))
+    }, { passive: false })
+
+    // Drag to pan; two fingers to pinch.
+    const pts = new Map<number, { x: number; y: number }>()
+    let moved = false
+    let pinch: { d: number } | null = null
+    on(view, "pointerdown", (e: PointerEvent) => {
+      if ((e.target as HTMLElement).closest(".thl-ftools") || e.button !== 0) return
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      moved = false
+      if (pts.size === 2) {
+        const [a, b] = [...pts.values()]
+        pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) }
+      }
+    })
+    on(window, "pointermove", (e: PointerEvent) => {
+      const prev = pts.get(e.pointerId)
+      if (!prev) return
+      const cur = { x: e.clientX, y: e.clientY }
+      pts.set(e.pointerId, cur)
+      if (pinch && pts.size === 2) {
+        const [a, b] = [...pts.values()]
+        const d = Math.hypot(a.x - b.x, a.y - b.y)
+        const r = view.getBoundingClientRect()
+        zoomAt((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top, d / pinch.d)
+        pinch.d = d
+        moved = true
+        return
+      }
+      if (!moved && Math.abs(cur.x - prev.x) + Math.abs(cur.y - prev.y) < 3) return
+      if (!moved) {
+        moved = true
+        view.classList.add("grabbing")
+        view.setPointerCapture?.(e.pointerId)
+      }
+      x += cur.x - prev.x
+      y += cur.y - prev.y
+      apply()
+    })
+    const end = (e: PointerEvent) => {
+      pts.delete(e.pointerId)
+      if (pts.size < 2) pinch = null
+      if (!pts.size) view.classList.remove("grabbing")
+    }
+    on(window, "pointerup", end)
+    on(window, "pointercancel", end)
+    // A drag must not also click a link.
+    on(view, "click", (e: MouseEvent) => {
+      if (moved) {
+        e.preventDefault()
+        e.stopPropagation()
+        moved = false
+        return
+      }
+      const target = e.target as HTMLElement
+      const toggle = target.closest(".thl-ftoggle")
+      if (toggle) {
+        const li = toggle.closest("li")!
+        const folded = li.classList.toggle("folded")
+        toggle.textContent = folded ? "+" : "−"
+        return
+      }
+      if (target.closest("a")) return
+      // Trace a person's line back to the root.
+      const node = target.closest(".thl-fnode")
+      canvas.querySelectorAll(".lit").forEach((n) => n.classList.remove("lit"))
+      if (!node || node.classList.contains("lit-root")) {
+        canvas.classList.remove("tracing")
+        canvas.querySelectorAll(".lit-root").forEach((n) => n.classList.remove("lit-root"))
+        return
+      }
+      canvas.querySelectorAll(".lit-root").forEach((n) => n.classList.remove("lit-root"))
+      node.classList.add("lit-root")
+      let li: HTMLElement | null = node.closest("li")
+      while (li && canvas.contains(li)) {
+        li.classList.add("lit")
+        li.querySelector(":scope > .thl-fnode")!.classList.add("lit")
+        li = li.parentElement?.closest("li") ?? null
+      }
+      canvas.classList.add("tracing")
+    }, { capture: true })
   }
 })
