@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["warshards"]
+tags: ["warshards", "type/rumor"]
 hidden: true
 publish: false
 draft: true

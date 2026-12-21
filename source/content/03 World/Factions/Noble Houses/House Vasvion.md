@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Vasvion"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/noble-house"]
 hidden: false
 publish: true
 draft: false

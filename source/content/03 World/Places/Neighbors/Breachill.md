@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Breachill"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/isger"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/nessari.jpg"
-tags: []
+tags: ["type/creature"]
 hidden: false
 publish: true
 draft: false

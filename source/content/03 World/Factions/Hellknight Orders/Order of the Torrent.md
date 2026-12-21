@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Torrent"
 first_seen: ""
 image: "assets/paizo/lictor-octavio-sabinus.jpg"
-tags: []
+tags: ["type/faction", "faction/hellknights"]
 hidden: false
 publish: true
 draft: false

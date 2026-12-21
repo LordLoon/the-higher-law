@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/concept", "faction/noble-house", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/devil-contract.webp"
-tags: []
+tags: ["type/concept", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

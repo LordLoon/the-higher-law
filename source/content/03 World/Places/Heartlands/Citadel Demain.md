@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Demain"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/heartlands"]
 hidden: false
 publish: true
 draft: false

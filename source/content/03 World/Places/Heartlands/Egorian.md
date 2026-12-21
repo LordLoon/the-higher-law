@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Egorian"
 first_seen: ""
 image: "assets/paizo/egorian-chase.webp"
-tags: []
+tags: ["type/place", "region/heartlands"]
 hidden: false
 publish: true
 draft: false

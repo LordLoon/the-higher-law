@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Barzillai_Thrune"
 first_seen: ""
 image: "assets/paizo/barzillai-thrune.jpg"
-tags: []
+tags: ["type/person", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

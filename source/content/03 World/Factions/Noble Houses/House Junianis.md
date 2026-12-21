@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Junianis"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/noble-house", "region/longmarch"]
 hidden: false
 publish: true
 draft: false

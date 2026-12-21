@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Ilnea"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/person", "status/dead"]
 hidden: false
 publish: true
 draft: false

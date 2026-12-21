@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gorum"
 first_seen: ""
 image: "assets/paizo/gorum-symbol.webp"
-tags: []
+tags: ["type/deity", "status/dead"]
 hidden: false
 publish: true
 draft: false

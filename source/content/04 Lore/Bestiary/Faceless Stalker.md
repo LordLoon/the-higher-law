@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Faceless_stalker"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/creature"]
 hidden: false
 publish: true
 draft: false

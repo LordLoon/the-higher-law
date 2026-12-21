@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Nidal"
 first_seen: ""
 image: "assets/paizo/nidal-symbol.webp"
-tags: []
+tags: ["type/faction", "faction/nation", "region/avistan"]
 hidden: false
 publish: true
 draft: false

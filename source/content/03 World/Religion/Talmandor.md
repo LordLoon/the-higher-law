@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Talmandor"
 first_seen: ""
 image: "assets/paizo/talmandor-statue.jpg"
-tags: []
+tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false

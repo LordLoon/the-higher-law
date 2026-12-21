@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Fex"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/noble-house", "region/heartlands"]
 hidden: false
 publish: true
 draft: false

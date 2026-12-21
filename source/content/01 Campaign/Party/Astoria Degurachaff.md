@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/astoria-degurachaff.webp"
-tags: []
+tags: ["type/party"]
 hidden: false
 publish: true
 draft: false

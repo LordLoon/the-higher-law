@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Noble_houses_of_Cheliax"
 first_seen: ""
 image: "assets/paizo/thrune-throneroom.jpg"
-tags: []
+tags: ["type/concept", "faction/noble-house", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/eagle-knight.jpg"
-tags: []
+tags: ["type/faction", "faction/company", "region/andoran"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/menador", "region/heartlands"]
 hidden: true
 publish: false
 draft: true

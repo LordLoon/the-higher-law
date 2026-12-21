@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Pathfinder_Society"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/company"]
 hidden: false
 publish: true
 draft: false

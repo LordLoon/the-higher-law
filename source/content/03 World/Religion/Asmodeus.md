@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Asmodeus"
 first_seen: ""
 image: "assets/paizo/asmodeus-religious-symbol.webp"
-tags: []
+tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false

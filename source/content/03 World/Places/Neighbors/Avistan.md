@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Avistan"
 first_seen: ""
 image: ""
-tags: ["stub"]
+tags: ["stub", "type/place"]
 hidden: false
 publish: true
 draft: false

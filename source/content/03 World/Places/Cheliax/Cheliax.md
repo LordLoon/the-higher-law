@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/cheliax-flag.webp"
-tags: []
+tags: ["type/place", "region/avistan", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Emancipation_Edict"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/event"]
 hidden: false
 publish: true
 draft: false

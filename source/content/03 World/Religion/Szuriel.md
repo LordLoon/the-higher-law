@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Szuriel"
 first_seen: ""
 image: "assets/paizo/apocalypse-riders.jpg"
-tags: []
+tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false

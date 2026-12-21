@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hinji"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/longmarch", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

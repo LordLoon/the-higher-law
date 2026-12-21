@@ -13,7 +13,7 @@ canon: table
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/yoke-of-man.webp"
-tags: []
+tags: ["type/artifact", "region/menador"]
 hidden: false
 publish: true
 draft: false

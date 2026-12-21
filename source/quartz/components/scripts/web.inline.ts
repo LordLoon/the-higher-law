@@ -25,6 +25,7 @@ interface WNode extends SimulationNodeDatum {
   kind: Kind
   folder: string
   sub: string
+  path: string
   tags: string[]
   desc: string
   hub: boolean
@@ -71,6 +72,7 @@ document.addEventListener("nav", async () => {
       kind: "page",
       folder,
       sub,
+      path: id === "/" ? "00-Home" : (hub ? parts : parts.slice(0, -1)).join("/") || "00-Home",
       tags: (d.tags ?? []).filter((t) => t),
       desc: d.description ?? "",
       hub,
@@ -86,18 +88,29 @@ document.addEventListener("nav", async () => {
       tagCount.set(t, (tagCount.get(t) ?? 0) + 1)
       if (!tagNodes.has(t))
         tagNodes.set(t, {
-          id: "tag:" + t, title: "#" + t, kind: "tag", folder: "Tags", sub: "Tags", tags: [t],
+          id: "tag:" + t, title: "#" + t, kind: "tag", folder: "Tags", sub: "Tags", path: "Tags", tags: [t],
           desc: "", hub: false, href: root + "tags/" + t, deg: 0,
         })
     }
-  const folderCount = new Map<string, number>()
-  for (const p of pages.values()) folderCount.set(p.folder, (folderCount.get(p.folder) ?? 0) + 1)
-  const folders = [...folderCount.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
+  // Folder tree: every folder and subfolder, with how many pages sit at or under it.
+  const pathCount = new Map<string, number>()
+  for (const p of pages.values()) {
+    const segs = p.path.split("/")
+    for (let i = 1; i <= segs.length; i++) {
+      const k = segs.slice(0, i).join("/")
+      pathCount.set(k, (pathCount.get(k) ?? 0) + 1)
+    }
+  }
+  const paths = [...pathCount.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
+  const under = (k: string) => paths.filter((q) => q === k || q.startsWith(k + "/"))
+  const folders = paths.filter((k) => !k.includes("/"))
+  const TAG_GROUPS: [string, string][] = [["type/", "Kind"], ["region/", "Region"], ["faction/", "Faction type"], ["status/", "Status"], ["", "Topic"]]
+  const groupOf = (t: string) => TAG_GROUPS.find(([pre]) => !pre || t.startsWith(pre))!
   const tags = [...tagCount.keys()].sort((a, b) => tagCount.get(b)! - tagCount.get(a)! || a.localeCompare(b))
 
   // ---------- state ----------
   const st = {
-    folders: new Set(folders),
+    folders: new Set(paths),
     tags: new Set<string>(),
     search: "",
     colorBy: "folder" as "folder" | "sub" | "tag",
@@ -120,7 +133,7 @@ document.addEventListener("nav", async () => {
       <div class="thl-web-stats"></div>
       <details open><summary>Color by</summary>
         <div class="thl-web-seg" data-k="colorBy">
-          <button data-v="folder">Folder</button><button data-v="sub">Subfolder</button><button data-v="tag">Tag</button>
+          <button data-v="folder">Folder</button><button data-v="sub">Subfolder</button><button data-v="tag">Kind</button>
         </div></details>
       <details open><summary>Folders</summary>
         <div class="thl-web-row"><button class="thl-web-mini" data-all="folders">All</button><button class="thl-web-mini" data-none="folders">None</button></div>
@@ -162,7 +175,7 @@ document.addEventListener("nav", async () => {
   const colorMap = new Map<string, string>()
   const colorOf = (n: WNode) => {
     if (n.kind === "tag") return "#f3e6cb"
-    const key = st.colorBy === "folder" ? n.folder : st.colorBy === "sub" ? n.sub : n.tags[0] ?? "(no tag)"
+    const key = st.colorBy === "folder" ? n.folder : st.colorBy === "sub" ? n.sub : n.tags.find((t) => t.startsWith("type/")) ?? "(none)"
     const k = st.colorBy + ":" + key
     if (!colorMap.has(k)) {
       const used = [...colorMap.keys()].filter((x) => x.startsWith(st.colorBy + ":")).length
@@ -174,12 +187,25 @@ document.addEventListener("nav", async () => {
 
   // folder list + tag chips
   const folderList = $('[data-list="folders"]')
-  folderList.innerHTML = folders
-    .map((f) => `<label><input type="checkbox" checked data-folder="${esc(f)}"/><i style="background:${colorMap.get("folder:" + f)}"></i>${esc(pretty(f))}<span>${folderCount.get(f)}</span></label>`)
-    .join("")
+  const treeHtml = (parent: string | null): string =>
+    paths
+      .filter((k) => (parent === null ? !k.includes("/") : k.startsWith(parent + "/") && !k.slice(parent.length + 1).includes("/")))
+      .map((k) => {
+        const kids = treeHtml(k)
+        const name = pretty(k.split("/").pop()!)
+        const dot = k.includes("/") ? "" : `<i style="background:${colorMap.get("folder:" + k)}"></i>`
+        return `<div class="thl-web-fnode${kids ? " has-kids" : ""}" data-path="${esc(k)}"><label>${kids ? `<button type="button" class="thl-web-caret" aria-label="Show subfolders">▸</button>` : `<b class="thl-web-caret"></b>`}<input type="checkbox" checked data-folder="${esc(k)}"/>${dot}${esc(name)}<span>${pathCount.get(k)}</span></label>${kids ? `<div class="thl-web-fkids" hidden>${kids}</div>` : ""}</div>`
+      })
+      .join("")
+  folderList.innerHTML = treeHtml(null)
   const tagList = $('[data-list="tags"]')
   tagList.innerHTML = tags.length
-    ? tags.map((t) => `<button data-tag="${esc(t)}">#${esc(t)} <span>${tagCount.get(t)}</span></button>`).join("")
+    ? TAG_GROUPS.map(([, label]) => {
+        const ts = tags.filter((t) => groupOf(t)[1] === label)
+        return ts.length
+          ? `<p class="thl-web-tgroup">${label}</p><div class="thl-web-chips">${ts.map((t) => `<button data-tag="${esc(t)}">${esc(t.includes("/") ? t.split("/").pop()!.replace(/-/g, " ") : "#" + t)} <span>${tagCount.get(t)}</span></button>`).join("")}</div>`
+          : ""
+      }).join("")
     : `<p class="thl-web-hint">No tags yet.</p>`
 
   // ---------- graph build ----------
@@ -191,7 +217,7 @@ document.addEventListener("nav", async () => {
 
   function compute() {
     let vis = [...pages.values()].filter(
-      (p) => st.folders.has(p.folder) && (st.hubs || !p.hub) && (st.tags.size === 0 || p.tags.some((t) => st.tags.has(t))),
+      (p) => st.folders.has(p.path) && (st.hubs || !p.hub) && (st.tags.size === 0 || p.tags.some((t) => st.tags.has(t))),
     )
     const ids = new Set(vis.map((p) => p.id))
     let ls: [string, string][] = []
@@ -433,15 +459,34 @@ document.addEventListener("nav", async () => {
       sim?.alpha(0.6).restart()
     })
   })
-  folderList.querySelectorAll<HTMLInputElement>("input").forEach((cb) =>
+  // A folder's box is ticked when it and all its subfolders are shown, half-ticked when some are.
+  const syncBoxes = () =>
+    folderList.querySelectorAll<HTMLInputElement>("input[data-folder]").forEach((cb) => {
+      const ks = under(cb.dataset.folder!)
+      const on = ks.filter((k) => st.folders.has(k)).length
+      cb.checked = on === ks.length
+      cb.indeterminate = on > 0 && on < ks.length
+    })
+  folderList.addEventListener("click", (e) => {
+    const caret = (e.target as HTMLElement).closest<HTMLButtonElement>("button.thl-web-caret")
+    if (!caret) return
+    e.preventDefault()
+    const box = caret.closest(".thl-web-fnode")!.querySelector<HTMLElement>(":scope > .thl-web-fkids")!
+    box.hidden = !box.hidden
+    caret.textContent = box.hidden ? "▸" : "▾"
+  })
+  folderList.querySelectorAll<HTMLInputElement>("input[data-folder]").forEach((cb) =>
     cb.addEventListener("change", () => {
-      cb.checked ? st.folders.add(cb.dataset.folder!) : st.folders.delete(cb.dataset.folder!)
+      const ks = under(cb.dataset.folder!)
+      const turnOn = !ks.every((k) => st.folders.has(k))
+      ks.forEach((k) => (turnOn ? st.folders.add(k) : st.folders.delete(k)))
+      syncBoxes()
       render()
     }),
   )
   const setAllFolders = (on: boolean) => {
-    folderList.querySelectorAll<HTMLInputElement>("input").forEach((cb) => (cb.checked = on))
-    st.folders = new Set(on ? folders : [])
+    st.folders = new Set(on ? paths : [])
+    syncBoxes()
     render()
   }
   $('[data-all="folders"]').addEventListener("click", () => setAllFolders(true))

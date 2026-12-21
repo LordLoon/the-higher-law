@@ -1389,6 +1389,12 @@ body[data-slug="00-Home/The-Web"] {
 }
 .thl-web-seg { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.3rem 0; }
 .thl-web-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; span { opacity: 0.6; } }
+.thl-web-tgroup { margin: 0.5rem 0 0.25rem; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gray); }
+.thl-web-fkids { margin-left: 1rem; border-left: 1px dotted var(--lightgray); padding-left: 0.2rem; }
+.thl-web-caret {
+  flex: none; width: 1rem; padding: 0; border: 0; background: none; color: var(--darkgray); font: inherit; font-size: 0.8rem;
+  cursor: pointer; text-align: center; display: inline-block;
+}
 
 .thl-web-stage {
   position: relative; border: 1px solid var(--lightgray); border-radius: 8px; overflow: hidden;

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Scourge"
 first_seen: ""
 image: "assets/paizo/orderofthescourge.jpg"
-tags: []
+tags: ["type/faction", "faction/hellknights", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Sedna_River"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/menador"]
 hidden: false
 publish: true
 draft: false

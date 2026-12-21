@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Marcellano_Ratarion"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/person", "region/heartlands", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

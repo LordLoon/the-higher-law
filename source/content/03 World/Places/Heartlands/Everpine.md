@@ -13,10 +13,10 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/heartlands"]
 hidden: true
-publish: false
-draft: true
+publish: true
+draft: false
 place_type: "Hidden fey enclave"
 ruler: "[[Mistress Vanessil]]"
 description: "A hidden fey enclave in the western Barrowood, ruled by Mistress Vanessil."

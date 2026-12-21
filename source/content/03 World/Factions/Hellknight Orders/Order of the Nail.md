@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Nail"
 first_seen: ""
 image: "assets/paizo/order-of-the-nail.jpg"
-tags: []
+tags: ["type/faction", "faction/hellknights"]
 hidden: false
 publish: true
 draft: false

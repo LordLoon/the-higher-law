@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Chain"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/hellknights", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

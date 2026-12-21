@@ -13,7 +13,7 @@ canon: table
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/artifact", "region/jarbati"]
 hidden: false
 publish: true
 draft: false

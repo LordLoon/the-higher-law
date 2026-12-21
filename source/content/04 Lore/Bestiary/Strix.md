@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/strix.jpg"
-tags: ["stub"]
+tags: ["stub", "type/concept"]
 hidden: false
 publish: true
 draft: false

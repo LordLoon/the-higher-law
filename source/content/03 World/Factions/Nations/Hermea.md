@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hermea"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/nation", "region/steaming-sea"]
 hidden: false
 publish: true
 draft: false

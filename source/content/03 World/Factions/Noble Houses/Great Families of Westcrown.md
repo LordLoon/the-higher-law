@@ -2,7 +2,7 @@
 title: "Great Families of Westcrown"
 description: "The twelve great noble families of Westcrown, the old capital, and the lesser houses that serve them."
 aliases: ["House Drovenge", "Vassindio Drovenge", "House Oberigo", "Eirtein Oberigo", "House Salisfer", "Ursion Salisfer", "House Grulios", "Asad Grulios", "House Arvanxi", "Aberian Arvanxi", "House Julistarc", "Ocatav Julistarc", "House Dioso", "House Tilernos", "House Phandros", "Marcus Phandros", "House Khollarix", "House Rosala", "House Mezinas", "Bartolo Mezinas", "House Rustachas", "House Mironeth", "House Ici", "House Ciucci", "House Krafanis", "House Vyeron", "House Ghival", "House Mhartis", "House Rasdovian", "House Ucarlaar", "House Chard", "House Nolmon", "House Nymmis", "House Rufano", "House Ulvauno", "House Atenaar", "House Vitaron", "House Missepe"]
-tags: []
+tags: ["faction/noble-house"]
 ---
 
 [[Westcrown]] lost the capital to [[Egorian]] in 4640, but it kept its nobility. Twelve great families hold its estates, called *viras*, and each keeps two or three lesser houses beholden to it. They rank strictly against each other. Roughly, from most to least powerful:

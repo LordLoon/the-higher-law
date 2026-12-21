@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Leroung"
 first_seen: ""
 image: "assets/paizo/house-leroung.png"
-tags: []
+tags: ["type/faction", "faction/noble-house"]
 hidden: false
 publish: true
 draft: false

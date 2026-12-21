@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/brastlewark.jpg"
-tags: ["stub"]
+tags: ["stub", "type/place", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

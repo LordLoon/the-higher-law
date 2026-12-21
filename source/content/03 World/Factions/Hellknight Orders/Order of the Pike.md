@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Pike"
 first_seen: ""
 image: "assets/paizo/order-of-the-pike-hellknight.jpg"
-tags: []
+tags: ["type/faction", "faction/hellknights"]
 hidden: false
 publish: true
 draft: false

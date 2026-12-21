@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Desna"
 first_seen: ""
 image: "assets/paizo/desna-religious-symbol-2.webp"
-tags: []
+tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false

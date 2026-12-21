@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/noble-house", "region/longmarch"]
 hidden: false
 publish: true
 draft: false

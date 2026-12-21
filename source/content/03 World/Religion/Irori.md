@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Irori"
 first_seen: ""
 image: "assets/paizo/irori-religious-symbol.webp"
-tags: []
+tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false

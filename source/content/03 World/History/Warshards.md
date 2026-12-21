@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Warshard; The Higher Law"
 first_seen: ""
 image: "assets/art/warshard-fall.webp"
-tags: []
+tags: ["type/concept"]
 hidden: false
 publish: true
 draft: false

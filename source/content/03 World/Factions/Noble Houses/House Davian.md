@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Davian"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/noble-house", "status/destroyed"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Godsrain_(event)"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/event"]
 hidden: false
 publish: true
 draft: false

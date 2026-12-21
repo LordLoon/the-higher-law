@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Final_blade"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/artifact", "region/galt"]
 hidden: false
 publish: true
 draft: false

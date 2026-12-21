@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Henderthane"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/faction", "faction/noble-house", "region/sirmium"]
 hidden: false
 publish: true
 draft: false

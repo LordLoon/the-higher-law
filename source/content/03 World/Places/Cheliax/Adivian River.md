@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["stub"]
+tags: ["stub", "type/place", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

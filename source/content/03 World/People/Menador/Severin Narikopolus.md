@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/severin-narikopolus.webp"
-tags: []
+tags: ["type/person", "region/menador"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Archduchy_of_the_Heartlands"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/place", "region/cheliax", "region/heartlands"]
 hidden: false
 publish: true
 draft: false

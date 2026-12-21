@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Diabolism"
 first_seen: ""
 image: "assets/paizo/chelaxian-devil-binder.jpg"
-tags: []
+tags: ["type/concept"]
 hidden: false
 publish: true
 draft: false

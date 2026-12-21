@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Gheradesca"
 first_seen: ""
 image: "assets/paizo/citadel-gheradesca.jpg"
-tags: []
+tags: ["type/place", "region/longmarch", "region/cheliax"]
 hidden: false
 publish: true
 draft: false

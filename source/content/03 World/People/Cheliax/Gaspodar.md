@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gaspodar"
 first_seen: ""
 image: ""
-tags: []
+tags: ["type/person", "region/cheliax", "status/dead"]
 hidden: false
 publish: true
 draft: false
