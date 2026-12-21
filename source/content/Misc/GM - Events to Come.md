@@ -20,6 +20,20 @@ Draft page: never on the site, but readable in the GitHub repo. The war timeline
 - Isger declared free
 - Scourge and Chain split
 
+## Atlas war rows, ready to paste
+
+When an event below happens, paste its row into the *War front* table on [[The Atlas]] (or change an existing row). Coordinates are rough: check them with the ⌖ button.
+
+| Name | Type | Points | Date | Show | Page | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| Siege of the Aspodean Wall | siege | 4560,2600 | Neth 4726 AR | yes | [[Aspodean Wall]] | Andoran's army and the Eagle Knights besiege the wall. |
+| The western front | front | 1650,1650 1760,1740 1880,1830 | Kuthona 4726 AR | yes | [[Ravounel]] | Ravounel and the strix of the western Menadors clash with Cheliax. |
+| Corentyn | siege | 1060,3480 | Abadius 4727 AR | yes | [[Corentyn]] | The crown tightens its grip on the city. |
+| Augustana | burned | 4800,2830 | Pharast 4727 AR | yes | [[Hellfire Crisis]] | Burned by a Chelish fleet under the *Dark Prince*. Replace the existing Augustana row. |
+| Breach of the wall | battle | 4530,2700 | Pharast 4727 AR | yes | [[Aspodean Wall]] | The Eagle Knights, the Andoren army and the gnomes of Brastlewark break through. |
+| The Andoren advance | advance | 4640,2700 4300,2650 3900,2630 3500,2620 | Gozran 4727 AR | yes | [[Hellfire Crisis]] | Andoran marches into the Chelish heartland. |
+| Fairwind's fleet | advance | 700,4080 900,3850 1150,3720 | Gozran 4727 AR | yes | [[Arch of Aroden]] | The Hurricane Queen sails on the blockade. |
+
 ## Lamashan 4726 (campaign start)
 
 - [ ] **Isger, the aftermath.** Days after the Hellbreakers' declaration. Cheliax calls it a "disorder among vassals" and does not respond in force.

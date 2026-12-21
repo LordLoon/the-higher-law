@@ -45,5 +45,7 @@ A countess of [[House Jeggare]] in [[Egorian]], and mother of Count [[Varian Jeg
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Pontia_Jeggare)*
 
+*See the [[Family Trees#House Jeggare|family tree]].*
+
 ---
 *Adapted for this campaign from [PathfinderWiki: House Jeggare](https://pathfinderwiki.com/wiki/House_Jeggare). Where they differ, this codex is canon for The Higher Law.*

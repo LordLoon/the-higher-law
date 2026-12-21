@@ -3,4 +3,4 @@ title: "Party"
 description: "\"The Lamplighters of the Kantaria outpost.\""
 ---
 
-Character pages appear here once each player has approved their public bio.
+The Lamplighters of Kantaria: the player characters and their companions.

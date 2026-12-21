@@ -20,7 +20,9 @@ draft: false
 description: "All dates are Absalom Reckoning (AR)."
 ---
 
-All dates are Absalom Reckoning (AR). See also the [[Calendar]].
+All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll the timeline sideways. The party's own story is marked in gold.
+
+<div class="thl-timeline" data-timeline data-eras="The Age of Enthronement|0|4605;The Civil War|4606|4639;The Thrune Ascendancy|4640|4724;The Hellfire Crisis|4725|9999"></div>
 
 | Year | Event |
 |---|---|
@@ -50,6 +52,17 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]].
 | 4725 | The [[Hellfire Crisis]] begins at [[Breachill]]. |
 | 4726 | [[Hedvend VI]] is assassinated. Isger declares independence. |
 | **Lamashan 4726** | **The campaign begins.** |
+
+## The campaign
+
+The party's own story. Add a row as things happen.
+
+| Date | Event |
+|---|---|
+| About 4698 | [[Wyatt Jeggare\|Wyatt]] is born in [[Korvosa]]. |
+| 4700 | [[Na'amah Tallow\|Na'amah]] is born in [[Kintargo]]. |
+| About 4704 | [[Astoria Degurachaff\|Astoria]] is born in the hills of the [[Archduchy of Hellcoast\|Hellcoast]]. |
+| Early Lamashan 4726 | The party forms at the Lamplighters' [[Kantaria Outpost]]. |
 
 ## The early kings
 

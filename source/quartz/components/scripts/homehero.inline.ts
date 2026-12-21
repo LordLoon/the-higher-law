@@ -254,7 +254,36 @@ document.addEventListener("nav", async () => {
       who: c[3].textContent!.trim(),
       links: c[4]?.innerHTML ?? "",
     }))
-  ;[...placesT.nodes, ...(eventsT?.nodes ?? [])].forEach((n) => n.classList.add("thl-journey-data"))
+  // Journey: "Sessions" table (Session | Places, comma-separated).
+  const sessT = atlas ? null : tableAfter("sessions")
+  const sessByPlace = new Map<string, string[]>()
+  for (const c of sessT ? rows(sessT.table) : []) {
+    if (c.length < 2) continue
+    for (const pl of (c[1].textContent ?? "").split(",")) {
+      const k = pl.trim().toLowerCase()
+      if (!k) continue
+      if (!sessByPlace.has(k)) sessByPlace.set(k, [])
+      sessByPlace.get(k)!.push(c[0].innerHTML.trim())
+    }
+  }
+  // Atlas: "War front" table (Name | Type | Points | Date | Show | Page | Note).
+  // Points are "x,y" pairs separated by spaces: one pair for a marker, more for a line.
+  const warT = atlas ? tableAfter("war-front") : null
+  type War = { name: string; type: string; pts: [number, number][]; date: string; link: string; note: string }
+  const wars: War[] = []
+  for (const c of warT ? rows(warT.table) : []) {
+    if (c.length < 5) continue
+    const show = (c[4].textContent ?? "").trim().toLowerCase()
+    if (!["yes", "y", "on", "true", "x", "✓"].includes(show)) continue
+    const pts = (c[2].textContent ?? "")
+      .trim()
+      .split(/\s+/)
+      .map((s) => s.split(",").map(Number))
+      .filter((a) => a.length === 2 && a.every((n) => isFinite(n))) as [number, number][]
+    if (!pts.length) continue
+    wars.push({ name: c[0].textContent!.trim(), type: (c[1].textContent ?? "").trim().toLowerCase(), pts, date: c[3].textContent!.trim(), link: c[5]?.innerHTML ?? "", note: c[6]?.textContent?.trim() ?? "" })
+  }
+  ;[...placesT.nodes, ...(eventsT?.nodes ?? []), ...(sessT?.nodes ?? []), ...(warT?.nodes ?? [])].forEach((n) => n.classList.add("thl-journey-data"))
 
   const palette = ["#c0472f", "#3d7ca8", "#6f9a2d", "#9c5fb8", "#2f9c8c"]
   const partyColor = "#e0a64e"
@@ -403,6 +432,59 @@ document.addEventListener("nav", async () => {
     })
   }
   svg.appendChild(markerLayer)
+
+  // War front layer (Atlas): lines and badges, toggled with the ⚔ button.
+  const warNames: Record<string, string> = { front: "Front line", blockade: "Blockade", advance: "Advance", battle: "Battle", siege: "Under attack", burned: "Burned", freed: "Freed" }
+  const warGlyph: Record<string, string> = {
+    front: `<path d="M-5 -5L5 5M5 -5L-5 5M-6 -1L-1 -6M1 -6L6 -1"/>`,
+    battle: `<path d="M-5 -5L5 5M5 -5L-5 5M-6 -1L-1 -6M1 -6L6 -1"/>`,
+    blockade: `<path d="M-6 1Q-3 -3 0 1T6 1M-6 5Q-3 1 0 5T6 5"/>`,
+    advance: `<path d="M-5 0H4M1 -3.5L4.5 0L1 3.5"/>`,
+    siege: `<path d="M0 -6L1.6 -2L6 -2L2.5 0.8L3.8 5.5L0 2.7L-3.8 5.5L-2.5 0.8L-6 -2L-1.6 -2Z" class="fill"/>`,
+    burned: `<path d="M0 -6.5C3 -3 5.5 0 4 3.5C3 6 -3 6 -4 3.5C-5 1 -2.5 -1 -1 -3.5C-0.5 -1.5 0.5 -1 1 -1.5C1.5 -3 0.8 -4.8 0 -6.5Z" class="fill"/>`,
+    freed: `<path d="M-3.5 6V-6M-3.5 -6H5L3 -3L5 0H-3.5"/>`,
+  }
+  type WarIcon = { g: SVGGElement; x: number; y: number; rot: number }
+  const warIcons: WarIcon[] = []
+  const warLayer = document.createElementNS(SVGNS, "g")
+  warLayer.setAttribute("class", "thl-war")
+  wars.forEach((w, n) => {
+    const t = warGlyph[w.type] ? w.type : "battle"
+    if (w.pts.length > 1) {
+      const d = "M" + w.pts.map((p) => p.join(" ")).join(" L")
+      for (const cls of ["thl-war-halo", `thl-war-line t-${t}`, "thl-war-hit"]) {
+        const path = document.createElementNS(SVGNS, "path")
+        path.setAttribute("d", d)
+        path.setAttribute("class", cls)
+        warLayer.appendChild(path)
+        if (cls === "thl-war-hit") on(path, "click", (ev: MouseEvent) => (ev.stopPropagation(), selectWar(n)))
+      }
+      if (t === "advance") {
+        const [a, b] = w.pts.slice(-2)
+        const head = document.createElementNS(SVGNS, "g") as SVGGElement
+        head.setAttribute("class", "thl-war-head")
+        head.innerHTML = `<path d="M-6 -11L8 0L-6 11Z"/>`
+        warLayer.appendChild(head)
+        warIcons.push({ g: head, x: b[0], y: b[1], rot: (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI })
+      }
+    }
+    const [x, y] = w.pts.length > 1 ? w.pts[Math.floor((w.pts.length - 1) / 2)].map((v, k) => (v + w.pts[Math.ceil((w.pts.length - 1) / 2)][k]) / 2) : w.pts[0]
+    const g = document.createElementNS(SVGNS, "g") as SVGGElement
+    g.setAttribute("class", `thl-war-icon t-${t}`)
+    g.setAttribute("tabindex", "0")
+    g.setAttribute("role", "button")
+    g.setAttribute("aria-label", `${w.name} (${warNames[t]})`)
+    g.innerHTML = `<circle r="11"/><g class="thl-war-glyph">${warGlyph[t]}</g><text class="thl-war-label" y="25">${esc(w.name)}</text>`
+    warLayer.appendChild(g)
+    warIcons.push({ g, x, y, rot: 0 })
+    on(g, "click", (ev: MouseEvent) => (ev.stopPropagation(), selectWar(n)))
+    on(g, "keydown", (ev: KeyboardEvent) => {
+      if (ev.key === "Enter" || ev.key === " ") (ev.preventDefault(), selectWar(n))
+    })
+  })
+  svg.appendChild(warLayer)
+  let warOn = wars.length > 0 && host.dataset.war !== "off"
+  stage.classList.toggle("war-off", !warOn)
   stage.appendChild(svg)
 
   // ---- overlays --------------------------------------------------------
@@ -412,6 +494,7 @@ document.addEventListener("nav", async () => {
     ${atlas
       ? `<div class="thl-jmap-title"><a class="thl-jmap-kicker thl-atlas-home" href="../">← The Higher Law</a><b>The Atlas</b>
       <div class="thl-jmap-legend thl-alegend"><span><i class="k-kingdom"></i>Kingdoms</span><span><i class="k-region"></i>Regions</span><span><i class="k-capital"></i>Capitals, cities and keeps</span><span><i class="k-place"></i>Places</span></div>
+      ${wars.length ? `<div class="thl-jmap-legend thl-wlegend">${[...new Set(wars.map((w) => (warGlyph[w.type] ? w.type : "battle")))].map((t) => `<span><i class="t-${t}"></i>${warNames[t]}</span>`).join("")}</div>` : ""}
       <p class="thl-atlas-tip">Zoom in to reveal more.</p></div>`
       : `<div class="thl-jmap-title"><span class="thl-jmap-kicker">The Lamplighters of Kantaria</span><b>Your Journey So Far</b>
       <div class="thl-jmap-legend">${trails
@@ -422,6 +505,7 @@ document.addEventListener("nav", async () => {
       <button type="button" data-act="out" aria-label="Zoom out" title="Zoom out">−</button>
       <button type="button" data-act="reset" aria-label="Show the whole map" title="Show the whole map">⌂</button>
       <button type="button" data-act="full" aria-label="Full screen" title="Full screen">⛶</button>
+      ${wars.length ? `<button type="button" data-act="war" aria-label="Show the war" aria-pressed="${warOn}" title="Show or hide the war">⚔</button>` : ""}
       <button type="button" data-act="pick" aria-label="Pick coordinates" aria-pressed="false" title="Pick coordinates (or Alt+click)">⌖</button>
     </div>
     <div class="thl-jmap-mini" aria-hidden="true"></div>
@@ -513,6 +597,7 @@ document.addEventListener("nav", async () => {
       const p = places.get(key)!
       g.setAttribute("transform", `translate(${p.x} ${p.y}) scale(${s})`)
     })
+    warIcons.forEach((w) => w.g.setAttribute("transform", `translate(${w.x} ${w.y}) scale(${s})${w.rot ? ` rotate(${w.rot})` : ""}`))
     if (pickDot?.dataset.x) {
       pickDot.setAttribute("transform", `translate(${pickDot.dataset.x} ${pickDot.dataset.y}) scale(${s})`)
     }
@@ -755,6 +840,12 @@ document.addEventListener("nav", async () => {
     if (act === "reset") flyTo(MAP_W / 2, MAP_H / 2, kFit)
     if (act === "full") setFull(!isFull())
     if (act === "pick") setPick(!pickMode)
+    if (act === "war") {
+      warOn = !warOn
+      stage.classList.toggle("war-off", !warOn)
+      ui.querySelector('[data-act="war"]')!.setAttribute("aria-pressed", String(warOn))
+      if (!warOn && warIcons.some((w) => w.g.classList.contains("active"))) closePanel()
+    }
   })
 
   // ---- pick mode: click (or Alt+click) to read map coordinates --------------
@@ -814,6 +905,26 @@ document.addEventListener("nav", async () => {
     panel.hidden = true
     markers.forEach((g) => g.classList.remove("active"))
     cards.forEach((c) => c.classList.remove("active"))
+    warIcons.forEach((w) => w.g.classList.remove("active"))
+  }
+  function selectWar(n: number) {
+    const w = wars[n]
+    const t = warGlyph[w.type] ? w.type : "battle"
+    markers.forEach((g) => g.classList.remove("active"))
+    warIcons.forEach((i) => i.g.classList.toggle("active", i.g.getAttribute("aria-label") === `${w.name} (${warNames[t]})`))
+    panel.innerHTML =
+      `<button type="button" class="thl-jmap-close" aria-label="Close">×</button>` +
+      `<span class="thl-atlas-kind thl-war-kind t-${t}">${warNames[t]}</span>` +
+      `<div class="thl-jmap-place">${w.link || esc(w.name)}</div>` +
+      (w.link ? `<p class="thl-war-name">${esc(w.name)}</p>` : "") +
+      (w.date ? `<p class="thl-war-date">${esc(w.date)}</p>` : "") +
+      (w.note ? `<p class="thl-atlas-note">${esc(w.note)}</p>` : "")
+    panel.hidden = false
+    panel.querySelector(".thl-jmap-close")!.addEventListener("click", closePanel)
+    const xs = w.pts.map((p) => p[0]), ys = w.pts.map((p) => p[1])
+    const span = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys), 1)
+    const k = Math.min(Math.max(cam.k, kFit * 2), Math.max(kFit, (Math.min(cw, ch) * 0.6) / span))
+    flyTo((Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2, w.pts.length > 1 ? k : Math.max(cam.k, kFit * 2.4))
   }
   function select(k: string, move: boolean) {
     const p = places.get(k)
@@ -837,6 +948,9 @@ document.addEventListener("nav", async () => {
     panel.innerHTML =
       `<button type="button" class="thl-jmap-close" aria-label="Close">×</button>` +
       `<div class="thl-jmap-place">${p.link || esc(p.name)}</div>` +
+      ((sessByPlace.get(k) ?? []).length
+        ? `<div class="thl-jmap-sess"><span>Sessions here</span><ul>${sessByPlace.get(k)!.map((l) => `<li>${l}</li>`).join("")}</ul></div>`
+        : "") +
       (evs.length
         ? evs
             .map(
@@ -851,7 +965,7 @@ document.addEventListener("nav", async () => {
     if (move) flyTo(p.x, p.y, Math.max(cam.k, kFit * 2.6))
   }
   on(svg, "click", (e: MouseEvent) => {
-    if (!(e.target as Element).closest(".thl-jmarker")) closePanel()
+    if (!(e.target as Element).closest(".thl-jmarker, .thl-war-icon, .thl-war-hit")) closePanel()
   })
 
   // Open on the latest event, without moving the camera.
@@ -895,4 +1009,135 @@ document.addEventListener("nav", () => {
     fly.style.setProperty("--tx", `${r.left + r.width / 2}px`)
     fly.style.setProperty("--ty", `${r.top + r.height / 2}px`)
   }
+})
+
+// ---------------------------------------------------------------------
+// Scrolling timeline ("data-timeline"): reads the first table after the
+// host (Year | Event) and the table under "## The campaign" (Date | Event),
+// and lays them out left to right, grouped into eras from data-eras
+// ("Name|from|to;Name|from|to").
+// ---------------------------------------------------------------------
+document.addEventListener("nav", () => {
+  const host = document.querySelector<HTMLElement>("[data-timeline]")
+  if (!host) return
+  const article = host.closest("article") ?? document.body
+  const yearOf = (s: string) => Number((s.match(/\d{4}/) ?? ["0"])[0])
+  type Item = { year: number; date: string; html: string; camp: boolean; now: boolean }
+  const items: Item[] = []
+  const take = (table: HTMLTableElement | null, camp: boolean) => {
+    if (!table) return
+    table.classList.add("thl-journey-data")
+    for (const tr of Array.from(table.querySelectorAll("tbody tr"))) {
+      const c = tr.querySelectorAll("td")
+      if (c.length < 2) continue
+      const date = c[0].textContent!.trim()
+      items.push({ year: yearOf(date), date, html: c[1].innerHTML, camp, now: !!c[0].querySelector("strong") })
+    }
+  }
+  let el = host.nextElementSibling
+  while (el && el.tagName !== "TABLE" && el.tagName !== "H2") el = el.nextElementSibling
+  take(el?.tagName === "TABLE" ? (el as HTMLTableElement) : null, false)
+  const campHead = article.querySelector<HTMLElement>("h2#the-campaign")
+  if (campHead) {
+    let n = campHead.nextElementSibling
+    while (n && n.tagName !== "H2") {
+      n.classList.add("thl-journey-data")
+      if (n.tagName === "TABLE") take(n as HTMLTableElement, true)
+      n = n.nextElementSibling
+    }
+    campHead.classList.add("thl-journey-data")
+  }
+  if (!items.length) return
+  items.sort((a, b) => a.year - b.year)
+  const eras = (host.dataset.eras ?? "")
+    .split(";")
+    .map((s) => s.split("|"))
+    .filter((a) => a.length === 3)
+    .map(([name, from, to]) => ({ name: name.trim(), from: Number(from), to: Number(to) }))
+  const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]!)
+
+  host.innerHTML = ""
+  const wrap = document.createElement("div")
+  wrap.className = "thl-tline"
+  const track = document.createElement("div")
+  track.className = "thl-tline-track"
+  track.style.setProperty("--n", String(items.length))
+  // Era bands across the top.
+  let col = 1
+  while (col <= items.length) {
+    const y = items[col - 1].year
+    const era = eras.find((e) => y >= e.from && y <= e.to)
+    let span = 1
+    while (col + span <= items.length && eras.find((e) => items[col + span - 1].year >= e.from && items[col + span - 1].year <= e.to) === era) span++
+    const band = document.createElement("div")
+    band.className = "thl-tline-era" + (era ? "" : " none")
+    band.style.gridColumn = `${col} / span ${span}`
+    band.textContent = era?.name ?? ""
+    track.appendChild(band)
+    col += span
+  }
+  let nowEl: HTMLElement | null = null
+  items.forEach((it, i) => {
+    const up = i % 2 === 0
+    const card = document.createElement("div")
+    card.className = `thl-tline-card ${up ? "up" : "down"}${it.camp ? " camp" : ""}${it.now ? " now" : ""}`
+    card.style.gridColumn = `${i + 1} / span ${i + 1 < items.length ? 2 : 1}`
+    card.innerHTML = `<span class="thl-tline-date">${esc(it.date)}</span>${it.camp ? `<span class="thl-tline-tag">The party</span>` : ""}<div>${it.html}</div>`
+    const dot = document.createElement("div")
+    dot.className = `thl-tline-dot${it.camp ? " camp" : ""}${it.now ? " now" : ""}`
+    dot.style.gridColumn = String(i + 1)
+    track.append(card, dot)
+    if (it.now) nowEl = dot
+  })
+  const axis = document.createElement("div")
+  axis.className = "thl-tline-axis"
+  track.appendChild(axis)
+  wrap.appendChild(track)
+  const bar = document.createElement("div")
+  bar.className = "thl-tline-bar"
+  bar.innerHTML = `<button type="button" class="thl-btn" data-go="start">⇤ The beginning</button><button type="button" class="thl-btn" data-go="now">Now ⇥</button><button type="button" class="thl-btn" data-go="table">Show the table</button>`
+  host.append(wrap, bar)
+
+  const goTo = (x: number) => wrap.scrollTo({ left: x, behavior: "smooth" })
+  const goNow = () => goTo((nowEl ?? track.lastElementChild as HTMLElement).offsetLeft - wrap.clientWidth / 2)
+  const onBar = (e: MouseEvent) => {
+    const go = (e.target as HTMLElement).closest<HTMLElement>("[data-go]")?.dataset.go
+    if (go === "start") goTo(0)
+    if (go === "now") goNow()
+    if (go === "table") {
+      const shown = article.classList.toggle("thl-journey-show-data")
+      ;(e.target as HTMLElement).textContent = shown ? "Hide the table" : "Show the table"
+    }
+  }
+  bar.addEventListener("click", onBar)
+  // Drag to scroll; turn a vertical wheel into a sideways scroll.
+  let drag: { x: number; left: number } | null = null
+  const down = (e: PointerEvent) => {
+    if ((e.target as HTMLElement).closest("a") || e.button !== 0) return
+    drag = { x: e.clientX, left: wrap.scrollLeft }
+    wrap.classList.add("grabbing")
+  }
+  const move = (e: PointerEvent) => {
+    if (drag) wrap.scrollLeft = drag.left - (e.clientX - drag.x)
+  }
+  const up = () => ((drag = null), wrap.classList.remove("grabbing"))
+  const wheel = (e: WheelEvent) => {
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return
+    const max = wrap.scrollWidth - wrap.clientWidth
+    if ((e.deltaY < 0 && wrap.scrollLeft <= 0) || (e.deltaY > 0 && wrap.scrollLeft >= max)) return
+    e.preventDefault()
+    wrap.scrollLeft += e.deltaY
+  }
+  wrap.addEventListener("pointerdown", down)
+  window.addEventListener("pointermove", move)
+  window.addEventListener("pointerup", up)
+  wrap.addEventListener("wheel", wheel, { passive: false })
+  window.addCleanup(() => {
+    bar.removeEventListener("click", onBar)
+    wrap.removeEventListener("pointerdown", down)
+    window.removeEventListener("pointermove", move)
+    window.removeEventListener("pointerup", up)
+    wrap.removeEventListener("wheel", wheel)
+  })
+  requestAnimationFrame(() => (wrap.scrollLeft = (nowEl ?? (track.lastElementChild as HTMLElement)).offsetLeft - wrap.clientWidth / 2))
 })

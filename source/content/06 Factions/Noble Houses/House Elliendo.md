@@ -42,5 +42,7 @@ One of the most influential noble families in modern [[Cheliax]], seated in the 
 
 Its best-known member is Paralictor [[Ivo Elliendo]], whom the queen raised to lead the [[Order of the Scourge]] in 4726. His rise has lifted the whole family. His grudge against [[Toulon Vidoc]] began when Vidoc exposed a scandal in the house, and in Egorian it is said the Elliendos have not forgotten it.
 
+*See the [[Family Trees#House Elliendo|family tree]].*
+
 ---
 *Adapted for this campaign from [PathfinderWiki: House Elliendo](https://pathfinderwiki.com/wiki/House_Elliendo). Where they differ, this codex is canon for The Higher Law.*

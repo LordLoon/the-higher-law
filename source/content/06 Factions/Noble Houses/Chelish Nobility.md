@@ -26,6 +26,8 @@ description: "House Thrune sits above everyone."
 
 [[House Thrune]] sits above everyone. Below it, the nobility is arranged in **nine ranks modeled on the nine layers of Hell**, in three broad tiers of dukes, counts and barons. At the top are the archdukes, fixed at one per archduchy, a hereditary title that has barely changed hands since the [[Chelaxian Civil War|civil war]].
 
+The known lines of the great houses are drawn in the [[Family Trees]].
+
 Some houses are ancient; others are commoners raised after the civil war as payment for loyalty. Most of the old houses survived the war, and those that sided with the diabolists early took the greatest prestige and wealth. Whatever can be said of their morals, the new nobility governs better than the old did. Most nobles keep their own pacts with devils.
 
 The few who object to diabolism keep very quiet, since any hint of rebellion brings the [[Order of the Rack]] to murder the bloodline and erase it from the written histories. New editions of history are issued every three months; the Rack makes sure libraries and universities hold the current one and burns the old ones in [[Clarity Pyre|clarity pyres]].

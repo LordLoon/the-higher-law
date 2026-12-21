@@ -15,8 +15,8 @@ first_seen: ""
 image: "assets/art/naamah-tallow.webp"
 tags: []
 hidden: false
-publish: false
-draft: true
+publish: true
+draft: false
 player_approved: false
 description: "Companion of Na'amah Tallow."
 ---
@@ -28,13 +28,12 @@ description: "Companion of Na'amah Tallow."
 > |---|---|
 > | **Type** | character |
 > | **Connections** | [[Na'amah Tallow]] |
-> | **Player approved** | false |
 
 Companion of [[Na'amah Tallow]].
 
 ## Public bio
 
-*Awaiting the player's approval.*
+*Bio to come.*
 
 ## Known deeds
 

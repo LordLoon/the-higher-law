@@ -15,10 +15,10 @@ first_seen: ""
 image: "assets/art/astoria-degurachaff.webp"
 tags: []
 hidden: false
-publish: false
-draft: true
+publish: true
+draft: false
 player_approved: false
-description: "Awaiting the player's approval."
+description: "A Lamplighter of the Kantaria outpost."
 ---
 
 > [!infobox] Astoria Degurachaff
@@ -27,11 +27,10 @@ description: "Awaiting the player's approval."
 > | | |
 > |---|---|
 > | **Type** | character |
-> | **Player approved** | false |
 
 ## Public bio
 
-*Awaiting the player's approval. Ancestry and class are still open.*
+*Bio to come.*
 
 ## Known deeds
 

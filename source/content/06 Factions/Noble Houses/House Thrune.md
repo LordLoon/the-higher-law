@@ -86,5 +86,7 @@ A high admiral of the [[Chelaxian Navy]], based in [[Westcrown]] as of 4708 AR. 
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Astran_Thrune)*
 
+*See the [[Family Trees#House Thrune|family tree]].*
+
 ---
 *Adapted for this campaign from [PathfinderWiki: House Thrune](https://pathfinderwiki.com/wiki/House_Thrune). Where they differ, this codex is canon for The Higher Law.*

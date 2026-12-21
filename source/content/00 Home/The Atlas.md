@@ -89,3 +89,17 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Chitterwood | 4380 | 1950 | place | [[Chitterwood]] |  |
 | Breachill | 4800 | 1450 | place | [[Breachill]] |  |
 | Conerica Straits | 4750 | 800 | place | [[Conerica Straits]] |  |
+
+## War front
+
+The war layer, drawn over the map. Players can switch it on and off with the ⚔ button. To hide the whole layer by default, add `data-war="off"` to the map line at the top of this page.
+
+One row per front, battle or blockade. *Points* are `x,y` pairs separated by spaces: one pair for a marker, two or more for a line (use the ⌖ button to read them). *Show* is `yes` or `no`, so a row can be written ahead of time and switched on when it happens. *Type* is one of: front, blockade, advance (a line ending in an arrow), battle, siege, burned or freed.
+
+| Name | Type | Points | Date | Show | Page | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| The Aspodean Wall | front | 4470,2595 4500,2662 4560,2722 4637,2778 | Since 4725 AR | yes | [[Aspodean Wall]] | Cheliax's wall along the Andoren border. The two armies face each other across it, and neither has yet thrown its full weight. |
+| Breachill | battle | 4800,1450 | 4725 AR | yes | [[Hellfire Crisis]] | Where the war began. |
+| Augustana | siege | 4800,2830 | Lamashan 4725 AR | yes | [[Hellfire Crisis]] | Shelled by the Chelish navy. The city held. |
+| Blockade of the Arch | blockade | 1180,3595 1215,3660 1255,3735 | Since Kuthona 4725 AR | yes | [[Arch of Aroden]] | The Chelish navy holds the strait under the *Impervious*, and nothing passes without the crown's leave. |
+| Free Isger | freed | 4480,1700 | 4726 AR | yes | [[Isger]] | Isger declares its independence after Hedvend VI is assassinated. |

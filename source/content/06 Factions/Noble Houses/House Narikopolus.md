@@ -48,5 +48,7 @@ It was a Narikopolus patriarch, heirless and away, whose absence let [[Iomedae]]
 
 The family is now in [[Egorian]] for the war. Its [[Narikopolus Manor|manor]] is shuttered except for the steward's wing. It has hired the [[Graylance Company]] to hold the Sedna road while the regulars are away. Who governs Kantaria in the family's name is not publicly known.
 
+*See the [[Family Trees#House Narikopolus|family tree]].*
+
 ---
 *Adapted for this campaign from [PathfinderWiki: House Narikopolus](https://pathfinderwiki.com/wiki/House_Narikopolus). Where they differ, this codex is canon for The Higher Law.*

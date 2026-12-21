@@ -46,5 +46,7 @@ The family made its fortune a thousand years ago dealing in arms, and it still s
 
 In 4709 AR its patriarch, Einmarch Henderthane, was killed. In the scandal that followed, which Chelaxians still call the Henderthane affair, the crown sentenced his entire immediate family to death. The house survived through its other branches.
 
+*See the [[Family Trees#House Henderthane|family tree]].*
+
 ---
 *Adapted for this campaign from [PathfinderWiki: House Henderthane](https://pathfinderwiki.com/wiki/House_Henderthane). Where they differ, this codex is canon for The Higher Law.*

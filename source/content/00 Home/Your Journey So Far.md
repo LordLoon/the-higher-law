@@ -31,3 +31,11 @@ One row per event, oldest first. *Who* is a character's name, or *Party* for eve
 | 4700 AR | Na'amah is born in Kintargo | Kintargo | Na'amah | [[Kintargo]] |
 | About 4704 AR | Astoria is born in a small town of the Hellcoast hills | Hellcoast hills | Astoria | [[Archduchy of Hellcoast]] |
 | Early Lamashan 4726 AR | The party is formed at the Lamplighters' Kantaria outpost | Kantaria | Party | [[Kantaria Outpost]], [[The Lamplighter's Purpose]] |
+
+## Sessions
+
+One row per session. *Places* are names from the table above, separated by commas. Clicking a place on the map lists every session held there.
+
+| Session | Places |
+| --- | --- |
+| [[Session 0]] | Kantaria |

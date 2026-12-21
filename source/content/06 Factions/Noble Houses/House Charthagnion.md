@@ -54,5 +54,7 @@ Its best-known member is Lord-Admiral [[House Charthagnion#Isair Charthagnion|Is
 
 Lord-Admiral of [[House Charthagnion]], the house that rules the [[Archduchy of Longmarch]].
 
+*See the [[Family Trees#House Charthagnion|family tree]].*
+
 ---
 *Adapted for this campaign from [PathfinderWiki: House Charthagnion](https://pathfinderwiki.com/wiki/House_Charthagnion). Where they differ, this codex is canon for The Higher Law.*

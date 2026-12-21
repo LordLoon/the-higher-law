@@ -15,10 +15,10 @@ first_seen: ""
 image: "assets/art/naamah-tallow.webp"
 tags: []
 hidden: false
-publish: false
-draft: true
+publish: true
+draft: false
 player_approved: false
-description: "Awaiting the player's approval."
+description: "A Lamplighter of the Kantaria outpost."
 ---
 
 > [!infobox] Na'amah Tallow
@@ -28,11 +28,10 @@ description: "Awaiting the player's approval."
 > |---|---|
 > | **Type** | character |
 > | **Connections** | [[Smirr]] |
-> | **Player approved** | false |
 
 ## Public bio
 
-*Awaiting the player's approval.*
+*Bio to come.*
 
 ## Known deeds
 
