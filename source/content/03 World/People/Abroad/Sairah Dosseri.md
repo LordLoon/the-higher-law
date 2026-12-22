@@ -37,6 +37,8 @@ description: "An old lizardfolk rebel blessed by Milani, who spoke for the poor 
 
 An old, white-scaled lizardfolk woman and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Worldwound|Worldwound Crisis]]. She was blessed by [[Milani]], the Everbloom, and her golden rose drew sickness and curses out of those she healed.
 
-In her youth she was a rebel. She organized uprisings in Jarbati and riots against its elite, and she never stopped being one. On the council she spoke for the poor of Pauper's Burrow, who called her their queen.
+In her youth she was a rebel. She organized uprisings in Jarbati and riots against its elite, and she never stopped being one. On the council she spoke for the poor of Pauper's Burrow, who called her their queen. Her most famous uprising was the Night of Broken Casks: the Pauper's Burrow rose against the West End merchants who were hoarding water, broke into their warehouses and cellars, and smashed every cask.
 
 She was already old when the siege ended, and is long dead. The poor of Jarbati still leave roses at her shrine.
+
+It is rumored that she and [[Penthos Irodine]] were lovers. Neither ever said so, and if it was true, it was never made public.
