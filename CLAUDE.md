@@ -1,0 +1,84 @@
+# The Higher Law: notes for Claude
+
+A Pathfinder 2e campaign wiki (Cheliax, the Hellfire Crisis era, ~4726 AR). The content is an Obsidian vault, published with Quartz v4.4.
+
+**Keep this file current.** When you learn something a later session would need (a quirk, a convention, a decision the GM made), add it here in the same commit as the work.
+
+## Deploy and workflow
+
+- The repo is public. The players only use the website, never the repo.
+- Commit and push straight to `main`. GitHub Actions (`.github/workflows/ci.yaml`) builds and deploys to GitHub Pages in about a minute.
+- Watch a deploy: `gh run watch $(gh run list -L1 --json databaseId -q '.[0].databaseId') --exit-status`
+- There are no local `node_modules`, so a local Quartz build doesn't work. Instead:
+  - Syntax-check a script with `npx -y esbuild@0.24 <file.ts> --loader:.ts=ts --outfile=<scratch>/x.js`
+  - Let CI do the real build, then check the live site, e.g. with Playwright headless screenshots run through `uv run --with playwright`. Chromium may need `libnspr4`, `libnss3` and `libasound2t64` extracted without sudo (`apt-get download` + `dpkg-deb -x`) and pointed at with `LD_LIBRARY_PATH`.
+- To find broken links after a big change, crawl the live site from the home page and follow every internal `href`/`src`.
+- When you finish a piece of work, tell the GM the live URL of the page to check.
+
+## GM secrets: what players must never see
+
+- Pages with `draft: true` are never built (the `RemoveDrafts` filter). GM-only notes live in drafts: `Misc/TODO.md`, `Misc/GM - Events to Come.md`, `Misc/Draft Pages.md`, and others.
+- `source/content/private/` is gitignored, for secrets that shouldn't even be in the repo.
+- Player character backstories hold private secrets. Wyatt's, for example, covers his scars, his devotion to Arazni, and his suspicion of his imp. Put only public-safe facts on published pages.
+- Future war events go in `GM - Events to Come.md` as ready-to-paste rows, never on the Atlas. Players can show the Atlas's data tables.
+- Tags come from frontmatter. Only add a `status/dead` tag when the page already shows that status publicly.
+
+## Content layout (`source/content/`)
+
+```
+00 Home         Atlas, The Web, Your Journey So Far, Gallery, All Pages, home index
+01 Campaign     Player Introduction, Calendar, Sandbox and Tone, Party/, Sessions/
+02 Lamplighters The guild (the party's employer): Code, Chapters, Founders, Kantaria Outpost
+03 World        People/ Places/ Factions/ Religion/ History/ Rumors/
+04 Lore         Artifacts/ Bestiary/ Quotes/ "Letters and Missives"/ (shown as "Letters & Missives")
+Misc            GM-only drafts, plus Home Designs and Homepage Quotes
+assets/         art/ maps/ paizo/ portraits/ (256px head crops for family trees)
+templates/      Obsidian templates, with tag lines filled in
+```
+
+- Folders are numbered so the explorer sorts them; each folder's `index.md` title is what's displayed.
+- Page URLs are slugs: spaces become `-`, and `&` becomes `-and-`, so avoid `&` in folder names.
+- Some code checks exact slugs: `00-Home/The-Atlas`, `00-Home/The-Web`, `00-Home/Your-Journey-So-Far`, `00-Home/All-Pages`, `03-World/History/Timeline`, `*-Family-Tree`. If you move one of these pages, update `custom.scss`, `homehero.inline.ts`, `AllPages.tsx` and `HomeHero.tsx`.
+
+## Page conventions
+
+- Frontmatter includes `type`, `region`, `location`, `factions`, `connections`, `status`, `knowledge` (common/regional/rumor/lamplighter), `canon`, `publish`, `draft`, `description` and `tags`.
+- An `> [!infobox] Title` callout holds a table, and `> [!stub] Stub` marks an unfinished page.
+- **Tags** use these prefixes, and The Web groups its tag filters by them:
+  - `type/` (person, place, faction, deity, event, concept, rumor, artifact, creature, party, quote, session)
+  - `region/` (cheliax, menador, kantaria, heartlands, longmarch, isger, ...)
+  - `faction/` (noble-house, hellknights, company, nation, church)
+  - `status/` (dead, destroyed, missing)
+  - plain topic tags (stub, family-tree, warshards, in-character)
+- Wikilinks resolve by shortest path (`markdownLinkResolution: "shortest"`). If two files share a name, such as an image in both `assets/art/` and `assets/portraits/`, embed the full path (`![[assets/art/x.webp]]`).
+- In raw HTML in a page, write links from the vault root (`./03-World/...`, `../assets/...`); Quartz rewrites them.
+- Inside a table, escape the pipe in a wikilink: `[[Page\|text]]`.
+- The writing is plain and direct: no em-dashes, no filler. Canon facts come from PathfinderWiki, and invented facts are allowed for the table, but say which is which in commits and when reporting to the GM.
+- PathfinderWiki lookups: `https://pathfinderwiki.com/w/api.php?action=parse&page=X&prop=wikitext&format=json&formatversion=2&redirects=1`
+
+## Interactive features
+
+All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `nav` listener each, cleaned up with `window.addCleanup`), styled in `source/quartz/styles/custom.scss`.
+
+- **Journey map / Atlas** read tables on their own pages:
+  - Places, a `## Sessions` table (Session | Places, comma-separated), and a `## War front` table (Name | Type | Points | Date | Show | Page | Note).
+  - The war layer can be switched off with `data-war="off"` or the Show column.
+- **Timeline** (`[data-timeline]` on `03-World/History/Timeline`): reads the first table after the host plus the table under `## The campaign`. A **bold** date marks "now". Eras come from `data-eras="Name|from|to;..."`. The page opens full-window.
+- **Family trees** (`03-World/Factions/Noble Houses/* Family Tree.md`): each tree is one `> [!family]` callout holding a nested list. The page opens full-window, and the tree can be zoomed, panned, folded, and traced (click a person to light their line).
+  - Each item: `- ![[assets/portraits/x.webp]] [[Name]] *role text*`, or `**Name**`, or `**UNKNOWN** *role*` for a gap in the record.
+  - Put `† ` at the start of an item to mark the person dead: a skull over the portrait.
+  - End an item with `⚭ Spouse Name` (the name exactly as it shows on the spouse's card) to draw a dotted gold marriage line. Their children, listed under either spouse, sit centred under the couple and drop from the middle of the line.
+- **The Web** (`web.inline.ts`): a graph of every page, with nested folder filters (all open by default), coloured by subfolder by default, with tag chips grouped by prefix.
+
+### Quartz quirks to remember
+
+- Tables are wrapped in `div.table-container`, so use `querySelector("table")`, not a sibling check.
+- Callouts have `overflow: hidden`, and Quartz caps many elements at a `max-width` of 1500px. Full-window views need `max-width: none !important` and need to measure the window edges (see `bleed()`).
+- `position: fixed` doesn't work for full-window views here. Hide the sidebars and stretch the element instead.
+- Class names can collide: an old `.thl-timeline` style is limited to `:not([data-timeline])`. Check for existing rules before you reuse a class name.
+
+## Open threads
+
+- `Misc/TODO.md` holds a family tree review checklist and the UNKNOWN cards waiting to be filled in.
+- The Character approvals section of the TODO is out of date.
+- Galt's neutrality in the war is invented, not canon.
