@@ -89,7 +89,7 @@ Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the
 
 ## Decisions from the build spec (Part 1)
 
-- [ ] **Jarbati (item 6):** should the site get a Jarbati history page, and how much do people in 4726 remember of the Halfmortals? `[[Jarbati]]` is a one-line stub until you decide.
+- [ ] **Jarbati (item 6):** GM will send a full write-up of the Jarbati campaign (broad strokes are in `private/GM - World Bible.md`). Then build pages for [[Jarbati]] and the Worldwound Crisis as this campaign played it. Also: should the site get a Jarbati history page, and how much do people in 4726 remember of the Halfmortals? `[[Jarbati]]` is a one-line stub until you decide.
 - [ ] **Portraits (item 7):** set the four portraits in your Drive folder back to Restricted, then save copies into the vault's `assets` folder.
 - [ ] **Fourth character:** still open.
 - [ ] **Astoria Degurachaff:** ancestry and class still open.
