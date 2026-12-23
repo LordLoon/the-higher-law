@@ -27,7 +27,6 @@ description: "Three towers on the approaches to Kantaria."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Watchtowers |

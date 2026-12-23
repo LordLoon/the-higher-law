@@ -28,10 +28,9 @@ description: "A town inland in the Whisperwood, home to the Lamplighters' Senara
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Whisperwood]] |
 > | **Knowledge** | regional |
 > | **Place type** | Town |
-> | **Factions present** | [[Senara Outpost]] |
+> | **Major factions** | [[Senara Outpost]] |
 
 A town inland in the [[Whisperwood]], home to the Lamplighters' [[Senara Outpost]].

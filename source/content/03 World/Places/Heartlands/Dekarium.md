@@ -27,7 +27,6 @@ description: "A fishing town on Lake Sorrow at the Barrowood's eastern edge."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Lake Sorrow]] |
 > | **Knowledge** | regional |
 > | **Place type** | Fishing town |

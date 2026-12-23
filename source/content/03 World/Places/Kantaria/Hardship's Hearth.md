@@ -17,8 +17,8 @@ tags: ["type/place", "region/menador", "region/kantaria"]
 hidden: false
 publish: true
 draft: false
-place_type: "Muster yard (former slave pen)"
-description: "Once called the Pen, this was the slave pen where mountain captives were sold."
+place_type: "Bounty hunters' common house (former slave market)"
+description: "Once Kantaria's slave market, now a common house for bounty hunters."
 ---
 
 > [!infobox] Hardship's Hearth
@@ -27,11 +27,11 @@ description: "Once called the Pen, this was the slave pen where mountain captive
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
-> | **Place type** | Muster yard (former slave pen) |
+> | **Place type** | Bounty hunters' common house (former slave market) |
 
-Once called the Pen, this was the slave pen where mountain captives were sold. The [[Glorious Reclamation]] renamed it Hardship's Hearth. Now it is the [[Emancipation Edict|Edict]] muster yard, where freedmen register for conscription under a whitewash that doesn't quite hide the painted lot numbers on the walls.
+Once called the Pen, this was Kantaria's slave market, where captives from the mountains were sold. The [[Glorious Reclamation]] renamed it Hardship's Hearth.
 
-The auction board from the Pen now hangs in the [[Kantaria Outpost]].
+Since the [[Emancipation Edict]] it has been a common house for bounty hunters. They go north into the mountains after runaway "conscripts" and bring them back south, and then east to the war.
+

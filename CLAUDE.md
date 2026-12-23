@@ -20,6 +20,7 @@ A Pathfinder 2e campaign wiki (Cheliax, the Hellfire Crisis era, ~4726 AR). The 
 - `source/content/private/GM - World Bible.md` (gitignored, local only) holds the GM's own vision: themes, tone, voice, what is canon, what is secret, and audit answers. Read it before writing or rewriting any page. Where a page disagrees with it, the bible wins.
 - The GM wrote the build spec the wiki grew from, but much of the wording and many details were filled in by AI. The GM is auditing every page against the bible. Flag invented details as invented; don't add new ones without saying so.
 - Keep pages short: one or two paragraphs for most people and places.
+- Place infoboxes: Type, Location (one linked place; no separate Region row), **Major factions**, Knowledge, Place type, Population, Ruler, **Minor factions** (only those not in Major). A building's Location is its town. Frontmatter keys stay `factions` (major) and `factions_present` (minor).
 - Art captions for in-world paintings use `<em>Title</em>, by <a href="./...">Painter</a>.` (see Jarbati and Matej Bednar).
 
 ## GM secrets: what players must never see

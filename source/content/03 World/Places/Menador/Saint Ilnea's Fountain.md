@@ -27,7 +27,6 @@ description: "An Iomedaean holy site in a rock-ringed vale in the Menador Mounta
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Menador Mountains]] |
 > | **Knowledge** | regional |
 > | **Place type** | Holy site |

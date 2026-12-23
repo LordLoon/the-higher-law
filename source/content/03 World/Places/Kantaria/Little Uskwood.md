@@ -27,7 +27,6 @@ description: "A quarter of Kantaria where Nidalese shadow-masters stable their c
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Quarter |

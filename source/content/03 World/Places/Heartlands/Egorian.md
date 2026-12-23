@@ -30,12 +30,11 @@ description: "The capital of Cheliax, on the southeastern shore of Lake Sorrow, 
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Lake Sorrow]] |
 > | **Knowledge** | regional |
 > | **Place type** | Capital city |
 > | **Ruler** | [[House Thrune]] |
-> | **Factions present** | [[House Thrune]], [[Mother Chapter]], [[Order of the Scourge]], [[House Narikopolus]] |
+> | **Major factions** | [[House Thrune]], [[Mother Chapter]], [[Order of the Scourge]], [[House Narikopolus]] |
 
 The capital of [[Cheliax]], on the southeastern shore of [[Lake Sorrow]], called the City of Thorns.
 

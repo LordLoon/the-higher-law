@@ -27,7 +27,6 @@ description: "The town's archive and history hall, kept by the archivist Silvio 
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Connections** | [[Silvio Arcan]] |
 > | **Knowledge** | regional |

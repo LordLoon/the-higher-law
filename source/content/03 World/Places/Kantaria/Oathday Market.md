@@ -27,7 +27,6 @@ description: "Kantaria's weekly market, held on Oathday."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Market |

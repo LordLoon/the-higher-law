@@ -27,7 +27,6 @@ description: "A ruined Hellknight citadel on the north shore of Lake Sorrow, nea
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Lake Sorrow]] |
 > | **Status** | destroyed |
 > | **Knowledge** | rumor |

@@ -27,7 +27,6 @@ description: "The great museum of Egorian."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Egorian]] |
 > | **Knowledge** | regional |
 > | **Place type** | Museum |

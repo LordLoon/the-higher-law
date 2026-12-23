@@ -27,12 +27,11 @@ description: "Kantaria's inn, kept by Loredana."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Connections** | [[Loredana]] |
 > | **Knowledge** | regional |
 > | **Place type** | Inn |
 
-[[Kantaria]]'s inn, kept by [[Loredana]]. Its sign used to read *A Year and a Day*, for [[Iomedae]]'s reign, until the Narikopolus steward made her paint out the first words. The old letters show through when it rains.
+[[Kantaria]]'s inn, kept by [[Loredana]]. Its sign used to read *A Year and a Day*, for [[Iomedae]]'s reign, until the Narikopolus steward, [[Benedetto Corvi]], made her paint out the first words. The old letters show through when it rains.
 
 Most Lamplighters in town drink here.

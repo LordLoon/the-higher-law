@@ -6,7 +6,7 @@ titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: []
-connections: []
+connections: ["[[Benedetto Corvi]]"]
 status: ""
 knowledge: "regional"
 canon: "table"
@@ -28,10 +28,9 @@ description: "The seat of House Narikopolus."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Noble manor |
-> | **Factions present** | [[House Narikopolus]] |
+> | **Major factions** | [[House Narikopolus]] |
 
-The seat of [[House Narikopolus]]. It is shuttered while the family is in [[Egorian]] for the war, except for the steward's wing, where one lamp burns all night.
+The seat of [[House Narikopolus]]. The family heads are in [[Egorian]] for the war. The steward, [[Benedetto Corvi]], runs the manor in their absence, and from here leads Kantaria's governing council.

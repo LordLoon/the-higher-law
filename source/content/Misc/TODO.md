@@ -135,7 +135,7 @@ These pages are thin because the codex is the only source. Send notes and Claude
 - [ ] **[[Guy Beaumont]] and the [[Mother Chapter]]:** any detail on the chapterhouse, its people or its politics.
 - [ ] **[[Vesper Voidwhisper]]:** the name of her knightly order, and where it is.
 - [ ] **[[Charles Logshure]] and [[Tim and Arnie]]:** anything more members would know.
-- [ ] **[[Kantaria]]:** the levy-master ([[Mirela Dask]]'s brother); the Narikopolus steward; the town crier.
+- [ ] **[[Kantaria]]:** the levy-master ([[Mirela Dask]]'s brother); the Narikopolus steward (done: [[Benedetto Corvi]]); the town crier.
 - [ ] **Kantaria groups:** the leader of the [[Graylance Company]]; who runs the [[Labor Guild]].
 - [ ] **[[Hollis Company]]:** the other three members.
 - [ ] **[[Fenwick's Four]]:** names, if they matter.

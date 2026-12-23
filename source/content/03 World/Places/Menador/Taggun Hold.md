@@ -31,13 +31,12 @@ description: "A dwarven silver-mining town high in the Menador Mountains near th
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Menador Mountains]] |
 > | **Knowledge** | regional |
 > | **Place type** | Dwarven mining town |
 > | **Population** | About 6,780 |
 > | **Ruler** | [[Indra Taggun]] |
-> | **Factions present** | [[Taggun Hold Mining Families]] |
+> | **Major factions** | [[Taggun Hold Mining Families]] |
 > | **Travel from Kantaria** | Down the Saint Ilnea road to Kantaria |
 
 A dwarven silver-mining town high in the [[Menador Mountains]] near the border with [[Nidal]]. It is larger than [[Kantaria]], the capital it sends its silver to.

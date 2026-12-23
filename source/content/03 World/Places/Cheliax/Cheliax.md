@@ -34,7 +34,7 @@ description: "Cheliax is still the most powerful nation in southwestern Avistan,
 > | **Knowledge** | common |
 > | **Place type** | Empire |
 > | **Ruler** | [[Abrogail Thrune II]] |
-> | **Factions present** | [[House Thrune]], [[Church of Asmodeus]], [[Hellknights]] |
+> | **Major factions** | [[House Thrune]], [[Church of Asmodeus]], [[Hellknights]] |
 
 > Order makes society strong.
 

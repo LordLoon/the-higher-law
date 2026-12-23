@@ -27,7 +27,6 @@ description: "The narrow two-room stone house where Iomedae lived for her year a
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Connections** | [[Anselm Coile]] |
 > | **Knowledge** | regional |

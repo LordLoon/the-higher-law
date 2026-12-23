@@ -27,7 +27,6 @@ description: "Just west of Egorian, the rebuilt Citadel Demain has been the head
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Order of the Scourge]] |
 > | **Knowledge** | regional |

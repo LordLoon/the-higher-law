@@ -29,7 +29,6 @@ description: "A town on the Fields of Chelam near the western edge of the Whispe
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Fields of Chelam]] |
 > | **Knowledge** | regional |
 > | **Place type** | Town, seat of an archbarony |

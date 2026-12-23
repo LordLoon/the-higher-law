@@ -28,7 +28,6 @@ description: "The stronghold of the Order of the Gate, on the slopes of Mount Ny
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Menador Mountains]] |
 > | **Factions** | [[Order of the Gate]] |
 > | **Knowledge** | regional |

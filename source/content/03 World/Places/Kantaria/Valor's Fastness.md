@@ -28,11 +28,10 @@ description: "The town's fortress."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
+> | **Major factions** | Chelish garrison |
 > | **Knowledge** | regional |
 > | **Place type** | Fortress |
-> | **Factions present** | Chelish garrison |
 
 The town's fortress. The [[Glorious Reclamation]] held it, and Thrune's agents stormed it. It is now the garrison's headquarters.
 

@@ -28,7 +28,6 @@ description: "Headquarters of the Order of the Chain, near Corentyn, on a spit o
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Longmarch |
 > | **Location** | [[Corentyn]] |
 > | **Factions** | [[Order of the Chain]] |
 > | **Knowledge** | common |

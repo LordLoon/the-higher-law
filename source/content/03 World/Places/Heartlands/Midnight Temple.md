@@ -28,10 +28,9 @@ description: "The great temple of Asmodeus in Egorian, headquarters of the Churc
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Egorian]] |
 > | **Knowledge** | regional |
 > | **Place type** | Temple of Asmodeus |
-> | **Factions present** | [[Church of Asmodeus]] |
+> | **Major factions** | [[Church of Asmodeus]] |
 
 The great temple of [[Asmodeus]] in [[Egorian]], headquarters of the [[Church of Asmodeus]], nominally run by [[Aspexia Rugatonn]].

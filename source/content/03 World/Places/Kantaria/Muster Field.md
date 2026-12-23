@@ -27,7 +27,6 @@ description: "The camp on the east bank of the Sedna River that holds Kantaria's
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Military camp |

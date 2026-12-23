@@ -28,11 +28,11 @@ description: "The river harbor on the Sedna River."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | River harbor |
-> | **Factions present** | [[Labor Guild]], [[The Lamplighters]] |
+> | **Major factions** | [[Labor Guild]] |
+> | **Minor factions** | [[The Lamplighters]] |
 
 The river harbor on the [[Sedna River]]. Barroak rafts are lashed six deep along the bank, cut for the navy's blockade fleet and waiting for high water to float down to [[Lake Sorrow]]. Loggers drink here.
 

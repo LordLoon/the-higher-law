@@ -30,12 +30,12 @@ travel: ""
 > |---|---|
 > | **Type** | |
 > | **Status** | |
-> | **Region** | |
 > | **Location** | |
 > | **Place type** | |
 > | **Population** | |
 > | **Ruler** | |
-> | **Factions present** | |
+> | **Major factions** | |
+> | **Minor factions** | |
 > | **Notable places** | |
 > | **Travel** | |
 What it is and where.

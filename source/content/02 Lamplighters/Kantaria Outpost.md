@@ -1,12 +1,12 @@
 ---
 title: "Kantaria Outpost"
-aliases: ["the weigh-house"]
+aliases: []
 type: "place"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: ["[[The Lamplighters]]", "[[Labor Guild]]"]
-connections: ["[[Mags Tellerin]]", "[[Danilo Ferrante]]"]
+connections: ["[[Otho Ashgrade]]", "[[Danilo Ferrante]]"]
 status: ""
 knowledge: "regional"
 canon: "table"
@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 place_type: "Guild outpost"
-description: "Not a full chapter: a rented building, one clerk and a board."
+description: "Not a chapter: a rented storeroom in a dockside warehouse, a dwarven wizard and a kid."
 ---
 
 > [!infobox] Kantaria Outpost
@@ -27,35 +27,20 @@ description: "Not a full chapter: a rented building, one clerk and a board."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[The Lamplighters]], [[Labor Guild]] |
-> | **Connections** | [[Mags Tellerin]], [[Danilo Ferrante]] |
+> | **Connections** | [[Otho Ashgrade]], [[Danilo Ferrante]] |
 > | **Knowledge** | regional |
 > | **Place type** | Guild outpost |
 
-Not a full chapter: a rented building, one clerk and a board. This is the party's home.
+Not a chapter. A rented storeroom in a working warehouse on the [[Kantaria Docks|docks]], and the party's home.
 
-The building is the old weigh-house on the [[Kantaria Docks|docks]], rented from the [[Labor Guild]] through its factor, [[Danilo Ferrante]]. One long ground-floor room still has the ore scale bolted to the floor; the clerk weighs bounty proof on it, goblin ears and wolf pelts, and pays by weight where a contract allows. Upstairs are three cots, a strongbox and a window over the river. The lantern hangs from the old loading crane outside and is lit every night.
+The room is rented from the [[Labor Guild]] through its factor, [[Danilo Ferrante]]. A lantern nailed to the outside of the warehouse is lit every night to show the way in. Inside, you walk past the dockhands to an office door with a sheet of parchment on it: *Lamplighters, Kantaria Outpost.* A candle burns on the floor outside.
 
-## The board
-
-The board is the auction board from the Pen, now [[Hardship's Hearth]], bought cheap and planed down. When the rain soaks it, the old lot numbers rise back through the grain. Contracts are pinned with horseshoe nails:
-
-- a **red nail** means the clerk has checked the client;
-- a **black nail** means she hasn't.
-
-
-## House rules
-
-- The clerk reads every contract aloud before anyone signs, and answers questions honestly, but only what she is asked.
-- The guild takes a tenth up front.
-- Bounty proof goes on the scale.
-- Some jobs pay half on signing, and some clients lie.
+The room is still half a storeroom. Barrels of fermenting fish stand behind the desk. There are a few stools and a rickety table, and contracts are pinned to the wooden wall, which is stained with fish.
 
 ## People
 
-- [[Mags Tellerin]], the clerk.
-- who holds the charter.
+- [[Otho Ashgrade]], the dwarven wizard who leads the outpost. He hands out the work, and sometimes takes a job himself.
+- The clerk, a local kid who runs errands: checking with clients and confirming that jobs are done.
 - [[Danilo Ferrante]], the landlord.
-- Other Lamplighters in town: the [[Sedna Pikes]], the [[Hollis Company]], [[Tamsin]] and [[Vey]]. [[Fenwick's Four]] have not reported back.

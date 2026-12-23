@@ -33,4 +33,4 @@ description: "Innkeeper of The Day."
 > | **Knowledge** | regional |
 > | **Profession** | Innkeeper |
 
-Innkeeper of [[The Day]]. The Narikopolus steward made her paint out the first words of her sign, *A Year and a Day*.
+Innkeeper of [[The Day]]. The Narikopolus steward, [[Benedetto Corvi]], made her paint out the first words of her sign, *A Year and a Day*.

@@ -50,5 +50,9 @@ The Rack occupied the Isgeri town of [[Breachill]] in 4725 and executed General 
 
 Thrune has not yet responded to the Rack's loyalty.
 
+## Clan Ashgrade
+
+The dwarves of [[Clan Ashgrade]] give their sons to the Rack. Those who don't join fund the order, gather for it, and forge its locks, shackles and instruments. The Rack is also stationed in [[Kantaria]].
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Rack](https://pathfinderwiki.com/wiki/Order_of_the_Rack). Where they differ, this codex is canon for The Higher Law.*

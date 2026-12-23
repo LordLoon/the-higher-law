@@ -28,11 +28,10 @@ description: "The university in Egorian's Suitor's Cross district, controlled by
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Egorian]] |
 > | **Knowledge** | regional |
 > | **Place type** | University |
-> | **Factions present** | [[House Leroung]] |
+> | **Major factions** | [[House Leroung]] |
 
 The university in [[Egorian]]'s Suitor's Cross district, controlled by [[House Leroung]]. Its college of law was famous before the [[Thrune Ascendancy]], and its colleges of arts and letters have produced many famous historians, composers and poets. Its library holds the current edition of Chelish history, as the [[Order of the Rack]] makes sure.
 

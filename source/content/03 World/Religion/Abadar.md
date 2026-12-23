@@ -34,7 +34,7 @@ description: "The patient god of cities, law, merchants and wealth, who seeks to
 > | **Areas of concern** | Cities, law, merchants, wealth |
 > | **Standing** | Popular |
 
-The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order. His faithful are told to bring civilization to the frontier, earn wealth through work and trade, and obey the law; theft is anathema. He is popular in [[Cheliax]]. [[Mags Tellerin]] follows him, and the [[Order of the Yoke]] honors him.
+The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order. His faithful are told to bring civilization to the frontier, earn wealth through work and trade, and obey the law; theft is anathema. He is popular in [[Cheliax]]. The [[Order of the Yoke]] honors him.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Abadar](https://pathfinderwiki.com/wiki/Abadar). Where they differ, this codex is canon for The Higher Law.*

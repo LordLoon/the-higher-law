@@ -27,7 +27,6 @@ description: "The square is named for Iomedae's title, the Inheritor."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Town square |

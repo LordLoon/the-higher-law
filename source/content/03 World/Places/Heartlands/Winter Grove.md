@@ -27,7 +27,6 @@ description: "People say there is a ruined druid grove in the southern Barrowood
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
 > | **Location** | [[Barrowood]] |
 > | **Knowledge** | rumor |
 > | **Place type** | Ruined druid grove |

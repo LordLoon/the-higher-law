@@ -5,8 +5,8 @@ type: "place"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Archduchy of Menador]]"
-factions: ["[[House Narikopolus]]", "[[The Lamplighters]]"]
-connections: []
+factions: ["[[House Narikopolus]]", "[[Order of the Yoke]]"]
+connections: ["[[Benedetto Corvi]]"]
 status: ""
 knowledge: "regional"
 canon: "wiki-edited"
@@ -19,8 +19,8 @@ publish: true
 draft: false
 place_type: "Small town, capital of the Archduchy of Menador"
 population: "About 1,200 (1,004 humans, 97 halflings, 73 dwarves, 18 cambions, 8 others)"
-ruler: "[[House Narikopolus]] (away in Egorian)"
-factions_present: ["[[House Narikopolus]]", "[[The Lamplighters]]", "[[Labor Guild]]", "[[Graylance Company]]", "[[House Napaciza]]"]
+ruler: "[[House Narikopolus]], through its steward [[Benedetto Corvi]]"
+factions_present: ["[[Order of the Rack]]", "[[The Lamplighters]]", "[[Labor Guild]]", "[[Graylance Company]]", "[[House Napaciza]]", "[[Clan Ashgrade]]"]
 description: "Kantaria is a small town just west of the Sedna River, with the Menador Mountains to the north and the Barrowood to the south."
 ---
 
@@ -30,26 +30,35 @@ description: "Kantaria is a small town just west of the Sedna River, with the Me
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
 > | **Location** | [[Archduchy of Menador]] |
-> | **Factions** | [[House Narikopolus]], [[The Lamplighters]] |
+> | **Major factions** | [[House Narikopolus]], [[Order of the Yoke]] |
 > | **Knowledge** | regional |
 > | **Place type** | Small town, capital of the Archduchy of Menador |
 > | **Population** | About 1,200 (1,004 humans, 97 halflings, 73 dwarves, 18 cambions, 8 others) |
-> | **Ruler** | [[House Narikopolus]] (away in Egorian) |
-> | **Factions present** | [[House Narikopolus]], [[The Lamplighters]], [[Labor Guild]], [[Graylance Company]], [[House Napaciza]] |
+> | **Ruler** | [[House Narikopolus]], through its steward [[Benedetto Corvi]] |
+> | **Minor factions** | [[Order of the Rack]], [[The Lamplighters]], [[Labor Guild]], [[Graylance Company]], [[House Napaciza]], [[Clan Ashgrade]] |
 
-Kantaria is a small town just west of the [[Sedna River]], with the [[Menador Mountains]] to the north and the [[Barrowood]] to the south. About 1,200 people live here. It is small for the capital of an archduchy. [[House Narikopolus]] has ruled [[Archduchy of Menador|Menador]] from here since the 3800s AR. The family is in [[Egorian]] for the war, and its [[Narikopolus Manor|manor]] is shuttered.
+Kantaria is a small town just west of the [[Sedna River]], with the [[Menador Mountains]] to the north and the [[Barrowood]] to the south. About 1,200 people live here.
+
+It is small for the capital of an archduchy, because there is little reason to come this far north. Most of [[Archduchy of Menador|Menador]] is farmland and mountains. North of Kantaria there are only more mountains, and the passes lead to [[Ravounel]], which broke away from Cheliax. Few people live up there: farmers, miners, and lately monsters.
+
+[[House Narikopolus]] has ruled Menador from here since the 3800s AR. The family heads are in [[Egorian]] for the war. In their place the steward, [[Benedetto Corvi]], runs [[Narikopolus Manor]] and leads the town's governing council, and he does it badly.
 
 ## Iomedae's town
 
 Kantaria is holy ground to [[Iomedae]]'s faithful. From 3830 to 3831 AR, while the heirless Narikopolus patriarch was away, Iomedae herself, then still mortal, ruled the town for a year and a day. It prospered, and she fought off [[Faceless Stalker|faceless stalkers]], boneless shapechangers sent by veiled masters.
 
-Kantaria was the first town the [[Glorious Reclamation]] took, and Thrune's agents took it back. The Reclamation's leaders were publicly executed in 4716. The town has never fully settled since, and [[Cheliax]] keeps an oversized garrison at the [[Muster Field]] to make sure Iomedae's town never rises again. Everyone in Kantaria knows why the soldiers are here.
+Kantaria was the first town the [[Glorious Reclamation]] took, and Thrune's agents took it back. The Reclamation's leaders were publicly executed in 4716. The town has never fully settled since, and [[Cheliax]] keeps an oversized garrison at the [[Muster Field]] to make sure Iomedae's town never rises again.
+
+## Hellknights
+
+[[Citadel Onus]], the fortress of the [[Order of the Yoke]], is a day's ride away, and the Yoke has long been the order Kantaria answers to. House Thrune has since stationed the [[Order of the Rack]] here too, as a more loyal set of eyes. The Yoke feels its claim stepped on.
 
 ## Trade
 
-Trade runs on minerals out of the mountains, merchant caravans, and Nidalese shadow-masters on their way to Egorian, who stable in [[Little Uskwood]]. Silver comes down from [[Taggun Hold]]. Before the [[Emancipation Edict]], slaves came out of the mountains too. Since the Edict, the slave trade has become a conscript trade on paper.
+Trade runs on minerals out of the mountains and on merchant caravans. A few Nidalese shadow-masters pass through on their way to [[Egorian]] and stable in [[Little Uskwood]]; most cross further east. Silver comes down from [[Taggun Hold]].
+
+Before the [[Emancipation Edict]], Kantaria had a slave market. Where it stood, [[Hardship's Hearth]], there is now a common house for bounty hunters. They go north into the mountains after runaway "conscripts" and bring them back south, and then east to the war.
 
 ## Places
 
@@ -59,10 +68,10 @@ Trade runs on minerals out of the mountains, merchant caravans, and Nidalese sha
 - [[Inheritor's Square]], with Iomedae's swordless statue
 - [[Oathday Market]], the weekly market
 - [[Kantaria Historicum]], the archive and history hall
-- [[Hardship's Hearth]], once the slave pen, now the Edict muster yard
+- [[Hardship's Hearth]], once the slave market, now the bounty hunters' common house
 - [[Shrine of the Hammer]], the Asmodean shrine with a dwarven anvil in its floor
-- [[Narikopolus Manor]], the shuttered family seat
-- [[Kantaria Docks]], the river harbor, home of the [[Kantaria Outpost]]
+- [[Narikopolus Manor]], the family seat, run by the steward
+- [[Kantaria Docks]], the river landing, home of the [[Kantaria Outpost]]
 - [[Little Uskwood]], the Nidalese quarter
 - [[The Blooming Caves]], near town
 - [[The Day]], the inn
@@ -71,9 +80,6 @@ Trade runs on minerals out of the mountains, merchant caravans, and Nidalese sha
 ## People
 
 See [[03 World/People/Kantaria/index|People of Kantaria]].
-
-> [!note] The governor
-> Who governs Kantaria for House Narikopolus while the family is away is not publicly known.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Kantaria](https://pathfinderwiki.com/wiki/Kantaria). Where they differ, this codex is canon for The Higher Law.*

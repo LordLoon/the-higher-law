@@ -28,7 +28,6 @@ description: "The seaside fortress of the Order of the Pyre, on Cape Erebus sout
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Sirmium |
 > | **Location** | [[Ostenso]] |
 > | **Factions** | [[Order of the Pyre]] |
 > | **Knowledge** | common |
