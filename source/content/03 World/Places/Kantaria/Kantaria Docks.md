@@ -36,4 +36,4 @@ description: "The river harbor on the Sedna River."
 
 The river harbor on the [[Sedna River]]. Barroak rafts are lashed six deep along the bank, cut for the navy's blockade fleet and waiting for high water to float down to [[Lake Sorrow]]. Loggers drink here.
 
-The [[Labor Guild]] decides who works the docks. The [[Kantaria Outpost]] is in the old weigh-house here.
+The [[Labor Guild]] decides who works the docks. The [[Kantaria Outpost]] rents a storeroom in one of the warehouses here.
