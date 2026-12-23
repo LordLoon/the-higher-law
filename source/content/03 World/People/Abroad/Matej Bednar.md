@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/person"]
+tags: ["stub", "type/person"]
 hidden: false
 publish: true
 draft: false
@@ -41,3 +41,6 @@ A crusader who served in [[Jarbati]] during the [[Worldwound|Worldwound Crisis]]
 His last painting, less known, is an unfinished *Supper in the Burrow*: the same hall, forty years later.
 
 The paintings are shown on the [[Jarbati]] page.
+
+> [!stub] Stub
+> More to come.

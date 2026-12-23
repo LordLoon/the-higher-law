@@ -15,6 +15,13 @@ A Pathfinder 2e campaign wiki (Cheliax, the Hellfire Crisis era, ~4726 AR). The 
 - To find broken links after a big change, crawl the live site from the home page and follow every internal `href`/`src`.
 - When you finish a piece of work, tell the GM the live URL of the page to check.
 
+## The world bible: read it first
+
+- `source/content/private/GM - World Bible.md` (gitignored, local only) holds the GM's own vision: themes, tone, voice, what is canon, what is secret, and audit answers. Read it before writing or rewriting any page. Where a page disagrees with it, the bible wins.
+- The GM wrote the build spec the wiki grew from, but much of the wording and many details were filled in by AI. The GM is auditing every page against the bible. Flag invented details as invented; don't add new ones without saying so.
+- Keep pages short: one or two paragraphs for most people and places.
+- Art captions for in-world paintings use `<em>Title</em>, by <a href="./...">Painter</a>.` (see Jarbati and Matej Bednar).
+
 ## GM secrets: what players must never see
 
 - Pages with `draft: true` are never built (the `RemoveDrafts` filter). GM-only notes live in drafts: `Misc/TODO.md`, `Misc/GM - Events to Come.md`, `Misc/Draft Pages.md`, and others.
