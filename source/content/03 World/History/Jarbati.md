@@ -34,7 +34,7 @@ The [[Sword of Valor]], Iomedae's banner, still flies over the city from the Ast
 
 ## The Bednar paintings
 
-The crusader [[Matej Bednar]] painted four scenes of Jarbati from memory, some time after the war.
+The crusader [[Matej Bednar]] painted four scenes of Jarbati from memory, some time after the war. A fifth, less known, he never finished.
 
 <figure><img src="../assets/art/jarbati-supper-in-the-burrow.webp" alt="Crusaders and townsfolk laugh around a supper table under red lanterns." loading="lazy"/><figcaption><em>Supper in the Burrow, All of Us Living</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
 
@@ -43,6 +43,8 @@ The crusader [[Matej Bednar]] painted four scenes of Jarbati from memory, some t
 <figure><img src="../assets/art/jarbati-sword-of-valor-siege.webp" alt="A titanic sword bearing a golden banner stands in the oasis of Jarbati at night, as the city burns under siege." loading="lazy"/><figcaption><em>We Held</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
 
 <figure><img src="../assets/art/jarbati-shade.webp" alt="Four heroes rest on a wall beneath a vast tree grown around a sword, its banner flying above." loading="lazy"/><figcaption><em>Shade</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
+
+<figure><img src="../assets/art/jarbati-supper-in-the-burrow-unfinished.webp" alt="Two old men sit at an empty supper table in the same lantern-lit hall, the edges of the painting left as bare sketch." loading="lazy"/><figcaption><em>Supper in the Burrow</em>, unfinished, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>. His last painting: the same hall, forty years later.</figcaption></figure>
 
 > [!stub] Stub
 > More to come.
