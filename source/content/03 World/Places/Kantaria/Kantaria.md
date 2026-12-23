@@ -40,7 +40,7 @@ description: "Kantaria is a small town just west of the Sedna River, with the Me
 
 Kantaria is a small town just west of the [[Sedna River]], with the [[Menador Mountains]] to the north and the [[Barrowood]] to the south. About 1,200 people live here.
 
-It is small for the capital of an archduchy, because there is little reason to come this far north. Most of [[Archduchy of Menador|Menador]] is farmland and mountains. North of Kantaria there are only more mountains, and the passes lead to [[Ravounel]], which broke away from Cheliax. Few people live up there: farmers, miners, and lately monsters.
+It is small for the capital of an archduchy, because there is little reason to come this far north. Most of [[Archduchy of Menador|Menador]] is farmland and mountains. North of Kantaria there are only more mountains, and the only pass through them, the [[Menador Gap]], was destroyed when [[Ravounel]] broke away. Few people live up there: farmers, miners, and lately monsters.
 
 [[House Narikopolus]] has ruled Menador from here since the 3800s AR. The family heads are in [[Egorian]] for the war. In their place the steward, [[Benedetto Corvi]], runs [[Narikopolus Manor]] and leads the town's governing council, and he does it badly.
 

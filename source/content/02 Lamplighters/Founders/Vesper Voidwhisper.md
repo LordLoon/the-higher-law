@@ -35,4 +35,4 @@ description: "Vesper Voidwhisper was the founding party's blade, a cambion knigh
 > | **Ancestry** | Cambion |
 > | **Profession** | Knight |
 
-Vesper Voidwhisper was the founding party's blade, a [[Cambion|cambion]] knight who held others to a high standard. She later founded a small knightly order of her own, which endures in a quiet corner of the Inner Sea. The two organizations keep a wary, fond kinship.
+Vesper Voidwhisper was the founding party's blade, a [[Cambion|cambion]] knight who held others to a high standard. She later founded a small knightly order of her own, which endures in a quiet corner of the Inner Sea.

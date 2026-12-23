@@ -37,7 +37,7 @@ description: "A minor order of monster hunters."
 > | **Focus** | Hunting monsters |
 > | **Stance** | Refused |
 
-A minor order of monster hunters. It was founded before the [[Chelaxian Civil War|civil war]], disbanded in one of the reorganizations after it, and recognized again in 4688 AR. Its knights study their prey like naturalists and keep an impressive library on strange and dangerous creatures. It ignored the queen's call to arms and stays neutral. It is led by Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder.
+A minor order of monster hunters. It was founded before the [[Chelaxian Civil War|civil war]], disbanded in one of the reorganizations after it, and recognized again in 4688 AR. Its knights study their prey like naturalists and keep an impressive library on strange and dangerous creatures. It is led by Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder.
 
 It ignored Queen [[Abrogail Thrune II]]'s call to arms and keeps to strict neutrality and its monster-hunting mandate.
 

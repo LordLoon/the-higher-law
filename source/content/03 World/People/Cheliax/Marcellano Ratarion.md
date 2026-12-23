@@ -38,7 +38,7 @@ description: "The capable captain of Egorian's watch, popular for rooting out co
 > | **Ancestry** | Human |
 > | **Profession** | Captain of the Egorian watch |
 
-The capable captain of [[Egorian]]'s watch, popular for rooting out corruption in the imperial bureaucracy. Everyone knows he and Paralictor [[Ivo Elliendo]] do not get along: the Hellknights regularly push his men off investigations they want for themselves.
+The capable captain of [[Egorian]]'s watch, popular for rooting out corruption in the imperial bureaucracy. He and Paralictor [[Ivo Elliendo]] do not get along: the Hellknights regularly push his men off investigations they want for themselves.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Marcellano Ratarion](https://pathfinderwiki.com/wiki/Marcellano_Ratarion). Where they differ, this codex is canon for The Higher Law.*

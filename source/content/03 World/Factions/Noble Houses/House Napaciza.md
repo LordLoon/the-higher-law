@@ -35,7 +35,6 @@ description: "A Chelish noble house known for its bowmen, nicknamed \"the archer
 
 A Chelish noble house known for its bowmen, nicknamed "the archers of Cheliax," and for its trackers. It sells its huntsmen to anyone with someone to catch. The [[Emancipation Edict]] made slave-catching illegal, so now they hunt deserters.
 
-Napaciza huntsmen wear green.
 
 *See the [[Napaciza Family Tree|family tree]].*
 

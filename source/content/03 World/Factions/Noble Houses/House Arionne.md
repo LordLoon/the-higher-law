@@ -32,7 +32,7 @@ description: "A minor house with a reputation for ruthlessness, built on the sla
 > | **Faction tier** | minor |
 > | **Known for** | Slaving |
 
-A minor house with a reputation for ruthlessness, built on the slave trade. Since the [[Emancipation Edict]] it has had to find other business, or other names for the old one. One of its scions is said to be studying magic in [[Absalom]].
+A minor house with a reputation for ruthlessness, built on the slave trade. Since the [[Emancipation Edict]] it has had to find other business. One of its scions is said to be studying magic in [[Absalom]].
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Arionne](https://pathfinderwiki.com/wiki/House_Arionne). Where they differ, this codex is canon for The Higher Law.*

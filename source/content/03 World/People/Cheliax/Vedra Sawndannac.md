@@ -35,7 +35,7 @@ description: "The crown's military governor of Pezzack, which she has never set 
 > | **Knowledge** | common |
 > | **Profession** | Military governor, naval commander |
 
-The crown's military governor of [[Pezzack]], which she has never set foot in. She was sent in 4710 AR to retake the rebel town and has held a stifling naval blockade around it ever since, from her flagship, the *Reprisal*. She is polite, ruthless and patient. A scar across her throat is from a mutineer who tried to strangle her; the mutineer is not around to tell the story.
+The crown's military governor of [[Pezzack]], which she has never set foot in. She was sent in 4710 AR to retake the rebel town and has held a stifling naval blockade around it ever since, from her flagship, the *Reprisal*. She is polite, ruthless and patient. A scar across her throat is from a mutineer who tried to strangle her.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Vedra Sawndannac](https://pathfinderwiki.com/wiki/Vedra_Sawndannac). Where they differ, this codex is canon for The Higher Law.*

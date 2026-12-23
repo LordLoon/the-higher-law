@@ -22,9 +22,9 @@ Session 0 is where we agree on the game before we play it. Read the [[Player Int
 
 ## The Lamplighters
 
-- **Everyone starts in the guild,** at the [[Kantaria Outpost]]: a rented building, one clerk and a board.
+- **Everyone starts in the guild,** at the [[Kantaria Outpost]], led by [[Otho Ashgrade]].
 - **[[The Code]].** Finish the work, take no sides, keep the client's secrets. Ask what each character does when the Code and their conscience disagree.
-- **How contracts work.** The clerk reads each contract aloud, the guild takes a tenth up front, and a red nail means the client has been checked. A black nail means they haven't.
+- **How contracts work.** The guild takes a cut up front and gives legal backing in return.
 - **Picking jobs.** Work comes off the board, but you can turn jobs down, chase rumors, or follow your own goals.
 - **The [[Order of the Rack]]** watches the guild, so expect to be stopped on the road.
 

@@ -37,7 +37,7 @@ description: "A town on the Fields of Chelam near the western edge of the Whispe
 
 A town on the [[Fields of Chelam]] near the western edge of the [[Whisperwood]], and the seat of the Archbarony of Longacre. Its archbaron, [[Darellus Fex]], was stripped of his titles in 4716. Doctor [[Longacre#Gerya Rohalendi|Gerya Rohalendi]] runs a hospice for veterans here.
 
-It is said, quietly, that Longacre is where Chelish veterans go when they have been censured for criticizing the government, openly or not.
+It is said that Longacre is where Chelish veterans go when they have been censured for criticizing the government, openly or not.
 
 ## Gerya Rohalendi
 

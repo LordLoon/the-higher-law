@@ -30,7 +30,7 @@ description: "Boneless shapechangers whose true form is a mass of dark crimson, 
 
 Boneless shapechangers whose true form is a mass of dark crimson, scaly flesh in a human shape with no face at all. Their flesh is pliant in a way no living body should be, and they can take on the look of others. Scholars say they were made long ago as weapons, to creep into human cities and destroy them from within.
 
-In [[Kantaria]], everyone knows the story: during her year and a day, [[Iomedae]] fought off faceless stalkers sent against the town by veiled masters.
+During her year and a day in [[Kantaria]], [[Iomedae]] fought off faceless stalkers sent against the town by veiled masters.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Faceless stalker](https://pathfinderwiki.com/wiki/Faceless_stalker). Where they differ, this codex is canon for The Higher Law.*

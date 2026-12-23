@@ -37,7 +37,7 @@ description: "One of the better-known noble families of Cheliax, called the \"Fo
 > | **Seat** | [[Egorian]] |
 > | **Known for** | Cruel jesters |
 
-One of the better-known noble families of [[Cheliax]], called the "Fools of Thrune" or the "Lapdogs of Hell." House Sarini produces jesters for the crown: cruel, macabre fools who are sent to warm up the crowds at public executions in [[Egorian]]. Nobody knows whether they do it by choice or as punishment for some old offense against [[House Thrune]], and nobody asks them.
+One of the better-known noble families of [[Cheliax]], called the "Fools of Thrune" or the "Lapdogs of Hell." House Sarini produces jesters for the crown: cruel, macabre fools who are sent to warm up the crowds at public executions in [[Egorian]]. Nobody knows whether they do it by choice or as punishment for some old offense against [[House Thrune]].
 
 A few years after [[Ravounel]] broke away, the Kintargo branch split. Its matriarch, Urora Sarini, defected back to Cheliax and left her daughter, Teska, to run the family's business in [[Kintargo]]. The two halves are said to be feuding.
 

@@ -35,4 +35,4 @@ A farmer in northern [[Isger]] tells it in every tavern that will listen. Ghouls
 
 They did not touch him or his family. One of them, a broad figure in black armor, put a smith's hammer on his doorstep and left with the rest before dawn.
 
-He still has the hammer. Nobody believes the rest.
+He still has the hammer.

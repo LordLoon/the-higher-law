@@ -37,7 +37,7 @@ description: "Mayor of Taggun Hold, and a descendant of the dwarf who gave the t
 > | **Ancestry** | Dwarf |
 > | **Profession** | Mayor of Taggun Hold |
 
-Mayor of [[Taggun Hold]], and a descendant of the dwarf who gave the town its name. It is said, though never too loudly, that the town does very well out of the goods that come over the mountains from [[Nidal]] on her watch.
+Mayor of [[Taggun Hold]], and a descendant of the dwarf who gave the town its name. It is said that the town does very well out of the goods that come over the mountains from [[Nidal]] on her watch.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Indra Taggun](https://pathfinderwiki.com/wiki/Indra_Taggun). Where they differ, this codex is canon for The Higher Law.*

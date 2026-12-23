@@ -74,7 +74,7 @@ The fourth Thrune monarch, who inherited the throne from her uncle [[House Thrun
 
 ### Infrexus Thrune
 
-The fifth Thrune monarch, who took the throne when his cousin [[House Thrune#Carellia Thrune|Carellia Thrune]] drowned. He died, by what everyone agrees was irony, after slipping under the ice of the [[Adivian River]]. Queen [[Abrogail Thrune II]] followed him in 4709 AR.
+The fifth Thrune monarch, who took the throne when his cousin [[House Thrune#Carellia Thrune|Carellia Thrune]] drowned. He died after slipping under the ice of the [[Adivian River]]. Queen [[Abrogail Thrune II]] followed him in 4709 AR.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Infrexus_Thrune)*
 

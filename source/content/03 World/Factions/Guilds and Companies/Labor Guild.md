@@ -33,4 +33,4 @@ description: "The Labor Guild decides who works the docks in Kantaria."
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 
-The Labor Guild decides who works the [[Kantaria Docks|docks]] in [[Kantaria]]. It rents the [[Kantaria Outpost]] its building, the old weigh-house, through its factor, [[Danilo Ferrante]]. It posts work on the Lamplighters' board.
+The Labor Guild decides who works the [[Kantaria Docks|docks]] in [[Kantaria]]. It rents the [[Kantaria Outpost]] a storeroom in one of its warehouses, through its factor, [[Danilo Ferrante]]. It posts work on the Lamplighters' board.

@@ -52,7 +52,7 @@ In 4721 the Gray Gardeners announced they would unmask themselves at their Gray 
 
 Galt is now ruled by Citizen Camilia Drannoch, Chair of the Revolutionary Council. Her mother died on the final blades when she was a child, and she has sworn to destroy every one that remains. She has ended Galt's hatred of foreigners and mended ties with its neighbors, and the country is calmer than it has been in fifty years. Her critics say she still uses the mob to remove her rivals.
 
-Several blades are still missing, along with the souls inside them. Galt is too busy healing to take a side in the war between [[Andoran]] and Cheliax, but no Galtan has forgotten who it first rose against.
+Several blades are still missing, along with the souls inside them. Galt is too busy healing to take a side in the war between [[Andoran]] and Cheliax.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Galt](https://pathfinderwiki.com/wiki/Galt). Where they differ, this codex is canon for The Higher Law.*

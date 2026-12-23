@@ -34,7 +34,7 @@ description: "A house that fell hard when its patriarch was executed for opening
 > | **Leader** | [[House Melesiva#Raaven Melesiva|Raaven Melesiva]] |
 > | **Known for** | A patriarch executed for overstepping |
 
-A house that fell hard when its patriarch was executed for opening diplomatic relations with the Umbral Court of [[Nidal]] without telling [[House Thrune]] first. Its members have wanted revenge for years. They are watched accordingly.
+A house that fell hard when its patriarch was executed for opening diplomatic relations with the Umbral Court of [[Nidal]] without telling [[House Thrune]] first. Its members have wanted revenge for years.
 
 ## Raaven Melesiva
 

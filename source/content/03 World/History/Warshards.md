@@ -43,8 +43,6 @@ The blood fell with them. Where it pooled, it warped magic and drew the violent 
 
 People say a single bearer, or a small band with a shard, can now stand against a force many times its size. The example everyone points to is [[Nidal]]. There, Horselord [[Nidal#Iriatykis|Iriatykis]] rose under the light of a fallen warshard, and the horselords of the [[Nidal#Atteran Ranches|Atteran Ranches]] are now in open rebellion against the [[Nidal#Adamant Guard|Adamant Guard]]. Before the Godsrain, no one would have given horse ranchers a chance against the Guard.
 
-That is what people fear: one shard in the wrong hands, and an army stops being enough.
-
 ## Why everyone wants one
 
 Gorum is dead, and he will make no more. Every shard there will ever be has already fallen. A shard in one pair of hands is a shard an enemy doesn't have.
@@ -60,13 +58,6 @@ Who is known to be after them:
 
 In 4725 the government of [[Isger]] became convinced the Hellbreakers League was gathering warshards, and asked the crown for help. The [[Order of the Rack]] occupied [[Breachill]], and the [[Hellfire Crisis]] began from there.
 
-The belief was enough to start a war.
-
-## What a shard can't do
-
-A shard can win a battle. It can't feed a town, rebuild a burned farm, or make a people trust whoever holds it.
-
-The horselords of Nidal have risen. Whether they can rule what they win is another question, and nobody has answered it yet.
 
 ## Where they fell near Menador
 

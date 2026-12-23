@@ -38,7 +38,7 @@ description: "A distant cousin of Queen Abrogail Thrune II and a High Inquisitor
 
 A distant cousin of Queen [[Abrogail Thrune II]] and a High Inquisitor of [[Asmodeus]]. In 4715 AR the crown made him lord-mayor of [[Kintargo]]. His rule was a disaster: he outlawed the [[Order of the Torrent]], burned [[Houses of Ravounel#House Victocora|House Victocora]] out on the Night of Ashes, and turned Lord-Mayor [[Jilia Bainilus]] into a vampire against her will. The rebellion he provoked ended with the [[Kintargo Contract]] broken and [[Ravounel]] free.
 
-What became of him after Kintargo is not publicly known. In [[Cheliax]], his name is not said fondly at court.
+What became of him after Kintargo is not publicly known.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Barzillai Thrune](https://pathfinderwiki.com/wiki/Barzillai_Thrune). Where they differ, this codex is canon for The Higher Law.*

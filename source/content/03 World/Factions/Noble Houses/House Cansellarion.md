@@ -36,7 +36,7 @@ description: "A noble house of Westcrown that House Thrune stripped of its title
 
 A noble house of [[Westcrown]] that [[House Thrune]] stripped of its titles after the [[Chelaxian Civil War|civil war]]. The family fled to [[Isger]] and never stopped hating the regime.
 
-Its daughter, [[Alexeara Cansellarion]], founded the [[Glorious Reclamation]]. Its leaders were executed in 4716. Any Cansellarion still alive keeps their head down.
+Its daughter, [[Alexeara Cansellarion]], founded the [[Glorious Reclamation]]. Its leaders were executed in 4716.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Cansellarion](https://pathfinderwiki.com/wiki/House_Cansellarion). Where they differ, this codex is canon for The Higher Law.*

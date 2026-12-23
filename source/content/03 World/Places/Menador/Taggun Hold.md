@@ -43,7 +43,7 @@ A dwarven silver-mining town high in the [[Menador Mountains]] near the border w
 
 Dwarves founded it centuries ago, and dwarven miners and trappers still make up most of the town. It takes its name from Mayor Eliazar Taggun, who in 4502 AR saved the town from an orc assault by pulling everyone back into the nearby caves and fighting a guerrilla war until the orcs broke. The town was rebuilt afterward in heavy, defensible stone.
 
-Mining, silver above all, and trapping are the town's honest trade. Everyone knows the tunnels and mountain trails around it also carry a great deal of goods across the Nidalese border that never pass a tax collector. Mayor [[Indra Taggun]], a descendant of the founder, runs the town.
+Mining, silver above all, and trapping are the town's honest trade. The tunnels and mountain trails around it also carry a great deal of goods across the Nidalese border that never pass a tax collector. Mayor [[Indra Taggun]], a descendant of the founder, runs the town.
 
 Taggun's silver train comes down the Saint Ilnea road, past [[Saint Ilnea's Fountain]], to [[Kantaria]].
 

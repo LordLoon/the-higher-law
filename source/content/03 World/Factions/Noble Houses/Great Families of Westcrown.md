@@ -77,7 +77,7 @@ Unusually, its holdings are on the mainland rather than in the city's noble quar
 
 ### Aberian Arvanxi
 
-Patriarch of [[Great Families of Westcrown#House Arvanxi|House Arvanxi]], and lord-mayor of [[Westcrown]] from 4689 to 4709 AR, a post the crown gave him, everyone agreed, to get him out of the capital. He used it well, until he fell in disgrace.
+Patriarch of [[Great Families of Westcrown#House Arvanxi|House Arvanxi]], and lord-mayor of [[Westcrown]] from 4689 to 4709 AR, a post the crown gave him to get him out of the capital. He used it well, until he fell in disgrace.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Aberian_Arvanxi)*
 
@@ -95,7 +95,7 @@ Patriarch of [[Great Families of Westcrown#House Julistarc|House Julistarc]], on
 
 ## House Dioso
 
-An aristocratic house of old Chelish stock. It lives in the Vaneo Dioso, the most opulent building on the island of Triam, which it took after wiping out the mansion's builders, [[Great Families of Westcrown#Lesser houses|House Krafanis]]. [[Houses of Ravounel#House Jhaltero|House Jhaltero]]'s Westcrown branch and [[Great Families of Westcrown#Lesser houses|House Ucarlaar]] are beholden to it. Whether the house is led by a matriarch or a patriarch is, oddly, not clear even to Westcrown's gossips.
+An aristocratic house of old Chelish stock. It lives in the Vaneo Dioso, the most opulent building on the island of Triam, which it took after wiping out the mansion's builders, [[Great Families of Westcrown#Lesser houses|House Krafanis]]. [[Houses of Ravounel#House Jhaltero|House Jhaltero]]'s Westcrown branch and [[Great Families of Westcrown#Lesser houses|House Ucarlaar]] are beholden to it. Whether a matriarch or a patriarch leads the house is not publicly known.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Dioso)*
 

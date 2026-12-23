@@ -40,7 +40,7 @@ description: "One of the most influential noble families in modern Cheliax, seat
 
 One of the most influential noble families in modern [[Cheliax]], seated in the capital, [[Egorian]].
 
-Its best-known member is Paralictor [[Ivo Elliendo]], whom the queen raised to lead the [[Order of the Scourge]] in 4726. His rise has lifted the whole family. His grudge against [[Toulon Vidoc]] began when Vidoc exposed a scandal in the house, and in Egorian it is said the Elliendos have not forgotten it.
+Its best-known member is Paralictor [[Ivo Elliendo]], whom the queen raised to lead the [[Order of the Scourge]] in 4726. His rise has lifted the whole family. His grudge against [[Toulon Vidoc]] began when Vidoc exposed a scandal in the house.
 
 *See the [[Elliendo Family Tree|family tree]].*
 

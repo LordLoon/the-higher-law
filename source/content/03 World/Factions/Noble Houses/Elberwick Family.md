@@ -30,7 +30,7 @@ description: "The Elberwicks once held the largest county in Cheliax, the County
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
 
-The Elberwicks once held the largest county in [[Cheliax]], the County of Elberwick, in what is now [[Andoran]]. When the revolution came, Rochard Elberwick embraced it, gave up his claim to the land peacefully and sent his son into democratic politics in [[Almas]]. The family kept most of its wealth. In Cheliax, the name is spat.
+The Elberwicks once held the largest county in [[Cheliax]], the County of Elberwick, in what is now [[Andoran]]. When the revolution came, Rochard Elberwick embraced it, gave up his claim to the land peacefully and sent his son into democratic politics in [[Almas]]. The family kept most of its wealth.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Elberwick family](https://pathfinderwiki.com/wiki/Elberwick_family). Where they differ, this codex is canon for The Higher Law.*

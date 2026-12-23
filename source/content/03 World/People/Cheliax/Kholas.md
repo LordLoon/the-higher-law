@@ -36,7 +36,7 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 > | **Faith** | [[Zon-Kuthon]] |
 > | **Profession** | Ambassador of Nidal |
 
-[[Nidal]]'s ambassador to the court of Queen [[Abrogail Thrune II]], and a member of Nidal's ruling Umbral Court. He is urbane and faultlessly polite, and unsettling in a way nobody can quite name; he is said to be a vampire. He leads the faction in Nidal that favors the alliance with [[Cheliax]], which he sees as a hard-won chance to spread [[Zon-Kuthon]]'s influence. Nidal's recall of its troops this year has made his job harder.
+[[Nidal]]'s ambassador to the court of Queen [[Abrogail Thrune II]], and a member of Nidal's ruling Umbral Court. He is urbane and polite, and is said to be a vampire. He leads the faction in Nidal that favors the alliance with [[Cheliax]], which he sees as a hard-won chance to spread [[Zon-Kuthon]]'s influence. Nidal's recall of its troops this year has made his job harder.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Kholas](https://pathfinderwiki.com/wiki/Kholas). Where they differ, this codex is canon for The Higher Law.*

@@ -34,7 +34,7 @@ description: "A house that has been tied to the Abyss for generations and accuse
 > | **Leader** | [[Levisvia Vasvion]] |
 > | **Known for** | An old taint of chaos |
 
-A house that has been tied to the Abyss for generations and accused of treachery, murder and chaos, mostly without proof. Nobody remembers where the association started, and nobody much cares. Archcountess [[Levisvia Vasvion]] cares a great deal, and means to restore the house to its old standing.
+A house that has been tied to the Abyss for generations and accused of treachery, murder and chaos, mostly without proof. Archcountess [[Levisvia Vasvion]] means to restore the house to its old standing.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Vasvion](https://pathfinderwiki.com/wiki/House_Vasvion). Where they differ, this codex is canon for The Higher Law.*

@@ -21,7 +21,7 @@ One of the nine houses of Kintargo's old Court of Coin, with its fortune in the 
 
 ## House Delronge
 
-One of the nine houses of Kintargo's old Court of Coin, and Thrune loyalists during the rebellion. Its children ride before they walk. Its matriarch, Melodia, still refuses to recognize [[Ravounel]]'s independence, and the house's money has suffered for it.
+One of the nine houses of Kintargo's old Court of Coin, and Thrune loyalists during the rebellion. Its matriarch, Melodia, still refuses to recognize [[Ravounel]]'s independence, and the house's money has suffered for it.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Delronge)*
 

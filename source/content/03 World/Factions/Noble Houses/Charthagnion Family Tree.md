@@ -20,7 +20,7 @@ draft: false
 description: "What is publicly known of the line of House Charthagnion."
 ---
 
-[[House Charthagnion]] rules the [[Archduchy of Longmarch]] from [[Corentyn]], and cares a great deal how you spell its name.
+[[House Charthagnion]] rules the [[Archduchy of Longmarch]] from [[Corentyn]].
 
 > [!family] House Charthagnion
 > - **UNKNOWN** *Head of the house*

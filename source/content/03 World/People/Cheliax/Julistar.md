@@ -38,7 +38,7 @@ description: "A curator of the Grand Athenaeum in Egorian and a scholar of ancie
 > | **Faith** | [[Asmodeus]] |
 > | **Profession** | Curator, Osirionologist |
 
-A curator of the [[Grand Athenaeum]] in [[Egorian]] and a scholar of ancient Osirion. He leads Her Majestrix's Expeditionary, a band of adventurers and tomb raiders who bring home Osirian artifacts by methods it is best not to ask about. He hires.
+A curator of the [[Grand Athenaeum]] in [[Egorian]] and a scholar of ancient Osirion. He leads Her Majestrix's Expeditionary, a band of adventurers and tomb raiders who bring home Osirian artifacts by any means. He hires adventurers.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Julistar](https://pathfinderwiki.com/wiki/Julistar). Where they differ, this codex is canon for The Higher Law.*

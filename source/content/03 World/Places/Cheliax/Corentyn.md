@@ -35,7 +35,7 @@ The City of Nine Forts, a port of about 22,000 at the mouth of the Inner Sea. It
 
 ## The city
 
-Salt air eats the mortar. The rich districts, Easttown, the East Drenches and the Noble Quarter, can afford to rebuild. The poor ones, Downdock, the Gallows Walls and the Warehouse District, cannot, and every year buildings fall on the people inside them.
+The rich districts, Easttown, the East Drenches and the Noble Quarter, can afford to rebuild. The poor ones, Downdock, the Gallows Walls and the Warehouse District, cannot, and every year buildings fall on the people inside them.
 
 The navy rules here more than the nobles do. Officers drink free and get first pick of every cargo. Everyone between 16 and 25 must serve at least two years, and the poor take it as a way out of poverty, though it rarely is one. The Esoterium, now a school of diabolism, began as an officers' club for spellcasters.
 

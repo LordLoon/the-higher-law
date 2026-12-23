@@ -34,4 +34,4 @@ description: "The decisive battle of the civil war, fought near Corentyn, where 
 > | **Sides** | [[House Thrune]], [[House Davian]] and their allies |
 > | **Outcome** | House Davian broken; House Thrune takes the throne the next year |
 
-The decisive battle of the [[Chelaxian Civil War|civil war]], fought near [[Corentyn]], where [[House Thrune]] broke [[House Davian]]. Thrune took the throne the following year. Corentyn still bears the scars.
+The decisive battle of the [[Chelaxian Civil War|civil war]], fought near [[Corentyn]], where [[House Thrune]] broke [[House Davian]]. Thrune took the throne the following year.
