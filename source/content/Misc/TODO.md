@@ -95,7 +95,7 @@ Each line is an **UNKNOWN** card on a family tree page. To fill one in, open the
 - [ ] **Astoria Degurachaff:** ancestry and class still open.
 - [x] **Kantaria's governor (item 4):** decided. See the GM note in `private/` (kept out of the site and GitHub). The site still says it is not publicly known.
 - [ ] **Oppian Nevilindor:** port him (status unknown), or leave him out? He is the only Kantaria resident PathfinderWiki lists for 4715–4716.
-- [ ] **Citadel Dinyar (item 10):** who holds it now? The site says unknown.
+- [x] **Citadel Dinyar (item 10):** cut (drafted). Heart's Edge was at Citadel Onus; the Reclamation raided Onus in 4715.
 
 ## Contradictions to settle
 
