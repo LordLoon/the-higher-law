@@ -33,7 +33,7 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 > | **Location** | [[Kintargo]] |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Lictor** | [[Octavio Sabinus]] (missing) |
+> | **Lictor** | [[Octavio Sabinus]] |
 > | **Focus** | Hunting kidnappers, rescuing captives |
 > | **Stance** | Refused |
 
@@ -43,7 +43,7 @@ The Torrent hunts those who take people: kidnappers, slavers, bandits who carry 
 
 Its founder was [[Reya Naulvaneti]] of the [[Order of the Scourge]]. In 4644 she rescued the son of Kintargo's lord-mayor, and her commanders made her found a new order to do that work.
 
-It is one of very few hellknight orders that are beloved by the public, yes still one of the most brutal. It is small, down to about two dozen knights. [[Barzillai Thrune]] outlawed it in 4715, looted its citadel and gave the city to the [[Order of the Rack]]. Its lictor, [[Octavio Sabinus]], has been missing ever since. Free [[Ravounel]] gave the order a home in Castle Kintargo, and it refused the queen outright.
+It is one of very few hellknight orders that are beloved by the public, yes still one of the most brutal. It is small, down to about two dozen knights. [[Barzillai Thrune]] outlawed it in 4715, looted its citadel and gave the city to the [[Order of the Rack]]. Its lictor, [[Octavio Sabinus]], went into hiding and quietly helped the rebels who freed the city. Free [[Ravounel]] reinstated the order and gave it Castle Kintargo to keep. When the queen called the orders to war, Octavio answered that the Torrent owes no fealty to Hell or to her nation, and called her a tyrant.
 
 ## The crown's answer
 
