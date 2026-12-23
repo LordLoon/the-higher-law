@@ -6,7 +6,7 @@ titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: ["[[The Lamplighters]]", "[[Labor Guild]]"]
-connections: ["[[Mags Tellerin]]", "[[Halvard Rusk]]", "[[Danilo Ferrante]]"]
+connections: ["[[Mags Tellerin]]", "[[Danilo Ferrante]]"]
 status: ""
 knowledge: "regional"
 canon: "table"
@@ -30,7 +30,7 @@ description: "Not a full chapter: a rented building, one clerk and a board."
 > | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[The Lamplighters]], [[Labor Guild]] |
-> | **Connections** | [[Mags Tellerin]], [[Halvard Rusk]], [[Danilo Ferrante]] |
+> | **Connections** | [[Mags Tellerin]], [[Danilo Ferrante]] |
 > | **Knowledge** | regional |
 > | **Place type** | Guild outpost |
 
@@ -56,6 +56,6 @@ The board is the auction board from the Pen, now [[Hardship's Hearth]], bought c
 ## People
 
 - [[Mags Tellerin]], the clerk.
-- [[Halvard Rusk]], who holds the charter.
+- who holds the charter.
 - [[Danilo Ferrante]], the landlord.
 - Other Lamplighters in town: the [[Sedna Pikes]], the [[Hollis Company]], [[Tamsin]] and [[Vey]]. [[Fenwick's Four]] have not reported back.

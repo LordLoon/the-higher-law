@@ -34,7 +34,7 @@ description: "The Lady of Graves, goddess of birth, death, fate and prophecy, wh
 > | **Areas of concern** | Birth, death, fate, prophecy |
 > | **Standing** | Tolerated |
 
-The Lady of Graves, goddess of birth, death, fate and prophecy, who judges every soul and sends it to its final home. She hates undeath. [[Halvard Rusk]] follows her.
+The Lady of Graves, goddess of birth, death, fate and prophecy, who judges every soul and sends it to its final home. She hates undeath.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Pharasma](https://pathfinderwiki.com/wiki/Pharasma). Where they differ, this codex is canon for The Higher Law.*

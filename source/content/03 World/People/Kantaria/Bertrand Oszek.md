@@ -15,8 +15,8 @@ first_seen: ""
 image: ""
 tags: ["type/person", "region/menador", "region/kantaria"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 profession: "Commandant of the Kantaria garrison"
 description: "Commandant Bertrand Oszek commands Kantaria's garrison at the Muster Field."
 ---

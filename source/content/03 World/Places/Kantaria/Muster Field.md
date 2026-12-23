@@ -6,7 +6,7 @@ titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: []
-connections: ["[[Bertrand Oszek]]"]
+connections: []
 status: ""
 knowledge: "regional"
 canon: "table"
@@ -29,8 +29,7 @@ description: "The camp on the east bank of the Sedna River that holds Kantaria's
 > | **Type** | place |
 > | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
-> | **Connections** | [[Bertrand Oszek]] |
 > | **Knowledge** | regional |
 > | **Place type** | Military camp |
 
-The camp on the east bank of the [[Sedna River]] that holds [[Kantaria]]'s oversized garrison: two companies of Chelish foot, a squadron of light horse and a pen of seized wagons. Commandant [[Bertrand Oszek]] runs it from a farmhouse with the doors taken off so he can hear the camp.
+The camp on the east bank of the [[Sedna River]] that holds [[Kantaria]]'s oversized garrison: two companies of Chelish foot, a squadron of light horse and a pen of seized wagons.

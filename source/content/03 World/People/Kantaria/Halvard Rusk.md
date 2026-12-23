@@ -15,8 +15,8 @@ first_seen: ""
 image: ""
 tags: ["type/person", "region/menador", "region/kantaria"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 profession: "Lamplighter, charter holder of the Kantaria outpost"
 faith: "[[Pharasma]]"
 home: "[[Senara]]"

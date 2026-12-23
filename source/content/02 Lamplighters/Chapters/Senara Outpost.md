@@ -33,4 +33,4 @@ description: "An outpost inland at Senara in the Whisperwood: monster clearings 
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
 
-An outpost inland at [[Senara]] in the [[Whisperwood]]: monster clearings and ruin excavations. It runs lean and is considered cursed. [[Halvard Rusk]], who holds the [[Kantaria Outpost]]'s charter, came from here.
+An outpost inland at [[Senara]] in the [[Whisperwood]]: monster clearings and ruin excavations. It runs lean and is considered cursed.
