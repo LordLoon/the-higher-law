@@ -39,7 +39,7 @@ Mercenaries who called themselves Hellknights during the [[Chelaxian Civil War|c
 
 ## Citadel Gheisteno
 
-The burned citadel of the [[Order of the Crux]], destroyed in 4663 AR. See [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]] for what travelers say about it now.
+The burned citadel of the [[Order of the Crux]], destroyed in 4663 AR. For what travelers say about it now, see [[The Skull Knights of Gheisteno]].
 
 ## Enwar Shokneir
 
