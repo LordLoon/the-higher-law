@@ -23,6 +23,18 @@ A Pathfinder 2e campaign wiki (Cheliax, the Hellfire Crisis era, ~4726 AR). The 
 - Place infoboxes: Type, Location (one linked place; no separate Region row), **Major factions**, Knowledge, Place type, Population, Ruler, **Minor factions** (only those not in Major). A building's Location is its town. Frontmatter keys stay `factions` (major) and `factions_present` (minor).
 - Art captions for in-world paintings use `<em>Title</em>, by <a href="./...">Painter</a>.` (see Jarbati and Matej Bednar).
 
+## Banned: AI flourishes
+
+The GM hates these. Never write them, and cut them wherever you find them. A page should state facts plainly, then stop.
+
+- **Pointlessly specific sensory details:** "the doorframe is worn smooth at shoulder height by six centuries of pilgrims' hands"; "ink in the cracks of his knuckles"; "barroak rafts lashed six deep"; "Pleasant and damp-handed."
+- **Quirky closing lines and lingering images:** "The old letters show through when it rains."; "a clean square of paler stone that every soldier walks under"; "the stone fingers close on nothing"; "Everyone in Kantaria knows why the soldiers are here."
+- **Magical-twee touches:** lamps "that cast shadow instead of light"; "children dare each other to go in and come out with a handful".
+- **Invented micro-hooks and procedures:** a rat-catcher posting "on the board for three years"; a clerk who writes down every pilgrim's name; bells "rung in order" when riders come; an ore scale for weighing bounty proof; red and black nails; house rules.
+- **Fake-poetic rhythm:** "quiet at noon and busy after dark".
+
+Test: if a detail doesn't help a player understand who or what this is, or give the GM something to use at the table, cut it.
+
 ## GM secrets: what players must never see
 
 - Pages with `draft: true` are never built (the `RemoveDrafts` filter). GM-only notes live in drafts: `Misc/TODO.md`, `Misc/GM - Events to Come.md`, `Misc/Draft Pages.md`, and others.

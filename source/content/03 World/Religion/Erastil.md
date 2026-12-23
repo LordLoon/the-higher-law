@@ -36,7 +36,7 @@ description: "One of the oldest human gods still worshiped, a god of farmers and
 
 One of the oldest human gods still worshiped, a god of farmers and hunters who leads by example rather than fine words. His faithful care for their homes and families, keep the peace and protect the community, and never abandon home in time of need.
 
-He is popular across [[Cheliax]], and especially around the [[Barrowood]]. The [[Sedna Pikes]] follow him.
+He is popular across [[Cheliax]], and especially around the [[Barrowood]].
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Erastil](https://pathfinderwiki.com/wiki/Erastil). Where they differ, this codex is canon for The Higher Law.*

@@ -31,4 +31,4 @@ description: "Caves near Kantaria."
 > | **Knowledge** | regional |
 > | **Place type** | Caves |
 
-Caves near [[Kantaria]]. In spring a pale lichen flowers across the ceilings, and children dare each other to go in and come out with a handful.
+Caves near [[Kantaria]]. In spring a pale lichen flowers across the ceilings.

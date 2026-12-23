@@ -179,6 +179,14 @@ Pages and page sections that still need art, from most to least important. 74 no
 - **Or:** send the file and the page name to Claude.
 - **Paizo art rules:** only use images whose PathfinderWiki file page says "Paizo CUP". Use them whole and uncropped, and never use photos of miniatures.
 
+### 0. New from the Kantaria rewrite (Dec 2026)
+
+- [ ] [[Otho Ashgrade]], the outpost's dwarven wizard
+- [ ] [[Benedetto Corvi]], the Narikopolus steward
+- [ ] [[Clan Ashgrade]], a clan crest or a Hellknight-dwarf image
+- [ ] [[Corisande Vell]], the Asmodean priest
+- [ ] [[Kantaria]] itself
+
 ### 1. Campaign originals (the wiki has nothing; these define the campaign)
 
 - [ ] **Guild emblem** for [[The Lamplighters]]: a lantern sigil. Used on the guild pages, the home page's Lamplighters section and possibly the site icon.

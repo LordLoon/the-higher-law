@@ -45,7 +45,7 @@ Dwarves founded it centuries ago, and dwarven miners and trappers still make up 
 
 Mining, silver above all, and trapping are the town's honest trade. Everyone knows the tunnels and mountain trails around it also carry a great deal of goods across the Nidalese border that never pass a tax collector. Mayor [[Indra Taggun]], a descendant of the founder, runs the town.
 
-Taggun's silver train comes down the Saint Ilnea road, past [[Saint Ilnea's Fountain]], to [[Kantaria]]. [[Fenwick's Four]] signed on to escort a silver run and never reported back.
+Taggun's silver train comes down the Saint Ilnea road, past [[Saint Ilnea's Fountain]], to [[Kantaria]].
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Taggun Hold](https://pathfinderwiki.com/wiki/Taggun_Hold). Where they differ, this codex is canon for The Higher Law.*

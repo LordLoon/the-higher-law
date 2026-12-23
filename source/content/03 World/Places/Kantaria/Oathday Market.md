@@ -31,6 +31,5 @@ description: "Kantaria's weekly market, held on Oathday."
 > | **Knowledge** | regional |
 > | **Place type** | Market |
 
-[[Kantaria]]'s weekly market, held on Oathday. Dwarves from [[Taggun Hold]] sell silver wire and smoked goat, and the Nidalese sell smoked-glass lamps that cast shadow instead of light.
+[[Kantaria]]'s weekly market, held on Oathday. Dwarves from [[Taggun Hold]] and Nidalese traders sell here.
 
-Since the news from [[Isger]], the garrison has set a levy table at the market's mouth.

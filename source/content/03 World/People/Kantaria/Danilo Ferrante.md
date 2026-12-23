@@ -34,4 +34,4 @@ description: "The Labor Guild's factor on the docks, and landlord of the Kantari
 > | **Knowledge** | regional |
 > | **Profession** | Labor Guild factor |
 
-The [[Labor Guild]]'s factor on the [[Kantaria Docks|docks]], and landlord of the [[Kantaria Outpost]]. Pleasant and damp-handed.
+The [[Labor Guild]]'s factor on the [[Kantaria Docks|docks]], and landlord of the [[Kantaria Outpost]].

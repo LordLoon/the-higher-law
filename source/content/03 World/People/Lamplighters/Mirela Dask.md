@@ -1,12 +1,12 @@
 ---
-title: "Teo"
+title: "Mirela Dask"
 aliases: []
 type: "person"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: ["[[Sedna Pikes]]", "[[The Lamplighters]]"]
-connections: ["[[Mirela Dask]]", "[[Old Hobb]]"]
+connections: ["[[Old Hobb]]", "[[Teo]]"]
 status: "alive"
 knowledge: "regional"
 canon: "table"
@@ -15,13 +15,13 @@ first_seen: ""
 image: ""
 tags: ["type/person", "region/menador", "region/kantaria"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 faith: "[[Erastil]]"
-description: "The youngest of the Sedna Pikes, sixteen years old."
+description: "Leader of the Sedna Pikes, and sister of Kantaria's levy-master."
 ---
 
-> [!infobox] Teo
+> [!infobox] Mirela Dask
 > ![[placeholder.svg]]
 >
 > | | |
@@ -30,9 +30,9 @@ description: "The youngest of the Sedna Pikes, sixteen years old."
 > | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
-> | **Connections** | [[Mirela Dask]], [[Old Hobb]] |
+> | **Connections** | [[Old Hobb]], [[Teo]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |
 > | **Faith** | [[Erastil]] |
 
-The youngest of the [[Sedna Pikes]], sixteen years old.
+Leader of the [[Sedna Pikes]], and sister of [[Kantaria]]'s levy-master.

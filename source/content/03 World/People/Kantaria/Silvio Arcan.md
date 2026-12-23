@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 profession: "Archivist"
-description: "The archivist of the Kantaria Historicum: a thin, polite man with ink in the cracks of his knuckles."
+description: "The archivist of the Kantaria Historicum."
 ---
 
 > [!infobox] Silvio Arcan
@@ -33,4 +33,4 @@ description: "The archivist of the Kantaria Historicum: a thin, polite man with 
 > | **Knowledge** | regional |
 > | **Profession** | Archivist |
 
-The archivist of the [[Kantaria Historicum]]: a thin, polite man with ink in the cracks of his knuckles. His posting for a rat-catcher has been on the Lamplighters' board for three years.
+The archivist of the [[Kantaria Historicum]].

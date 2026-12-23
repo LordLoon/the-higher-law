@@ -31,4 +31,4 @@ description: "Three towers on the approaches to Kantaria."
 > | **Knowledge** | regional |
 > | **Place type** | Watchtowers |
 
-Three towers on the approaches to [[Kantaria]]. The garrison keeps a bell in each and rings them in order when riders come down the mountain road, so the town knows who is coming before they reach the gate.
+Three bell towers on the approaches to [[Kantaria]].

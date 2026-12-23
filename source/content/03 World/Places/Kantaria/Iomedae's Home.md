@@ -32,8 +32,8 @@ description: "The narrow two-room stone house where Iomedae lived for her year a
 > | **Knowledge** | regional |
 > | **Place type** | Shrine, holy site |
 
-The narrow two-room stone house where [[Iomedae]] lived for her year and a day in [[Kantaria]]. The doorframe is worn smooth at shoulder height by six centuries of pilgrims' hands.
+The narrow two-room stone house where [[Iomedae]] lived for her year and a day in [[Kantaria]].
 
-Brother [[Anselm Coile]], past seventy, keeps it and sweeps the step twice a day. Since 4716 a garrison clerk sits at a folding table by the door and writes down every pilgrim's name and home.
+Brother [[Anselm Coile]], past seventy, keeps it.
 
-Pilgrims often travel on to [[Saint Ilnea's Fountain]], guarded on the road by [[Tamsin]] and [[Vey]].
+Pilgrims often travel on to [[Saint Ilnea's Fountain]].

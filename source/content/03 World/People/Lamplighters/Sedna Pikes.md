@@ -15,8 +15,8 @@ first_seen: ""
 image: ""
 tags: ["type/faction", "faction/company", "region/menador"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 tier: "minor"
 leader: "[[Mirela Dask]]"
 members: ["[[Mirela Dask]]", "[[Old Hobb]]", "[[Teo]]"]

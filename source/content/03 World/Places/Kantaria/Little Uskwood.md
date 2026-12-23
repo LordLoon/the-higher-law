@@ -31,4 +31,4 @@ description: "A quarter of Kantaria where Nidalese shadow-masters stable their c
 > | **Knowledge** | regional |
 > | **Place type** | Quarter |
 
-A quarter of [[Kantaria]] where Nidalese shadow-masters stable their caravans on the way to [[Egorian]]. A row of shuttered houses with black-glass lamps, quiet at noon and busy after dark. It is named for [[Nidal]]'s lightless [[Uskwood]].
+A quarter of [[Kantaria]] where Nidalese shadow-masters stable their caravans on the way to [[Egorian]]. It is named for [[Nidal]]'s lightless [[Uskwood]].

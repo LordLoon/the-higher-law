@@ -34,4 +34,3 @@ description: "The town's archive and history hall, kept by the archivist Silvio 
 
 The town's archive and history hall, kept by the archivist [[Silvio Arcan]]. Every three months the [[Order of the Rack]] brings the new edition of Chelish history and burns the old one (see [[Clarity Pyre]]).
 
-The cellar has rats. A posting asking someone to deal with them has been on the Lamplighters' board for three years.

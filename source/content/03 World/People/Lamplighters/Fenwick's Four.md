@@ -15,8 +15,8 @@ first_seen: ""
 image: ""
 tags: ["type/faction", "faction/company", "region/menador", "status/missing"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 tier: "minor"
 description: "A Lamplighter party that signed a Taggun Hold silver run and never reported back."
 ---

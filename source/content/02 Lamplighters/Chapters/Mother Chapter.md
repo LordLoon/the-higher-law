@@ -37,4 +37,4 @@ description: "The largest chapter of The Lamplighters, in Egorian, the capital o
 
 The largest chapter of [[The Lamplighters]], in [[Egorian]], the capital of [[Cheliax]]. It controls the guild's wealth, its ledgers and its delicate relationship with the crowns, and it decides which outposts live. It is led by Guildmaster [[Guy Beaumont]], the guild's de facto head.
 
-The [[Hollis Company]], now working out of [[Kantaria]], comes from the Mother Chapter.
+

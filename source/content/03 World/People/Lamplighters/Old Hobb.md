@@ -1,12 +1,12 @@
 ---
-title: "Mirela Dask"
+title: "Old Hobb"
 aliases: []
 type: "person"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: ["[[Sedna Pikes]]", "[[The Lamplighters]]"]
-connections: ["[[Old Hobb]]", "[[Teo]]"]
+connections: ["[[Mirela Dask]]", "[[Teo]]"]
 status: "alive"
 knowledge: "regional"
 canon: "table"
@@ -15,13 +15,13 @@ first_seen: ""
 image: ""
 tags: ["type/person", "region/menador", "region/kantaria"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 faith: "[[Erastil]]"
-description: "Leader of the Sedna Pikes, and sister of Kantaria's levy-master."
+description: "A member of the Sedna Pikes."
 ---
 
-> [!infobox] Mirela Dask
+> [!infobox] Old Hobb
 > ![[placeholder.svg]]
 >
 > | | |
@@ -30,9 +30,9 @@ description: "Leader of the Sedna Pikes, and sister of Kantaria's levy-master."
 > | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
-> | **Connections** | [[Old Hobb]], [[Teo]] |
+> | **Connections** | [[Mirela Dask]], [[Teo]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |
 > | **Faith** | [[Erastil]] |
 
-Leader of the [[Sedna Pikes]], and sister of [[Kantaria]]'s levy-master.
+A member of the [[Sedna Pikes]]. He has a ruined knee.

@@ -33,7 +33,7 @@ description: "An Iomedaean holy site in a rock-ringed vale in the Menador Mounta
 
 An [[Iomedae|Iomedaean]] holy site in a rock-ringed vale in the [[Menador Mountains]], just west of [[Taggun Hold]]. Saint [[Ilnea]], Iomedae's first saint, died of her wounds here; her body sank into the earth, and the next day a spring rose where she had fallen.
 
-Pilgrims travel here from [[Iomedae's Home]] in [[Kantaria]], often guarded on the road by [[Tamsin]] and [[Vey]]. The Saint Ilnea road carries Taggun's silver train down to Kantaria.
+Pilgrims travel here from [[Iomedae's Home]] in [[Kantaria]]. The Saint Ilnea road carries Taggun's silver train down to Kantaria.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Ilnea](https://pathfinderwiki.com/wiki/Ilnea). Where they differ, this codex is canon for The Higher Law.*

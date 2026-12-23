@@ -1,12 +1,12 @@
 ---
-title: "Tamsin"
+title: "Vey"
 aliases: []
 type: "person"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: ["[[The Lamplighters]]"]
-connections: ["[[Vey]]"]
+connections: ["[[Tamsin]]"]
 status: "alive"
 knowledge: "regional"
 canon: "table"
@@ -15,13 +15,13 @@ first_seen: ""
 image: ""
 tags: ["type/person", "region/menador", "region/kantaria"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 faith: "[[Iomedae]]"
-description: "One of two quiet Iomedaeans, with Vey, who guard pilgrim parties between Iomedae's Home and Saint Ilnea's Fountain."
+description: "One of two quiet Iomedaeans, with Tamsin, who guard pilgrim parties between Iomedae's Home and Saint Ilnea's Fountain."
 ---
 
-> [!infobox] Tamsin
+> [!infobox] Vey
 > ![[placeholder.svg]]
 >
 > | | |
@@ -30,9 +30,9 @@ description: "One of two quiet Iomedaeans, with Vey, who guard pilgrim parties b
 > | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[The Lamplighters]] |
-> | **Connections** | [[Vey]] |
+> | **Connections** | [[Tamsin]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |
 > | **Faith** | [[Iomedae]] |
 
-One of two quiet Iomedaeans, with [[Vey]], who guard pilgrim parties between [[Iomedae's Home]] and [[Saint Ilnea's Fountain]]. They pray at the [[Shrine of the Hammer]]'s anvil before dawn with the dwarves.
+One of two quiet Iomedaeans, with [[Tamsin]], who guard pilgrim parties between [[Iomedae's Home]] and [[Saint Ilnea's Fountain]]. They pray at the [[Shrine of the Hammer]]'s anvil before dawn with the dwarves.

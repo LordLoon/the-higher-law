@@ -28,4 +28,4 @@ description: "People with fiendish blood in their ancestry."
 > | **Type** | concept |
 > | **Knowledge** | common |
 
-People with fiendish blood in their ancestry. In [[Cheliax]] many claim fiendish noble blood, and for most of the nation's history many cambions were enslaved. [[Kantaria]] has 18 cambion residents. [[Sabine Hollis]] and the founder [[Vesper Voidwhisper]] are cambions.
+People with fiendish blood in their ancestry. In [[Cheliax]] many claim fiendish noble blood, and for most of the nation's history many cambions were enslaved. [[Kantaria]] has 18 cambion residents. The founder [[Vesper Voidwhisper]] was a cambion.

@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 place_type: "Military camp"
-description: "The camp on the east bank of the Sedna River that holds Kantaria's oversized garrison: two companies of Chelish foot, a squadron of light horse and a pen of seized wagons."
+description: "The camp on the east bank of the Sedna River that holds Kantaria's oversized garrison: two companies of Chelish foot and a squadron of light horse."
 ---
 
 > [!infobox] Muster Field
@@ -31,4 +31,4 @@ description: "The camp on the east bank of the Sedna River that holds Kantaria's
 > | **Knowledge** | regional |
 > | **Place type** | Military camp |
 
-The camp on the east bank of the [[Sedna River]] that holds [[Kantaria]]'s oversized garrison: two companies of Chelish foot, a squadron of light horse and a pen of seized wagons.
+The camp on the east bank of the [[Sedna River]] that holds [[Kantaria]]'s oversized garrison: two companies of Chelish foot and a squadron of light horse.

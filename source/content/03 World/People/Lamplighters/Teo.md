@@ -1,12 +1,12 @@
 ---
-title: "Old Hobb"
+title: "Teo"
 aliases: []
 type: "person"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Kantaria]]"
 factions: ["[[Sedna Pikes]]", "[[The Lamplighters]]"]
-connections: ["[[Mirela Dask]]", "[[Teo]]"]
+connections: ["[[Mirela Dask]]", "[[Old Hobb]]"]
 status: "alive"
 knowledge: "regional"
 canon: "table"
@@ -15,13 +15,13 @@ first_seen: ""
 image: ""
 tags: ["type/person", "region/menador", "region/kantaria"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 faith: "[[Erastil]]"
-description: "A member of the Sedna Pikes."
+description: "The youngest of the Sedna Pikes, sixteen years old."
 ---
 
-> [!infobox] Old Hobb
+> [!infobox] Teo
 > ![[placeholder.svg]]
 >
 > | | |
@@ -30,9 +30,9 @@ description: "A member of the Sedna Pikes."
 > | **Region** | Archduchy of Menador |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
-> | **Connections** | [[Mirela Dask]], [[Teo]] |
+> | **Connections** | [[Mirela Dask]], [[Old Hobb]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |
 > | **Faith** | [[Erastil]] |
 
-A member of the [[Sedna Pikes]]. He has a ruined knee.
+The youngest of the [[Sedna Pikes]], sixteen years old.

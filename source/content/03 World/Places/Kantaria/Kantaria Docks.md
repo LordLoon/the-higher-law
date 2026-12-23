@@ -34,6 +34,6 @@ description: "The river harbor on the Sedna River."
 > | **Major factions** | [[Labor Guild]] |
 > | **Minor factions** | [[The Lamplighters]] |
 
-The river harbor on the [[Sedna River]]. Barroak rafts are lashed six deep along the bank, cut for the navy's blockade fleet and waiting for high water to float down to [[Lake Sorrow]]. Loggers drink here.
+The river harbor on the [[Sedna River]]. Barroak from the [[Barrowood]] is floated from here down to [[Lake Sorrow]] for the navy's blockade fleet.
 
 The [[Labor Guild]] decides who works the docks. The [[Kantaria Outpost]] rents a storeroom in one of the warehouses here.

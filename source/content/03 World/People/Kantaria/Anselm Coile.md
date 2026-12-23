@@ -36,4 +36,4 @@ description: "Brother Anselm Coile keeps Iomedae's Home in Kantaria."
 > | **Faith** | [[Iomedae]] |
 > | **Profession** | Keeper of Iomedae's Home |
 
-Brother Anselm Coile keeps [[Iomedae's Home]] in [[Kantaria]]. He is past seventy and sweeps the step twice a day.
+Brother Anselm Coile keeps [[Iomedae's Home]] in [[Kantaria]]. He is past seventy.

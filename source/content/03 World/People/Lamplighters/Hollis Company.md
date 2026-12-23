@@ -15,8 +15,8 @@ first_seen: ""
 image: ""
 tags: ["type/faction", "faction/company", "region/menador"]
 hidden: false
-publish: true
-draft: false
+publish: false
+draft: true
 tier: "minor"
 leader: "[[Sabine Hollis]]"
 description: "Four professional Lamplighters from the Mother Chapter in Egorian, now working out of Kantaria."
