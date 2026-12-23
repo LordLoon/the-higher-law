@@ -32,9 +32,17 @@ The holy land whose rise ended the Worldwound Crisis about 4638 AR, 88 years bef
 
 The [[Sword of Valor]], Iomedae's banner, still flies over the city from the Astral Tree that grew in its oasis. Pilgrims of many faiths travel there.
 
-<figure><img src="../assets/art/jarbati-sunfall.webp" alt="A vast red sun sinks toward the oasis of Jarbati as crowds watch from the walls." loading="lazy"/><figcaption>Jarbati as the sun began to fall, at the start of the Sunfall Crisis.</figcaption></figure>
+## The Bednar paintings
 
-<figure><img src="../assets/art/jarbati-sword-of-valor-siege.webp" alt="A titanic sword bearing a golden banner stands in the oasis of Jarbati at night, as the city burns under siege." loading="lazy"/><figcaption>The re-raising of the Sword of Valor during the demonic siege of Jarbati.</figcaption></figure>
+The crusader [[Matej Bednar]] painted four scenes of Jarbati from memory, some time after the war.
+
+<figure><img src="../assets/art/jarbati-supper-in-the-burrow.webp" alt="Crusaders and townsfolk laugh around a supper table under red lanterns." loading="lazy"/><figcaption><em>Supper in the Burrow, All of Us Living</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
+
+<figure><img src="../assets/art/jarbati-sunfall.webp" alt="A vast red sun sinks toward the oasis of Jarbati as crowds watch from the walls." loading="lazy"/><figcaption><em>The Day the Sun Fell</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
+
+<figure><img src="../assets/art/jarbati-sword-of-valor-siege.webp" alt="A titanic sword bearing a golden banner stands in the oasis of Jarbati at night, as the city burns under siege." loading="lazy"/><figcaption><em>We Held</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
+
+<figure><img src="../assets/art/jarbati-shade.webp" alt="Four heroes rest on a wall beneath a vast tree grown around a sword, its banner flying above." loading="lazy"/><figcaption><em>Shade</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
 
 > [!stub] Stub
 > More to come.
