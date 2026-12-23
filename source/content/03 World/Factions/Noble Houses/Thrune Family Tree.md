@@ -36,7 +36,7 @@ The royal line of [[House Thrune]], as far as the court and the common folk know
 >         - **UNKNOWN** *Terthule's sibling*
 >             - † **Infrexus Thrune** *Carellia's cousin. King 4696–4709; fell through the ice*
 >     - **UNKNOWN** *A cadet branch*
->         - **UNKNOWN** *Druvalia's elder sister*
+>         - [[Ilaria Thrune]] *Druvalia's elder sister. Lictor of the Order of the Manacle*
 >         - [[Druvalia Thrune]] *Second daughter. Admiral and inquisitor; the queen's cousin*
 >     - **UNKNOWN** *Another line*
 >         - [[Velenne Thrune]] *The queen's cousin. Diabolist and negotiator; recently married*

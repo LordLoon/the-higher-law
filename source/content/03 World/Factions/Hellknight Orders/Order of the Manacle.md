@@ -33,7 +33,7 @@ description: "The half of the Order of the Chain that answered Queen Abrogail II
 > | **Region** | Cheliax |
 > | **Knowledge** | regional |
 > | **Faction tier** | minor |
-> | **Lictor** | Unknown |
+> | **Lictor** | [[Ilaria Thrune]] |
 > | **Focus** | Hunting Andoren soldiers |
 > | **Stance** | Accepted |
 
@@ -41,7 +41,9 @@ description: "The half of the Order of the Chain that answered Queen Abrogail II
 
 When the queen claimed the Hellknight orders, half of the [[Order of the Chain]] broke away to serve her directly. They kept the Chain's belief that everyone has a place, and decided that the crown says where that place is. Taken to its end, the Manacle is the Chain's law made into a leash for the crown.
 
-They are House Thrune's wardens now. They guard the crown's prisons, hunt Andoren soldiers, and bring them back in irons.
+They are House Thrune's wardens now. They guard the crown's prisons, hunt Andoren soldiers, and bring them back alive in manacles or dead in iron boxes. Their lictor is [[Ilaria Thrune]], a cousin of the queen.
+
+The dwarves of [[Clan Ashgrade]] give their sons to the Manacle, as they gave them to the Chain before the schism. Those who don't join fund the order, gather for it, and forge its locks, shackles and instruments.
 
 ## The crown's answer
 

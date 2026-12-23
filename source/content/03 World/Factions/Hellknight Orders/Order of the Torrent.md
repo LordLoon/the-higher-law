@@ -33,7 +33,7 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 > | **Location** | [[Kintargo]] |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Lictor** | Octavio Sabinus (missing) |
+> | **Lictor** | [[Octavio Sabinus]] (missing) |
 > | **Focus** | Hunting kidnappers, rescuing captives |
 > | **Stance** | Refused |
 
@@ -41,13 +41,13 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 
 The Torrent hunts those who take people: kidnappers, slavers, bandits who carry off travelers, monsters that drag children away, even spirits that possess the living. It shows them no mercy. Taken to its end, no one taken is left unreturned, and no taker is left alive, whatever the law of the land says.
 
-Its founder was Reya Naulvaneti of the [[Order of the Scourge]]. In 4644 she rescued the son of Kintargo's lord-mayor, and her commanders made her found a new order to do that work.
+Its founder was [[Reya Naulvaneti]] of the [[Order of the Scourge]]. In 4644 she rescued the son of Kintargo's lord-mayor, and her commanders made her found a new order to do that work.
 
-It is the rare order said never to have had an evil member, and one of the most brutal. It is small, down to about two dozen knights. [[Barzillai Thrune]] outlawed it in 4715, looted its citadel and gave the city to the [[Order of the Rack]]. Its lictor, Octavio Sabinus, has been missing ever since. Free [[Ravounel]] gave the order a home in Castle Kintargo, and it refused the queen outright.
+It is one of very few hellknight orders that are beloved by the public, yes still one of the most brutal. It is small, down to about two dozen knights. [[Barzillai Thrune]] outlawed it in 4715, looted its citadel and gave the city to the [[Order of the Rack]]. Its lictor, [[Octavio Sabinus]], has been missing ever since. Free [[Ravounel]] gave the order a home in Castle Kintargo, and it refused the queen outright.
 
 ## The crown's answer
 
-The order was outlawed in Kintargo in 4715, long before the call to arms. Thrune has not yet responded to its latest refusal.
+The order was outlawed in Kintargo in 4715, long before the call to arms. Thrune has not yet responded to its latest refusal and revival in the rebelling kingdom of Ravounel.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Torrent](https://pathfinderwiki.com/wiki/Order_of_the_Torrent). Where they differ, this codex is canon for The Higher Law.*

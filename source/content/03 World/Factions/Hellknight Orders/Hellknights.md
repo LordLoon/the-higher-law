@@ -32,17 +32,17 @@ description: "Hellknights are not paladins."
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 
-Hellknights are not paladins. They do not care about good or evil, only law. If people will not obey out of decency, they will obey out of fear. They study the armies of Hell and copy them, and they judge by results, never methods.
+Hellknights are not paladins. They do not care about good or evil, only law. If people will not obey out of decency, they will obey out of fear. They study the armies of Hell and emulate them, most hellknights would say they are a greater force of true Law than even Hell. They judge by results, not methods.
 
-Every order takes one idea about order and follows it to its furthest point. The [[Order of the Chain|Chain]] believes everyone has a place. The [[Order of the Rack|Rack]] believes nothing should change. The [[Order of the Scourge|Scourge]] believes no one is above punishment. Some of those ideas do real good. All of them, followed far enough, become terrible.
+Every order takes one philosophy of lawfullness and follows it to its furthest point. The [[Order of the Chain|Chain]] believes everyone has a predefined place. The [[Order of the Rack|Rack]] believes nothing should change. The [[Order of the Scourge|Scourge]] believes no one is above punishment. Some of those ideas do real good, but these ideas are followed to their furthest extinct. For example, the Chain's belief of place is not one where everyone belongs, but rather a world where you are born either slave or master. 
 
-Hellknights do not worship devils. No one wears Hellknight armor until they have killed a devil in single combat. Rulers invite Hellknights in to do the work no one else will; getting them to leave is harder. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknights#Hellknight Ranks|Hellknight Ranks]].
+Hellknights do not worship devils. No one wears Hellknight armor until they have killed a devil in single combat. Rulers invite Hellknights in to do the work no one else will; getting them to leave is much harder. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknights#Hellknight Ranks|Hellknight Ranks]] for info on order structure.
 
 ## Origins
 
-In 4576 a demon cult killed the family of Daidian Ruel in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, *Merciless*, and ordered him to found a new order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult. The knights made it a badge of pride.
+In 4576 a demon cult killed the family of ADD LINK HERE - Daidian Ruel in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, ADD LINK HERE - *Merciless*, and ordered him to found a knightly order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult, but the knights made it a badge of pride.
 
-Every order follows the Measure, a shared code of law drawn from Taldan, Chelish and older laws, and the Chain, the three virtues of order, discipline and mercilessness.
+Every order follows ADD LINK HERE - the Measure, a shared code of law drawn from Taldan, Chelish and older laws, and ADD LINK HERE (the chain, philosophy) - the Chain, the three virtues of order, discipline and mercilessness.
 
 ## The orders
 

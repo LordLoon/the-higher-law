@@ -44,7 +44,7 @@ description: "Cheliax's premier manhunters."
 
 The Chain believes every soul has its just place, and that a society is only as strong as its weakest link. Anyone who runs from their place is hunted down. Taken to its end, the order wants every soul chained to its just place, and the master's chain held as tight as the slave's.
 
-That is the part people forget: **the chain binds both ways.** A master who wastes his slaves, a captain who starves his crew, a merchant who cheats his workers, all answer to the Chain as surely as the runaway does.
+That is the part which caused friction among the elite: **the chain binds both ways.** A master who wastes his slaves, a captain who starves his crew, a merchant who cheats his workers, all answer to the Chain as surely as the runaway does.
 
 They are Cheliax's best manhunters, trackers and jailers. They rarely kill. Most captives go to long terms in work camps, and the worst to [[Citadel Gheradesca]] near [[Corentyn]]. Lictor [[Uro Adom]] sells space in it to governments across the Inner Sea. His Master of Blades, Mardinus, was once his slave.
 
@@ -52,7 +52,7 @@ Since the [[Emancipation Edict]], the Chain drags runaway conscripts back to the
 
 ## The crown's answer
 
-The half that answered the queen became the [[Order of the Manacle]]. Thrune has not yet responded to the Manacle's loyalty, or to the disloyalty of the knights who stayed in the Chain.
+The half that answered the queen became the [[Order of the Manacle]]. Thrune has not yet responded to the Manacle's loyalty, or to the disloyalty of the knights who stayed in the Chain. Due to Thrune's recent announcement of the order of the scourge outlaws as traitors, the order of the chain expects the same is coming for them.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Order of the Chain](https://pathfinderwiki.com/wiki/Order_of_the_Chain). Where they differ, this codex is canon for The Higher Law.*

@@ -31,12 +31,15 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 > | **Type** | faction |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
+> | **Lictor** | [[Teodor Laskaris]] |
 > | **Focus** | Hunting assassins |
 > | **Stance** | Refused |
 
 > *"No killer is better than the Scar."*
 
 Assassins who hunt assassins, because they mean to be the best, and the only way to prove it is to kill the ones who think they are. King [[Gaspodar]] founded the order in desperation during the civil war, to hunt the killers coming for him.
+
+The Scar is led by its best killer. To take command, a knight kills the lictor, in a duel or by assassination. The current lictor, [[Teodor Laskaris]], killed the last one.
 
 Fewer than forty remain, most in Cassomir in Taldor and the rest in Taldor and Qadira. They favor the rapier and hire out to anyone who fears an assassin's blade. They judged themselves too small to matter and ignored the queen's call.
 
