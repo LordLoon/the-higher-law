@@ -34,7 +34,7 @@ description: "One of the original Hellknight orders, now based at Citadel Vraid 
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Vraid]] |
-> | **Lictor** | Severs DiViri |
+> | **Lictor** | [[Severs DiViri]] |
 > | **Focus** | Quelling savagery, bringing civilization |
 > | **Stance** | Refused |
 
@@ -42,7 +42,7 @@ description: "One of the original Hellknight orders, now based at Citadel Vraid 
 
 The Nail believes civilization is under siege. Beyond every border are people who live by their own rules, and the Nail calls them savages: foreign peoples, wild tribes and other cultures alike. Taken to its end, the Nail wants no frontier left at all: every land brought under one law, and every people made to live like Cheliax.
 
-It is the most Roman of the orders: expansionist and certain of its own superiority. It is one of the original seven orders, now based at [[Citadel Vraid]] near [[Korvosa]] in Varisia. Korvosa's Queen Domina invited it there in 4682, expecting gratitude. The Nail followed its own law instead, and Korvosans still call its knights "Domina's Devils". A detachment in Magnimar takes protection contracts no mercenary would touch. Its knights wear horned helms and demon-faced breastplates. Lictor ADD LINK HERE - Severs DiViri leads it.
+It is the most Roman of the orders: expansionist and certain of its own superiority. It is one of the original seven orders, now based at [[Citadel Vraid]] near [[Korvosa]] in Varisia. Korvosa's Queen Domina invited it there in 4682, expecting gratitude. The Nail followed its own law instead, and Korvosans still call its knights "Domina's Devils". A detachment in Magnimar takes protection contracts no mercenary would touch. Its knights wear horned helms and demon-faced breastplates. Lictor [[Severs DiViri]] leads it.
 
 The Nail refused to be the queen's pawn. It carries Cheliax's law to the frontier on its own terms.
 

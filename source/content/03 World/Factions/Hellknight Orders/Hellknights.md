@@ -40,9 +40,9 @@ Hellknights do not worship devils. No one wears Hellknight armor until they have
 
 ## Origins
 
-In 4576 a demon cult killed the family of ADD LINK HERE - Daidian Ruel in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, ADD LINK HERE - *Merciless*, and ordered him to found a knightly order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult, but the knights made it a badge of pride.
+In 4575 a demon cult killed the family of [[Daidian Ruel]] in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, [[Merciless|*Merciless*]], and ordered him to found a knightly order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult, but the knights made it a badge of pride.
 
-Every order follows ADD LINK HERE - the Measure, a shared code of law drawn from Taldan, Chelish and older laws, and ADD LINK HERE (the chain, philosophy) - the Chain, the three virtues of order, discipline and mercilessness.
+Every order follows the [[The Measure and the Chain|Measure]], a shared code of law drawn from Taldan, Chelish and older laws, and the [[The Measure and the Chain|Chain]], the three virtues of order, discipline and mercilessness.
 
 ## The orders
 

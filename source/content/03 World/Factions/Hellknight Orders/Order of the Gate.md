@@ -36,7 +36,7 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Enferac]] |
-> | **Lictor** | Vicarius Giordano Torchia |
+> | **Lictor** | Vicarius [[Giordano Torchia]] |
 > | **Focus** | Magic and fiend summoning |
 > | **Stance** | Accepted |
 
@@ -46,7 +46,7 @@ The Gate believes punishment is proof that the law already failed. Real order me
 
 They are the thought police of Cheliax. Their signifers outnumber their knights three to one. They scry, they bargain with fiends for secrets, and their informants live quietly in ordinary towns. Other orders find their work unnerving. They also admit that the Gate's vague warnings, like a new type of prophecy, have a way of coming true.
 
-They hold [[Citadel Enferac]] in the western [[Menador Mountains]], under ADD LINK HERE - Vicarius Giordano Torchia, a wizard who is rarely seen without his iron mask. People say there is a real gate to Hell somewhere deep inside the citadel. The order says the name is only a metaphor.
+They hold [[Citadel Enferac]] in the western [[Menador Mountains]], under Vicarius [[Giordano Torchia]], a wizard who is rarely seen without his iron mask. People say there is a real gate to Hell somewhere deep inside the citadel. The order says the name is only a metaphor.
 
 House Thrune has funded the Gate for decades, and it was among the first orders to answer the queen. It now gives Cheliax divinations and attacks any agent of [[Ravounel]] who comes near its citadel.
 
