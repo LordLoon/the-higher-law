@@ -33,12 +33,17 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 > | **Location** | [[Kintargo]] |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
+> | **Lictor** | Octavio Sabinus (missing) |
 > | **Focus** | Hunting kidnappers, rescuing captives |
 > | **Stance** | Refused |
 
-A small order of once-nomadic Hellknights who hunt kidnappers and rescue their victims. It was founded in 4644 AR in [[Kintargo]].
+> *"No one taken is left behind."*
 
-During Kintargo's rebellion, [[Barzillai Thrune]] outlawed the order, looted its citadel and put the [[Order of the Rack]] in its place. Free [[Ravounel]] evicted the Rack and gave the Torrent a new home in Castle Kintargo. It rejected Queen [[Abrogail Thrune II]]'s call to arms outright.
+The Torrent hunts those who take people: kidnappers, slavers, bandits who carry off travelers, monsters that drag children away, even spirits that possess the living. It shows them no mercy. Taken to its end, no one taken is left unreturned, and no taker is left alive, whatever the law of the land says.
+
+Its founder was Reya Naulvaneti of the [[Order of the Scourge]]. In 4644 she rescued the son of Kintargo's lord-mayor, and her commanders made her found a new order to do that work.
+
+It is the rare order said never to have had an evil member, and one of the most brutal. It is small, down to about two dozen knights. [[Barzillai Thrune]] outlawed it in 4715, looted its citadel and gave the city to the [[Order of the Rack]]. Its lictor, Octavio Sabinus, has been missing ever since. Free [[Ravounel]] gave the order a home in Castle Kintargo, and it refused the queen outright.
 
 ## The crown's answer
 

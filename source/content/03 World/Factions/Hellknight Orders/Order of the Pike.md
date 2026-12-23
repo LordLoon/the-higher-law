@@ -37,9 +37,13 @@ description: "A minor order of monster hunters."
 > | **Focus** | Hunting monsters |
 > | **Stance** | Refused |
 
-A minor order of monster hunters. It was founded before the [[Chelaxian Civil War|civil war]], disbanded in one of the reorganizations after it, and recognized again in 4688 AR. Its knights study their prey like naturalists and keep an impressive library on strange and dangerous creatures. It is led by Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder.
+> *"Know the beast. End the beast."*
 
-It ignored Queen [[Abrogail Thrune II]]'s call to arms and keeps to strict neutrality and its monster-hunting mandate.
+The Pike hunts the monsters that threaten the innocent. Its knights are naturalists as much as killers. They study their prey, write everything down, and keep the great Library of Fangs at Citadel Ordeial, on the northeastern edge of the [[Whisperwood]].
+
+Taken to its end, the Pike will not wait for a monster to kill. Anything that *can* kill is catalogued, then hunted: a wolf pack, a bear, a griffon's nest, a ram too mean for its farm. The order has wiped species out of whole regions, and some of its knights dream of ending griffons, or dragons, for good.
+
+It was founded before the civil war by ranchers and townsfolk, disbanded afterward, and recognized again in 4688. Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder, leads it. It ignored the queen's call to arms. The war has let a great many monsters loose, and the Pike is busy.
 
 ## The crown's answer
 

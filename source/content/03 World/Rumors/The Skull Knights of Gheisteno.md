@@ -17,7 +17,7 @@ tags: ["type/rumor"]
 hidden: false
 publish: true
 draft: false
-description: "Three dead knights in scarred Hellknight armor walk the burned ruin of Citadel Gheisteno, on the border with Nidal."
+description: "Three undead in Hellknight armor walk the burned ruin of Citadel Gheisteno, on the border with Nidal."
 ---
 
 > [!infobox] The Skull Knights of Gheisteno
@@ -31,6 +31,4 @@ description: "Three dead knights in scarred Hellknight armor walk the burned rui
 
 > [!rumor] This is rumor
 
-The [[Order of the Crux]] was burned out of [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] in 4663 and every knight was killed. Travelers on the border with [[Nidal]] say that three of them came back.
-
-They are dead men in scarred, skull-faced Hellknight armor. They call themselves the Order of the Crux, and they answer to their old lictor, [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]]. They have not marched on anyone. They seem to be waiting.
+The [[Order of the Crux]] was burned out of [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] in 4663 and every knight was killed. Travelers on the border with [[Nidal]] say three undead in Hellknight armor walk the ruin.

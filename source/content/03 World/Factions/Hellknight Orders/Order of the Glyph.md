@@ -34,7 +34,9 @@ description: "A small, secretive lesser order founded by House Thrune to guard t
 > | **Focus** | Guarding the vaults of Cheliax |
 > | **Stance** | Accepted |
 
-A small, secretive lesser order founded by [[House Thrune]] to guard the vaults of [[Cheliax]]. Few outside the crown's service know what those vaults hold, and the order does not say.
+> *"What is sealed stays sealed."*
+
+A small, secretive order founded by [[House Thrune]] to guard certain vaults of [[Cheliax]]. Few outside the crown's service know what is in them. Its knights rarely wear their armor and keep apart from other Hellknights. They will go to their graves before they tell.
 
 As a Thrune creation, it joined the queen's army at once.
 

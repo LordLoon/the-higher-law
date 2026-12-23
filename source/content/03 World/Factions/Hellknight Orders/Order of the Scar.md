@@ -34,9 +34,11 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 > | **Focus** | Hunting assassins |
 > | **Stance** | Refused |
 
-A nearly defunct order of assassin hunters, founded by King [[Gaspodar]] in desperation in the early years of the [[Chelaxian Civil War|civil war]]. Fewer than forty are thought to remain, most in Taldor and Qadira. They favor the rapier and survive as mercenaries, hired by those who fear an assassin's blade.
+> *"No killer is better than the Scar."*
 
-With fewer than forty knights, it judged itself too small to matter and ignored Queen [[Abrogail Thrune II]]'s call to arms.
+Assassins who hunt assassins, because they mean to be the best, and the only way to prove it is to kill the ones who think they are. King [[Gaspodar]] founded the order in desperation during the civil war, to hunt the killers coming for him.
+
+Fewer than forty remain, most in Cassomir in Taldor and the rest in Taldor and Qadira. They favor the rapier and hire out to anyone who fears an assassin's blade. They judged themselves too small to matter and ignored the queen's call.
 
 ## The crown's answer
 

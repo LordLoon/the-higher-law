@@ -35,7 +35,7 @@ description: "An order of zealous Iomedaean knights in Cheliax that rose in revo
 > | **Sides** | Glorious Reclamation, House Thrune |
 > | **Outcome** | Crushed; leaders executed in 4716 |
 
-An order of zealous [[Iomedae|Iomedaean]] knights in [[Cheliax]] that rose in revolt under Iomedae's banner, led by the paladin Lord Marshal [[Alexeara Cansellarion]]. It took [[Citadel Dinyar]] and marched toward [[Westcrown]], and came close to breaking the regime before Queen [[Abrogail Thrune II]]'s forces crushed it.
+An order of zealous [[Iomedae|Iomedaean]] knights in [[Cheliax]] that rose in revolt under Iomedae's banner, led by the paladin Lord Marshal [[Alexeara Cansellarion]]. It raided [[Citadel Onus]] for [[Heart's Edge]] and marched toward [[Westcrown]], and came close to breaking the regime before Queen [[Abrogail Thrune II]]'s forces crushed it.
 
 [[Kantaria]] was the first town it took. Its knights held [[Valor's Fastness]], renamed the Pen [[Hardship's Hearth]], and gave the Asmodean shrine to [[Torag]]. Thrune's agents took the town back, and the Reclamation's leaders were publicly executed in 4716. Kantaria has kept an oversized garrison ever since.
 

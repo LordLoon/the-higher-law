@@ -39,6 +39,8 @@ description: "The half of the Order of the Scourge that follows Paralictor Ivo E
 > | **Focus** | Hunting corruption and theft |
 > | **Stance** | Accepted |
 
+> *"With anonymity and no consequences, every man becomes a criminal."*
+
 The half of the [[Order of the Scourge]] that follows Paralictor [[Ivo Elliendo]]. When the order split in 4726, Queen [[Abrogail Thrune II]] named Elliendo its leader, and he accepted. His knights answer her call to arms and serve as part of Cheliax's army.
 
 The crown treats this faction as the true Order of the Scourge. It keeps the order's informants, bounties and public punishments, but now aims them where the queen directs.

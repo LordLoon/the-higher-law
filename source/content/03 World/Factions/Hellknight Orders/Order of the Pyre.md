@@ -35,14 +35,19 @@ description: "Founded in Kuthona of 4609 AR, the Order of the Pyre hunts fanatic
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Krane]] |
+> | **Lictor** | Rouen Stought |
 > | **Focus** | Hunting cultists and witches |
 > | **Stance** | Accepted |
 
-Founded in Kuthona of 4609 AR, the Order of the Pyre hunts fanatics: witches, cultists, mystics and madmen, purged with flame and steel. It holds that any unhealthy belief, whether in a zealot, a practitioner of strange arts or a student of radical ideas, must be stamped out.
+> *"Any faith that burns brighter than the state's is put out with fire."*
 
-It operates from [[Citadel Krane]] near [[Ostenso]], the only citadel with its own fleet of warships. In Cheliax its knights take neighbors in the night whether or not there is anything to find. The Lamplighters' [[Ostenso Outpost]] works under its eye.
+The Pyre hunts fanatics: witches, cultists, mystics, madmen, and anyone with a dangerous idea. Its measure is Cheliax itself. The common gods, [[Diabolism|diabolism]] and orderly philosophies are allowed. Anything without a place in Chelish society is a fire to be put out. Taken to its end, no belief may burn hotter than the state's.
 
-It welcomed Queen [[Abrogail Thrune II]]'s call to arms as a chance to stamp out foreign faiths and enforce Chelish and Nidalese orthodoxy.
+Its lictor, Rouen Stought, believes in no gods at all. She has a particular hatred for the faiths of distant Vudra.
+
+It holds [[Citadel Krane]] near [[Ostenso]], whose walls are black with the ash of burned witches and books. It is the only citadel with its own fleet. In Cheliax its knights take neighbors in the night, whether or not there is anything to find. The Lamplighters' [[Ostenso Outpost]] works under its eye.
+
+It welcomed the queen's call to arms as a chance to stamp out foreign faiths.
 
 ## The crown's answer
 

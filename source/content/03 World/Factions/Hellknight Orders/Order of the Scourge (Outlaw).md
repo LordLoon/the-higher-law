@@ -37,6 +37,8 @@ description: "The half of the Order of the Scourge that stayed loyal to Lictor T
 > | **Focus** | Hunting corruption and theft |
 > | **Stance** | Refused |
 
+> *"With anonymity and no consequences, every man becomes a criminal."*
+
 The half of the [[Order of the Scourge]] that stayed loyal to Lictor [[Toulon Vidoc]]. Vidoc has long guarded the independence of the Hellknight orders, and when Queen [[Abrogail Thrune II]] claimed them for her army, he and his followers would not bend.
 
 They hold no citadel. They have gone into hiding, and the crown names them criminals.

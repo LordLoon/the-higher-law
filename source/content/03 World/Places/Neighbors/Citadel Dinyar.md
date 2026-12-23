@@ -16,7 +16,7 @@ image: ""
 tags: ["stub", "type/place"]
 hidden: false
 publish: true
-draft: false
+draft: true
 description: "A Hellknight citadel in Isger, taken by the Glorious Reclamation."
 ---
 

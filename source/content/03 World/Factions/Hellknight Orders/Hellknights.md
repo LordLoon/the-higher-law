@@ -32,13 +32,15 @@ description: "Hellknights are not paladins."
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 
-Hellknights are not paladins. They do not care about good or evil, only law and order. If people will not obey out of decency, they will obey out of fear. They model themselves on the disciplined armies of Hell and care for results, not methods.
+Hellknights are not paladins. They do not care about good or evil, only law. If people will not obey out of decency, they will obey out of fear. They study the armies of Hell and copy them, and they judge by results, never methods.
 
-Hellknights do not worship devils. An armiger must slay a fiend to become a Hellknight. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknights#Hellknight Ranks|Hellknight Ranks]].
+Every order takes one idea about order and follows it to its furthest point. The [[Order of the Chain|Chain]] believes everyone has a place. The [[Order of the Rack|Rack]] believes nothing should change. The [[Order of the Scourge|Scourge]] believes no one is above punishment. Some of those ideas do real good. All of them, followed far enough, become terrible.
+
+Hellknights do not worship devils. No one wears Hellknight armor until they have killed a devil in single combat. Rulers invite Hellknights in to do the work no one else will; getting them to leave is harder. Most orders hold citadels in [[Cheliax]], and a few operate in lands Cheliax once held. See [[Hellknights#Hellknight Ranks|Hellknight Ranks]].
 
 ## Origins
 
-In 4576 a demon cult killed the family of Daidian Ruel in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after a speech on law and order and ordered him to found a new order. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult. The knights made it a badge of pride.
+In 4576 a demon cult killed the family of Daidian Ruel in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, *Merciless*, and ordered him to found a new order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult. The knights made it a badge of pride.
 
 Every order follows the Measure, a shared code of law drawn from Taldan, Chelish and older laws, and the Chain, the three virtues of order, discipline and mercilessness.
 

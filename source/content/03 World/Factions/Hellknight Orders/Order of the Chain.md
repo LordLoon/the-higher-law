@@ -40,11 +40,15 @@ description: "Cheliax's premier manhunters."
 > | **Focus** | Bounty hunting and prisons |
 > | **Stance** | Schism |
 
-Cheliax's premier manhunters. The Order of the Chain holds that everyone has a place in society, and hunts those who refuse theirs. Rather than kill criminals outright, it sends most captives to long terms in work camps, and the most dangerous to its fortress-prison, [[Citadel Gheradesca]] near [[Corentyn]].
+> *"Some men are born slaves. Some men are born masters. Some men are born Hellknights."*
 
-Under Lictor [[Uro Adom]], the order takes in prisoners from many nations in return for hefty annual payments. Since the [[Emancipation Edict]], its knights drag runaway conscripts back to the front, and it watches the Lamplighters' [[Corentyn Chapter]] for escapees.
+The Chain believes every soul has its just place, and that a society is only as strong as its weakest link. Anyone who runs from their place is hunted down. Taken to its end, the order wants every soul chained to its just place, and the master's chain held as tight as the slave's.
 
-Queen [[Abrogail Thrune II]]'s call to arms split the order. About half broke away to serve the crown directly as the [[Order of the Manacle]], which hunts Andoren soldiers. The rest insist the order stays apolitical and are struggling to re-establish themselves in [[Corentyn]].
+That is the part people forget: **the chain binds both ways.** A master who wastes his slaves, a captain who starves his crew, a merchant who cheats his workers, all answer to the Chain as surely as the runaway does.
+
+They are Cheliax's best manhunters, trackers and jailers. They rarely kill. Most captives go to long terms in work camps, and the worst to [[Citadel Gheradesca]] near [[Corentyn]]. Lictor [[Uro Adom]] sells space in it to governments across the Inner Sea. His Master of Blades, Mardinus, was once his slave.
+
+Since the [[Emancipation Edict]], the Chain drags runaway conscripts back to the front, and it watches the Lamplighters' [[Corentyn Chapter]] for escapees. When the queen called the orders to war, half the Chain broke away as the [[Order of the Manacle]]. The rest hold that the Chain serves the law, not the crown, and are struggling to re-establish themselves in [[Corentyn]].
 
 ## The crown's answer
 

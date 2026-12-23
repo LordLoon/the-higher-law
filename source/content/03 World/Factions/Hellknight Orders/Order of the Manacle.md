@@ -37,9 +37,11 @@ description: "The half of the Order of the Chain that answered Queen Abrogail II
 > | **Focus** | Hunting Andoren soldiers |
 > | **Stance** | Accepted |
 
-The half of the [[Order of the Chain]] that answered Queen [[Abrogail Thrune II]]'s call to arms. When the queen declared every Hellknight order part of Cheliax's army, about half of the Chain broke away to serve the crown directly and took the name Order of the Manacle.
+> *"The crown holds the chain."*
 
-The Manacle keeps the Chain's methods and turns them on Cheliax's enemies. Its knights hunt Andoren soldiers and bring them back in irons.
+When the queen claimed the Hellknight orders, half of the [[Order of the Chain]] broke away to serve her directly. They kept the Chain's belief that everyone has a place, and decided that the crown says where that place is. Taken to its end, the Manacle is the Chain's law made into a leash for the crown.
+
+They are House Thrune's wardens now. They guard the crown's prisons, hunt Andoren soldiers, and bring them back in irons.
 
 ## The crown's answer
 
