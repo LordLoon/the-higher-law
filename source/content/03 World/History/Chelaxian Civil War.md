@@ -34,4 +34,4 @@ description: "With no god and no clear successor after the Death of Aroden, the 
 
 With no god and no clear successor after the [[Death of Aroden]], the noble houses of [[Cheliax]] spent about thirty years tearing the country apart. Small tyrants rose and fell, disease spread, and people looked for a savior. They found it in Hell. King [[Gaspodar]] died in 4622, leaving the throne empty. [[Molthune]] broke away in 4632. The war ended in 4640 with the [[Thrune Ascendancy]].
 
-[[The Lamplighters]] formed shortly afterward.
+[[The Lamplighters]] formed shortly afterward, though the guild stayed small for decades.

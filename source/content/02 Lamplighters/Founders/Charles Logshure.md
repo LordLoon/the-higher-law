@@ -35,4 +35,4 @@ description: "Charles Logshure drew up the first charter of The Lamplighters: ta
 > | **Profession** | Gunslinger |
 > | **Home** | Numeria |
 
-Charles Logshure drew up the first charter of [[The Lamplighters]]: take the work, take no sides, get paid. He was a quiet gunslinger from [[Numeria]], very hard to rattle. He disappeared a few years after the founding and has been declared dead for centuries.
+Charles Logshure drew up the first charter of [[The Lamplighters]]: take the work, take no sides, get paid. He was a quiet gunslinger from [[Numeria]], very hard to rattle. He disappeared a few years after the founding and was declared dead long ago.

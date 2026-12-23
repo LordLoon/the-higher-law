@@ -38,7 +38,7 @@ description: "Over the door of every chapterhouse are carved the same words: \"W
 > | **Symbol** | A lit lantern |
 > | **Goals** | Take the work, finish the work, take no sides |
 
-Over the door of every chapterhouse are carved the same words: **"WE LIGHT THE WAY."** Most people call the guild "Light for Hire." It formed in [[Cheliax]] shortly after the [[Chelaxian Civil War|civil war]] and has spread across the Inner Sea by doing dangerous work for honest pay. When a road goes bad, when something crawls out of a wood the local lord can't handle, when something needs finding, guarding, hunting or fixing, someone hangs a lantern over their door and posts the work, and the Lamplighters answer.
+Over the door of every chapterhouse are carved the same words: **"WE LIGHT THE WAY."** Most people call the guild "Light for Hire." It formed in [[Cheliax]] shortly after the [[Chelaxian Civil War|civil war]] and stayed small until its founders, as the guild calls them, built it into what it is. It has spread across the Inner Sea by doing dangerous work for honest pay. When a road goes bad, when something crawls out of a wood the local lord can't handle, when something needs finding, guarding, hunting or fixing, someone hangs a lantern over their door and posts the work, and the Lamplighters answer.
 
 Many respect the guild, but people remember that some members are criminals and outlaws. Leadership holds that a member's reputation and the work they take are their own business. As long as no crime traces back to the guild, it welcomes nearly any member and nearly any contract. The guild is growing: the kingdoms are at war, the soldiers and guards have marched off, and there has never been more work.
 
