@@ -1,12 +1,12 @@
 ---
-title: "Cinderhold"
+title: "Kradden's Hold"
 aliases: []
 type: "place"
 titles: []
 region: "Archduchy of Menador"
 location: "[[Menador Mountains]]"
 factions: ["[[Clan Ashgrade]]"]
-connections: ["[[Order of the Manacle]]"]
+connections: ["[[Order of the Manacle]]", "[[Kradden Ashgrade]]"]
 status: ""
 knowledge: "regional"
 canon: "table"
@@ -23,7 +23,7 @@ ruler: "The Ashgrade clan elders"
 description: "The mountain fortress of Clan Ashgrade, in the Menador Mountains north of Kantaria."
 ---
 
-> [!infobox] Cinderhold
+> [!infobox] Kradden's Hold
 > ![[placeholder.svg]]
 >
 > | | |
@@ -36,6 +36,6 @@ description: "The mountain fortress of Clan Ashgrade, in the Menador Mountains n
 > | **Population** | About 300 |
 > | **Ruler** | The Ashgrade clan elders |
 
-The fortress of [[Clan Ashgrade]], cut into a mountainside in the [[Menador Mountains]] north of [[Kantaria]]. The clan built it after it left Highhelm and settled in [[Cheliax]].
+The fortress of [[Clan Ashgrade]], cut into a mountainside in the [[Menador Mountains]] north of [[Kantaria]]. It is named for [[Kradden Ashgrade]], who led the clan out of Highhelm and built it when they settled in [[Cheliax]].
 
 Its forges make the locks, shackles and instruments of the [[Order of the Manacle]], and Manacle knights come here to be fitted for them. Few others are let past the gate. The clan worships [[Asmodeus]] here, and comes down to the [[Shrine of the Hammer]] when it has business in town.

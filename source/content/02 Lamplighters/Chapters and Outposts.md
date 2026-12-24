@@ -29,7 +29,7 @@ Any Lamplighter of sufficient standing can open an outpost if there is enough lo
 | [[Corentyn Chapter]] | [[Corentyn]], Cheliax | Chapter |
 | [[Elidir Chapter]] | [[Elidir]], Isger | Chapter |
 | [[Kintargo Chapter]] | [[Kintargo]], Ravounel | Chapter |
-| [[Kantaria Outpost]] | [[Kantaria]], Cheliax | Outpost (the party's home) |
+| [[Kantaria Outpost]] | [[Kantaria]], Cheliax | Outpost |
 | [[Ostenso Outpost]] | [[Ostenso]], Cheliax | Outpost |
 | [[Senara Outpost]] | [[Senara]], Cheliax | Outpost |
 | [[Nisroch Contact]] | [[Nisroch]], Nidal | A single contact |

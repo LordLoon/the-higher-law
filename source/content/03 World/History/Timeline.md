@@ -20,7 +20,7 @@ draft: false
 description: "All dates are Absalom Reckoning (AR)."
 ---
 
-All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll the timeline sideways. The party's own story is marked in gold.
+All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll the timeline sideways. Campaign events are marked in gold.
 
 <div class="thl-timeline" data-timeline data-eras="The Age of Enthronement|0|4605;The Civil War|4606|4639;The Thrune Ascendancy|4640|4724;The Hellfire Crisis|4725|9999"></div>
 
