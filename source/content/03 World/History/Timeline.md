@@ -22,7 +22,7 @@ description: "All dates are Absalom Reckoning (AR)."
 
 All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll the timeline sideways. Campaign events are marked in gold.
 
-<div class="thl-timeline" data-timeline data-ages="The Age of Enthronement|1|4605;The Age of Lost Omens|4606|9999" data-eras="The Chelish Empire|4081|4605;The Civil War|4606|4639;The Thrune Ascendancy|4640|4724;The Hellfire Crisis|4725|9999"></div>
+<div class="thl-timeline" data-timeline data-ages="The Age of Enthronement|1|4605;The Age of Lost Omens|4606|9999" data-eras="The Chelish Empire|3800|4605;The Civil War|4606|4639;The Thrune Ascendancy|4640|4724;The Hellfire Crisis|4725|9999"></div>
 
 | Year | Event |
 |---|---|
