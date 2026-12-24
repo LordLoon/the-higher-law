@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Isger"
 first_seen: ""
 image: "assets/paizo/isger-symbol.webp"
-tags: ["type/faction", "faction/nation", "region/avistan"]
+tags: ["type/faction", "faction/nation", "region/avistan", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

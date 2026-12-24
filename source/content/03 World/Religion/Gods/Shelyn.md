@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Shelyn"
 first_seen: ""
 image: "assets/paizo/shelyn-religious-symbol.webp"
-tags: ["type/deity"]
+tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

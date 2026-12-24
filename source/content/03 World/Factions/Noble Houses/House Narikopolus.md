@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Narikopolus"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/noble-house", "region/menador"]
+tags: ["type/faction", "faction/noble-house", "region/menador", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

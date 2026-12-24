@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hellbreaker's_League"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/nation", "region/isger"]
+tags: ["type/faction", "faction/nation", "region/isger", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

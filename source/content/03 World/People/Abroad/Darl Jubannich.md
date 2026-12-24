@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/person", "status/dead"]
+tags: ["type/person", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

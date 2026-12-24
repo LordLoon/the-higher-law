@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/lamplighters-emblem.webp"
-tags: ["type/faction"]
+tags: ["type/faction", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

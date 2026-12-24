@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Barrowood"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/heartlands"]
+tags: ["type/place", "region/heartlands", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

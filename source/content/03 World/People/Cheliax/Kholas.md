@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Kholas"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/heartlands", "region/cheliax"]
+tags: ["type/person", "region/heartlands", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

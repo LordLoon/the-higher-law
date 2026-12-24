@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Vudra"
 first_seen: ""
 image: ""
-tags: ["type/place"]
+tags: ["type/place", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

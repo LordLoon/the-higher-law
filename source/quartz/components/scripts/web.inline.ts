@@ -104,7 +104,7 @@ document.addEventListener("nav", async () => {
   const paths = [...pathCount.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
   const under = (k: string) => paths.filter((q) => q === k || q.startsWith(k + "/"))
   const folders = paths.filter((k) => !k.includes("/"))
-  const TAG_GROUPS: [string, string][] = [["type/", "Kind"], ["region/", "Region"], ["faction/", "Faction type"], ["status/", "Status"], ["", "Topic"]]
+  const TAG_GROUPS: [string, string][] = [["type/", "Kind"], ["region/", "Region"], ["faction/", "Faction type"], ["status/", "Status"], ["canon/", "Origin"], ["", "Topic"]]
   const groupOf = (t: string) => TAG_GROUPS.find(([pre]) => !pre || t.startsWith(pre))!
   const tags = [...tagCount.keys()].sort((a, b) => tagCount.get(b)! - tagCount.get(a)! || a.localeCompare(b))
 

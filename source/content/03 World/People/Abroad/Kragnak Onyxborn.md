@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/kragnak-onyxborn.webp"
-tags: ["type/person"]
+tags: ["type/person", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

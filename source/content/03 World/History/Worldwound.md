@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Worldwound"
 first_seen: ""
 image: "assets/paizo/worldwound-symbol.webp"
-tags: ["stub", "type/concept"]
+tags: ["stub", "type/concept", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

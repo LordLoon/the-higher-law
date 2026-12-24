@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/faction", "region/sirmium"]
+tags: ["type/faction", "region/sirmium", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

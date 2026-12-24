@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Molthune"
 first_seen: ""
 image: "assets/paizo/molthune-symbol.webp"
-tags: ["type/faction", "faction/nation", "region/avistan"]
+tags: ["type/faction", "faction/nation", "region/avistan", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

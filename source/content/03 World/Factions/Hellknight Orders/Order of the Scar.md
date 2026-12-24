@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Scar"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/hellknights"]
+tags: ["type/faction", "faction/hellknights", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gorthoklek"
 first_seen: ""
 image: "assets/paizo/thrune-throneroom.jpg"
-tags: ["type/person", "region/cheliax"]
+tags: ["type/person", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

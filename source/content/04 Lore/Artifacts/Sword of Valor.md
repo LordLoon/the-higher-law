@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "Sword of Valor (adventure), p. 63; The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/artifact", "region/jarbati"]
+tags: ["type/artifact", "region/jarbati", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

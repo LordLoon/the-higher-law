@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Vedra_Sawndannac"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/hellcoast", "region/cheliax"]
+tags: ["type/person", "region/hellcoast", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "table"
 source: ""
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/hellknights", "region/cheliax"]
+tags: ["type/faction", "faction/hellknights", "region/cheliax", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

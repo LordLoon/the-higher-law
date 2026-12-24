@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Kantaria"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/menador", "region/kantaria"]
+tags: ["type/place", "region/menador", "region/kantaria", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

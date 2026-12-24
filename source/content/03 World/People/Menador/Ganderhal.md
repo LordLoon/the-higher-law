@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Ganderhal"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/menador", "status/dead"]
+tags: ["type/person", "region/menador", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

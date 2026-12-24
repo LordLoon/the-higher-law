@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Kastner"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/noble-house"]
+tags: ["type/faction", "faction/noble-house", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

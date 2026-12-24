@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/westcrown.jpg"
-tags: ["stub", "type/place", "region/cheliax"]
+tags: ["stub", "type/place", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

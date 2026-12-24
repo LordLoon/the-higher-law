@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Glorious_Reclamation"
 first_seen: ""
 image: "assets/paizo/glorious-reclamation.jpg"
-tags: ["type/event"]
+tags: ["type/event", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

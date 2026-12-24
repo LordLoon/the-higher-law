@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Daidian_Ruel"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/cheliax", "faction/hellknights", "status/missing"]
+tags: ["type/person", "region/cheliax", "faction/hellknights", "status/missing", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Iomedae"
 first_seen: ""
 image: "assets/paizo/iomedae-religious-symbol.webp"
-tags: ["type/deity"]
+tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

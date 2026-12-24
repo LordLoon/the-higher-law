@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Archduchy_of_Menador"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/cheliax", "region/menador"]
+tags: ["type/place", "region/cheliax", "region/menador", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Druma"
 first_seen: ""
 image: "assets/paizo/druma-symbol.webp"
-tags: ["type/faction", "faction/nation", "region/avistan"]
+tags: ["type/faction", "faction/nation", "region/avistan", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

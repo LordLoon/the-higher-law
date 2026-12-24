@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/company", "region/varisia"]
+tags: ["type/faction", "faction/company", "region/varisia", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

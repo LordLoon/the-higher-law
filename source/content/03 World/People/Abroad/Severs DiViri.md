@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Severs_DiViri"
 first_seen: ""
 image: ""
-tags: ["type/person"]
+tags: ["type/person", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

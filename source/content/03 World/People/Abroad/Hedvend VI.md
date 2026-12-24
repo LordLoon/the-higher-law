@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hedvend_VI"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/isger", "status/dead"]
+tags: ["type/person", "region/isger", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

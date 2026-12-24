@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/yoke-hellknight.webp"
-tags: ["type/faction", "faction/hellknights", "region/menador"]
+tags: ["type/faction", "faction/hellknights", "region/menador", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

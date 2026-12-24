@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/church", "region/cheliax"]
+tags: ["type/faction", "faction/church", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

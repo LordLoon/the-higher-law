@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Thrune"
 first_seen: ""
 image: "assets/paizo/thrune-agent.jpg"
-tags: ["type/faction", "faction/noble-house", "region/cheliax"]
+tags: ["type/faction", "faction/noble-house", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

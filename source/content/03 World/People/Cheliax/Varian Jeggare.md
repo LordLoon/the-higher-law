@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Varian_Jeggare"
 first_seen: ""
 image: "assets/paizo/varian-jeggare.jpg"
-tags: ["type/person", "region/heartlands", "region/cheliax"]
+tags: ["type/person", "region/heartlands", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

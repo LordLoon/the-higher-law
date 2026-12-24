@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Varisia"
 first_seen: ""
 image: "assets/paizo/varisia-symbol.webp"
-tags: ["stub", "type/place"]
+tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

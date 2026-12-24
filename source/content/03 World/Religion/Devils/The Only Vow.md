@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Geryon"
 first_seen: ""
 image: ""
-tags: ["type/concept"]
+tags: ["type/concept", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

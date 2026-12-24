@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Milani"
 first_seen: ""
 image: ""
-tags: ["type/deity"]
+tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

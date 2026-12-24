@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Asgavan"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/noble-house", "status/destroyed"]
+tags: ["type/faction", "faction/noble-house", "status/destroyed", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

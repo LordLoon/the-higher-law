@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Archdevil"
 first_seen: ""
 image: ""
-tags: ["type/concept"]
+tags: ["type/concept", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

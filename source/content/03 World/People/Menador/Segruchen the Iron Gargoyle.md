@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["stub", "type/person", "region/menador", "status/dead"]
+tags: ["stub", "type/person", "region/menador", "status/dead", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

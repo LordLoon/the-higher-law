@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Julistar"
 first_seen: ""
 image: "assets/paizo/her-majestrix-s-expeditionary.webp"
-tags: ["type/person", "region/heartlands", "region/cheliax"]
+tags: ["type/person", "region/heartlands", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Sarini"
 first_seen: ""
 image: "assets/paizo/sarini-estate.jpg"
-tags: ["type/faction", "faction/noble-house", "region/heartlands"]
+tags: ["type/faction", "faction/noble-house", "region/heartlands", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

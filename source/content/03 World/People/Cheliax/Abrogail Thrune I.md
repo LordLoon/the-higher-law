@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Abrogail_Thrune_I"
 first_seen: ""
 image: "assets/paizo/abrogail-thrune-i.jpg"
-tags: ["type/person", "region/cheliax", "status/dead"]
+tags: ["type/person", "region/cheliax", "status/dead", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

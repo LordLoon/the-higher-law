@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Rack"
 first_seen: ""
 image: "assets/paizo/orderoftherack.jpg"
-tags: ["type/faction", "faction/hellknights", "region/cheliax"]
+tags: ["type/faction", "faction/hellknights", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hellknight"
 first_seen: ""
 image: "assets/paizo/hellknights-symbol.webp"
-tags: ["type/faction", "faction/hellknights", "region/cheliax"]
+tags: ["type/faction", "faction/hellknights", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

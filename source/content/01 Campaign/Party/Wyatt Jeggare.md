@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/wyatt-jeggare.webp"
-tags: ["type/party"]
+tags: ["type/party", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

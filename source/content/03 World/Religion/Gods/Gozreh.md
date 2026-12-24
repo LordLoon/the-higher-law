@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Gozreh"
 first_seen: ""
 image: "assets/paizo/gozreh-religious-symbol.webp"
-tags: ["type/deity"]
+tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

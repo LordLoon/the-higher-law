@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Reginald_Cormoth"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/andoran", "status/dead"]
+tags: ["type/person", "region/andoran", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

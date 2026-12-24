@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["stub", "type/place"]
+tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

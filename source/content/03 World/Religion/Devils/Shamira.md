@@ -13,7 +13,7 @@ canon: "table"
 source: "https://pathfinderwiki.com/wiki/Shamira"
 first_seen: ""
 image: ""
-tags: ["type/deity"]
+tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

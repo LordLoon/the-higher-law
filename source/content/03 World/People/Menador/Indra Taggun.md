@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Indra_Taggun"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/menador"]
+tags: ["type/person", "region/menador", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

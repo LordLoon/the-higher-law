@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Merciless_(speech)"
 first_seen: ""
 image: ""
-tags: ["type/concept", "faction/hellknights"]
+tags: ["type/concept", "faction/hellknights", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Ravounel"
 first_seen: ""
 image: "assets/paizo/ravounel-symbol.jpg"
-tags: ["type/faction", "faction/nation", "region/avistan"]
+tags: ["type/faction", "faction/nation", "region/avistan", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

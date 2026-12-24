@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Torag"
 first_seen: ""
 image: "assets/paizo/torag-symbol.png"
-tags: ["type/deity"]
+tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

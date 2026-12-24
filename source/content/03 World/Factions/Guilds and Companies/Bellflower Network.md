@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Bellflower_Network"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/company", "region/cheliax"]
+tags: ["type/faction", "faction/company", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

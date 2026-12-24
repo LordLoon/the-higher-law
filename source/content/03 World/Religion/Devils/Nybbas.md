@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Nybbas"
 first_seen: ""
 image: ""
-tags: ["type/deity", "status/dead"]
+tags: ["type/deity", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

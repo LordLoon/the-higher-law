@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/faction", "region/ravounel"]
+tags: ["type/faction", "region/ravounel", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

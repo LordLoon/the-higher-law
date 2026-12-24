@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Garund"
 first_seen: ""
 image: "assets/paizo/magaambya-landscape.webp"
-tags: ["stub", "type/place"]
+tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

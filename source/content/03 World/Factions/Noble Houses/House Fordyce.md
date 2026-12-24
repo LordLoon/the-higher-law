@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/House_Fordyce"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/noble-house"]
+tags: ["type/faction", "faction/noble-house", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Menador_Gap"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/menador", "status/destroyed"]
+tags: ["type/place", "region/menador", "status/destroyed", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

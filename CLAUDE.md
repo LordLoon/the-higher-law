@@ -83,6 +83,7 @@ templates/      Obsidian templates, with tag lines filled in
   - `region/` (cheliax, menador, kantaria, heartlands, longmarch, isger, ...)
   - `faction/` (noble-house, hellknights, company, nation, church)
   - `status/` (dead, destroyed, missing)
+  - `canon/` (origin, shown as "Origin" on The Web): `canon/pathfinder` = Paizo canon with little or no change; `canon/mixed` = Paizo canon with the GM's changes or campaign additions (Iomedae, Worldwound, Heart's Edge, the Hellknight orders); `canon/campaign` = made for this table (Order of the Yoke, Yoke of Man, Matej Bednar). Every new page gets one. If you add campaign material to a `canon/pathfinder` page, switch it to `canon/mixed`.
   - plain topic tags (stub, family-tree, warshards, in-character)
 - Wikilinks resolve by shortest path (`markdownLinkResolution: "shortest"`). If two files share a name, such as an image in both `assets/art/` and `assets/portraits/`, embed the full path (`![[assets/art/x.webp]]`).
 - In raw HTML in a page, write links from the vault root (`./03-World/...`, `../assets/...`); Quartz rewrites them.

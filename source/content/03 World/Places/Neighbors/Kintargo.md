@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/paizo/kintargo-skyline.jpg"
-tags: ["stub", "type/place"]
+tags: ["stub", "type/place", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: "assets/art/severin-narikopolus.webp"
-tags: ["type/person", "region/menador"]
+tags: ["type/person", "region/menador", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

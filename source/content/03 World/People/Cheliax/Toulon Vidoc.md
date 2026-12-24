@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Toulon_Vidoc"
 first_seen: ""
 image: "assets/paizo/toulon-vidoc.jpg"
-tags: ["type/person", "region/cheliax"]
+tags: ["type/person", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

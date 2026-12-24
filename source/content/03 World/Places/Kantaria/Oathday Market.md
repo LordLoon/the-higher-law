@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/menador", "region/kantaria"]
+tags: ["type/place", "region/menador", "region/kantaria", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

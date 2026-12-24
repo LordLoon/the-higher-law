@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Reya_Naulvaneti"
 first_seen: ""
 image: ""
-tags: ["type/person", "region/cheliax", "status/dead"]
+tags: ["type/person", "region/cheliax", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Enferac"
 first_seen: ""
 image: "assets/paizo/order-of-the-gate.jpg"
-tags: ["type/place", "region/menador"]
+tags: ["type/place", "region/menador", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

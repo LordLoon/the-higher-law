@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Crux"
 first_seen: ""
 image: ""
-tags: ["type/rumor"]
+tags: ["type/rumor", "canon/campaign"]
 hidden: false
 publish: true
 draft: false

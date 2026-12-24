@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/hellcoast", "region/cheliax"]
+tags: ["type/place", "region/hellcoast", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "table"
 source: "The Higher Law"
 first_seen: ""
 image: ""
-tags: ["type/faction", "status/destroyed"]
+tags: ["type/faction", "status/destroyed", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

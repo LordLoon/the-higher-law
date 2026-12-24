@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Citadel_Krane"
 first_seen: ""
 image: "assets/paizo/orderofthepyre.jpg"
-tags: ["type/place", "region/sirmium", "region/cheliax"]
+tags: ["type/place", "region/sirmium", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

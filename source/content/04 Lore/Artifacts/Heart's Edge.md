@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Heart's_Edge"
 first_seen: ""
 image: ""
-tags: ["type/artifact", "region/heartlands"]
+tags: ["type/artifact", "region/heartlands", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

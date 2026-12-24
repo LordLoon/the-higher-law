@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Aspis_Consortium"
 first_seen: ""
 image: ""
-tags: ["type/faction", "faction/company"]
+tags: ["type/faction", "faction/company", "canon/mixed"]
 hidden: false
 publish: true
 draft: false

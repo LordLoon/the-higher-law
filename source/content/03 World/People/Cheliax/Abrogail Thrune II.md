@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Abrogail_Thrune_II"
 first_seen: ""
 image: "assets/paizo/abrogail-thrune-ii-fullbody.jpg"
-tags: ["type/person", "region/cheliax"]
+tags: ["type/person", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
 draft: false

@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Taggun_Hold"
 first_seen: ""
 image: ""
-tags: ["type/place", "region/menador"]
+tags: ["type/place", "region/menador", "canon/mixed"]
 hidden: false
 publish: true
 draft: false
