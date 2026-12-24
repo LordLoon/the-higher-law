@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/jarbati-fellowship-beneath-the-worldtree.webp"
 tags: ["type/faction", "region/jarbati", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The councilors who held Jarbati through the last years of the Worl
 ---
 
 > [!infobox] Halfmortals
-> ![[placeholder.svg]]
+> ![[jarbati-fellowship-beneath-the-worldtree.webp]]
+> <span class="thl-art-credit"><em>Fellowship Beneath the Worldtree</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</span>
 >
 > | | |
 > |---|---|

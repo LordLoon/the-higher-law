@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/art/jarbati-shade.webp"
+image: "assets/art/jarbati-fellowship-beneath-the-worldtree.webp"
 tags: ["stub", "type/place", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,7 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 ---
 
 > [!infobox] Jarbati
-> ![[jarbati-shade.webp]]
+> ![[jarbati-fellowship-beneath-the-worldtree.webp]]
 >
 > | | |
 > |---|---|
