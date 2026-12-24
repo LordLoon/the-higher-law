@@ -2513,3 +2513,6 @@ body[data-slug$="-Family-Tree"] {
 .bf-door { cursor: pointer; }
 .bf-door:hover, .bf-door:focus, .bf-mark:hover, .bf-mark:focus { opacity: 0.95; }
 .bf-mark:hover::after, .bf-mark:focus::after { content: " " attr(data-c); font: 600 0.85em/1 Georgia, serif; letter-spacing: 0.2em; }
+
+// Whole-word wrapping everywhere: no hyphen breaks (Quartz base sets hyphens: auto).
+*, *::before, *::after { hyphens: manual !important; -webkit-hyphens: manual !important; }
