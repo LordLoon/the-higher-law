@@ -28,11 +28,11 @@ description: "A small, secretive corps of dragon riders, named traitors to the c
 > |---|---|
 > | **Type** | faction |
 > | **Region** | [[Cheliax]] |
-> | **Also called** | Grey-cloaks |
+> | **Also called** | Greycloaks, dragon riders |
 > | **Motto** | "Unseen, unthanked, unbroken." |
 > | **Founded** | During the [[Chelaxian Civil War]] |
 > | **Knowledge** | rumor |
 
-A small, secretive corps of dragon riders, founded during the [[Chelaxian Civil War]]. There were never many of them. They flew small grey dragons, wore grey cloaks, carried medicine and messages, and kept out of the war. Country folk half-believed they were sorcerers, and still make signs against "grey-cloaks". *If the sky goes grey, say your prayers quiet.*
+A small, secretive corps of dragon riders, founded during the [[Chelaxian Civil War]]. There were never many of them. They flew small, sleek grey dragons at night and on stormy days, wore grey cloaks, carried medicine and messages, and kept out of the war. Country folk half-believed they were sorcerers or local spirits, and still make signs for the "greycloaks" when storms roll in.
 
-During the [[Glorious Reclamation]] they flew the wounded out of burning villages, whatever banner they had bled under. The [[Order of the Rack]] called it treason, and the crown named them traitors. No one has seen a grey-cloak in the sky since 4717, but Rack inspectors still search the countryside for "unaccounted dragon-kin".
+During the [[Glorious Reclamation]] they flew the wounded out of burning villages, whatever banner they had bled under. The [[Order of the Rack]] called it treason, and the crown named them traitors. No one has seen a greycloak or their mounts in the sky since 4717, but Rack investigators still often interrogate villagers for any sightings.

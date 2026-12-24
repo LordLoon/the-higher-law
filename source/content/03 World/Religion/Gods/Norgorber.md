@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Greed", "murder", "poison", "secrets"]
-standing: "Hunted in Cheliax"
+standing: "Actively hunted"
 description: "The god of secrets, thievery, poison and murder, worshiped as four faces."
 ---
 
@@ -31,7 +31,7 @@ description: "The god of secrets, thievery, poison and murder, worshiped as four
 > | **Titles** | The Reaper of Reputation |
 > | **Knowledge** | common |
 > | **Areas of concern** | Greed, murder, poison, secrets |
-> | **Standing** | Hunted in Cheliax |
+> | **Standing** | Actively hunted |
 
 The god of secrets, thievery, poison and murder. Once a mortal, he passed the Test of the Starstone in 1893 AR, and no one knows who he was before; his faithful kill to keep it that way. He is worshiped as four faces: the Reaper of Reputation (secrets), the Gray Master (thieves), Blackfingers (poisoners) and Father Skinsaw (murderers). His symbol is a featureless black mask.
 

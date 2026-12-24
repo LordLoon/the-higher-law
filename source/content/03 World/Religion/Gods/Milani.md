@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Devotion", "hope", "uprisings"]
-standing: "Outlawed in Cheliax"
+standing: "Outlawed"
 description: "The Everbloom, goddess of devotion, hope and uprisings, who stands with the oppressed against those who rule them by cruelty."
 ---
 
@@ -32,7 +32,7 @@ description: "The Everbloom, goddess of devotion, hope and uprisings, who stands
 > | **Knowledge** | common |
 > | **Areas of concern** | Devotion, hope, uprisings |
 > | **Symbol** | A rose |
-> | **Standing** | Outlawed in Cheliax |
+> | **Standing** | Outlawed |
 
 The Everbloom, goddess of devotion, hope and uprisings. She stands with the oppressed against those who rule them by cruelty, and asks her faithful to defend the helpless, keep hope alive where it is hardest, and rise when there is no other way. Her sign is a rose.
 

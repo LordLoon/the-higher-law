@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Cities", "law", "merchants", "wealth"]
-standing: "Popular"
+standing: "Legal"
 description: "The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order."
 ---
 
@@ -32,7 +32,7 @@ description: "The patient god of cities, law, merchants and wealth, who seeks to
 > | **Titles** | Master of the First Vault, The Gold-Fisted, Judge of the Gods |
 > | **Knowledge** | common |
 > | **Areas of concern** | Cities, law, merchants, wealth |
-> | **Standing** | Popular |
+> | **Standing** | Legal |
 
 The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order. His faithful are told to bring civilization to the frontier, earn wealth through work and trade, and obey the law; theft is anathema. He is popular in [[Cheliax]]. The [[Order of the Yoke]] honors him.
 

@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Honor", "justice", "rulership", "valor"]
-standing: "Legal, but watched by inquisitors"
+standing: "Legal (watched by inquisitors)"
 description: "The goddess of righteous valor, justice and honor."
 ---
 
@@ -32,7 +32,7 @@ description: "The goddess of righteous valor, justice and honor."
 > | **Titles** | The Inheritor, Light of the Sword, Lady of Valor |
 > | **Knowledge** | common |
 > | **Areas of concern** | Honor, justice, rulership, valor |
-> | **Standing** | Legal, but watched by inquisitors |
+> | **Standing** | Legal (watched by inquisitors) |
 
 The goddess of righteous valor, justice and honor. She was [[Aroden]]'s herald, and on his death she inherited many of his followers, hence her title, the Inheritor. Her faithful are asked to be temperate, to fight for justice and honor, and never to abandon a companion in need.
 

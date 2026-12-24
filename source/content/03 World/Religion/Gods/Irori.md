@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Enlightenment", "self-perfection", "knowledge"]
-standing: "Honored by the Yoke"
+standing: "Legal"
 description: "The god of enlightenment, self-perfection, knowledge and inner strength, said to have been a mortal who reached perfection of body and mind and so became a god."
 ---
 
@@ -32,7 +32,7 @@ description: "The god of enlightenment, self-perfection, knowledge and inner str
 > | **Titles** | Master of Masters |
 > | **Knowledge** | common |
 > | **Areas of concern** | Enlightenment, self-perfection, knowledge |
-> | **Standing** | Honored by the Yoke |
+> | **Standing** | Legal |
 
 The god of enlightenment, self-perfection, knowledge and inner strength, said to have been a mortal who reached perfection of body and mind and so became a god. He asks his faithful for humility and discipline. The [[Order of the Yoke]] honors him.
 

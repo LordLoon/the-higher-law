@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Art", "beauty", "love", "music"]
-standing: "Tolerated"
+standing: "Legal"
 description: "The Eternal Rose, goddess of art, beauty, love and music, who teaches that true beauty is found within."
 ---
 
@@ -32,7 +32,7 @@ description: "The Eternal Rose, goddess of art, beauty, love and music, who teac
 > | **Titles** | The Eternal Rose |
 > | **Knowledge** | common |
 > | **Areas of concern** | Art, beauty, love, music |
-> | **Standing** | Tolerated |
+> | **Standing** | Legal |
 
 The Eternal Rose, goddess of art, beauty, love and music, who teaches that true beauty is found within. She is the half-sister of [[Zon-Kuthon]], whom she still hopes to redeem.
 

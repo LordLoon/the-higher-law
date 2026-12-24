@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Nature", "the sea", "weather"]
-standing: "Sailors' and farmers' god"
+standing: "Legal"
 description: "The dual god of nature, storm and sky and goddess of wave and surf, fickle as weather."
 ---
 
@@ -32,7 +32,7 @@ description: "The dual god of nature, storm and sky and goddess of wave and surf
 > | **Titles** | The Wind and the Waves |
 > | **Knowledge** | common |
 > | **Areas of concern** | Nature, the sea, weather |
-> | **Standing** | Sailors' and farmers' god |
+> | **Standing** | Legal |
 
 The dual god of nature, storm and sky and goddess of wave and surf, fickle as weather. Sailors and those who live by the land pray to Gozreh for fair winds.
 

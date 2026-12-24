@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Ale", "bravery", "freedom", "wine"]
-standing: "Outlawed in Cheliax"
+standing: "Outlawed"
 description: "The Drunken Hero, a sellsword from Absalom who passed the Test of the Starstone, by most accounts on a dare."
 ---
 
@@ -32,7 +32,7 @@ description: "The Drunken Hero, a sellsword from Absalom who passed the Test of 
 > | **Titles** | The Drunken Hero, The Accidental God |
 > | **Knowledge** | common |
 > | **Areas of concern** | Ale, bravery, freedom, wine |
-> | **Standing** | Outlawed in Cheliax |
+> | **Standing** | Outlawed |
 
 The Drunken Hero, a sellsword from Absalom who passed the Test of the Starstone, by most accounts on a dare. He believed no one should hold power over another. His faithful drink, aid the oppressed and seek glory. In [[Cheliax]] his worship is outlawed: House Thrune and the Hellknights treat a god of freedom as sedition.
 

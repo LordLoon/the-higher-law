@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Contracts", "pride", "slavery", "tyranny"]
-standing: "State god of Cheliax"
+standing: "State god"
 description: "The most powerful of Hell's nine archdevils, and the only one to claim full godhood."
 ---
 
@@ -32,7 +32,7 @@ description: "The most powerful of Hell's nine archdevils, and the only one to c
 > | **Titles** | Prince of Darkness, The Dark Prince, King of Hell, Lord of Darkness and Law |
 > | **Knowledge** | common |
 > | **Areas of concern** | Contracts, pride, slavery, tyranny |
-> | **Standing** | State god of Cheliax |
+> | **Standing** | State god |
 
 The most powerful of Hell's nine archdevils, and the only one to claim full godhood. He is credited with writing the contract of creation that every god agreed to; his faithful believe it hides the means of his eventual rise above them all. When the gods caged [[Rovagug]], they trusted him with the only key.
 

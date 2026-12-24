@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["The abused", "dignity", "unwilling undeath"]
-standing: "Little known in Cheliax"
+standing: "Legal"
 description: "The goddess of the abused, of dignity and of unwilling undeath."
 ---
 
@@ -32,7 +32,7 @@ description: "The goddess of the abused, of dignity and of unwilling undeath."
 > | **Titles** | The Unyielding |
 > | **Knowledge** | common |
 > | **Areas of concern** | The abused, dignity, unwilling undeath |
-> | **Standing** | Little known in Cheliax |
+> | **Standing** | Legal |
 
 The goddess of the abused, of dignity and of unwilling undeath. Once a mortal adventurer, then the herald of a god who abandoned her, and then the captive lich-queen of the nation of Geb, she broke free in 4719 AR. She scorns those who venerate her, and teaches survival at any cost and never forgiving those who hurt you.
 

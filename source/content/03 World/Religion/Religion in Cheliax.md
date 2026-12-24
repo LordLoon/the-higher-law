@@ -32,27 +32,29 @@ draft: false
 
 ## Gods
 
+The crown keeps a record of every worshiper in Cheliax and of what they belong to. Most believe the [[Order of the Gate]] gathers it.
+
 | God | Known as | Standing in Cheliax |
 |---|---|---|
 | [[Asmodeus]] | Prince of Darkness | State god |
-| [[Iomedae]] | The Inheritor | Legal, watched by inquisitors |
-| [[Abadar]] | Master of the First Vault | Popular, registered |
-| [[Erastil]] | Old Deadeye | Popular in the country, registered |
-| [[Torag]] | Father of Creation | Dwarves' god |
-| [[Irori]] | Master of Masters | Honored by the Yoke |
-| [[Pharasma]] | Lady of Graves | Tolerated, registered |
+| [[Iomedae]] | The Inheritor | Legal (watched by inquisitors) |
+| [[Abadar]] | Master of the First Vault | Legal |
+| [[Erastil]] | Old Deadeye | Legal |
+| [[Torag]] | Father of Creation | Legal |
+| [[Irori]] | Master of Masters | Legal |
+| [[Pharasma]] | Lady of Graves | Legal |
+| [[Shelyn]] | The Eternal Rose | Legal |
+| [[Gozreh]] | The Wind and the Waves | Legal |
+| [[Sarenrae]] | The Dawnflower | Legal |
+| [[Arazni]] | The Unyielding | Legal |
+| [[Zon-Kuthon]] | The Midnight Lord | Legal (state god of Nidal) |
 | [[Desna]] | Song of the Spheres | Outlawed |
 | [[Cayden Cailean]] | The Drunken Hero | Outlawed |
-| [[Shelyn]] | The Eternal Rose | Tolerated |
-| [[Gozreh]] | The Wind and the Waves | Sailors' god |
-| [[Arazni]] | The Unyielding | Patron of the Yoke's saint |
-| [[Zon-Kuthon]] | The Midnight Lord | Nidal's god; tolerated, registered |
 | [[Milani]] | The Everbloom | Outlawed |
-| [[Sarenrae]] | The Dawnflower | Tolerated |
-| [[Norgorber]] | The Reaper of Reputation | Hunted |
-| Urgathoa | The Pallid Princess | Hunted |
 | Achaekek | The Mantis God | Outlawed |
-| [[Szuriel]] | Rider of War | Hunted, but rising |
-| [[Rovagug]] | The Rough Beast | Reviled |
+| [[Norgorber]] | The Reaper of Reputation | Actively hunted |
+| Urgathoa | The Pallid Princess | Actively hunted |
+| [[Szuriel]] | Rider of War | Actively hunted (but rising) |
+| [[Rovagug]] | The Rough Beast | Actively hunted |
 | [[Gorum]] | Our Lord in Iron | Dead since 4724 |
 | [[Aroden]] | The Last Azlanti | Dead since 4606 |

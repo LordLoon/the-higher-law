@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Darkness", "envy", "loss", "pain"]
-standing: "The god of Nidal; tolerated, registered in Cheliax"
+standing: "Legal (state god of Nidal)"
 description: "The Midnight Lord, god of pain, darkness and envy."
 ---
 
@@ -32,7 +32,7 @@ description: "The Midnight Lord, god of pain, darkness and envy."
 > | **Titles** | The Midnight Lord, The Prince of Pain |
 > | **Knowledge** | common |
 > | **Areas of concern** | Darkness, envy, loss, pain |
-> | **Standing** | The god of Nidal; tolerated, registered in Cheliax |
+> | **Standing** | Legal (state god of Nidal) |
 
 The Midnight Lord, god of pain, darkness and envy. Once he was Dou-Bral, a good god and brother to [[Shelyn]]; he left for the dark places beyond the world and came back changed. Nearly ten thousand years ago, the chieftains of [[Nidal]] gave their land to him in exchange for survival, and his faith has ruled it ever since.
 

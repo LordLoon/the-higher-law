@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Birth", "death", "fate", "prophecy"]
-standing: "Tolerated, registered"
+standing: "Legal"
 description: "The Lady of Graves, goddess of birth, death, fate and prophecy, who judges every soul and sends it to its final home."
 ---
 
@@ -32,7 +32,7 @@ description: "The Lady of Graves, goddess of birth, death, fate and prophecy, wh
 > | **Titles** | Lady of Graves, Mother of Souls |
 > | **Knowledge** | common |
 > | **Areas of concern** | Birth, death, fate, prophecy |
-> | **Standing** | Tolerated, registered |
+> | **Standing** | Legal |
 
 The Lady of Graves, goddess of birth, death, fate and prophecy, who judges every soul and sends it to its final home. She hates undeath.
 

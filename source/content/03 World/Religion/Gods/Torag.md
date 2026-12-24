@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["The forge", "protection", "strategy"]
-standing: "The dwarves' god"
+standing: "Legal"
 description: "The stern god of the forge, protection and strategy, and father of the dwarves, who believe he hammered the world into shape."
 ---
 
@@ -32,7 +32,7 @@ description: "The stern god of the forge, protection and strategy, and father of
 > | **Titles** | Father of Creation, Father of Dwarvenkind |
 > | **Knowledge** | common |
 > | **Areas of concern** | The forge, protection, strategy |
-> | **Standing** | The dwarves' god |
+> | **Standing** | Legal |
 
 The stern god of the forge, protection and strategy, and father of the dwarves, who believe he hammered the world into shape. He values honor, planning and well-made steel, and his faithful keep their word and serve their people.
 

@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Destruction"]
-standing: "Reviled"
+standing: "Actively hunted"
 description: "The Rough Beast, who seeks to destroy creation and the gods."
 ---
 
@@ -32,7 +32,7 @@ description: "The Rough Beast, who seeks to destroy creation and the gods."
 > | **Titles** | The Rough Beast, The Worldbreaker |
 > | **Knowledge** | common |
 > | **Areas of concern** | Destruction |
-> | **Standing** | Reviled |
+> | **Standing** | Actively hunted |
 
 The Rough Beast, who seeks to destroy creation and the gods. The gods caged him deep within the world at the dawn of time, and [[Asmodeus]] holds the only key. His stirrings are blamed for earthquakes and volcanoes.
 

@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Healing", "honesty", "redemption", "the sun"]
-standing: "Tolerated"
+standing: "Legal"
 description: "The Dawnflower, goddess of healing, honesty, redemption and the sun."
 ---
 
@@ -31,7 +31,7 @@ description: "The Dawnflower, goddess of healing, honesty, redemption and the su
 > | **Titles** | The Dawnflower |
 > | **Knowledge** | common |
 > | **Areas of concern** | Healing, honesty, redemption, the sun |
-> | **Standing** | Tolerated |
+> | **Standing** | Legal |
 
 The Dawnflower, goddess of healing, honesty, redemption and the sun, and one of the oldest gods. She teaches patience and compassion, and that enemies who can be redeemed should be. Those who cannot, she meets with the scimitar, quickly.
 

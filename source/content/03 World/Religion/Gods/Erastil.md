@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Family", "farming", "hunting", "community"]
-standing: "Popular in the country"
+standing: "Legal"
 description: "One of the oldest human gods still worshiped, a god of farmers and hunters who leads by example rather than fine words."
 ---
 
@@ -32,7 +32,7 @@ description: "One of the oldest human gods still worshiped, a god of farmers and
 > | **Titles** | Old Deadeye, Elk Father |
 > | **Knowledge** | common |
 > | **Areas of concern** | Family, farming, hunting, community |
-> | **Standing** | Popular in the country |
+> | **Standing** | Legal |
 
 One of the oldest human gods still worshiped, a god of farmers and hunters who leads by example rather than fine words. His faithful care for their homes and families, keep the peace and protect the community, and never abandon home in time of need.
 
