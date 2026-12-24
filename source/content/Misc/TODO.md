@@ -180,7 +180,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 - **Paizo art rules:** only use images whose PathfinderWiki file page says "Paizo CUP". Use them whole and uncropped, and never use photos of miniatures.
 
 ### 0. New from the Kantaria rewrite (Dec 2026)
-- [ ] [[Hosea Whitlock]] (draft): art, and choose his village
+- [ ] [[Hosea Whitlock]]: art, and choose his village
 
 - [ ] [[Otho Ashgrade]], the outpost's dwarven wizard
 - [ ] [[Benedetto Corvi]], the Narikopolus steward
