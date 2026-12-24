@@ -42,7 +42,7 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll 
 | 4624 | [[Clan Ashgrade]] leaves Highhelm for Cheliax and backs [[House Thrune]]. |
 | 4632 | [[Molthune]] breaks from Cheliax. |
 | 4635 | The Hellknight orders ally with [[House Thrune]]. The [[Order of the Pyre]] refuses and is crushed. |
-| About 4638 | The Worldwound Crisis ends with the rise of [[Jarbati]], at the end of the Halfmortal War. |
+| About 4638 | The [[Halfmortal War]] ends. The Worldwound is closed and [[Jarbati]] rises. |
 | 4640 | The [[Thrune Ascendancy]]. The capital moves to [[Egorian]]. |
 | About 4640s | [[The Lamplighters]] form. |
 | 4663 | The [[Order of the Scourge]] destroys the [[Order of the Crux]]. |

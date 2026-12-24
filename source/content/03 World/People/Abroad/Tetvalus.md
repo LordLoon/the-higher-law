@@ -31,4 +31,4 @@ description: "Asmodean fighter of the Godclaw, paralyzed at Jarbati."
 > | **Status** | unknown |
 > | **Knowledge** | regional |
 
-A fighter of [[Asmodeus]] and one of the five knights of the Order of the Godclaw. He was paralyzed below the waist in the fighting at [[Jarbati]], in the Halfmortal War.
+A fighter of [[Asmodeus]] and one of the five knights of the Order of the Godclaw. He was paralyzed below the waist in the fighting at [[Jarbati]], in the [[Halfmortal War]].

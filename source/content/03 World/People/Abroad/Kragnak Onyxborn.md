@@ -42,7 +42,7 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 > | **Knowledge** | common |
 > | **Profession** | Herald of Iomedae |
 
-The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the [[Halfmortals]] who held that city in the darkest hour of the [[Worldwound|Worldwound Crisis]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
+The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the [[Halfmortals]] who held that city through the [[Halfmortal War]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
 
 <figure class="thl-wrap right small"><img src="./assets/art/kragnak-brightmantle.webp" alt="Kragnak in Brightmantle." loading="lazy"/><figcaption>Kragnak in Brightmantle.</figcaption></figure>
 

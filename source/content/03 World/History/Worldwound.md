@@ -29,7 +29,7 @@ description: "The demon-infested wasteland that once tore open in Sarkoris, far 
 > | **Type** | concept |
 > | **Knowledge** | common |
 
-The demon-infested wasteland that once tore open in Sarkoris, far to the north of [[Cheliax]]. It was closed about 4638 AR, and the holy land of [[Jarbati]] rose in its place.
+The demon-infested wasteland that once tore open in Sarkoris, far to the north of [[Cheliax]]. It was closed about 4638 AR, at the end of the [[Halfmortal War]], and the holy land of [[Jarbati]] rose in its place.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Worldwound](https://pathfinderwiki.com/wiki/Worldwound). Where they differ, this codex is canon for The Higher Law.*

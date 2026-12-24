@@ -36,7 +36,7 @@ tags: ["player-guide"]
 
 # Setting Overview
 
-- The year is 4726 AR, set 88 years after the end of the [[Worldwound|Worldwound Crisis]] and the rise of the holy land of [[Jarbati]]. This campaign begins on the southwestern portion of the continent of [[Avistan]], within the Grand Infernal Empire of [[Cheliax]].
+- The year is 4726 AR, set 88 years after the [[Halfmortal War]] closed the [[Worldwound]] and the holy land of [[Jarbati]] rose. This campaign begins on the southwestern portion of the continent of [[Avistan]], within the Grand Infernal Empire of [[Cheliax]].
 - For nearly 500 years, the most dominant empire of the inner sea was Cheliax, but it has been in steady decline for the past century. Cheliax is known for its devil worship and iron-clad rulership by [[House Thrune]].
 - [[Nidal]] is north of Cheliax, ten thousand years of curses, an immortal council of rulers, worshipers of pain, bound to the [[Zon-Kuthon|god of pain]]. A bad place to be if you aren’t into whips.
 - [[Ravounel]], 9 years free of chelaxian rule, a young land defined by its capital - [[Kintargo]], the Silver City.

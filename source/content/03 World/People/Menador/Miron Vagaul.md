@@ -31,4 +31,4 @@ description: "Dwarf of Torag, knight of the Godclaw, one of the first knights of
 > | **Status** | unknown |
 > | **Knowledge** | regional |
 
-A dwarf of [[Torag]] and one of the five knights of the Order of the Godclaw. He survived the Worldwound, fought at [[Jarbati]] in the Halfmortal War, and came south with [[Magnus Brightburn]] to become one of the first knights of the [[Order of the Yoke]].
+A dwarf of [[Torag]] and one of the five knights of the Order of the Godclaw. He survived the Worldwound, fought at [[Jarbati]] in the [[Halfmortal War]], and came south with [[Magnus Brightburn]] to become one of the first knights of the [[Order of the Yoke]].

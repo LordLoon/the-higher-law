@@ -43,7 +43,7 @@ Mounted on a wall, the banner:
 
 ## At Jarbati
 
-During the Sunfall Crisis the council of [[Jarbati]] raised the banner over the city. It broke the cult's magic, and the crusade named the council the [[Halfmortals]].
+During the Sunfall Crisis of the [[Halfmortal War]], the council of [[Jarbati]] raised the banner over the city. It broke the cult's magic, and the crusade named the council the [[Halfmortals]].
 
 The banner flew from a massive sword driven into the middle of the oasis. When the Astral Tree grew, it grew around the sword. The Sword of Valor still flies there, from the tree and the sword together.
 
