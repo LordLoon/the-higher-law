@@ -42,7 +42,7 @@ description: "The ruling house of Cheliax, called the Thrice-Damned House."
 > | **Archduchy** | [[Archduchy of the Heartlands]] |
 > | **Known for** | Diabolism, the Three Damnations |
 
-The ruling house of [[Cheliax]], called the Thrice-Damned House. It is an ancient noble family whose devotion to [[Diabolism|diabolism]] long predates the fall of [[Aroden]]. Its members favor black and gothic dress.
+The ruling house of [[Cheliax]], called the Thrice-Damned House. It is an ancient noble family whose devotion to [[Diabolism|diabolism]] long predates the fall of [[Aroden]].
 
 After more than thirty years of [[Chelaxian Civil War|civil war]], House Thrune seized the throne by promising a return to glory and stability, at a heavy price. The [[Treaty of Egorian]] was signed on 19 Calistril 4640 AR, marking the [[Thrune Ascendancy]] and the start of Queen [[Abrogail Thrune I]]'s reign. Every year the anniversary is kept as Loyalty Day.
 
@@ -79,6 +79,11 @@ The fifth Thrune monarch, who took the throne when his cousin [[House Thrune#Car
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Infrexus_Thrune)*
 
 ## Thrunes of note
+
+- [[Barzillai Thrune]], a distant cousin and High Inquisitor, the lord-mayor who lost Kintargo.
+- [[Druvalia Thrune]], admiral and inquisitor.
+- [[Ilaria Thrune]], Druvalia's elder sister, Lictor of the [[Order of the Manacle]].
+- [[Velenne Thrune]], diabolist and the house's negotiator.
 
 ### Astran Thrune
 
