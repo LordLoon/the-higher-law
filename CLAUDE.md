@@ -33,6 +33,11 @@ The GM hates these. Never write them, and cut them wherever you find them. A pag
 - **Invented micro-hooks and procedures:** a rat-catcher posting "on the board for three years"; a clerk who writes down every pilgrim's name; bells "rung in order" when riders come; an ore scale for weighing bounty proof; red and black nails; house rules.
 - **Fake-poetic rhythm:** "quiet at noon and busy after dark".
 
+- **Tacked-on spooky rumor boxes:** `> [!rumor]` callouts with a ghost or an undead remnant ("A ghost dog named Exemplar still howls in the courtyard"; "The Crux did not stay dead... a lictor in burned plate who still gives orders").
+- **Editorial jabs and invented feelings:** "and he does it badly"; "The Yoke feels its claim stepped on."
+- **Cute rituals:** "Kantaria's dwarves come in before dawn, before she is awake, and touch it."
+- **Telling the players their own story:** "and the party's home".
+
 Test: if a detail doesn't help a player understand who or what this is, or give the GM something to use at the table, cut it.
 
 ## GM secrets: what players must never see
