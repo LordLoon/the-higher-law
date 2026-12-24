@@ -31,7 +31,7 @@ description: "Archdevil of Stygia, the fifth layer of Hell: heresy, lies, false 
 > | **Areas** | Heresy, lies, false teachings |
 > | **Serves** | [[Asmodeus]] |
 
-Lord of Stygia, Hell's frozen swamp, and the source of every great heresy. He appears as a knot of three huge serpents, and even that may be a lie. He devoured 812 other tyrants of Hell before he swore himself to Asmodeus. Whatever he teaches is a truth bent just far enough to damn the believer.
+Lord of Stygia, Hell's frozen swamp, and the source of every great heresy. He appears as a knot of three huge serpents, and even that may be a lie. He devoured 812 other tyrants of Hell, then swore himself to [[Asmodeus]] in [[The Only Vow]]. Whatever he teaches is a truth bent just far enough to damn the believer.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Geryon](https://pathfinderwiki.com/wiki/Geryon). Where they differ, this codex is canon for The Higher Law.*
