@@ -34,6 +34,7 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll 
 | 4598 | [[Abrogail Thrune I]] is born in Westcrown. |
 | 4606 | The [[Death of Aroden]]. The [[Chelaxian Civil War]] begins. |
 | 4622 | King [[Gaspodar]] dies. |
+| 4624 | [[Clan Ashgrade]] leaves Highhelm for Cheliax and backs [[House Thrune]]. |
 | 4632 | [[Molthune]] breaks from Cheliax. |
 | About 4638 | The Worldwound Crisis ends with the rise of [[Jarbati]]. |
 | 4640 | The [[Thrune Ascendancy]]. The capital moves to [[Egorian]]. |

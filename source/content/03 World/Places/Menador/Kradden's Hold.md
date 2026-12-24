@@ -36,6 +36,6 @@ description: "The mountain fortress of Clan Ashgrade, in the Menador Mountains n
 > | **Population** | About 300 |
 > | **Ruler** | The Ashgrade clan elders |
 
-The fortress of [[Clan Ashgrade]], cut into a mountainside in the [[Menador Mountains]] north of [[Kantaria]]. It is named for [[Kradden Ashgrade]], who led the clan out of Highhelm and built it when they settled in [[Cheliax]].
+The fortress of [[Clan Ashgrade]], cut into a mountainside in the [[Menador Mountains]] north of [[Kantaria]]. It is named for [[Kradden Ashgrade]], who led the clan out of Highhelm and built it after they came to [[Cheliax]] in 4624 AR.
 
-Its forges make the locks, shackles and instruments of the [[Order of the Manacle]], and Manacle knights come here to be fitted for them. Few others are let past the gate. The clan worships [[Asmodeus]] here, and comes down to the [[Shrine of the Hammer]] when it has business in town.
+Its forges make the locks, shackles and instruments of the [[Order of the Manacle]], and Manacle hellknight come here to be fitted for armor and gear. The clan worships [[Asmodeus]] here, and comes down to the [[Shrine of the Hammer]] when it has business in town.
