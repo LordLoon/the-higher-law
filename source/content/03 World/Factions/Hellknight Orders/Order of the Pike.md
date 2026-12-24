@@ -39,11 +39,11 @@ description: "A minor order of monster hunters."
 
 > *"Know the beast. End the beast."*
 
-The Pike hunts the monsters that threaten the innocent. Its knights are naturalists as much as killers. They study their prey, write everything down, and keep the great Library of Fangs at Citadel Ordeial, on the northeastern edge of the [[Whisperwood]].
+The Pike hunts the monsters that threaten the innocent. Its knights are naturalists as much as killers. They study their prey, write everything down, and keep the great Library of Fangs at the Tower of Ordeial in [[Senara]], near the [[Whisperwood]].
 
 Taken to its end, the Pike will not wait for a monster to kill. Anything that *can* kill is catalogued, then hunted: a wolf pack, a bear, a griffon's nest, a ram too mean for its farm. The order has wiped species out of whole regions, and some of its knights dream of ending entire races or monster types, such as dragons, for good.
 
-It was founded before the civil war by ranchers and townsfolk, disbanded afterward, and recognized again in 4688. Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder, leads it. It ignored the queen's call to arms. The war has let a great many monsters loose, and the Pike is busy.
+It was founded before the civil war by ranchers and townsfolk, stripped of its title afterward, and recognized again in 4677. As the Band of the Pike, its knights killed the green dragon Shavakol and the manticore Gultagar. Its founder, Irei Remsaine, asked the Nail to take them in; the Nail refused, but sponsored them as a lesser order. Lictor [[Lesheir Remsaine]] of [[Senara]], daughter of its founder, leads it. It ignored the queen's call to arms. The war has let a great many monsters loose, and the Pike is busy.
 
 ## The crown's answer
 

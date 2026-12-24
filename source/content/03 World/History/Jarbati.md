@@ -28,7 +28,7 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 > | **Type** | place |
 > | **Knowledge** | common |
 
-The holy land whose rise ended the Worldwound Crisis about 4638 AR, 88 years before the campaign. Its council in the last years of the war were the [[Halfmortals]].
+The holy land whose rise ended the Worldwound Crisis about 4638 AR, 88 years before the campaign. Histories call the fighting around it the Halfmortal War. Its council in the last years of the war were the [[Halfmortals]].
 
 The [[Sword of Valor]], Iomedae's banner, still flies over the city from the Astral Tree that grew in its oasis. Pilgrims of many faiths travel there.
 

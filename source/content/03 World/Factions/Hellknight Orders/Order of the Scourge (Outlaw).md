@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: ""
 first_seen: ""
-image: ""
+image: "assets/paizo/toulon-vidoc-2.webp"
 tags: ["type/faction", "faction/hellknights", "region/cheliax", "canon/campaign"]
 hidden: false
 publish: true
@@ -25,7 +25,8 @@ description: "The half of the Order of the Scourge that stayed loyal to Lictor T
 ---
 
 > [!infobox] Order of the Scourge (Outlaw)
-> ![[placeholder.svg]]
+> ![[toulon-vidoc-2.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: ""
 first_seen: ""
-image: ""
+image: "assets/paizo/hellknight-of-the-scourge.webp"
 tags: ["type/faction", "faction/hellknights", "region/cheliax", "canon/campaign"]
 hidden: false
 publish: true
@@ -26,7 +26,8 @@ description: "The half of the Order of the Scourge that follows Paralictor Ivo E
 ---
 
 > [!infobox] Order of the Scourge (Crown)
-> ![[placeholder.svg]]
+> ![[hellknight-of-the-scourge.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

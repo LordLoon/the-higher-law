@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Rouen_Stought"
 first_seen: ""
-image: ""
+image: "assets/paizo/rouen-stought.webp"
 tags: ["type/person", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Lictor of the Order of the Pyre, and an atheist."
 ---
 
 > [!infobox] Rouen Stought
-> ![[placeholder.svg]]
+> ![[rouen-stought.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

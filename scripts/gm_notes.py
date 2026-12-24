@@ -57,7 +57,7 @@ BIBLE_SECTIONS = {
     "hellknights": "world", "the jarbati campaign": "world", "warshards": "world",
     "big secrets": "secret", "noble houses": "secret",
     "the party": "players",
-    "round ": "decisions", "kantaria rewrite notes": "decisions", "hellknight decisions": "decisions",
+    "round ": "decisions", "kantaria rewrite notes": "decisions", "hellknight decisions": "decisions", "path of the hellknight decisions": "decisions",
 }
 
 

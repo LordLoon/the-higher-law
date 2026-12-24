@@ -12,7 +12,7 @@ knowledge: "rumor"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Crux"
 first_seen: ""
-image: ""
+image: "assets/paizo/crux-graveknight.webp"
 tags: ["type/rumor", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Three undead in Hellknight armor walk the burned ruin of Citadel G
 ---
 
 > [!infobox] The Skull Knights of Gheisteno
-> ![[placeholder.svg]]
+> ![[crux-graveknight.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -31,4 +32,4 @@ description: "Three undead in Hellknight armor walk the burned ruin of Citadel G
 
 > [!rumor] This is rumor
 
-The [[Order of the Crux]] was burned out of [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] in 4663 and every knight was killed. Travelers on the border with [[Nidal]] say three undead in Hellknight armor walk the ruin.
+The [[Order of the Crux]] was burned out of [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] in 4663 and every knight was killed. Travelers on the border with [[Nidal]] say three undead in Hellknight armor walk the ruin. Caravans have gone missing on the nearby Duskshrine Pass since 4688.

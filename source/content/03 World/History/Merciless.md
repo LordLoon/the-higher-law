@@ -38,7 +38,5 @@ The speech [[Daidian Ruel]] gave to the court of King [[Gaspodar]] in Sarenith 4
 >
 > If we mortals cannot come together under the banners of hope and progress, we must find other motivations. Need, menace, fear: every soul understands these masters... and they obey. The people need monsters to unite them, taskmasters to force them to flourish, tyrants who make them stand as one. They need paragons, champions who embody the potential of order, but who gird themselves in all the dread of Hell.
 
-*Daidian Ruel, "Merciless". Excerpt from* Path of the Hellknight *(Paizo).*
-
 ---
 *Adapted for this campaign from [PathfinderWiki: Merciless](https://pathfinderwiki.com/wiki/Merciless_(speech)). Where they differ, this codex is canon for The Higher Law.*

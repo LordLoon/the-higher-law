@@ -46,6 +46,10 @@ The Gate believes punishment is proof that the law already failed. Real order me
 
 They are the thought police of Cheliax. Their signifers outnumber their knights three to one. They scry, they bargain with fiends for secrets, and their informants live quietly in ordinary towns. Other orders find their work unnerving. They also admit that the Gate's vague warnings, like a new type of prophecy, have a way of coming true.
 
+Signifer Ariotol the Listener and twelve seers spend their days in the Blind Observatory at Enferac, casting their minds over Cheliax one community at a time to find murders before they happen. What else they find goes to the vicarius. Most believe the order also keeps the crown's record of who worships what. Its members wear crimson robes, send warnings to distant lawmen by imp, and hold that privacy is only for those with something to hide. Unknown to most other orders, a few tieflings, axiomites and true devils serve in its ranks.
+
+Its founder was the wizard [[Sheel Leroung]], Ruel's ally and the first signifer.
+
 They hold [[Citadel Enferac]] in the western [[Menador Mountains]], under Vicarius [[Giordano Torchia]], a wizard who is rarely seen without his iron mask. People say there is a real gate to Hell somewhere deep inside the citadel. The order says the name is only a metaphor.
 
 House Thrune has funded the Gate for decades, and it was among the first orders to answer the queen. It now gives Cheliax divinations and attacks any agent of [[Ravounel]] who comes near its citadel.

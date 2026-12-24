@@ -33,21 +33,26 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll 
 | 4137 | [[Haliad I]] takes Khari, giving Cheliax both ends of the [[Arch of Aroden]]. |
 | 4305 | [[Haliad III]] begins the Everwar. |
 | 4502 | [[Taggun Hold]] drives off an orc assault. |
+| 4576 | [[Daidian Ruel]] gives the [[Merciless]] speech. King [[Gaspodar]] orders him to found the [[Hellknights]]. |
+| 4589 | Ruel vanishes from [[Citadel Rivad]]. |
 | 4598 | [[Abrogail Thrune I]] is born in Westcrown. |
 | 4606 | The [[Death of Aroden]]. The [[Chelaxian Civil War]] begins. |
+| 4609 | The Hellknights are divided into orders. |
 | 4622 | King [[Gaspodar]] dies. |
 | 4624 | [[Clan Ashgrade]] leaves Highhelm for Cheliax and backs [[House Thrune]]. |
 | 4632 | [[Molthune]] breaks from Cheliax. |
-| About 4638 | The Worldwound Crisis ends with the rise of [[Jarbati]]. |
+| 4635 | The Hellknight orders ally with [[House Thrune]]. The [[Order of the Pyre]] refuses and is crushed. |
+| About 4638 | The Worldwound Crisis ends with the rise of [[Jarbati]], at the end of the Halfmortal War. |
 | 4640 | The [[Thrune Ascendancy]]. The capital moves to [[Egorian]]. |
 | About 4640s | [[The Lamplighters]] form. |
+| 4663 | The [[Order of the Scourge]] destroys the [[Order of the Crux]]. |
 | 4667 | The [[Red Revolution]] begins in [[Galt]]. |
 | 4669 | The [[People's Revolt]] makes [[Andoran]] a democracy. |
 | 4697 | The [[Goblinblood Wars]] erupt in Isger. |
 | 4709 | [[Abrogail Thrune II]] takes the throne. |
 | About 4710 | The [[Council of Thieves]] is exposed. |
 | 4715–4716 | The [[Glorious Reclamation]]. A war fleet is lost in the [[Shackles]]. |
-| 4716 | The Reclamation's leaders are executed. |
+| 4716 | The Reclamation's leaders are executed. [[Darcyne Wrens]] becomes lictor of the [[Order of the Rack]]. |
 | 4717 | [[Ravounel]] wins independence. The [[Menador Gap]] is destroyed. |
 | 4721 | The Night of the Gray Death ends the Gray Gardeners of [[Galt]]. |
 | 4722 | The [[Emancipation Edict]]. |

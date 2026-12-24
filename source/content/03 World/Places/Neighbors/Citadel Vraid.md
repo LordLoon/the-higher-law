@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/citadel-vraid.webp"
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,14 +21,15 @@ description: "Fortress of the Order of the Nail, in the Mindspin Mountains near 
 ---
 
 > [!infobox] Citadel Vraid
-> ![[placeholder.svg]]
+> ![[citadel-vraid.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
 
-Fortress of the [[Order of the Nail]], in the Mindspin Mountains near [[Korvosa]] in Varisia.
+Fortress of the [[Order of the Nail]], in the Mindspin Mountains near [[Korvosa]] in Varisia. It covers three peaks joined by bridges.
 
 > [!stub] Stub
 > More to come.

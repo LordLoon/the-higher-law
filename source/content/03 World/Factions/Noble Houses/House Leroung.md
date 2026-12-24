@@ -37,6 +37,8 @@ An ancient and respected house of teachers and scholars, admired for an impartia
 
 The house also has a strong branch in distant Korvosa, where a Leroung founded the university. It was House Leroung that began the practice of crewing trading ships with halflings, to cut costs.
 
+The wizard [[Sheel Leroung]], founder of the [[Order of the Gate]], was of this house.
+
 *See the [[Leroung Family Tree|family tree]].*
 
 ---

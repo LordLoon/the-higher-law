@@ -47,6 +47,14 @@ Its lictor, [[Rouen Stought]], believes in no gods at all. She has a particular 
 
 It holds [[Citadel Krane]] near [[Ostenso]], whose walls are black with the ash of burned witches and books. It is the only citadel with its own fleet. In Cheliax its knights take neighbors in the night, whether or not there is anything to find. The Lamplighters' [[Ostenso Outpost]] works under its eye.
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-of-the-pyre.webp" alt="A knight of the Pyre." loading="lazy"/><figcaption>A knight of the Pyre.</figcaption></figure>
+
+Its knights pass their hands and forearms over a brazier as their reckoning. Its fleet is the largest of any order, led by the floating fortress *Nessian*; the caravel *Hellcat* is the fastest ship the Hellknights have. It counts Andoran's rule by the people and Galt's revolutions among the greatest threats to order. It rarely admits tieflings or aasimars, and distrusts gnomes and anyone from outside Avistan and Garund.
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/pyre-reckoning.webp" alt="A knight of the Pyre at his reckoning." loading="lazy"/><figcaption>A knight of the Pyre at his reckoning.</figcaption></figure>
+
+In 4635 the Pyre alone refused to ally with [[House Thrune]]. It lost a siege at [[Citadel Demain]], and the Scourge took Citadel Krane from it without a death.
+
 It welcomed the queen's call to arms as a chance to stamp out foreign faiths.
 
 ## The crown's answer

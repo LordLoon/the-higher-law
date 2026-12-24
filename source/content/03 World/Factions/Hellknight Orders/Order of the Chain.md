@@ -46,7 +46,9 @@ The Chain believes every soul has its just place, and that a society is only as 
 
 That is the part which caused friction among the elite: **the chain binds both ways.** A master who wastes his slaves, a captain who starves his crew, a merchant who cheats his workers, all answer to the Chain as surely as the runaway does.
 
-They are Cheliax's best manhunters, trackers and jailers. They rarely kill. Most captives go to long terms in work camps, and the worst to [[Citadel Gheradesca]] near [[Corentyn]]. Lictor [[Uro Adom]] sells space in it to governments across the Inner Sea. His Master of Blades, Leuden Mardinus, is nearly 80 and the order's best bounty hunter.
+<figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-of-the-chain.webp" alt="A knight of the Chain." loading="lazy"/><figcaption>A knight of the Chain.</figcaption></figure>
+
+They are Cheliax's best manhunters, trackers and jailers. They rarely kill. Most captives go to long terms in work camps, and the worst to [[Citadel Gheradesca]] near [[Corentyn]]. Lictor [[Uro Adom]] sells space in it to governments across the Inner Sea. His Master of Blades, Leuden Mardinus, is nearly 80 and the order's best bounty hunter. Its camps include Gorfallow Mine west of Belde, Basilisk Throne north of Logas, and Virestand in the Anferita Wood. Since the schism the Chain holds some camps and the [[Order of the Manacle]] holds others, and the two have fought over them.
 
 Since the [[Emancipation Edict]], the Chain drags runaway conscripts back to the front, and it watches the Lamplighters' [[Corentyn Chapter]] for escapees. When the queen called the orders to war, half the Chain broke away as the [[Order of the Manacle]]. The rest hold that the Chain serves the law, not the crown, and are struggling to re-establish themselves in [[Corentyn]].
 

@@ -44,6 +44,10 @@ The Nail believes civilization is under siege. Beyond every border are people wh
 
 It is the most Roman of the orders: expansionist and certain of its own superiority. It is one of the original seven orders, now based at [[Citadel Vraid]] near [[Korvosa]] in Varisia. Korvosa's Queen Domina invited it there in 4682, expecting gratitude. The Nail followed its own law instead, and Korvosans still call its knights "Domina's Devils". A detachment in Magnimar takes protection contracts no mercenary would touch. Its knights wear horned helms and demon-faced breastplates. Lictor [[Severs DiViri]] leads it.
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-of-the-nail.webp" alt="A knight of the Nail." loading="lazy"/><figcaption>A knight of the Nail.</figcaption></figure>
+
+In Varisia it wars on the Shoanti, and has led raids and massacres against them for forty years.
+
 The Nail refused to be the queen's pawn. It carries Cheliax's law to the frontier on its own terms.
 
 ## The crown's answer

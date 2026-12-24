@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/kraddens-hold.webp"
 tags: ["type/place", "region/menador", "canon/campaign"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "The mountain fortress of Clan Ashgrade, in the Menador Mountains n
 ---
 
 > [!infobox] Kradden's Hold
-> ![[placeholder.svg]]
+> ![[kraddens-hold.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

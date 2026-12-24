@@ -34,4 +34,6 @@ description: "The decisive battle of the civil war, fought near Corentyn, where 
 > | **Sides** | [[House Thrune]], [[House Davian]] and their allies |
 > | **Outcome** | House Davian broken; House Thrune takes the throne the next year |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-camp-burning.webp" alt="Hellknights in a burning camp." loading="lazy"/><figcaption>Hellknights in a burning camp.</figcaption></figure>
+
 The decisive battle of the [[Chelaxian Civil War|civil war]], fought near [[Corentyn]], where [[House Thrune]] broke [[House Davian]]. Thrune took the throne the following year.

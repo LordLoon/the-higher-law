@@ -37,7 +37,7 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 
 > *"No killer is better than the Scar."*
 
-Assassins who hunt assassins, because they mean to be the best, and the only way to prove it is to kill the ones who think they are. King [[Gaspodar]] founded the order in desperation during the civil war, to hunt the killers coming for him.
+Assassins who hunt assassins, because they mean to be the best, and the only way to prove it is to kill the ones who think they are. King [[Gaspodar]] founded the order in desperation during the civil war, to hunt the killers coming for him. In ten years it stopped more than forty attempts on his life, but he was killed in his Westcrown palace in 4622 with its knights only rooms away. Eight survivors took the order to Cassomir, where Senator Barilic Saintbor hired them. It still works from Bastion Saintbor, her old estate.
 
 The Scar is led by its best killer. To take command, a knight kills the lictor, in a duel or by assassination. The current lictor, [[Teodor Laskaris]], killed the last one.
 

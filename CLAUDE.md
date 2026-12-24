@@ -156,3 +156,8 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 - `Misc/TODO.md` holds a family tree review checklist and the UNKNOWN cards waiting to be filled in.
 - The Character approvals section of the TODO is out of date.
 - Galt's neutrality in the war is invented, not canon.
+
+## Path of the Hellknight (GM's own copy)
+
+- The GM owns *Path of the Hellknight* (Paizo, 2016) and allows its text and art to be used. The review and decisions are in `private/GM - Path of the Hellknight Review.md` and the bible section "Path of the Hellknight decisions". The book's art is in `assets/paizo/`, credited as "Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy."
+- The GM's Godclaw replaces the book's: five members (Choaz, Miron Vagaul, Renrallie Dinyar, Tetvalus, Decimus Brightburn). The Jarbati war is called the Halfmortal War.
