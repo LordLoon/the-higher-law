@@ -21,8 +21,8 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 <a href="../01-Campaign/Party/Na'amah-Tallow"><img src="../assets/art/naamah-tallow.webp" alt="Na&#x27;amah and Smirr" loading="lazy"/><span>Na'amah and Smirr</span></a>
 <a href="../03-World/People/Abroad/Kragnak-Onyxborn"><img src="../assets/art/kragnak-onyxborn.webp" alt="Kragnak Onyxborn" loading="lazy"/><span>Kragnak Onyxborn</span></a>
 <a href="../03-World/People/Menador/Severin-Narikopolus"><img src="../assets/art/severin-narikopolus.webp" alt="Severin Narikopolus" loading="lazy"/><span>Severin Narikopolus</span></a>
-<a href="../03-World/Religion/Arazni"><img src="../assets/paizo/arazni-2024.webp" alt="Arazni" loading="lazy"/><span>Arazni</span></a>
-<a href="../03-World/Religion/Talmandor"><img src="../assets/paizo/talmandor-statue.jpg" alt="Talmandor" loading="lazy"/><span>Talmandor</span></a>
+<a href="../03-World/Religion/Gods/Arazni"><img src="../assets/paizo/arazni-2024.webp" alt="Arazni" loading="lazy"/><span>Arazni</span></a>
+<a href="../03-World/Religion/Gods/Talmandor"><img src="../assets/paizo/talmandor-statue.jpg" alt="Talmandor" loading="lazy"/><span>Talmandor</span></a>
 </div>
 
 ## Knights of the Inner Sea
@@ -66,7 +66,7 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 <a class="thl-scene" href="../04-Lore/Artifacts/Yoke-of-Man"><img src="../assets/art/yoke-of-man.webp" alt="The Yoke of Man" loading="lazy"/><span>The Yoke of Man</span></a>
 <a class="thl-scene" href="../03-World/Factions/Nations/Ravounel"><img src="../assets/paizo/kintargo-skyline.jpg" alt="Kintargo, the Silver City" loading="lazy"/><span>Kintargo, the Silver City</span></a>
 <a class="thl-scene" href="../03-World/Places/Neighbors/Garund"><img src="../assets/paizo/magaambya-landscape.webp" alt="Garund, across the sea" loading="lazy"/><span>Garund, across the sea</span></a>
-<a class="thl-scene" href="../03-World/Religion/Szuriel"><img src="../assets/paizo/apocalypse-riders.jpg" alt="The Horsemen of the Apocalypse" loading="lazy"/><span>The Horsemen of the Apocalypse</span></a>
+<a class="thl-scene" href="../03-World/Religion/Gods/Szuriel"><img src="../assets/paizo/apocalypse-riders.jpg" alt="The Horsemen of the Apocalypse" loading="lazy"/><span>The Horsemen of the Apocalypse</span></a>
 <a class="thl-scene" href="../04-Lore/Bestiary/Strix"><img src="../assets/paizo/strix.jpg" alt="A strix" loading="lazy"/><span>A strix</span></a>
 <a class="thl-scene" href="../04-Lore/Bestiary/Nessari"><img src="../assets/paizo/nessari.jpg" alt="Nessari" loading="lazy"/><span>Nessari</span></a>
 </div>
@@ -80,7 +80,7 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 <a class="thl-scene" href="../03-World/Places/Heartlands/Egorian"><img src="../assets/art/egorian-consummation.jpg" alt="Egorian" loading="lazy"/><span>Egorian</span></a>
 <a class="thl-scene" href="../03-World/Places/Menador/Archduchy-of-Menador"><img src="../assets/art/menador-bard.jpg" alt="Menador" loading="lazy"/><span>Menador</span></a>
 <a class="thl-scene" href="../03-World/Places/Kantaria/Kantaria"><img src="../assets/art/kantaria-abbey.jpg" alt="Kantaria" loading="lazy"/><span>Kantaria</span></a>
-<a class="thl-scene" href="../03-World/Religion/Asmodeus"><img src="../assets/art/hell-pandemonium.jpg" alt="Hell" loading="lazy"/><span>Hell</span></a>
+<a class="thl-scene" href="../03-World/Religion/Gods/Asmodeus"><img src="../assets/art/hell-pandemonium.jpg" alt="Hell" loading="lazy"/><span>Hell</span></a>
 <a class="thl-scene" href="../03-World/Factions/Nations/Nidal"><img src="../assets/art/nidal-isle.jpg" alt="Nidal" loading="lazy"/><span>Nidal</span></a>
 <a class="thl-scene" href="../03-World/Factions/Nations/Isger"><img src="../assets/art/isger-hannibal.jpg" alt="Isger" loading="lazy"/><span>Isger</span></a>
 <a class="thl-scene" href="../03-World/History/Hellfire-Crisis"><img src="../assets/art/hero-destruction.jpg" alt="The realm at war" loading="lazy"/><span>The realm at war</span></a>
@@ -108,20 +108,20 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 ## Holy symbols
 
 <div class="thl-faces thl-sigils">
-<a href="../03-World/Religion/Asmodeus"><img src="../assets/paizo/asmodeus-religious-symbol.webp" alt="Asmodeus" loading="lazy"/><span>Asmodeus</span></a>
-<a href="../03-World/Religion/Abadar"><img src="../assets/paizo/abadar-religious-symbol.webp" alt="Abadar" loading="lazy"/><span>Abadar</span></a>
-<a href="../03-World/Religion/Cayden-Cailean"><img src="../assets/paizo/cayden-cailean-religious-symbol.webp" alt="Cayden Cailean" loading="lazy"/><span>Cayden Cailean</span></a>
-<a href="../03-World/Religion/Desna"><img src="../assets/paizo/desna-religious-symbol-2.webp" alt="Desna" loading="lazy"/><span>Desna</span></a>
-<a href="../03-World/Religion/Erastil"><img src="../assets/paizo/erastil-religious-symbol.webp" alt="Erastil" loading="lazy"/><span>Erastil</span></a>
-<a href="../03-World/Religion/Gorum"><img src="../assets/paizo/gorum-symbol.webp" alt="Gorum" loading="lazy"/><span>Gorum</span></a>
-<a href="../03-World/Religion/Gozreh"><img src="../assets/paizo/gozreh-religious-symbol.webp" alt="Gozreh" loading="lazy"/><span>Gozreh</span></a>
-<a href="../03-World/Religion/Iomedae"><img src="../assets/paizo/iomedae-religious-symbol.webp" alt="Iomedae" loading="lazy"/><span>Iomedae</span></a>
-<a href="../03-World/Religion/Irori"><img src="../assets/paizo/irori-religious-symbol.webp" alt="Irori" loading="lazy"/><span>Irori</span></a>
-<a href="../03-World/Religion/Pharasma"><img src="../assets/paizo/pharasma-religious-symbol.webp" alt="Pharasma" loading="lazy"/><span>Pharasma</span></a>
-<a href="../03-World/Religion/Rovagug"><img src="../assets/paizo/rovagug-religious-symbol.webp" alt="Rovagug" loading="lazy"/><span>Rovagug</span></a>
-<a href="../03-World/Religion/Shelyn"><img src="../assets/paizo/shelyn-religious-symbol.webp" alt="Shelyn" loading="lazy"/><span>Shelyn</span></a>
-<a href="../03-World/Religion/Torag"><img src="../assets/paizo/torag-symbol.png" alt="Torag" loading="lazy"/><span>Torag</span></a>
-<a href="../03-World/Religion/Zon-Kuthon"><img src="../assets/paizo/zon-kuthon-religious-symbol.webp" alt="Zon-Kuthon" loading="lazy"/><span>Zon-Kuthon</span></a>
+<a href="../03-World/Religion/Gods/Asmodeus"><img src="../assets/paizo/asmodeus-religious-symbol.webp" alt="Asmodeus" loading="lazy"/><span>Asmodeus</span></a>
+<a href="../03-World/Religion/Gods/Abadar"><img src="../assets/paizo/abadar-religious-symbol.webp" alt="Abadar" loading="lazy"/><span>Abadar</span></a>
+<a href="../03-World/Religion/Gods/Cayden-Cailean"><img src="../assets/paizo/cayden-cailean-religious-symbol.webp" alt="Cayden Cailean" loading="lazy"/><span>Cayden Cailean</span></a>
+<a href="../03-World/Religion/Gods/Desna"><img src="../assets/paizo/desna-religious-symbol-2.webp" alt="Desna" loading="lazy"/><span>Desna</span></a>
+<a href="../03-World/Religion/Gods/Erastil"><img src="../assets/paizo/erastil-religious-symbol.webp" alt="Erastil" loading="lazy"/><span>Erastil</span></a>
+<a href="../03-World/Religion/Gods/Gorum"><img src="../assets/paizo/gorum-symbol.webp" alt="Gorum" loading="lazy"/><span>Gorum</span></a>
+<a href="../03-World/Religion/Gods/Gozreh"><img src="../assets/paizo/gozreh-religious-symbol.webp" alt="Gozreh" loading="lazy"/><span>Gozreh</span></a>
+<a href="../03-World/Religion/Gods/Iomedae"><img src="../assets/paizo/iomedae-religious-symbol.webp" alt="Iomedae" loading="lazy"/><span>Iomedae</span></a>
+<a href="../03-World/Religion/Gods/Irori"><img src="../assets/paizo/irori-religious-symbol.webp" alt="Irori" loading="lazy"/><span>Irori</span></a>
+<a href="../03-World/Religion/Gods/Pharasma"><img src="../assets/paizo/pharasma-religious-symbol.webp" alt="Pharasma" loading="lazy"/><span>Pharasma</span></a>
+<a href="../03-World/Religion/Gods/Rovagug"><img src="../assets/paizo/rovagug-religious-symbol.webp" alt="Rovagug" loading="lazy"/><span>Rovagug</span></a>
+<a href="../03-World/Religion/Gods/Shelyn"><img src="../assets/paizo/shelyn-religious-symbol.webp" alt="Shelyn" loading="lazy"/><span>Shelyn</span></a>
+<a href="../03-World/Religion/Gods/Torag"><img src="../assets/paizo/torag-symbol.png" alt="Torag" loading="lazy"/><span>Torag</span></a>
+<a href="../03-World/Religion/Gods/Zon-Kuthon"><img src="../assets/paizo/zon-kuthon-religious-symbol.webp" alt="Zon-Kuthon" loading="lazy"/><span>Zon-Kuthon</span></a>
 </div>
 
 ## The map
