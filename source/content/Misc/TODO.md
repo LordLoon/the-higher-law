@@ -545,7 +545,7 @@ Read these for canon and tone. Tick each one off, or tell Claude what to change.
 - [ ] Egorian: [[Aspexia Rugatonn]], [[Grachius Alazario]], [[Marcellano Ratarion]], [[Kholas]], [[Levisvia Vasvion]], [[Julistar]], [[Varian Jeggare]]
 - [ ] The Heartlands and Hellcoast: [[Lesheir Remsaine]], [[Marcellus Thurivan]], [[Dekarium#Lalita Jireen|Lalita Jireen]], [[Longacre]], [[Belde]], [[Archduchy of Hellcoast]], [[Pezzack]]
 - [ ] Menador legends: [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]], [[Ganderhal]]
-- [ ] History: [[Gaspodar]], [[Timeline#Aspex the Even-Tongued|Aspex the Even-Tongued]], [[Timeline#Haliad I|Haliad I]], [[Timeline#Haliad III|Haliad III]]
+- [ ] History: [[Gaspodar]], [[Aspex the Even-Tongued]], [[Haliad I]], [[Haliad III]]
 
 ## Wiki porting progress
 

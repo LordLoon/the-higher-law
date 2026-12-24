@@ -38,7 +38,7 @@ description: "A military nation on the southern shore of Lake Encarthan, ruled f
 > | **Seat** | [[Molthune#Canorate|Canorate]] |
 > | **Goals** | Reconquer Nirmathas |
 
-A military nation on the southern shore of Lake Encarthan, ruled from [[Molthune#Canorate|Canorate]] by Imperial Governor [[Molthune#Markwin Teldas|Markwin Teldas]] and the nine General Lords. Once a Chelish province, it broke away in 4632 during the [[Chelaxian Civil War|civil war]] and has spent a century trying to reconquer [[Molthune#Nirmathas|Nirmathas]], its own breakaway northern forest.
+A military nation on the southern shore of Lake Encarthan, ruled from [[Molthune#Canorate|Canorate]] by Imperial Governor [[Molthune#Markwin Teldas|Markwin Teldas]] and the nine General Lords. Cheliax claimed it in the Everwar that [[Haliad III]] began in 4305. Once a Chelish province, it broke away in 4632 during the [[Chelaxian Civil War|civil war]] and has spent a century trying to reconquer [[Molthune#Nirmathas|Nirmathas]], its own breakaway northern forest.
 
 It is [[Cheliax]]'s other major ally in the [[Hellfire Crisis]], purely by bargain. In 4725 it walked away from the Encarthan Alliance against the Whispering Tyrant and declared war on Nirmathas again, driven by [[Szuriel]]'s growing influence. Some Molthuni soldiers have broken from command and raided [[Nidal]], [[Druma]] and [[Isger]] in the Rider of War's name.
 

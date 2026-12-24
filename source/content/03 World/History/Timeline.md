@@ -29,7 +29,9 @@ All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll 
 | About 3800 | [[Iomedae]] is born a mortal in Cheliax. |
 | 3830–3831 | Iomedae rules [[Kantaria]] for a year and a day. |
 | 3800s | [[House Narikopolus]] begins its rule of Menador. |
-| 4081 | Cheliax takes [[Isger]] from Taldor. |
+| 4081 | [[Aspex the Even-Tongued]] declares Cheliax free of Taldor, then takes [[Galt]] and [[Isger]]. |
+| 4137 | [[Haliad I]] takes Khari, giving Cheliax both ends of the [[Arch of Aroden]]. |
+| 4305 | [[Haliad III]] begins the Everwar. |
 | 4502 | [[Taggun Hold]] drives off an orc assault. |
 | 4598 | [[Abrogail Thrune I]] is born in Westcrown. |
 | 4606 | The [[Death of Aroden]]. The [[Chelaxian Civil War]] begins. |
@@ -64,23 +66,3 @@ The party's own story. Add a row as things happen.
 | 4700 | [[Na'amah Tallow\|Na'amah]] is born in [[Kintargo]]. |
 | About 4704 | [[Astoria Degurachaff\|Astoria]] is born in the hills of the [[Archduchy of Hellcoast\|Hellcoast]]. |
 | Early Lamashan 4726 | The party forms at the Lamplighters' [[Kantaria Outpost]]. |
-
-## The early kings
-
-### Aspex the Even-Tongued
-
-The first king of independent [[Cheliax]]. He began as the Taldan governor of the province, gathered Taldor's armies under his own command, and in 4081 AR declared Cheliax free of the empire. His first act was to destroy the Taldan garrison at [[Westcrown]]. In the following years he took [[Galt]] and [[Isger]] by force. Chelish schoolchildren learn his name as the founder of the nation.
-
-*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Aspex_the_Even-Tongued)*
-
-### Haliad I
-
-A Chelish prince of the 42nd century AR, still remembered today. In 4137 AR he failed to take Absalom, but in the same year he conquered Khari in Garund and gave [[Cheliax]] both ends of the [[Arch of Aroden]] for the first time. The naval mastery of the Inner Sea that came with it has lasted to the present. See [[Kharijite]].
-
-*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Haliad_I)*
-
-### Haliad III
-
-The king who began the Wars of Exploration in 4305 AR, later called the Everwar, which claimed the lands that became [[Molthune]], [[Molthune#Nirmathas|Nirmathas]] and Korvosa for [[Cheliax]].
-
-*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Haliad_III)*
