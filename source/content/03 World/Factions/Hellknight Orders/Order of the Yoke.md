@@ -45,7 +45,7 @@ description: "The Order of the Yoke operates from Citadel Onus in Menador, a day
 
 The Order of the Yoke operates from [[Citadel Onus]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
 
-[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the Order of the Godclaw, most of whom never came back from the Worldwound, and a band of elite, loyal crusaders of Jarbati known as the Mazebreakers. He founded it to settle a grudge against the demon lord Baphomet, whose cult nearly destroyed Jarbati in the Sunfall Crisis. Since about 4723 it has been led by Lictor [[Severin Narikopolus]].
+[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the Order of the Godclaw, most of whom never came back from the Worldwound, and a band of elite, loyal crusaders of Jarbati known as the Mazebreakers. He founded it to settle a grudge against the demon lord Baphomet, who had taken his brother [[Decimus Brightburn]], and whose cult nearly destroyed Jarbati in the Sunfall Crisis. Since about 4723 it has been led by Lictor [[Severin Narikopolus]].
 
 > *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*
 
@@ -66,7 +66,7 @@ Where other orders lay the law upon the world, the Yoke shoulders it. Chains are
 
 <figure class="thl-wrap right small"><img src="./assets/art/tetvalus.webp" alt="Tetvalus of the Godclaw." loading="lazy"/><figcaption>Tetvalus of the Godclaw.</figcaption></figure>
 
-**The Godclaw.** The Order of the Godclaw was founded by Seldinin Choaz, a paladin of [[Aroden]] who turned to [[Iomedae]] after Aroden died. It had five members: Choaz; the dwarf [[Miron Vagaul]], of [[Torag]]; the Sarkorian [[Renrallie Dinyar]], of [[Irori]]; [[Tetvalus]], a fighter of [[Asmodeus]]; and [[Decimus Brightburn]], Magnus's brother, who served both Iomedae and Asmodeus. They fought in the Worldwound, where Choaz died. Tetvalus was crippled at [[Jarbati]], in the [[Halfmortal War]],, paralyzed below the waist. Decimus died there, and his last letter asked Magnus to take up the order as a burden. Miron, who also fought at Jarbati, and Renrallie came south with Magnus and were among the Yoke's first knights.
+**The Godclaw.** The Order of the Godclaw was founded by Seldinin Choaz, a paladin of [[Aroden]] who turned to [[Iomedae]] after Aroden died. It had five members: Choaz; the dwarf [[Miron Vagaul]], of [[Torag]]; the Sarkorian [[Renrallie Dinyar]], of [[Irori]]; [[Tetvalus]], a fighter of [[Asmodeus]]; and [[Decimus Brightburn]], Magnus's brother, who served both Iomedae and Asmodeus. They fought in the Worldwound, where Choaz died. Tetvalus was crippled at [[Jarbati]], in the [[Halfmortal War]], paralyzed below the waist. Decimus died there, and his last letter asked Magnus to take up the order as a burden. Miron, who also fought at Jarbati, and Renrallie came south with Magnus and were among the Yoke's first knights.
 
 **The charter.** Magnus came south from the crusades as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] had all but won it. He had no wish to fight the new crown. In 4640 he took a Hellknight charter from it instead, and with it a burden. The order's name comes from that last letter from Decimus.
 
