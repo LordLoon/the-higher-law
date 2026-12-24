@@ -48,6 +48,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Ostenso | 700 | 2900 | capital | [[Ostenso]] |  |
 | Hinji | 3250 | 2760 | capital | [[Hinji]] |  |
 | Citadel Onus | 2080 | 1960 | capital | [[Citadel Onus]] | Order of the Yoke. |
+| Cinderhold | 2310 | 1940 | capital | [[Cinderhold]] | Fortress of Clan Ashgrade. |
 | Citadel Demain | 2245 | 2815 | capital | [[Citadel Demain]] | Order of the Scourge. |
 | Citadel Rivad | 2000 | 3080 | capital | [[Citadel Rivad]] | Order of the Rack. |
 | Citadel Krane | 800 | 3040 | capital | [[Citadel Krane]] | Order of the Pyre. |

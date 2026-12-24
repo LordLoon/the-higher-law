@@ -31,6 +31,6 @@ description: "The square is named for Iomedae's title, the Inheritor."
 > | **Knowledge** | regional |
 > | **Place type** | Town square |
 
-The square is named for [[Iomedae]]'s title, the Inheritor. Her statue still stands at the center, but the sword was cut from its hand after 4716.
+The square is named for [[Iomedae]]'s title, the Inheritor. Her statue still stands at the center, but the sword was cut from its hand in 4716 after the [[Glorious Reclamation]]. The Reclamation's leaders were executed here that same year.
 
 The town crier reads proclamations from its plinth, and on [[Clarity Pyre|clarity pyre]] days the [[Order of the Rack]] builds its fire at the statue's feet.

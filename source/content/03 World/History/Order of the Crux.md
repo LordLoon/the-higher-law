@@ -45,7 +45,4 @@ The burned citadel of the [[Order of the Crux]], destroyed in 4663 AR. For what 
 
 Lictor of the [[Order of the Crux]], mercenaries who called themselves Hellknights in the [[Chelaxian Civil War|civil war]] and refused to disband afterward. In 4663 AR the [[Order of the Scourge]] burned their [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] to the ground and killed every one of them, the lictor included.
 
-> [!rumor] What they say in the mountains
-> The Crux did not stay dead. Travelers in the [[Menador Mountains]] tell of armored dead around the ruins of Gheisteno, and of a lictor in burned plate who still gives orders.
-
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Enwar_Shokneir)*

@@ -32,8 +32,6 @@ description: "A former temple of Asmodeus that the Glorious Reclamation gave to 
 > | **Knowledge** | regional |
 > | **Place type** | Shrine of Asmodeus |
 
-A former temple of [[Asmodeus]] that the [[Glorious Reclamation]] gave to [[Torag]]. Thrune reconsecrated it to Asmodeus in 4716, but the anvil the Reclamation's dwarves set into the floor was too heavy to move, so the priest, Mother [[Corisande Vell]], preaches from behind it.
-
-Kantaria's dwarves come in before dawn, before she is awake, and touch it.
+A former temple of [[Asmodeus]] that the [[Glorious Reclamation]] gave to [[Torag]]. Thrune reconsecrated it to Asmodeus in 4716, but the anvil the Reclamation's dwarves set into the floor was too heavy to move, so the priest, Mother [[Corisande Vell]], preaches from atop it.
 
 Ashgrades of [[Clan Ashgrade]], an Asmodean dwarven clan, worship here when they are in town.

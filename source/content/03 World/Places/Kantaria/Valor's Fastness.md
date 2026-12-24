@@ -35,6 +35,3 @@ description: "The town's fortress."
 
 The town's fortress. The [[Glorious Reclamation]] held it, and Thrune's agents stormed it. It is now the garrison's headquarters.
 
-
-> [!rumor] What the soldiers say
-> A ghost dog named Exemplar still howls in the courtyard some nights, and the men refuse the east barracks.

@@ -33,7 +33,7 @@ description: "Not a chapter: a rented storeroom in a dockside warehouse, a dwarv
 > | **Knowledge** | regional |
 > | **Place type** | Guild outpost |
 
-Not a chapter. A rented storeroom in a working warehouse on the [[Kantaria Docks|docks]], and the party's home.
+Not a chapter. A rented storeroom in a working warehouse on the [[Kantaria Docks|docks]].
 
 The room is rented from the [[Labor Guild]] through its factor, [[Danilo Ferrante]]. A lantern nailed to the outside of the warehouse is lit every night to show the way in. Inside, you walk past the dockhands to an office door with a sheet of parchment on it: *Lamplighters, Kantaria Outpost.* A candle burns on the floor outside.
 
