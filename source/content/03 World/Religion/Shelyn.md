@@ -36,5 +36,7 @@ description: "The Eternal Rose, goddess of art, beauty, love and music, who teac
 
 The Eternal Rose, goddess of art, beauty, love and music, who teaches that true beauty is found within. She is the half-sister of [[Zon-Kuthon]], whom she still hopes to redeem.
 
+One of her angels, [[Ardad Lili]], fell and became a Queen of the Night in Hell.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Shelyn](https://pathfinderwiki.com/wiki/Shelyn). Where they differ, this codex is canon for The Higher Law.*

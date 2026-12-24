@@ -36,5 +36,7 @@ description: "The Lady of Graves, goddess of birth, death, fate and prophecy, wh
 
 The Lady of Graves, goddess of birth, death, fate and prophecy, who judges every soul and sends it to its final home. She hates undeath.
 
+One of her servants, [[Mahathallah]], fled the sight of her own death and became a Queen of the Night in Hell.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Pharasma](https://pathfinderwiki.com/wiki/Pharasma). Where they differ, this codex is canon for The Higher Law.*

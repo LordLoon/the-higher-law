@@ -1,0 +1,41 @@
+---
+title: "Sarenrae"
+aliases: []
+type: "deity"
+titles: ["The Dawnflower"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Sarenrae"
+first_seen: ""
+image: ""
+tags: ["type/deity"]
+hidden: false
+publish: true
+draft: false
+areas: ["Healing", "honesty", "redemption", "the sun"]
+standing: "Tolerated"
+description: "The Dawnflower, goddess of healing, honesty, redemption and the sun."
+---
+
+> [!infobox] Sarenrae
+>  ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | The Dawnflower |
+> | **Knowledge** | common |
+> | **Areas of concern** | Healing, honesty, redemption, the sun |
+> | **Standing** | Tolerated |
+
+The Dawnflower, goddess of healing, honesty, redemption and the sun, and one of the oldest gods. She teaches patience and compassion, and that enemies who can be redeemed should be. Those who cannot, she meets with the scimitar, quickly.
+
+She once defeated the archdevil [[Mammon]] and destroyed his body. One of her angels, [[Shamira]], fell and became a Queen of the Night in Hell.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Sarenrae](https://pathfinderwiki.com/wiki/Sarenrae). Where they differ, this codex is canon for The Higher Law.*

@@ -38,5 +38,7 @@ One of the oldest human gods still worshiped, a god of farmers and hunters who l
 
 He is popular across [[Cheliax]], and especially around the [[Barrowood]].
 
+One of his generals, the angel [[Doloras]], fell and became a Queen of the Night in Hell.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Erastil](https://pathfinderwiki.com/wiki/Erastil). Where they differ, this codex is canon for The Higher Law.*

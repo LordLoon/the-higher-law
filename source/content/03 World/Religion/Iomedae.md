@@ -46,7 +46,7 @@ Her herald is a mortal, the dwarf [[Kragnak Onyxborn]], called the Dawnshield, c
 
 Her faith runs deep in the land of her birth, and nowhere deeper than in [[Kantaria]], which she ruled as a mortal for a year and a day in 3830–3831 AR. Her house there, [[Iomedae's Home]], is a place of pilgrimage, as is [[Saint Ilnea's Fountain]], where her first saint, [[Ilnea]], died. Over the [[Barrowood]] she brought down [[Segruchen the Iron Gargoyle]].
 
-The [[Glorious Reclamation]] rose under her banner in 4715 and was crushed. Since then, tension between her church and that of [[Asmodeus]] has grown. The sword has been cut from her statue in [[Inheritor's Square]]. The [[Order of the Yoke]] counts her as its just queen.
+The [[Glorious Reclamation]] rose under her banner in 4715 and was crushed. Since then, tension between her church and that of [[Asmodeus]] has grown. The hand and sword have been broken off her statue in [[Inheritor's Square]]. The [[Order of the Yoke]] counts her as its just queen.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Iomedae](https://pathfinderwiki.com/wiki/Iomedae). Where they differ, this codex is canon for The Higher Law.*

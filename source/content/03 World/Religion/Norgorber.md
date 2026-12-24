@@ -1,0 +1,41 @@
+---
+title: "Norgorber"
+aliases: []
+type: "deity"
+titles: ["The Reaper of Reputation"]
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Norgorber"
+first_seen: ""
+image: ""
+tags: ["type/deity"]
+hidden: false
+publish: true
+draft: false
+areas: ["Greed", "murder", "poison", "secrets"]
+standing: "Hidden"
+description: "The god of secrets, thievery, poison and murder, worshiped as four faces."
+---
+
+> [!infobox] Norgorber
+>  ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | deity |
+> | **Titles** | The Reaper of Reputation |
+> | **Knowledge** | common |
+> | **Areas of concern** | Greed, murder, poison, secrets |
+> | **Standing** | Hidden |
+
+The god of secrets, thievery, poison and murder. Once a mortal, he passed the Test of the Starstone in 1893 AR, and no one knows who he was before; his faithful kill to keep it that way. He is worshiped as four faces: the Reaper of Reputation (secrets), the Gray Master (thieves), Blackfingers (poisoners) and Father Skinsaw (murderers). His symbol is a featureless black mask.
+
+He is fascinated by [[Mephistopheles]], and wonders what secrets the archdevil holds.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Norgorber](https://pathfinderwiki.com/wiki/Norgorber). Where they differ, this codex is canon for The Higher Law.*
