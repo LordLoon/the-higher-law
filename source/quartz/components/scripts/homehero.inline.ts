@@ -1062,11 +1062,13 @@ document.addEventListener("nav", () => {
   }
   if (!items.length) return
   items.sort((a, b) => a.year - b.year)
-  const eras = (host.dataset.eras ?? "")
+  const parse = (v: string | undefined) => (v ?? "")
     .split(";")
     .map((s) => s.split("|"))
     .filter((a) => a.length === 3)
     .map(([name, from, to]) => ({ name: name.trim(), from: Number(from), to: Number(to) }))
+  const ages = parse(host.dataset.ages)
+  const eras = parse(host.dataset.eras)
   const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]!)
 
   host.innerHTML = ""
@@ -1075,20 +1077,24 @@ document.addEventListener("nav", () => {
   const track = document.createElement("div")
   track.className = "thl-tline-track"
   track.style.setProperty("--n", String(items.length + 1))
-  // Era bands across the top.
-  let col = 1
-  while (col <= items.length) {
-    const y = items[col - 1].year
-    const era = eras.find((e) => y >= e.from && y <= e.to)
-    let span = 1
-    while (col + span <= items.length && eras.find((e) => items[col + span - 1].year >= e.from && items[col + span - 1].year <= e.to) === era) span++
-    const band = document.createElement("div")
-    band.className = "thl-tline-era" + (era ? "" : " none")
-    band.style.gridColumn = `${col} / span ${span}`
-    band.textContent = era?.name ?? ""
-    track.appendChild(band)
-    col += span
+  // Age bands on top, era bands under them.
+  const bands = (list: { name: string; from: number; to: number }[], cls: string) => {
+    const find = (y: number) => list.find((e) => y >= e.from && y <= e.to)
+    let col = 1
+    while (col <= items.length) {
+      const era = find(items[col - 1].year)
+      let span = 1
+      while (col + span <= items.length && find(items[col + span - 1].year) === era) span++
+      const band = document.createElement("div")
+      band.className = "thl-tline-era" + cls + (era ? "" : " none")
+      band.style.gridColumn = `${col} / span ${span}`
+      band.textContent = era?.name ?? ""
+      track.appendChild(band)
+      col += span
+    }
   }
+  if (ages.length) bands(ages, " age")
+  bands(eras, "")
   let nowEl: HTMLElement | null = null
   items.forEach((it, i) => {
     const up = i % 2 === 0
