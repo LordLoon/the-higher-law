@@ -42,7 +42,7 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 
 One of three ruling families from before the [[Thrune Ascendancy]] that still hold an archduchy. House Henderthane rules the [[Archduchy of Sirmium]] from [[Ostenso]].
 
-The family made its fortune a thousand years ago dealing in arms, and it still supplies [[House Thrune]] and its allies with every weapon, magical and mundane, they need. In wartime that makes it one of the richest houses in [[Cheliax]], and one of the most closely watched. Its finest weapons are made under contract with Sabnach, the infernal duke who forges devices from damned souls.
+The family made its fortune a thousand years ago dealing in arms, and it still supplies [[House Thrune]] and its allies with every weapon, magical and mundane, they need. In wartime that makes it one of the richest houses in [[Cheliax]], and one of the most closely watched. Its finest weapons are made under contract with [[Sabnach]], the infernal duke who forges devices from damned souls.
 
 In 4709 AR its patriarch, Einmarch Henderthane, was killed. In the scandal that followed, which Chelaxians still call the Henderthane affair, the crown sentenced his entire immediate family to death. The house survived through its other branches.
 
