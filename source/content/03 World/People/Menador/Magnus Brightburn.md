@@ -35,7 +35,7 @@ description: "A veteran of the Mendevian Crusades who founded the Order of the Y
 
 A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the Mazebreakers. In his youth he was one of the [[Halfmortals]] who held [[Jarbati]].
 
-He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] would rule, and had no wish to fight it. In 4640 he took a Hellknight charter from the new crown and accepted [[Asmodeus]] among his order's five gods as its price. He hated demons above all things, and thought devils fair allies against them. He named the order after a word in the last letter of his brother [[Decimus Brightburn|Decimus]], a knight of the Godclaw who died at Jarbati, in the [[Halfmortal War]].
+He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] would rule, and had no wish to fight it. In 4640 he took a Hellknight charter from the new crown and accepted [[Asmodeus]] among his order's five gods as its price. He hated demons above all things, and thought devils fair allies against them. He named the order after a word in the last letter of his brother [[Decimus Brightburn|Decimus]], a knight of the Godclaw whom Baphomet took at Jarbati, in the [[Halfmortal War]].
 
 <figure class="thl-wrap right small"><img src="./assets/art/citadel-onus.webp" alt="Citadel Onus, where he lies." loading="lazy"/><figcaption>Citadel Onus, where he lies.</figcaption></figure>
 

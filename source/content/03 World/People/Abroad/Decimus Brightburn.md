@@ -31,4 +31,4 @@ description: "Knight of the Godclaw, brother of Magnus Brightburn, killed at Jar
 > | **Status** | dead |
 > | **Knowledge** | regional |
 
-A knight of the Order of the Godclaw under Seldinin Choaz, and the brother of [[Magnus Brightburn]]. He served both [[Iomedae]] and [[Asmodeus]]. He died in the fighting at [[Jarbati]], in the [[Halfmortal War]]. His last letter asked Magnus to take up the order as a burden, and gave the [[Order of the Yoke]] its name.
+A knight of the Order of the Godclaw under Seldinin Choaz, and the brother of [[Magnus Brightburn]]. He served both [[Iomedae]] and [[Asmodeus]]. Baphomet took him in the fighting at [[Jarbati]], in the [[Halfmortal War]]. His last letter asked Magnus to take up the order as a burden, and gave the [[Order of the Yoke]] its name.

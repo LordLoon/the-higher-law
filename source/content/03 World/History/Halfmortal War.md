@@ -46,11 +46,21 @@ The war fought around [[Jarbati]] in the last years of the [[Worldwound|Worldwou
 
 ## Who fought
 
-- The [[Halfmortals]]: [[Kragnak Onyxborn]], [[Magnus Brightburn]], [[Yarrick Grundstadt]], [[Lystra]], [[Penthos Irodine]], [[Sairah Dosseri]] and [[Zemila Hollowmore]]. Iomedae chose Kragnak as her herald on the last night of the siege.
-- The Order of the Godclaw. Its founder, Seldinin Choaz, died in the Worldwound. [[Decimus Brightburn]] died at Jarbati, and [[Tetvalus]] was crippled there. [[Miron Vagaul]] survived.
+- The [[Halfmortals]]: [[Kragnak Onyxborn]], [[Magnus Brightburn]], [[Yarrick Grundstadt]], [[Lystra]], [[Penthos Irodine]], [[Sairah Dosseri]] and [[Zemila Hollowmore]].
+- [[Promise of the Unyielding]], then the Hand of the Inheritor, herald of [[Iomedae]]. Changed by his time in the Abyss, he gave up his heraldship of his own will at Jarbati. Iomedae chose Kragnak as her herald on the last night of the siege.
+- The Order of the Godclaw. Its founder, Seldinin Choaz, died in the Worldwound, and Baphomet took [[Decimus Brightburn]] at Jarbati. [[Tetvalus]] was crippled there. Tetvalus, [[Miron Vagaul]] and [[Renrallie Dinyar]] survived.
 - The Mazebreakers, elite crusaders of Jarbati.
+- [[Yana]].
 - The crusader [[Matej Bednar]], who later painted the war from memory.
 
 ## After
 
-[[Magnus Brightburn]] came south with Miron Vagaul, [[Renrallie Dinyar]] and the Mazebreakers, and in 4640 founded the [[Order of the Yoke]]. Kragnak still walks the world as the Dawnshield. Pilgrims of many faiths still travel to Jarbati.
+- [[Kragnak Onyxborn]] left Jarbati as the Dawnshield, Iomedae's herald, and still walks the world.
+- [[Magnus Brightburn]] came south with Miron, Renrallie, Tetvalus and the Mazebreakers, and in 4640 founded the [[Order of the Yoke]], with all three Godclaw survivors among its first knights. He died about 4723.
+- [[Yarrick Grundstadt]], a dead crusader raised by the Whispering Way and reclaimed by [[Torag]], went no one knows where.
+- [[Lystra]] traveled widely, and died among her people.
+- [[Penthos Irodine]] went home to rebuild the house of Irodine. He is thought long dead, though the Irodines still mint coins with his face.
+- [[Sairah Dosseri]] was already old when the siege ended, and is long dead. The poor of Jarbati still leave roses at her shrine.
+- [[Zemila Hollowmore]] left to walk [[Irori]]'s path. Where she is now, no one knows.
+
+Pilgrims of many faiths still travel to Jarbati to see the legacy of the Halfmortals.

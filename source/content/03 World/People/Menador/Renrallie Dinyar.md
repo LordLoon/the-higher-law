@@ -31,4 +31,4 @@ description: "Sarkorian of Irori, knight of the Godclaw, one of the first knight
 > | **Status** | unknown |
 > | **Knowledge** | regional |
 
-A Sarkorian of [[Irori]] and one of the five knights of the Order of the Godclaw. She came south with [[Magnus Brightburn]] and was one of the first knights of the [[Order of the Yoke]].
+A Sarkorian of [[Irori]] and one of the five knights of the Order of the Godclaw. She survived the [[Halfmortal War]], came south with [[Magnus Brightburn]] and became one of the first knights of the [[Order of the Yoke]].

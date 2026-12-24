@@ -29,3 +29,5 @@ description: "The herald of Arazni, and patron saint of the Order of the Yoke."
 > | **Knowledge** | regional |
 
 The herald of [[Arazni]], and patron saint of the [[Order of the Yoke]].
+
+He was once the Hand of the Inheritor, herald of [[Iomedae]]. Changed by his time in the Abyss, he gave up that heraldship of his own will at [[Jarbati]], during the [[Halfmortal War]].

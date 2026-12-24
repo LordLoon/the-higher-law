@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/jarbati-shade.webp"
 tags: ["stub", "type/place", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,30 +21,27 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 ---
 
 > [!infobox] Jarbati
-> ![[placeholder.svg]]
+> ![[jarbati-shade.webp]]
 >
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | Mendev, on the edge of Sarkoris |
+> | **Place type** | Holy city |
 > | **Knowledge** | common |
 
-The holy land whose rise ended the Worldwound Crisis about 4638 AR, 88 years before the campaign. Histories call the fighting around it the [[Halfmortal War]]. Its council in the last years of the war were the [[Halfmortals]].
+The holy city the [[Halfmortal War]] made famous. It began as a small trade city in the desert outside Sarkoris, a territory of Mendev, built around a horseshoe-shaped oasis. When the [[Worldwound]] opened, Jarbati sat near its border and became the crusaders' last stop before it. The crusade made it large.
 
-The [[Sword of Valor]], Iomedae's banner, still flies over the city from the Astral Tree that grew in its oasis. Pilgrims of many faiths travel there.
+## The war
+
+In the last years of the Worldwound Crisis the city elected a council to run it, later called the [[Halfmortals]]. They held Jarbati through the [[Halfmortal War]]: the demon cults inside the city, the Sunfall Crisis, the siege by the balor called the Undying, and the last crusade that closed the Worldwound about 4638 AR, 88 years before the campaign.
+
+## The holy land
+
+The oasis became holy water. The [[Sword of Valor]], Iomedae's crimson banner, flies from a great sword in the middle of the oasis, and the Astral Tree, a Desnan artifact, grew around it during the siege. Pilgrims of many faiths travel there: followers of [[Iomedae]] and [[Desna]], and of the gods who blessed the Halfmortals.
+
+The city's poorest quarter is Pauper's Burrow. [[Sairah Dosseri]] spoke for it on the council. In her youth she led its people against the West End merchants who hoarded water, on the Night of Broken Casks.
 
 ## The Bednar paintings
 
-The crusader [[Matej Bednar]] painted four scenes of Jarbati from memory, some time after the war. A fifth, less known, he never finished.
-
-<figure><img src="../assets/art/jarbati-supper-in-the-burrow.webp" alt="Crusaders and townsfolk laugh around a supper table under red lanterns." loading="lazy"/><figcaption><em>Supper in the Burrow, All of Us Living</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
-
-<figure><img src="../assets/art/jarbati-sunfall.webp" alt="A vast red sun sinks toward the oasis of Jarbati as crowds watch from the walls." loading="lazy"/><figcaption><em>The Day the Sun Fell</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
-
-<figure><img src="../assets/art/jarbati-sword-of-valor-siege.webp" alt="A titanic sword bearing a golden banner stands in the oasis of Jarbati at night, as the city burns under siege." loading="lazy"/><figcaption><em>We Held</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
-
-<figure><img src="../assets/art/jarbati-shade.webp" alt="Four heroes rest on a wall beneath a vast tree grown around a sword, its banner flying above." loading="lazy"/><figcaption><em>Shade</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</figcaption></figure>
-
-<figure><img src="../assets/art/jarbati-supper-in-the-burrow-unfinished.webp" alt="Two old men sit at an empty supper table in the same lantern-lit hall, the edges of the painting left as bare sketch." loading="lazy"/><figcaption><em>Supper in the Burrow</em>, unfinished, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>. His last painting: the same hall, forty years later.</figcaption></figure>
-
-> [!stub] Stub
-> More to come.
+The crusader [[Matej Bednar]] painted the city from memory after the war: four scenes, and a fifth he never finished. They are shown on his page.

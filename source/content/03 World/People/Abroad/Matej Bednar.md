@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/jarbati-sword-of-valor-siege.webp"
 tags: ["stub", "type/person", "canon/campaign"]
 hidden: false
 publish: true
@@ -40,7 +40,12 @@ A crusader who served in [[Jarbati]] during the [[Halfmortal War]]. Some time af
 
 His last painting, less known, is an unfinished *Supper in the Burrow*: the same hall, forty years later.
 
-The paintings are shown on the [[Jarbati]] page.
+## The paintings
 
-> [!stub] Stub
-> More to come.
+<figure><img src="./assets/art/jarbati-supper-in-the-burrow.webp" alt="Crusaders and townsfolk laugh around a supper table under red lanterns." loading="lazy"/><figcaption><em>Supper in the Burrow, All of Us Living</em>.</figcaption></figure>
+<figure><img src="./assets/art/jarbati-sunfall.webp" alt="A vast red sun sinks toward the oasis of Jarbati as crowds watch from the walls." loading="lazy"/><figcaption><em>The Day the Sun Fell</em>.</figcaption></figure>
+<figure><img src="./assets/art/jarbati-sword-of-valor-siege.webp" alt="A titanic sword bearing a golden banner stands in the oasis of Jarbati at night, as the city burns under siege." loading="lazy"/><figcaption><em>We Held</em>.</figcaption></figure>
+<figure><img src="./assets/art/jarbati-shade.webp" alt="Four heroes rest on a wall beneath a vast tree grown around a sword, its banner flying above." loading="lazy"/><figcaption><em>Shade</em>.</figcaption></figure>
+<figure><img src="./assets/art/jarbati-supper-in-the-burrow-unfinished.webp" alt="Two old men sit at an empty supper table in the same lantern-lit hall, the edges of the painting left as bare sketch." loading="lazy"/><figcaption><em>Supper in the Burrow</em>, unfinished. His last painting: the same hall, forty years later.</figcaption></figure>
+
+
