@@ -34,6 +34,7 @@ description: "A port city of the Archduchy of Longmarch on the Inner Sea."
 > | **Place type** | Port city |
 > | **Population** | About 14,456 |
 > | **Ruler** | Lord-Mayor Tareth Ivici |
+> | **Atlas** | [[The Atlas#at-hinji\|Show on the Atlas]] |
 
 A port city of the [[Archduchy of Longmarch]] on the Inner Sea. Once wealthy and home to many noble families, it was torn apart in the [[Chelaxian Civil War|civil war]] when its nobles chose sides. Its lord-mayor, Tareth Ivici of [[House Ivici]], won the post by removing the rest of his own disgraced family, and claims the queen gave him a devil as an advisor. [[House Junianis]] is also based here.
 

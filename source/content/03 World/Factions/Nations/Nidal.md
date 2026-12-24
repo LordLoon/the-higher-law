@@ -37,6 +37,7 @@ description: "The oldest continuous civilization in Avistan."
 > | **Leader** | [[Nidal#Black Triune|Black Triune]] |
 > | **Seat** | Pangolais |
 > | **Goals** | Crush the horselord rebellion |
+> | **Atlas** | [[The Atlas#at-nidal\|Show on the Atlas]] |
 
 The oldest continuous civilization in Avistan. When the Age of Darkness fell nearly ten thousand years ago, three chieftains gave Nidal to [[Zon-Kuthon]], god of pain, darkness and envy, in exchange for survival. They became the immortal [[Nidal#Black Triune|Black Triune]] and still rule. The Umbral Court enforces the Midnight Lord's doctrine; other faiths are banned, and [[Desna]]'s worship is hunted, though an underground called the Whispered Song survives.
 

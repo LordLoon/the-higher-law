@@ -34,6 +34,7 @@ description: "A town on the Fields of Chelam near the western edge of the Whispe
 > | **Place type** | Town, seat of an archbarony |
 > | **Population** | About 1,590 |
 > | **Ruler** | Vacant since 4716 |
+> | **Atlas** | [[The Atlas#at-longacre\|Show on the Atlas]] |
 
 A town on the [[Fields of Chelam]] near the western edge of the [[Whisperwood]], and the seat of the Archbarony of Longacre. Its archbaron, [[Darellus Fex]], was stripped of his titles in 4716. Doctor [[Longacre#Gerya Rohalendi|Gerya Rohalendi]] runs a hospice for veterans here.
 

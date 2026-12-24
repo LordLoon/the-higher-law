@@ -38,6 +38,7 @@ description: "A dwarven silver-mining town high in the Menador Mountains near th
 > | **Ruler** | [[Indra Taggun]] |
 > | **Major factions** | [[Taggun Hold Mining Families]] |
 > | **Travel from Kantaria** | Down the Saint Ilnea road to Kantaria |
+> | **Atlas** | [[The Atlas#at-taggun-hold\|Show on the Atlas]] |
 
 A dwarven silver-mining town high in the [[Menador Mountains]] near the border with [[Nidal]]. It is larger than [[Kantaria]], the capital it sends its silver to.
 

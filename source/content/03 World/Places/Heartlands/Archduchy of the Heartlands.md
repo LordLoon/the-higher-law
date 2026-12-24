@@ -34,6 +34,7 @@ description: "The largest of Cheliax's archduchies, often just called the Heartl
 > | **Place type** | Archduchy |
 > | **Ruler** | Her Infernal Majestrix, Queen [[Abrogail Thrune II]] |
 > | **Notable places** | [[Egorian]], [[Lake Sorrow]], [[Barrowood]], [[Whisperwood]], [[Fields of Chelam]] |
+> | **Atlas** | [[The Atlas#at-archduchy-of-the-heartlands\|Show on the Atlas]] |
 
 <figure class="thl-wrap left"><img src="./assets/art/heartlands-river-road.webp" alt="The river road from Egorian to Corentyn." loading="lazy"/><figcaption>The river road from Egorian to Corentyn.</figcaption></figure>
 

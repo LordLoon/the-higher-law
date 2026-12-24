@@ -30,6 +30,7 @@ description: "The largest body of fresh water in Cheliax, just south of the Barr
 > | **Region** | Archduchy of the Heartlands |
 > | **Knowledge** | regional |
 > | **Place type** | Lake |
+> | **Atlas** | [[The Atlas#at-lake-sorrow\|Show on the Atlas]] |
 
 The largest body of fresh water in [[Cheliax]], just south of the [[Barrowood]]. It is fed by the three great rivers of western Cheliax, the [[Sedna River|Sedna]], the Tomarsulk and the [[Adivian River|Adivian]]. [[Egorian]] lies on its southeastern shore, and the Adivian flows out of it south toward [[Westcrown]].
 

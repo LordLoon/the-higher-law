@@ -32,6 +32,7 @@ description: "The stronghold of the Order of the Gate, on the slopes of Mount Ny
 > | **Factions** | [[Order of the Gate]] |
 > | **Knowledge** | regional |
 > | **Place type** | Hellknight citadel |
+> | **Atlas** | [[The Atlas#at-citadel-enferac\|Show on the Atlas]] |
 
 The stronghold of the [[Order of the Gate]], on the slopes of Mount Nyisaid in the western [[Menador Mountains]], near [[Pezzack]]. It is where most Hellknight signifers, the orders' spellcasters, are trained.
 

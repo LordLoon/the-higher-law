@@ -30,5 +30,6 @@ description: "A quarter of Kantaria where Nidalese shadow-masters stable their c
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Quarter |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 A quarter of [[Kantaria]] where Nidalese shadow-masters stable their caravans on the way to [[Egorian]]. It is named for [[Nidal]]'s lightless [[Uskwood]].

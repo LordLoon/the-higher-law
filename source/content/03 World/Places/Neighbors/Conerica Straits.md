@@ -27,6 +27,7 @@ description: "The trade link between Cheliax and Druma, controlled by Isger."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-conerica-straits\|Show on the Atlas]] |
 
 The trade link between [[Cheliax]] and [[Druma]], controlled by [[Isger]].
 

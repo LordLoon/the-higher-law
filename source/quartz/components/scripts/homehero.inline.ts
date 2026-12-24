@@ -981,6 +981,18 @@ document.addEventListener("nav", async () => {
   // Open on the latest event, without moving the camera.
   const last = events[events.length - 1]
   if (last) select(last.place.toLowerCase(), false)
+
+  // Atlas deep link: The-Atlas#at-<slug of marker name> flies to that pin.
+  // Place pages link here from their infobox ("Show on the Atlas").
+  if (atlas) {
+    const slug = (s: string) => s.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+    const want = decodeURIComponent(location.hash.replace(/^#at-/, ""))
+    const hit = location.hash.startsWith("#at-") ? [...places.values()].find((p) => slug(p.name) === want) : undefined
+    if (hit) {
+      const t = window.setTimeout(() => (measure(), select(hit.key, true)), 350)
+      cleanups.push(() => clearTimeout(t))
+    }
+  }
 })
 
 // Lantern-in-the-dark preview: the light follows the pointer.

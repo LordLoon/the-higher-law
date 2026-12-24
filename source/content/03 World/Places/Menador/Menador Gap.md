@@ -31,6 +31,7 @@ description: "The only pass through the Menador Mountains and Ravounel Forest, l
 > | **Status** | destroyed |
 > | **Knowledge** | regional |
 > | **Place type** | Mountain pass (destroyed) |
+> | **Atlas** | [[The Atlas#at-menador-gap\|Show on the Atlas]] |
 
 The only pass through the [[Menador Mountains]] and Ravounel Forest, linking the northwestern corner of [[Archduchy of Menador|Menador]] to [[Ravounel]]. Part of it was a narrow mountainside road cut long ago by dwarven engineers, with Menador Keep at the narrowest point.
 

@@ -27,6 +27,7 @@ description: "The City at the Center of the World, home of the Pathfinder Societ
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-absalom\|Show on the Atlas]] |
 
 The City at the Center of the World, home of the [[Pathfinder Society]]. It has declared neutrality in the [[Hellfire Crisis]].
 

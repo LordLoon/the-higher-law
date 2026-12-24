@@ -30,6 +30,7 @@ description: "The City of Nine Forts, a steep, walled port beneath the Arch of A
 > | **Population** | About 22,000 |
 > | **Ruler** | Archheathen Kettermaul Charthagnion |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-corentyn\|Show on the Atlas]] |
 
 The City of Nine Forts, a port of about 22,000 at the mouth of the Inner Sea. It climbs a steep hill beneath the crumbling [[Arch of Aroden]], and walls, cliffs and switchbacks cut it into separate neighborhoods, each as defensible as a small fort. [[Citadel Gheradesca]] lies about 30 miles up the coast. Its merchants suffer from the blockade of the [[Hespereth Strait]]. It is home to the [[Corentyn Chapter]].
 

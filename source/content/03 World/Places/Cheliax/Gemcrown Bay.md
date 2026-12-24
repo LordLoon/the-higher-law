@@ -27,6 +27,7 @@ description: "The bay at Westcrown where the Adivian River meets the sea."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-gemcrown-bay\|Show on the Atlas]] |
 
 The bay at [[Westcrown]] where the [[Adivian River]] meets the sea.
 

@@ -30,6 +30,7 @@ description: "People say there is a ruined druid grove in the southern Barrowood
 > | **Location** | [[Barrowood]] |
 > | **Knowledge** | rumor |
 > | **Place type** | Ruined druid grove |
+> | **Atlas** | [[The Atlas#at-winter-grove\|Show on the Atlas]] |
 
 > [!rumor] This is rumor
 > Nothing on this page is confirmed.

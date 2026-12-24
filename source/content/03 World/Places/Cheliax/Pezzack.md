@@ -30,5 +30,6 @@ description: "The capital of the Archduchy of Hellcoast, in open rebellion again
 > | **Region** | Archduchy of Hellcoast |
 > | **Knowledge** | common |
 > | **Place type** | Rebel town under blockade |
+> | **Atlas** | [[The Atlas#at-pezzack\|Show on the Atlas]] |
 
 The capital of the [[Archduchy of Hellcoast]], in open rebellion against [[House Thrune]] since 4710 AR. The [[Chelaxian Navy]] has blockaded it from the sea ever since, under Military Governor [[Vedra Sawndannac]]. [[Citadel Enferac]] of the [[Order of the Gate]] stands in the mountains not far off.

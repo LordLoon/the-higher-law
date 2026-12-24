@@ -27,6 +27,7 @@ description: "The capital of Isger, where Steward Hedvend VI ruled."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-elidir\|Show on the Atlas]] |
 
 The capital of [[Isger]], where Steward [[Hedvend VI]] ruled. Home of the [[Elidir Chapter]].
 

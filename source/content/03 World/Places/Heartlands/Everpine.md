@@ -30,5 +30,6 @@ description: "A hidden fey enclave in the western Barrowood, ruled by Mistress V
 > | **Knowledge** | rumor |
 > | **Place type** | Hidden fey enclave |
 > | **Ruler** | [[Mistress Vanessil]] |
+> | **Atlas** | [[The Atlas#at-everpine\|Show on the Atlas]] |
 
 A hidden fey enclave in the western [[Barrowood]], ruled by [[Mistress Vanessil]]. It is not a town. Publicly, it is known only as [[Fey of the Western Wood|a rumor of fey in the western wood]].

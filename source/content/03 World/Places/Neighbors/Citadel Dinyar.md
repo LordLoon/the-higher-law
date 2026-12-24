@@ -27,6 +27,7 @@ description: "A Hellknight citadel in Isger, taken by the Glorious Reclamation."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-citadel-dinyar\|Show on the Atlas]] |
 
 A Hellknight citadel in [[Isger]], taken by the [[Glorious Reclamation]]. Who holds it now is unknown.
 

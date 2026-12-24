@@ -30,6 +30,7 @@ description: "One of the major rivers of central Cheliax."
 > | **Region** | Archduchy of Menador |
 > | **Knowledge** | regional |
 > | **Place type** | River |
+> | **Atlas** | [[The Atlas#at-sedna-river\|Show on the Atlas]] |
 
 One of the major rivers of central [[Cheliax]]. The Sedna rises in the southern [[Menador Mountains]] and runs south past [[Kantaria]], through the eastern [[Barrowood]], and into [[Lake Sorrow]] near the ruins of [[Citadel Darvhage]].
 

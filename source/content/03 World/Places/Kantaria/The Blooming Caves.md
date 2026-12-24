@@ -30,5 +30,6 @@ description: "Caves near Kantaria."
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Caves |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 Caves near [[Kantaria]]. In spring a pale lichen flowers across the ceilings.

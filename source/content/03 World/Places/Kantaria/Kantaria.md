@@ -37,6 +37,7 @@ description: "Kantaria is a small town just west of the Sedna River, with the Me
 > | **Population** | About 1,200 (1,004 humans, 97 halflings, 73 dwarves, 18 cambions, 8 others) |
 > | **Ruler** | [[House Narikopolus]], through its steward [[Benedetto Corvi]] |
 > | **Minor factions** | [[Order of the Rack]], [[The Lamplighters]], [[Labor Guild]], [[Graylance Company]], [[House Napaciza]], [[Clan Ashgrade]] |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 Kantaria is a small town just west of the [[Sedna River]], with the [[Menador Mountains]] to the north and the [[Barrowood]] to the south. About 1,200 people live here.
 

@@ -35,6 +35,7 @@ description: "The capital of Cheliax, on the southeastern shore of Lake Sorrow, 
 > | **Place type** | Capital city |
 > | **Ruler** | [[House Thrune]] |
 > | **Major factions** | [[House Thrune]], [[Mother Chapter]], [[Order of the Scourge]], [[House Narikopolus]] |
+> | **Atlas** | [[The Atlas#at-egorian\|Show on the Atlas]] |
 
 The capital of [[Cheliax]], on the southeastern shore of [[Lake Sorrow]], called the City of Thorns.
 

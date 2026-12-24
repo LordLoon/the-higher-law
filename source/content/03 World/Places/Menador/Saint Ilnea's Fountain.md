@@ -30,6 +30,7 @@ description: "An Iomedaean holy site in a rock-ringed vale in the Menador Mounta
 > | **Location** | [[Menador Mountains]] |
 > | **Knowledge** | regional |
 > | **Place type** | Holy site |
+> | **Atlas** | [[The Atlas#at-saint-ilneas-fountain\|Show on the Atlas]] |
 
 An [[Iomedae|Iomedaean]] holy site in a rock-ringed vale in the [[Menador Mountains]], just west of [[Taggun Hold]]. Saint [[Ilnea]], Iomedae's first saint, died of her wounds here; her body sank into the earth, and the next day a spring rose where she had fallen.
 

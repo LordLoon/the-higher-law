@@ -32,6 +32,7 @@ description: "A small town in eastern Isger, in the foothills of the Five Kings 
 > | **Knowledge** | common |
 > | **Place type** | Town |
 > | **Population** | About 1,300 |
+> | **Atlas** | [[The Atlas#at-breachill\|Show on the Atlas]] |
 
 A small town in eastern [[Isger]], in the foothills of the Five Kings Mountains, governed by an elected town council. In 4725 the [[Order of the Rack]] occupied it under martial law and executed General [[Reginald Cormoth]] of [[Andoran]]. The [[Eagle Knights]] drove the Hellknights out, and the [[Hellfire Crisis]] began.
 

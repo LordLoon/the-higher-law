@@ -30,5 +30,6 @@ description: "A forest of the Archduchy of the Heartlands, east of the Fields of
 > | **Region** | Archduchy of the Heartlands |
 > | **Knowledge** | regional |
 > | **Place type** | Forest |
+> | **Atlas** | [[The Atlas#at-whisperwood\|Show on the Atlas]] |
 
 A forest of the [[Archduchy of the Heartlands]], east of the [[Fields of Chelam]]. The town of [[Senara]] lies inside it.

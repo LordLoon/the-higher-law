@@ -28,6 +28,7 @@ description: "The capital of Ravounel, the Silver City, an Arcadian port known f
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-kintargo\|Show on the Atlas]] |
 
 The capital of [[Ravounel]], the Silver City, an Arcadian port known for its art. Home of the [[Kintargo Chapter]].
 

@@ -30,6 +30,7 @@ description: "A frontier land north of Nidal, home of the city of Korvosa and th
 > | **Type** | place |
 > | **Knowledge** | common |
 > | **Place type** | Region |
+> | **Atlas** | [[The Atlas#at-varisia\|Show on the Atlas]] |
 
 A frontier land north of [[Nidal]], home of the city of [[Korvosa]] and the [[Order of the Nail]]'s [[Citadel Vraid]].
 

@@ -30,5 +30,6 @@ description: "The great museum of Egorian."
 > | **Location** | [[Egorian]] |
 > | **Knowledge** | regional |
 > | **Place type** | Museum |
+> | **Atlas** | [[The Atlas#at-egorian\|Show on the Atlas]] |
 
 The great museum of [[Egorian]]. Paracount [[Julistar]] is one of its curators.

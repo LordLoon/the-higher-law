@@ -27,6 +27,7 @@ description: "The hills of the Archduchy of Hellcoast, home of the strix."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-devils-perch\|Show on the Atlas]] |
 
 The hills of the [[Archduchy of Hellcoast]], home of the [[Strix|strix]].
 

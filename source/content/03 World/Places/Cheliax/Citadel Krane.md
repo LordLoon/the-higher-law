@@ -32,6 +32,7 @@ description: "The seaside fortress of the Order of the Pyre, on Cape Erebus sout
 > | **Factions** | [[Order of the Pyre]] |
 > | **Knowledge** | common |
 > | **Place type** | Hellknight citadel |
+> | **Atlas** | [[The Atlas#at-citadel-krane\|Show on the Atlas]] |
 
 The seaside fortress of the [[Order of the Pyre]], on Cape Erebus south of [[Ostenso]], built into the cliffs around a natural harbor. It is the only Hellknight citadel with its own fleet: some three dozen black-sailed warships. Its Godless Gallery holds unholy artifacts and cult writings that could not be destroyed.
 

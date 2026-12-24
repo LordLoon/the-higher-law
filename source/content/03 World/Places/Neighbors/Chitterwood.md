@@ -27,6 +27,7 @@ description: "A forest in Isger."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-chitterwood\|Show on the Atlas]] |
 
 A forest in [[Isger]]. Goblinoid tribes poured out of it in the [[Goblinblood Wars]], and the victors burned much of it.
 

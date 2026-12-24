@@ -30,6 +30,7 @@ description: "The southern continent across the Inner Sea."
 > | **Type** | place |
 > | **Knowledge** | common |
 > | **Place type** | Continent |
+> | **Atlas** | [[The Atlas#at-garund\|Show on the Atlas]] |
 
 The southern continent across the Inner Sea. [[Cheliax]] holds a foothold there in [[Kharijite]], at the southern end of the [[Arch of Aroden]].
 

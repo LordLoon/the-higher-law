@@ -31,6 +31,7 @@ description: "The town's archive and history hall, kept by the archivist Silvio 
 > | **Connections** | [[Silvio Arcan]] |
 > | **Knowledge** | regional |
 > | **Place type** | Archive and history hall |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 The town's archive and history hall, kept by the archivist [[Silvio Arcan]]. Every three months the [[Order of the Rack]] brings the new edition of Chelish history and burns the old one (see [[Clarity Pyre]]).
 

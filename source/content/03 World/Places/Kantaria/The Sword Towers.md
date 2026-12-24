@@ -30,5 +30,6 @@ description: "Three towers on the approaches to Kantaria."
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Watchtowers |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 Three bell towers on the approaches to [[Kantaria]].

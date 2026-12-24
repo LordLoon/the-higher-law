@@ -37,6 +37,7 @@ description: "Nine years independent."
 > | **Leader** | [[Jilia Bainilus]] |
 > | **Seat** | [[Kintargo]] |
 > | **Goals** | Stay free; officially neutral |
+> | **Atlas** | [[The Atlas#at-ravounel\|Show on the Atlas]] |
 
 Nine years independent. Once [[Cheliax]]'s northernmost archduchy, Ravounel broke free in 4717 when adventurers found a centuries-old error in Cheliax's founding documents (see [[Kintargo Contract]]). Its capital, [[Kintargo]], the Silver City, is an Arcadian port known for its art.
 

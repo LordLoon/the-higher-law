@@ -30,6 +30,7 @@ description: "The square is named for Iomedae's title, the Inheritor."
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Town square |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 The square is named for [[Iomedae]]'s title, the Inheritor. Her statue still stands at the center, but the sword was cut from its hand in 4716 after the [[Glorious Reclamation]]. The Reclamation's leaders were executed here that same year.
 

@@ -30,6 +30,7 @@ description: "Once Kantaria's slave market, now a common house for bounty hunter
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Bounty hunters' common house (former slave market) |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 Once called the Pen, this was Kantaria's slave market, where captives from the mountains were sold. The [[Glorious Reclamation]] renamed it Hardship's Hearth.
 

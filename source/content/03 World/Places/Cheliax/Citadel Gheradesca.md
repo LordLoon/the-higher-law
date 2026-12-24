@@ -32,6 +32,7 @@ description: "Headquarters of the Order of the Chain, near Corentyn, on a spit o
 > | **Factions** | [[Order of the Chain]] |
 > | **Knowledge** | common |
 > | **Place type** | Hellknight citadel and prison |
+> | **Atlas** | [[The Atlas#at-citadel-gheradesca\|Show on the Atlas]] |
 
 Headquarters of the [[Order of the Chain]], near [[Corentyn]], on a spit of land joined to the mainland only at low tide. It is thought to be the most secure prison in Avistan. The only way up is a wet stair of sharp stone that winds around the outside of the island above jagged rocks.
 

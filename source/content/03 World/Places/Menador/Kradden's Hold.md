@@ -36,6 +36,7 @@ description: "The mountain fortress of Clan Ashgrade, in the Menador Mountains n
 > | **Place type** | Dwarven clan fortress |
 > | **Population** | About 300 |
 > | **Ruler** | The Ashgrade clan elders |
+> | **Atlas** | [[The Atlas#at-kraddens-hold\|Show on the Atlas]] |
 
 The fortress of [[Clan Ashgrade]], cut into a mountainside in the [[Menador Mountains]] north of [[Kantaria]]. It is named for [[Kradden Ashgrade]], who led the clan out of Highhelm and built it after they came to [[Cheliax]] in 4624 AR.
 

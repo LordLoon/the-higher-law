@@ -30,6 +30,7 @@ description: "One of the great mountain ranges of southwestern Avistan."
 > | **Region** | Archduchy of Menador |
 > | **Knowledge** | regional |
 > | **Place type** | Mountain range |
+> | **Atlas** | [[The Atlas#at-menador-mountains\|Show on the Atlas]] |
 
 One of the great mountain ranges of southwestern Avistan. The Menadors run west from northern [[Isger]], form the southern borders of [[Molthune]], [[Nidal]] and [[Ravounel]], and cross [[Cheliax]] to end at the Arcadian Ocean.
 

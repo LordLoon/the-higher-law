@@ -56,6 +56,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Citadel Enferac | 1300 | 2150 | capital | [[Citadel Enferac]] | Order of the Gate. |
 | Citadel Darvhage | 2260 | 2640 | capital | [[Citadel Darvhage]] | In ruins. |
 | Citadel Vraid | 2750 | 350 | capital | [[Citadel Vraid]] | Order of the Nail. |
+| Citadel Dinyar | 4700 | 1850 | capital | [[Citadel Dinyar]] |  |
 | Ravounel Forest | 1163 | 1793 | place | [[Ravounel]] | The woods west of Kintargo. |
 | Lake Sorrow | 2330 | 2680 | place | [[Lake Sorrow]] |  |
 | Dekarium | 2225 | 2700 | place | [[Dekarium]] |  |

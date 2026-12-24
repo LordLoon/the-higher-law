@@ -31,6 +31,7 @@ description: "A ruined Hellknight citadel on the north shore of Lake Sorrow, nea
 > | **Status** | destroyed |
 > | **Knowledge** | rumor |
 > | **Place type** | Hellknight citadel (ruined) |
+> | **Atlas** | [[The Atlas#at-citadel-darvhage\|Show on the Atlas]] |
 
 > [!rumor] This is rumor
 > Nothing on this page is confirmed beyond the ruin itself.

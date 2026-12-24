@@ -30,6 +30,7 @@ description: "The largest woodland in western Cheliax, between Lake Sorrow and t
 > | **Region** | Archduchy of the Heartlands |
 > | **Knowledge** | regional |
 > | **Place type** | Forest |
+> | **Atlas** | [[The Atlas#at-barrowood\|Show on the Atlas]] |
 
 The largest woodland in western [[Cheliax]], between [[Lake Sorrow]] and the [[Menador Mountains]]. It grows barroak, prized for shipbuilding, and shade maple, used for arcane implements.
 

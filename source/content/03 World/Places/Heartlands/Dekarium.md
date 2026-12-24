@@ -30,6 +30,7 @@ description: "A fishing town on Lake Sorrow at the Barrowood's eastern edge."
 > | **Location** | [[Lake Sorrow]] |
 > | **Knowledge** | regional |
 > | **Place type** | Fishing town |
+> | **Atlas** | [[The Atlas#at-dekarium\|Show on the Atlas]] |
 
 A fishing town on [[Lake Sorrow]] at the [[Barrowood]]'s eastern edge.
 

@@ -32,5 +32,6 @@ description: "The seat of House Narikopolus."
 > | **Knowledge** | regional |
 > | **Place type** | Noble manor |
 > | **Major factions** | [[House Narikopolus]] |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 The seat of [[House Narikopolus]]. The family heads are in [[Egorian]] for the war. The steward, [[Benedetto Corvi]], runs the manor in their absence, and from here leads Kantaria's governing council.

@@ -28,6 +28,7 @@ description: "A gnome city whose builders worked on the Aspodean Wall for decade
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-brastlewark\|Show on the Atlas]] |
 
 A gnome city whose builders worked on the [[Aspodean Wall]] for decades.
 

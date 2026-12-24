@@ -30,5 +30,6 @@ description: "The camp on the east bank of the Sedna River that holds Kantaria's
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Military camp |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 The camp on the east bank of the [[Sedna River]] that holds [[Kantaria]]'s oversized garrison: two companies of Chelish foot and a squadron of light horse.

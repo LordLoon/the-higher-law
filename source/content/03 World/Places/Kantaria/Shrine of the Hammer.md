@@ -31,6 +31,7 @@ description: "A former temple of Asmodeus that the Glorious Reclamation gave to 
 > | **Connections** | [[Corisande Vell]] |
 > | **Knowledge** | regional |
 > | **Place type** | Shrine of Asmodeus |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 A former temple of [[Asmodeus]] that the [[Glorious Reclamation]] gave to [[Torag]]. Thrune reconsecrated it to Asmodeus in 4716, but the anvil the Reclamation's dwarves set into the floor was too heavy to move, so the priest, Mother [[Corisande Vell]], preaches from atop it.
 

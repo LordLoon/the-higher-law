@@ -33,6 +33,7 @@ description: "The river harbor on the Sedna River."
 > | **Place type** | River harbor |
 > | **Major factions** | [[Labor Guild]] |
 > | **Minor factions** | [[The Lamplighters]] |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 The river harbor on the [[Sedna River]]. Barroak from the [[Barrowood]] is floated from here down to [[Lake Sorrow]] for the navy's blockade fleet.
 

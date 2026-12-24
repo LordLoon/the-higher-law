@@ -27,6 +27,7 @@ description: "A naval town near Citadel Krane, headquarters of the Aspis Consort
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-ostenso\|Show on the Atlas]] |
 
 A naval town near [[Citadel Krane]], headquarters of the [[Aspis Consortium]] and home of the [[Ostenso Outpost]].
 

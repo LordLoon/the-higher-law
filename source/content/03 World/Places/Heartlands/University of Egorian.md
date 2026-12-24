@@ -32,6 +32,7 @@ description: "The university in Egorian's Suitor's Cross district, controlled by
 > | **Knowledge** | regional |
 > | **Place type** | University |
 > | **Major factions** | [[House Leroung]] |
+> | **Atlas** | [[The Atlas#at-egorian\|Show on the Atlas]] |
 
 The university in [[Egorian]]'s Suitor's Cross district, controlled by [[House Leroung]]. Its college of law was famous before the [[Thrune Ascendancy]], and its colleges of arts and letters have produced many famous historians, composers and poets. Its library holds the current edition of Chelish history, as the [[Order of the Rack]] makes sure.
 

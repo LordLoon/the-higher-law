@@ -32,6 +32,7 @@ description: "Not a chapter: a rented storeroom in a dockside warehouse, a dwarv
 > | **Connections** | [[Otho Ashgrade]], [[Danilo Ferrante]] |
 > | **Knowledge** | regional |
 > | **Place type** | Guild outpost |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 Not a chapter. A rented storeroom in a working warehouse on the [[Kantaria Docks|docks]].
 

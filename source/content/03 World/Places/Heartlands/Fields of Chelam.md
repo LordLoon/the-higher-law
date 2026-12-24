@@ -30,6 +30,7 @@ description: "Broad, open plains in central Cheliax, between the Barrowood to th
 > | **Region** | Archduchy of the Heartlands |
 > | **Knowledge** | regional |
 > | **Place type** | Plains |
+> | **Atlas** | [[The Atlas#at-fields-of-chelam\|Show on the Atlas]] |
 
 Broad, open plains in central [[Cheliax]], between the [[Barrowood]] to the west and the [[Whisperwood]] to the east. The rolling fields are dotted with small farming and trade towns, and they are said to hold the fortress headquarters of the commander of the Chelish army.
 

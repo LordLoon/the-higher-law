@@ -34,6 +34,7 @@ description: "A town on the Maiestas River between the Menador Mountains and the
 > | **Place type** | Town, seat of the Archduchy of Hellcoast |
 > | **Population** | About 4,200 |
 > | **Ruler** | [[Marcellus Thurivan]] |
+> | **Atlas** | [[The Atlas#at-belde\|Show on the Atlas]] |
 
 A town on the Maiestas River between the [[Menador Mountains]] and the southwestern [[Barrowood]], about 210 miles west of [[Egorian]]. Though it sits in the Heartlands, it is the capital of the rebellious [[Archduchy of Hellcoast]], since the true capital, [[Pezzack]], is in revolt. Paraduke [[Marcellus Thurivan]] governs from here, and the townsfolk ignore him.
 

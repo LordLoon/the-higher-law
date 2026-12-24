@@ -27,6 +27,7 @@ description: "The wall along Cheliax's eastern border."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-aspodean-wall\|Show on the Atlas]] |
 
 The wall along [[Cheliax]]'s eastern border. [[Brastlewark]]'s gnomes built it slowly for decades, often changing the design, until Cheliax completed it with infernal labor.
 

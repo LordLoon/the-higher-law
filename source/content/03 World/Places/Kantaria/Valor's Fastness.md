@@ -32,6 +32,7 @@ description: "The town's fortress."
 > | **Major factions** | Chelish garrison |
 > | **Knowledge** | regional |
 > | **Place type** | Fortress |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 The town's fortress. The [[Glorious Reclamation]] held it, and Thrune's agents stormed it. It is now the garrison's headquarters.
 

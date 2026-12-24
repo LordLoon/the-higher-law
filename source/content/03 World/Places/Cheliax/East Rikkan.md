@@ -27,6 +27,7 @@ description: "A town on the Adivian River between Lake Sorrow and Westcrown."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-east-rikkan\|Show on the Atlas]] |
 
 A town on the [[Adivian River]] between [[Lake Sorrow]] and [[Westcrown]].
 

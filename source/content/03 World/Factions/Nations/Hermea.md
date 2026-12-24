@@ -36,6 +36,7 @@ description: "An isolated island nation in the Steaming Sea, founded by the gold
 > | **Leader** | [[Hermea#Inizra Arumelo|Inizra Arumelo]] (interim) |
 > | **Seat** | [[Hermea#Promise|Promise]] |
 > | **Goals** | The Glorious Endeavor |
+> | **Atlas** | [[The Atlas#at-hermea\|Show on the Atlas]] |
 
 An isolated island nation in the Steaming Sea, southwest of [[Varisia]]. The gold dragon Mengkare founded it in 4552 as the home of the Glorious Endeavor, an attempt to make each generation of humans healthier, wiser and more talented than the last. Its people call it the envy of the world. Many outsiders call it a breeding pen with a dragon for a master.
 

@@ -27,6 +27,7 @@ description: "A port in Nidal, where the Lamplighters keep their only contact."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-nisroch\|Show on the Atlas]] |
 
 A port in [[Nidal]], where the Lamplighters keep their only contact.
 

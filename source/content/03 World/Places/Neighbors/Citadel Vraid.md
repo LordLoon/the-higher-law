@@ -28,6 +28,7 @@ description: "Fortress of the Order of the Nail, in the Mindspin Mountains near 
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-citadel-vraid\|Show on the Atlas]] |
 
 Fortress of the [[Order of the Nail]], in the Mindspin Mountains near [[Korvosa]] in Varisia. It covers three peaks joined by bridges.
 

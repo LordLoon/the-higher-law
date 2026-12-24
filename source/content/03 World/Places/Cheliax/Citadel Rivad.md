@@ -32,6 +32,7 @@ description: "The oldest Hellknight citadel, a storm-swept fortress of black and
 > | **Factions** | [[Order of the Rack]] |
 > | **Knowledge** | common |
 > | **Place type** | Hellknight citadel |
+> | **Atlas** | [[The Atlas#at-citadel-rivad\|Show on the Atlas]] |
 
 The oldest Hellknight citadel, a storm-swept fortress of black and gray granite in the Turanian Hills northwest of [[Westcrown]]. It is a prison for heretical books and banned lore, guarded by the [[Order of the Rack]], which has held it since 4639 AR.
 

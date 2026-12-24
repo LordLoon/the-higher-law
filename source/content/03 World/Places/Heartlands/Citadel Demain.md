@@ -32,6 +32,7 @@ description: "Just west of Egorian, the rebuilt Citadel Demain has been the head
 > | **Factions** | [[Order of the Scourge]] |
 > | **Knowledge** | regional |
 > | **Place type** | Hellknight citadel |
+> | **Atlas** | [[The Atlas#at-citadel-demain\|Show on the Atlas]] |
 
 Just west of [[Egorian]], the rebuilt Citadel Demain has been the headquarters of the [[Order of the Scourge]] since 4639 AR.
 

@@ -30,6 +30,7 @@ description: "Kantaria's weekly market, held on Oathday."
 > | **Location** | [[Kantaria]] |
 > | **Knowledge** | regional |
 > | **Place type** | Market |
+> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 
 [[Kantaria]]'s weekly market, held on Oathday. Dwarves from [[Taggun Hold]] and Nidalese traders sell here.
 

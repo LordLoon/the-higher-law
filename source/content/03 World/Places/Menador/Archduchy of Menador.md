@@ -34,6 +34,7 @@ description: "The Archduchy of Menador is named for the Menador Mountains that r
 > | **Place type** | Archduchy |
 > | **Ruler** | [[House Narikopolus]] |
 > | **Notable places** | [[Kantaria]], [[Taggun Hold]], [[Menador Mountains]], [[Citadel Onus]], [[Citadel Enferac]], [[Menador Gap]] |
+> | **Atlas** | [[The Atlas#at-archduchy-of-menador\|Show on the Atlas]] |
 
 The Archduchy of Menador is named for the [[Menador Mountains]] that run across most of it. It is a strip of northern [[Cheliax]] reaching from [[Devil's Perch]] in the west to [[Isger]] in the east, along the nation's northern border. The [[Barrowood]], the [[Fields of Chelam]] and the [[Whisperwood]] mark its southern edge.
 

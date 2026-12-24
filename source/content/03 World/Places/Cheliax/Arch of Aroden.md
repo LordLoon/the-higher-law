@@ -28,6 +28,7 @@ description: "The great arch over the Hespereth Strait, the only western entranc
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Atlas** | [[The Atlas#at-arch-of-aroden\|Show on the Atlas]] |
 
 The great arch over the [[Hespereth Strait]], the only western entrance to the Inner Sea. [[Cheliax]] holds its southern end and has sealed it for the [[Hellfire Crisis]].
 
