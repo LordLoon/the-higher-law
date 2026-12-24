@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/sairah-dosseri.webp"
 tags: ["type/person", "status/dead", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "An old lizardfolk rebel blessed by Milani, who spoke for the poor 
 ---
 
 > [!infobox] Sairah Dosseri
-> ![[placeholder.svg]]
+> ![[sairah-dosseri.webp]]
 >
 > | | |
 > |---|---|

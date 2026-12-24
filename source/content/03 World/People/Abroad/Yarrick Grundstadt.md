@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/yarrick-grundstadt.webp"
 tags: ["type/person", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "A dead crusader of Drezen, raised by the Whispering Way and reclai
 ---
 
 > [!infobox] Yarrick Grundstadt
-> ![[placeholder.svg]]
+> ![[yarrick-grundstadt.webp]]
 >
 > | | |
 > |---|---|

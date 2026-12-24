@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/penthos-irodine.webp"
 tags: ["type/person", "status/dead", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 ---
 
 > [!infobox] Penthos Irodine
-> ![[placeholder.svg]]
+> ![[penthos-irodine.webp]]
 >
 > | | |
 > |---|---|

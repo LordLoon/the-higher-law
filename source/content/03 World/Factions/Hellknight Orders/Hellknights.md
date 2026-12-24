@@ -122,6 +122,8 @@ When the [[Eagle Knights]] intervened in [[Isger]], Queen [[Abrogail Thrune II]]
 
 ## Hellknight Ranks
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/godclaw-knight.webp" alt="A Hellknight officer." loading="lazy"/><figcaption>A Hellknight officer.</figcaption></figure>
+
 Hellknights keep a strict hierarchy. The main ranks, from the top:
 
 - **Lictor:** the general of an order. A lictor promoted from the signifers is called a **vicarius**.

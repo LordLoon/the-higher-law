@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/lystra.webp"
 tags: ["type/person", "status/dead", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "A strix of Jarbati, one of the Halfmortals, who rang the Bell of M
 ---
 
 > [!infobox] Lystra
-> ![[placeholder.svg]]
+> ![[lystra.webp]]
 >
 > | | |
 > |---|---|

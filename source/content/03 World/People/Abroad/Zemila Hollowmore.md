@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/zemila-hollowmore.webp"
 tags: ["type/person", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "A half-dwarf blessed by Irori, who left her traitorous family's hi
 ---
 
 > [!infobox] Zemila Hollowmore
-> ![[placeholder.svg]]
+> ![[zemila-hollowmore.webp]]
 >
 > | | |
 > |---|---|

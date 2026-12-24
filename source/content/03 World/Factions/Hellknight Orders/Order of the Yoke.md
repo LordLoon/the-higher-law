@@ -64,9 +64,9 @@ Where other orders lay the law upon the world, the Yoke shoulders it. Chains are
 
 ## History
 
-<figure class="thl-wrap right small"><img src="./assets/paizo/godclaw-knight.webp" alt="A knight of the old Godclaw." loading="lazy"/><figcaption>A knight of the old Godclaw.</figcaption></figure>
+<figure class="thl-wrap right small"><img src="./assets/art/tetvalus.webp" alt="Tetvalus of the Godclaw." loading="lazy"/><figcaption>Tetvalus of the Godclaw.</figcaption></figure>
 
-**The Godclaw.** The Order of the Godclaw was founded by Seldinin Choaz, a paladin of [[Aroden]] who turned to [[Iomedae]] after Aroden died. It had five members: Choaz; the dwarf Miron Vagaul, of [[Torag]]; the Sarkorian Renrallie Dinyar, of [[Irori]]; Tetvalus, a fighter of [[Asmodeus]]; and Decimus Brightburn, Magnus's brother, who served both Iomedae and Asmodeus. They fought in the Worldwound, where Choaz died. Tetvalus was crippled at [[Jarbati]], paralyzed below the waist. Decimus died there, and his last letter asked Magnus to take up the order as a burden. Miron, who also fought at Jarbati, and Renrallie came south with Magnus and were among the Yoke's first knights.
+**The Godclaw.** The Order of the Godclaw was founded by Seldinin Choaz, a paladin of [[Aroden]] who turned to [[Iomedae]] after Aroden died. It had five members: Choaz; the dwarf [[Miron Vagaul]], of [[Torag]]; the Sarkorian [[Renrallie Dinyar]], of [[Irori]]; [[Tetvalus]], a fighter of [[Asmodeus]]; and [[Decimus Brightburn]], Magnus's brother, who served both Iomedae and Asmodeus. They fought in the Worldwound, where Choaz died. Tetvalus was crippled at [[Jarbati]], paralyzed below the waist. Decimus died there, and his last letter asked Magnus to take up the order as a burden. Miron, who also fought at Jarbati, and Renrallie came south with Magnus and were among the Yoke's first knights.
 
 **The charter.** Magnus came south from the crusades as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] had all but won it. He had no wish to fight the new crown. In 4640 he took a Hellknight charter from it instead, and with it a burden. The order's name comes from that last letter from Decimus.
 
