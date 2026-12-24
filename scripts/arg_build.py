@@ -69,7 +69,24 @@ input{font:inherit;padding:.4em .7em;width:60%;background:#fbf6ea;border:1px sol
 button{font:inherit;margin-left:.4em;padding:.4em 1.1em;background:#4a6fd1;color:#fff;border:0;border-radius:3px;cursor:pointer}
 #msg{min-height:1.5em;margin-top:.8em;font-style:italic;color:#7a3030}
 blockquote{border-left:3px solid #4a6fd1;margin-left:0;padding-left:1em}
+.note{position:relative;z-index:1}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#sky svg{position:absolute;fill:#eef3ff;opacity:0;filter:drop-shadow(0 0 4px #bcd0ff) drop-shadow(0 0 10px #7f9cff);
+ animation:life ease-in-out forwards}
+@keyframes life{0%{opacity:0;transform:scale(.2) rotate(0deg)}45%,55%{opacity:1;transform:scale(1) rotate(8deg)}100%{opacity:0;transform:scale(.2) rotate(16deg)}}
+@media(prefers-reduced-motion:reduce){#sky svg{animation-duration:0s!important;opacity:.7}}
 """
+
+
+SKY = """<div id="sky"></div><script>
+(()=>{const sky=document.getElementById("sky"),NS="http://www.w3.org/2000/svg";
+function star(delay){const v=document.createElementNS(NS,"svg"),p=document.createElementNS(NS,"path"),sz=10+Math.random()*22;
+ v.setAttribute("viewBox","0 0 24 24");p.setAttribute("d","M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z");v.append(p);
+ Object.assign(v.style,{width:sz+"px",height:sz+"px",left:Math.random()*100+"vw",top:Math.random()*100+"vh",
+  animationDuration:(7+Math.random()*8)+"s",animationDelay:delay+"s"});
+ v.addEventListener("animationend",()=>{v.remove();star(Math.random()*2)});sky.append(v)}
+for(let i=0;i<30;i++)star(Math.random()*12)})();
+</script>"""
 
 
 def page(title, body):
@@ -78,7 +95,7 @@ def page(title, body):
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title><style>{STYLE}</style></head>
-<body><div class="note"><div class="flower">❀</div>{body}</div></body></html>
+<body>{SKY}<div class="note"><div class="flower">❀</div>{body}</div></body></html>
 """
 
 
