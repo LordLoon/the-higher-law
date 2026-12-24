@@ -32,7 +32,7 @@ description: "A house with two branches, one in Cheliax and one in Taldor, each 
 > | **Faction tier** | minor |
 > | **Known for** | A family feud across borders |
 
-A house with two branches, one in [[Cheliax]] and one in Taldor, each famous for despising the other. The Taldan Kastners define themselves against their Chelish cousins: instead of dealing with devils, they are known as priests, healers and negotiators.
+A house with two branches, one in [[Cheliax]] and one in Taldor, each famous for despising the other. The Taldan Kastners define themselves against their Chelish cousins: instead of dealing with devils, they are known as priests, healers and negotiators. The Chelish Kastners hold contracts with more devils than they can count, most of them written by contract devils.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: House Kastner](https://pathfinderwiki.com/wiki/House_Kastner). Where they differ, this codex is canon for The Higher Law.*

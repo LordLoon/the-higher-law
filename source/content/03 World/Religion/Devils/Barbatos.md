@@ -1,0 +1,37 @@
+---
+title: "Barbatos"
+aliases: []
+type: "deity"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Barbatos"
+first_seen: ""
+image: ""
+tags: ["type/deity"]
+hidden: false
+publish: true
+draft: false
+description: "Archdevil of Avernus, the first layer of Hell: keys to hell's gates; birds that devour the dead."
+---
+
+> [!infobox] Barbatos
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | archdevil |
+> | **Title** | The Bearded Lord |
+> | **Layer** | Avernus, layer 1 of Hell |
+> | **Areas** | Keys to Hell's gates; birds that devour the dead |
+> | **Serves** | [[Asmodeus]] |
+
+Lord of Avernus, the first layer of Hell, where every soul and every army enters. He holds the keys to Hell's gates. He is not a devil at all, and no one but [[Asmodeus]] knows what he really is. He appears as a hunched hermit in a ragged cloak, his face hidden in shadow except for three red eyes. Even the other archdevils have never seen his face.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Barbatos](https://pathfinderwiki.com/wiki/Barbatos). Where they differ, this codex is canon for The Higher Law.*

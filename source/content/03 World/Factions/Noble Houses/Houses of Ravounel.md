@@ -9,7 +9,7 @@ These houses were Chelish until [[Ravounel]] broke free in 4717. Most sat on Kin
 
 ## House Aulamaxa
 
-One of the nine houses of Kintargo's old Court of Coin. In the rebellion it was more loyal to [[Kintargo]] than to the crown. The house loves hunting and the opera, its children are trained in music or drama, and its imperious matriarch, Eldonna, makes its patronage of the theater both a blessing and a curse. A minor branch in [[Westcrown]] is beholden to [[Great Families of Westcrown#House Oberigo|House Oberigo]].
+One of the nine houses of Kintargo's old Court of Coin. In the rebellion it was more loyal to [[Kintargo]] than to the crown. The house loves hunting and the opera, its children are trained in music or drama, and its imperious matriarch, Eldonna, is a powerful patron of the theater. A minor branch in [[Westcrown]] is beholden to [[Great Families of Westcrown#House Oberigo|House Oberigo]].
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Aulamaxa)*
 
@@ -27,7 +27,7 @@ One of the nine houses of Kintargo's old Court of Coin, and Thrune loyalists dur
 
 ## House Jarvis
 
-One of the nine houses of Kintargo's old Court of Coin, loyal to the city over the crown. Its trades are building and everything around it, from carpentry to stonemasonry, and its members have an eye for hidden doors. Whole districts of [[Kintargo]] were raised by Jarvis hands, and the house is busy again building the growing capital.
+One of the nine houses of Kintargo's old Court of Coin, loyal to the city over the crown. Its trades are building and everything around it, from carpentry to stonemasonry, and its members have an eye for hidden doors. The house is busy building the growing capital of [[Ravounel]].
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Jarvis)*
 

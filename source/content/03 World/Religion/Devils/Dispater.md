@@ -1,0 +1,37 @@
+---
+title: "Dispater"
+aliases: []
+type: "deity"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Dispater"
+first_seen: ""
+image: ""
+tags: ["type/deity"]
+hidden: false
+publish: true
+draft: false
+description: "Archdevil of Dis, the second layer of Hell: cities, prisons, rulership."
+---
+
+> [!infobox] Dispater
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | archdevil |
+> | **Title** | The Iron Lord |
+> | **Layer** | Dis, layer 2 of Hell |
+> | **Areas** | Cities, prisons, rulership |
+> | **Serves** | [[Asmodeus]] |
+
+Lord of Dis, the Iron City, and Hell's greatest jailer and politician. He is one of Asmodeus's oldest and closest allies, and one of the most active lords of Hell. He wears his scars and piercings as marks of pride, and a burning crown floats above his head. Mortals who rule cities or keep prisons pray to him.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Dispater](https://pathfinderwiki.com/wiki/Dispater). Where they differ, this codex is canon for The Higher Law.*

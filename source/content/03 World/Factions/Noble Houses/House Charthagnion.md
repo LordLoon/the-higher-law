@@ -46,7 +46,7 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 
 One of three ruling families from before the [[Thrune Ascendancy]] that still hold an archduchy. House Charthagnion rules the [[Archduchy of Longmarch]] from [[Corentyn]]. The name is also spelled Carthagnian.
 
-Generations ago the house made a pact with the powers of Hell that gave its members superhuman insight and wisdom. The other half of the bargain is well known: its members owe centuries of servitude in Hell after death.
+Generations ago the house made a pact with [[Mephistopheles]], lord of Hell's secrets, that gave its members superhuman insight and wisdom. The other half of the bargain is well known: its members owe centuries of servitude in Hell after death.
 
 Its best-known member is Lord-Admiral [[House Charthagnion#Isair Charthagnion|Isair Charthagnion]]. One branch of the family, under Kettermaul Charthagnion, is estranged from the rest. Kettermaul is also the Archheathen, the queen's lord mayor of [[Corentyn]]. The minor [[Great Families of Westcrown#Lesser houses|House Ciucci]] keeps close ties to it.
 

@@ -28,7 +28,13 @@ description: "House Thrune sits above everyone."
 
 The known lines of the great houses are drawn in the [[Family Trees]].
 
-Some houses are ancient; others are commoners raised after the civil war as payment for loyalty. Most of the old houses survived the war, and those that sided with the diabolists early took the greatest prestige and wealth. Whatever can be said of their morals, the new nobility governs better than the old did. Most nobles keep their own pacts with devils.
+Some houses are ancient; others are commoners raised after the civil war as payment for loyalty. Most of the old houses survived the war, and those that sided with the diabolists early took the greatest prestige and wealth. Whatever can be said of their morals, the new nobility governs better than the old did. Every house reflects [[House Thrune]] to some degree, and does everything it can to impress the crown.
+
+To a noble, all of this is a game: a chess match of control, power and capability. A typical noble knows every bloodline in the country and what each one is worth.
+
+Every great house keeps its own contracts with Hell, with archdevils, infernal dukes or lesser devils, so that its rivals and the crown do not leave it behind. Some deals are well known; others are kept quiet. See [[Archdevils]].
+
+The oldest houses existed before Thrune, when Cheliax worshipped [[Aroden]]. They do not talk about it now.
 
 The few who object to diabolism keep very quiet, since any hint of rebellion brings the [[Order of the Rack]] to murder the bloodline and erase it from the written histories. New editions of history are issued every three months; the Rack makes sure libraries and universities hold the current one and burns the old ones in [[Clarity Pyre|clarity pyres]].
 
@@ -66,23 +72,6 @@ Three ruling families from before the [[Thrune Ascendancy]] still hold their arc
 
 ## Minor houses
 
-- **House Cemaine**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Chillarth**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Doreset**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Imvius**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Jentis**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Lorialn**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Seidraith**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Starnon**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
-- **House Xerysis**: A noble house of [[Cheliax]]. Nothing more is recorded yet.
-
+House Cemaine, House Chillarth, House Doreset, House Imvius, House Jentis, House Lorialn, House Seidraith, House Starnon, House Xerysis. Little is recorded of them yet.
 ---
 *Adapted for this campaign from [PathfinderWiki: Noble houses of Cheliax](https://pathfinderwiki.com/wiki/Noble_houses_of_Cheliax). Where they differ, this codex is canon for The Higher Law.*

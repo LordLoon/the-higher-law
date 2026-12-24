@@ -36,7 +36,7 @@ description: "A Chelish house with a strong presence in Absalom, where it keeps 
 > | **Seat** | Absalom |
 > | **Known for** | Narrow eyes, high cheekbones |
 
-A Chelish house with a strong presence in [[Absalom]], where it keeps a mansion in the Petal District. It is led by its matriarch, [[House Caperina#Annalia Caperina|Annalia Caperina]]. The family face, narrow eyes and high cheekbones, is easy to spot.
+A Chelish house with a strong presence in [[Absalom]], where it keeps a mansion in the Petal District. It is led by its matriarch, [[House Caperina#Annalia Caperina|Annalia Caperina]].
 
 ## Annalia Caperina
 

@@ -23,27 +23,17 @@ tags: ["faction/noble-house"]
 
 ## House Drovenge
 
-An old, respected house that came through the [[Death of Aroden]] and the rise of [[House Thrune]] without losing any prestige. Wealthy and conservative, it is with [[Great Families of Westcrown#House Oberigo|House Oberigo]] one of the two most powerful houses of [[Westcrown]], and of [[Cheliax]] after the crown. Its patriarch is [[Great Families of Westcrown#Vassindio Drovenge|Vassindio Drovenge]]. Most of its members are of Taldan blood.
+An old, respected house that came through the [[Death of Aroden]] and the rise of [[House Thrune]] without losing any prestige. Wealthy and conservative, it is with [[Great Families of Westcrown#House Oberigo|House Oberigo]] one of the two most powerful houses of [[Westcrown]], and of [[Cheliax]] after the crown. Its patriarch is Vassindio Drovenge. Most of its members are of Taldan blood.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Drovenge)*
 
-### Vassindio Drovenge
-
-Patriarch of [[Great Families of Westcrown#House Drovenge|House Drovenge]], one of the two most powerful houses of [[Westcrown]], and one of the most powerful men in [[Cheliax]] outside the royal family.
-
-*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Vassindio_Drovenge)*
 
 ## House Oberigo
 
-One of the most powerful houses in [[Cheliax]], and among the closest to [[House Thrune]]. Led by its patriarch, [[Great Families of Westcrown#Eirtein Oberigo|Eirtein Oberigo]], it holds the walled estate of Vira Oberigo in [[Westcrown]] and controls nearly everything on the island of Siraon. [[Houses of Ravounel#House Aulamaxa|House Aulamaxa]]'s Westcrown branch and [[Great Families of Westcrown#Lesser houses|House Ghival]] are beholden to it.
+One of the most powerful houses in [[Cheliax]], and among the closest to [[House Thrune]]. Led by its patriarch, Eirtein Oberigo, it holds the walled estate of Vira Oberigo in [[Westcrown]] and controls nearly everything on the island of Siraon. [[Houses of Ravounel#House Aulamaxa|House Aulamaxa]]'s Westcrown branch and [[Great Families of Westcrown#Lesser houses|House Ghival]] are beholden to it.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Oberigo)*
 
-### Eirtein Oberigo
-
-Patriarch of [[Great Families of Westcrown#House Oberigo|House Oberigo]], one of the two most powerful houses of [[Westcrown]] and among the closest to the crown.
-
-*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Eirtein_Oberigo)*
 
 ## House Salisfer
 
@@ -107,15 +97,10 @@ One of the twelve great families of [[Westcrown]], ranked between [[Great Famili
 
 ## House Phandros
 
-One of the twelve great families of [[Westcrown]], ranked between [[Great Families of Westcrown#House Tilernos|House Tilernos]] and [[Great Families of Westcrown#House Khollarix|House Khollarix]]. It is led by [[Great Families of Westcrown#Marcus Phandros|Marcus Phandros]], and [[Great Families of Westcrown#Lesser houses|House Chard]] and [[Great Families of Westcrown#Lesser houses|House Nolmon]] are beholden to it.
+One of the twelve great families of [[Westcrown]], ranked between [[Great Families of Westcrown#House Tilernos|House Tilernos]] and [[Great Families of Westcrown#House Khollarix|House Khollarix]]. It is led by Marcus Phandros, and [[Great Families of Westcrown#Lesser houses|House Chard]] and [[Great Families of Westcrown#Lesser houses|House Nolmon]] are beholden to it.
 
 *Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/House_Phandros)*
 
-### Marcus Phandros
-
-Patriarch of [[Great Families of Westcrown#House Phandros|House Phandros]], one of the twelve great families of [[Westcrown]].
-
-*Source: [PathfinderWiki](https://pathfinderwiki.com/wiki/Marcus_Phandros)*
 
 ## House Khollarix
 

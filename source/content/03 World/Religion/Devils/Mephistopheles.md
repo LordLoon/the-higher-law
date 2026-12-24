@@ -1,0 +1,37 @@
+---
+title: "Mephistopheles"
+aliases: []
+type: "deity"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: []
+status: ""
+knowledge: "common"
+canon: "wiki-edited"
+source: "https://pathfinderwiki.com/wiki/Mephistopheles"
+first_seen: ""
+image: ""
+tags: ["type/deity"]
+hidden: false
+publish: true
+draft: false
+description: "Archdevil of Caina, the eighth layer of Hell: secrets, contracts, knowledge."
+---
+
+> [!infobox] Mephistopheles
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Type** | archdevil |
+> | **Title** | The Crimson Son |
+> | **Layer** | Caina, layer 8 of Hell |
+> | **Areas** | Secrets, contracts, knowledge |
+> | **Serves** | [[Asmodeus]] |
+
+Lord of Caina, where Hell keeps its greatest secrets and contracts. He was the mind of Hell itself before [[Asmodeus]] ever came there. He is the archdevil of bargains made for knowledge, and his clerks record everyone who owes him anything. Of all the archdevils, he is the one most likely to want what you know.
+
+---
+*Adapted for this campaign from [PathfinderWiki: Mephistopheles](https://pathfinderwiki.com/wiki/Mephistopheles). Where they differ, this codex is canon for The Higher Law.*
