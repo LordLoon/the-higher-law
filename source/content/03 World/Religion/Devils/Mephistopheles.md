@@ -31,7 +31,7 @@ description: "Archdevil of Caina, the eighth layer of Hell: secrets, contracts, 
 > | **Areas** | Secrets, contracts, knowledge |
 > | **Serves** | [[Asmodeus]] |
 
-Lord of Caina, where Hell keeps its greatest secrets and contracts. He was the mind of Hell itself before [[Asmodeus]] ever came there. He is the archdevil of bargains made for knowledge, and his clerks record everyone who owes him anything. Of all the archdevils, he is the one most likely to want what you know.
+Lord of Caina, where Hell keeps its greatest secrets and contracts. Before [[Asmodeus]] came, he was not a devil at all. He was the mind of Hell itself, with no body. When Asmodeus reached Caina, he made a pact with Hell called the Sealed Skein, then tore Hell's flesh from its bones and shaped it into a body. He named the result Mephistopheles, the first true devil, who swore to treat Asmodeus's enemies as his own. He is the archdevil of bargains made for knowledge, and his clerks record everyone who owes him anything. Of all the archdevils, he is the one most likely to want what you know.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Mephistopheles](https://pathfinderwiki.com/wiki/Mephistopheles). Where they differ, this codex is canon for The Higher Law.*

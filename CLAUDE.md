@@ -43,6 +43,12 @@ Test: if a detail doesn't help a player understand who or what this is, or give 
 - Future war events go in `GM - Events to Come.md` as ready-to-paste rows, never on the Atlas. Players can show the Atlas's data tables.
 - Tags come from frontmatter. Only add a `status/dead` tag when the page already shows that status publicly.
 
+## GM Notes page (password-locked)
+
+- `https://lordloon.github.io/the-higher-law/static/gm-notes.html` holds every GM-only page (all of `private/` plus every `draft: true` page), encrypted with AES-GCM in the browser. It is not linked anywhere and is marked noindex.
+- The password is in `source/content/private/.gm-password` (gitignored). CI can't build the page because `private/` isn't in the repo, so rebuild it locally after changing the bible or any draft, then commit `source/quartz/static/gm-notes.html`:
+  `uv run --with cryptography --with markdown python3 scripts/gm_notes.py`
+
 ## Content layout (`source/content/`)
 
 ```
