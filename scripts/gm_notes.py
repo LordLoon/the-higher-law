@@ -47,6 +47,7 @@ SECTIONS = [
 
 # World Bible "## " headings (lowercase prefix) -> section key
 BIBLE_SECTIONS = {
+    "clan ashgrade": "world", "the scalebearers corps": "secret",
     "what the campaign is": "general", "themes": "general", "cheliax at this table": "general",
     "the land": "general", "faith": "general", "no good kingdoms": "general",
     "the nobility": "general", "the wilds": "general", "how the wiki reads": "general",
