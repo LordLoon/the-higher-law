@@ -137,6 +137,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 - **Journey map / Atlas** read tables on their own pages:
   - Places, a `## Sessions` table (Session | Places, comma-separated), and a `## War front` table (Name | Type | Points | Date | Show | Page | Note).
   - The war layer can be switched off with `data-war="off"` or the Show column.
+- **Atlas deep links:** `The-Atlas#at-<marker name slug>` flies to that pin and opens its card. Every page with an Atlas pin has an infobox row `> | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |`. Places inside a town link to the town's pin and get no pin of their own. Add the row to every new mapped page. Off-map places (Jarbati, Vudra, Numeria, Shackles, Avistan, Anchor's End) have none.
 - **Timeline** (`[data-timeline]` on `03-World/History/Timeline`): reads the first table after the host plus the table under `## The campaign`. A **bold** date marks "now". Eras come from `data-eras="Name|from|to;..."`. The page opens full-window.
 - **Family trees** (`03-World/Factions/Noble Houses/* Family Tree.md`): each tree is one `> [!family]` callout holding a nested list. The page opens full-window, and the tree can be zoomed, panned, folded, and traced (click a person to light their line).
   - Each item: `- ![[assets/portraits/x.webp]] [[Name]] *role text*`, or `**Name**`, or `**UNKNOWN** *role*` for a gap in the record.
