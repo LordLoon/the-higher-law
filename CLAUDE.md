@@ -40,6 +40,40 @@ The GM hates these. Never write them, and cut them wherever you find them. A pag
 
 Test: if a detail doesn't help a player understand who or what this is, or give the GM something to use at the table, cut it.
 
+## Naming people and places
+
+The GM can spot AI-made names, and hates them. Every name you invent must look as if it came from canon or from a real-world record, never from a fantasy name generator.
+
+**Where names come from**
+
+- **Canon first.** If PathfinderWiki has a fitting name (a real NPC, house, clan, place), use it before inventing one.
+- **Chelaxians:** biblical names, or old English and old French ones (Hosea Whitlock, Corisande, Barzillai, Abrogail). Not Italian. Surnames are plain trades, places or old family names (Whitlock, Stought, Wrens).
+- **Dwarves:** short, hard Germanic or Norse given names (Otho, Hulda, Brokk). Clans follow canon form: one word, often a trade or a stone (Molgrade, Ashgrade).
+- **Places are named the way real places are:** after a founder or family (Taggun Hold, after Mayor Taggun), after a plain feature (Gemcrown Bay, Lake Sorrow), or after what happened there (Hardship's Hearth, Inheritor's Square). A dwarven hold takes its founder's or clan's name, like canon's Highhelm, Janderhoff and Taggun Hold.
+- **Look it up.** Before using a new name, search PathfinderWiki to make sure it doesn't clash with a canon thing, and say in the commit and report that it is invented.
+
+**Names to avoid (AI favorites)**
+
+- Element-plus-noun compounds: Cinder-, Ember-, Ash-, Shadow-, Storm-, Frost-, Iron-, Raven-, Thorn-, Moon-, Star-, Dusk-, Night- joined to -hold, -fall, -spire, -haven, -reach, -vale, -crest, -moor, -wick, -mere (Cinderhold, Emberfall, Ravenmoor, Duskhaven, Stormreach). Canon names of this shape are fine; invented ones are not.
+- Given names: Elara, Elaris, Lyra, Kael, Kaelen, Seraphina, Lysandra, Elowen, Caelum, Liora, Aria, Talia, Nyx, Zephyr, Aldric, Sylas, Orin, Riven, Varek, Isolde, Rowan, and anything that sounds like them (soft vowels, -ael, -ara, -ion endings).
+- Surnames: Thorne, Blackwood, Ashford, Nightshade, Stormwind, Vale, Grey, Hale, Voss, Crowe, Sterling, Holloway, Kestrel.
+- Apostrophes in invented names (Xal'thar), and names that announce the job (a smith called Hammerstrike, a spy called Shade).
+- Invented epithets and titles ("the Unbroken", "the Whisper"). Use a canon title or none.
+
+## Banned: AI grammar habits
+
+Write the way the GM writes: plain sentences that state a fact and stop.
+
+- No em dashes. Use a comma, a colon or a new sentence.
+- No "not X, but Y" or "less X than Y" contrasts set up for effect.
+- No lists of three by habit ("brave, loyal and true"). Use as many items as there are.
+- No participle tails that add a judgment (", leaving the town forever changed").
+- No dramatic fragments ("Silent. Watching.") and no one-line paragraphs for effect.
+- No "Some say... others say..." pairs, "It is said", "Few know that", or "Whispers speak of" unless the page really is a rumor.
+- No stock words: testament, tapestry, echoes, whispers, looms, stands as, steeped in, ever-present, where X meets Y, a reminder that.
+- No hedges and softeners that carry no doubt: perhaps, somewhat, arguably, it seems.
+- No closing line that sums up or sets a mood. End on the last fact.
+
 ## GM secrets: what players must never see
 
 - Pages with `draft: true` are never built (the `RemoveDrafts` filter). GM-only notes live in drafts: `Misc/TODO.md`, `Misc/GM - Events to Come.md`, `Misc/Draft Pages.md`, and others.
