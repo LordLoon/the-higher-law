@@ -17,7 +17,7 @@ tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false
-description: "A Queen of the Night: a fallen angel of Shelyn, Hell"s great seducer by reputation."
+description: "A Queen of the Night: a fallen angel of Shelyn, Hell's great seducer by reputation."
 ---
 
 > [!infobox] Ardad Lili

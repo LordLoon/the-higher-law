@@ -17,7 +17,7 @@ tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false
-description: "Infernal duke of Malebolge, Hell"s hunter, called the Pack Lord."
+description: "Infernal duke of Malebolge, Hell's hunter, called the Pack Lord."
 ---
 
 > [!infobox] Alocer

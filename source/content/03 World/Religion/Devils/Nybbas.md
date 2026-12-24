@@ -17,7 +17,7 @@ tags: ["type/deity", "status/dead"]
 hidden: false
 publish: true
 draft: false
-description: "A dead infernal duke, once Baalzebul"s student. His ashes still fall on Cocytus."
+description: "A dead infernal duke, once Baalzebul's student. His ashes still fall on Cocytus."
 ---
 
 > [!infobox] Nybbas

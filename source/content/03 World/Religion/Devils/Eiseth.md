@@ -17,7 +17,7 @@ tags: ["type/deity"]
 hidden: false
 publish: true
 draft: false
-description: "A Queen of the Night: Hell"s Valkyrie, mother of the erinyes, who means to replace Moloch."
+description: "A Queen of the Night: Hell's Valkyrie, mother of the erinyes, who means to replace Moloch."
 ---
 
 > [!infobox] Eiseth
