@@ -29,7 +29,7 @@ description: "The old capital of Cheliax, on Gemcrown Bay."
 > | **Type** | place |
 > | **Knowledge** | common |
 
-The old capital of [[Cheliax]], on [[Gemcrown Bay]]. [[House Thrune]] moved the capital to [[Egorian]].
+The old capital of [[Cheliax]], on [[Gemcrown Bay]]. [[House Thrune]] moved the capital to [[Egorian]]. <span class="bf-mark" tabindex="0" data-c="II · BELL">❀</span>
 
 > [!stub] Stub
 > More to come.

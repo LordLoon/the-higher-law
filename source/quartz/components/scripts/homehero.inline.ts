@@ -1497,3 +1497,16 @@ document.addEventListener("nav", () => {
     }, { capture: true })
   }
 })
+
+// Bellflower ARG: the faint flower on the Bellflower Network page opens the hidden Tiller's message.
+document.addEventListener("nav", () => {
+  const doors = Array.from(document.querySelectorAll<HTMLElement>(".bf-door"))
+  if (doors.length === 0) return
+  const open = (e: Event) => {
+    if (e instanceof KeyboardEvent && e.key !== "Enter") return
+    const depth = (document.body.dataset.slug ?? "").split("/").length - 1
+    window.location.href = new URL("../".repeat(depth) + "bellflower-tiller.html", window.location.href).toString()
+  }
+  doors.forEach((d) => { d.addEventListener("click", open); d.addEventListener("keydown", open) })
+  window.addCleanup(() => doors.forEach((d) => { d.removeEventListener("click", open); d.removeEventListener("keydown", open) }))
+})

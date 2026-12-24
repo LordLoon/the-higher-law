@@ -35,7 +35,7 @@ description: "A secret society of halfling smugglers of people, long devoted to 
 
 A secret society of halfling smugglers of people, long devoted to freeing halfling slaves, above all in [[Cheliax]]. It uses its own coded language and a blue bellflower as its sign, and its members know only their immediate contacts, so no captured member can betray many. Its routes run to [[Andoran]] and beyond.
 
-Since the [[Emancipation Edict]], it moves conscripts and the wanted.
+Since the [[Emancipation Edict]], it moves conscripts and the wanted. <span class="bf-door" tabindex="0" role="link" aria-label="bellflower">❀</span>
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Bellflower Network](https://pathfinderwiki.com/wiki/Bellflower_Network). Where they differ, this codex is canon for The Higher Law.*

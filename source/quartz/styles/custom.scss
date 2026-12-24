@@ -2507,3 +2507,9 @@ body[data-slug$="-Family-Tree"] {
 .thl-ftree li.thl-fwedded { padding-left: 1.6rem; padding-right: 1.6rem; }
 .thl-ftree.tracing .thl-fwed g { opacity: 0.35; }
 .thl-ftree.tracing .thl-fwed g.lit { opacity: 1; }
+
+// Bellflower ARG: faint flowers. The door opens the Tiller's message; marks show a code on hover or tap.
+.bf-door, .bf-mark { color: #4a6fd1; opacity: 0.3; font-size: 0.8em; margin-left: 0.25em; outline: none; transition: opacity 0.4s; }
+.bf-door { cursor: pointer; }
+.bf-door:hover, .bf-door:focus, .bf-mark:hover, .bf-mark:focus { opacity: 0.95; }
+.bf-mark:hover::after, .bf-mark:focus::after { content: " " attr(data-c); font: 600 0.85em/1 Georgia, serif; letter-spacing: 0.2em; }

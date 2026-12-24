@@ -46,8 +46,16 @@ Test: if a detail doesn't help a player understand who or what this is, or give 
 ## GM Notes page (password-locked)
 
 - `https://lordloon.github.io/the-higher-law/static/gm-notes.html` holds every GM-only page (all of `private/` plus every `draft: true` page), encrypted with AES-GCM in the browser. It is not linked anywhere and is marked noindex.
-- The password is in `source/content/private/.gm-password` (gitignored). CI can't build the page because `private/` isn't in the repo, so rebuild it locally after changing the bible or any draft, then commit `source/quartz/static/gm-notes.html`:
+- The password is in `source/content/private/.gm-password` (gitignored). CI can't build the page because `private/` isn't in the repo.
+- **Always rebuild it in the same commit whenever you change the world bible, anything in `private/`, or any `draft: true` page** (including `Misc/TODO.md` and `GM - Events to Come.md`), then commit `source/quartz/static/gm-notes.html`:
   `uv run --with cryptography --with markdown python3 scripts/gm_notes.py`
+- It sorts pages into sections (General Information, World Notes, Secret Info, Player Related, Plot Hooks, Decisions Log, Draft Pages, Work Lists). New World Bible `## ` headings are filed by `BIBLE_SECTIONS` in the script; add a heading there when the script prints it as unfiled.
+
+## Bellflower ARG (hidden puzzle)
+
+- Entry: a faint `<span class="bf-door">❀</span>` on the Bellflower Network page opens `/bellflower-tiller.html` (riddles and passcode box). The three answer pages (Desna, Westcrown, Andoran) each hold a `bf-mark` flower that shows its code on hover or tap. Styles in `custom.scss`, the door's click handler in `homehero.inline.ts`.
+- `scripts/arg_build.py` builds both hidden pages from `Misc/ARG - Bellflower Safehouse.md` (draft) during CI, after the Quartz build. The secret page's file name comes from a hash of the passcode, so the message page never contains the answer. They are outside Quartz, so search, the explorer and The Web never see them.
+- If the passcode changes, change the three `data-c` codes on the answer pages to match.
 
 ## Content layout (`source/content/`)
 

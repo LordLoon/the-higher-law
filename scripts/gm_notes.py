@@ -1,15 +1,20 @@
 """Build the password-locked GM Notes page.
 
 Collects every GM-only page (source/content/private/*.md and every page with
-`draft: true`), renders it to HTML, encrypts it with the password in
-source/content/private/.gm-password, and writes
+`draft: true`), sorts it into sections, renders it to HTML, encrypts it with the
+password in source/content/private/.gm-password, and writes
 source/quartz/static/gm-notes.html (served at /static/gm-notes.html).
 
-Run from the repo root:
+Run from the repo root after changing the bible or any draft:
   uv run --with cryptography --with markdown python3 scripts/gm_notes.py
+
+To file a new World Bible heading under a section, add it to BIBLE_SECTIONS.
+Unlisted headings fall into General Information (the script prints them).
 """
 
 import base64
+import datetime
+import html as htmllib
 import json
 import os
 import re
@@ -26,6 +31,43 @@ OUT = ROOT / "source" / "quartz" / "static" / "gm-notes.html"
 PASSWORD_FILE = CONTENT / "private" / ".gm-password"
 SITE = "/the-higher-law/"
 ITERATIONS = 600_000
+BIBLE = "private/GM - World Bible.md"
+PARTY = ["Wyatt", "Astoria", "Na'amah", "Tallow", "Smirr", "Corvin and Eve"]
+
+SECTIONS = [
+    ("general", "General Information"),
+    ("world", "World Notes"),
+    ("secret", "Secret Info"),
+    ("players", "Player Related"),
+    ("hooks", "Plot Hooks"),
+    ("decisions", "Decisions Log"),
+    ("drafts", "Draft Pages"),
+    ("work", "Work Lists"),
+]
+
+# World Bible "## " headings (lowercase prefix) -> section key
+BIBLE_SECTIONS = {
+    "what the campaign is": "general", "themes": "general", "cheliax at this table": "general",
+    "the land": "general", "faith": "general", "no good kingdoms": "general",
+    "the nobility": "general", "the wilds": "general", "how the wiki reads": "general",
+    "lines and limits": "general", "rules for the writing": "general",
+    "where the wiki came from": "general", "gm-authored canon": "general",
+    "the lamplighters": "world", "kantaria": "world", "the hellfire crisis": "world",
+    "hellknights": "world", "the jarbati campaign": "world", "warshards": "world",
+    "big secrets": "secret", "noble houses": "secret",
+    "the party": "players",
+    "round ": "decisions", "kantaria rewrite notes": "decisions", "hellknight decisions": "decisions",
+}
+
+
+def file_section(rel):
+    if rel.startswith(("Misc/GM - Events to Come", "Misc/ARG", "03 World/Rumors/")):
+        return "hooks"
+    if rel.startswith("private/GM - Order of the Yoke"):
+        return "secret"
+    if rel.startswith(("Misc/TODO", "Misc/Draft Pages", "private/")):
+        return "work"
+    return "drafts"
 
 
 def split_frontmatter(text):
@@ -38,63 +80,131 @@ def split_frontmatter(text):
 
 def slug(rel):
     s = rel[:-3] if rel.endswith(".md") else rel
-    s = s.replace("&", "-and-").replace(" ", "-")
-    return re.sub(r"-+", "-", s)
+    return re.sub(r"-+", "-", s.replace("&", "-and-").replace(" ", "-"))
+
+
+def ident(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def fix_lists(md):
+    out = []
+    for line in md.split("\n"):
+        line = re.sub(r"^\t+", lambda m: "    " * len(m.group(0)), line)
+        m = re.match(r"^( +)([-*+]|\d+\.) ", line)
+        if m and len(m.group(1)) % 4 == 2:
+            line = " " * (len(m.group(1)) * 2) + line[len(m.group(1)):]
+        line = re.sub(r"^(\s*[-*] )\[ \] ", r"\1☐ ", line)
+        line = re.sub(r"^(\s*[-*] )\[[xX]\] ", r"\1☑ ", line)
+        out.append(line)
+    return "\n".join(out)
 
 
 def main():
     password = PASSWORD_FILE.read_text().strip()
 
-    published, gm_pages = {}, []
+    published, docs = {}, []
     for path in sorted(CONTENT.rglob("*.md")):
         rel = path.relative_to(CONTENT).as_posix()
         if rel.startswith((".obsidian", "templates")):
             continue
         fm, body = split_frontmatter(path.read_text(encoding="utf-8"))
-        is_private = rel.startswith("private/")
-        is_draft = re.search(r"^draft:\s*true", fm, re.M) is not None
-        if is_private or is_draft:
-            gm_pages.append((rel, body))
+        if rel.startswith("private/") or re.search(r"^draft:\s*true", fm, re.M):
+            docs.append((rel, body))
         else:
             published.setdefault(path.stem.lower(), slug(rel))
 
-    def anchor(rel):
-        return "p-" + re.sub(r"[^a-z0-9]+", "-", rel.lower()).strip("-")
+    # Entries: (section, group, title, anchor, markdown body, source file)
+    entries = []
+    for rel, body in docs:
+        name = Path(rel).stem
+        if rel == BIBLE:
+            parts = re.split(r"^## (.+)$", body, flags=re.M)
+            intro = re.sub(r"^# .*$", "", parts[0], flags=re.M).strip()
+            if intro:
+                entries.append(("general", "World Bible", "About the bible", "bible-about", intro, rel))
+            for i in range(1, len(parts), 2):
+                head, text = parts[i].strip(), parts[i + 1]
+                key = next((BIBLE_SECTIONS[k] for k in sorted(BIBLE_SECTIONS, key=len, reverse=True)
+                            if head.lower().startswith(k)), None)
+                if key is None:
+                    print(f"  unfiled bible heading -> General Information: {head}")
+                    key = "general"
+                entries.append((key, "World Bible", head, "bible-" + ident(head), text, rel))
+        else:
+            sec = file_section(rel)
+            group = rel.split("/")[-2] if sec == "drafts" else ""
+            text = re.sub(r"^# .*$", "", body, count=1, flags=re.M)
+            entries.append((sec, group, name, "p-" + ident(rel), text, rel))
 
-    gm_names = {Path(rel).stem.lower(): anchor(rel) for rel, _ in gm_pages}
+    anchors = {}
+    for sec, group, title, a, _, rel in entries:
+        if rel != BIBLE:
+            anchors.setdefault(Path(rel).stem.lower(), a)
+
+    link_re = re.compile(r"(!?)\[\[([^\]|#]*)(#[^\]|]*)?(?:\\?\|([^\]]+))?\]\]")
 
     def wikilink(m):
-        embed, target, label = m.group(1), m.group(2), m.group(3)
-        name = target.split("#")[0].split("/")[-1].strip()
-        text = label or target.split("#")[0].split("/")[-1]
-        if embed:
+        if m.group(1):
             return ""
+        name = m.group(2).split("/")[-1].strip()
+        text = m.group(4) or name or (m.group(3) or "").lstrip("#")
         key = name.lower()
-        if key in gm_names:
-            return f'<a href="#{gm_names[key]}">{text}</a>'
+        if key in anchors:
+            return f'<a href="#{anchors[key]}">{text}</a>'
         if key in published:
-            return f'<a href="{SITE}{published[key]}" target="_blank">{text}</a>'
+            return f'<a class="wiki" href="{SITE}{published[key]}" target="_blank">{text}</a>'
         return text
 
-    link_re = re.compile(r"(!?)\[\[([^\]|]+?)(?:\\?\|([^\]]+))?\]\]")
+    def render(md, shift):
+        md = link_re.sub(wikilink, fix_lists(md))
+        md = re.sub(r"^> \[!(\w+)\][^\n]*", lambda m: f"> **{m.group(1).title()}**", md, flags=re.M)
+        md = re.sub(r"^(#{1,4}) ", lambda m: "#" * min(6, len(m.group(1)) + shift) + " ", md, flags=re.M)
+        return markdown.markdown(md, extensions=["tables", "sane_lists"])
 
-    def render(body):
-        body = link_re.sub(lambda m: wikilink(m) if m.group(1) == "" else "", body)
-        body = re.sub(r"^> \[!(\w+)\][^\n]*", r"> **\1**", body, flags=re.M)
-        return markdown.markdown(body, extensions=["tables", "sane_lists"])
+    # Player Related: every line anywhere that names a party member
+    party_re = re.compile(r"\b(" + "|".join(re.escape(n) for n in PARTY) + r")\b")
+    mentions = []
+    for sec, group, title, a, text, rel in entries:
+        if sec == "players":
+            continue
+        for line in text.split("\n"):
+            if party_re.search(line) and not line.lstrip().startswith("|"):
+                item = re.sub(r"^\s*([-*]|\d+\.)\s+", "", line).strip()
+                if item:
+                    mentions.append(f"- {item} *(from [{title}](#{a}))*")
+    if mentions:
+        entries.append(("players", "", "Every mention of the party", "party-mentions",
+                        "Collected automatically from every other GM page.\n\n" + "\n".join(mentions), ""))
 
-    order = lambda item: (0 if item[0].startswith("private/GM - World Bible") else
-                          1 if item[0].startswith("private/") else
-                          2 if item[0].startswith("Misc/") else 3, item[0])
-    gm_pages.sort(key=order)
+    tabs, toc, main_html = [], [], []
+    for key, label in SECTIONS:
+        items = [e for e in entries if e[0] == key]
+        if not items:
+            continue
+        tabs.append(f'<a href="#sec-{key}" data-sec="{key}">{label}</a>')
+        toc_items, blocks, last_group = [], [], None
+        for _, group, title, a, text, rel in items:
+            if group and group != last_group:
+                toc_items.append(f'<li class="grp">{htmllib.escape(group)}</li>')
+                blocks.append(f'<h2 class="grp">{htmllib.escape(group)}</h2>')
+                last_group = group
+            toc_items.append(f'<li><a href="#{a}">{htmllib.escape(title)}</a></li>')
+            src = f'<span class="src">{htmllib.escape(rel)}</span>' if rel else ""
+            blocks.append(f'<details open class="doc" id="{a}"><summary><span class="t">{htmllib.escape(title)}</span>'
+                          f'<a class="pin" href="#{a}" title="Link to this">#</a>{src}</summary>'
+                          f'<div class="body">{render(text, 2)}</div></details>')
+        toc.append(f'<details open><summary><a href="#sec-{key}">{label}</a> <span class="n">{len(items)}</span></summary>'
+                   f'<ul>{"".join(toc_items)}</ul></details>')
+        main_html.append(f'<section class="sec" id="sec-{key}" data-sec="{key}"><h1>{label}</h1>{"".join(blocks)}</section>')
 
-    toc, sections = [], []
-    for rel, body in gm_pages:
-        title = rel[:-3]
-        a = anchor(rel)
-        toc.append(f'<li><a href="#{a}">{title}</a></li>')
-        sections.append(f'<section id="{a}"><h1 class="page">{title}</h1>{render(body)}</section>')
-    html = f'<nav><h2>Contents</h2><ul>{"".join(toc)}</ul></nav><main>{"".join(sections)}</main>'
+    built = datetime.datetime.now().strftime("%d %b %Y, %H:%M")
+    html = (f'<header><b>GM Notes</b><nav class="tabs">{"".join(tabs)}</nav>'
+            f'<div class="tools"><input id="q" placeholder="Search  ( / )" autocomplete="off"><span id="hits"></span>'
+            f'<button id="prev" title="Previous (Shift+Enter)">↑</button><button id="next" title="Next (Enter)">↓</button>'
+            f'<button id="fold" title="Collapse or expand every page">Fold all</button><button id="out">Lock</button></div></header>'
+            f'<aside id="toc"><p class="built">Built {built}</p>{"".join(toc)}</aside>'
+            f'<main>{"".join(main_html)}</main><a id="top" href="#">↑ Top</a>')
 
     salt, iv = os.urandom(16), os.urandom(12)
     key = PBKDF2HMAC(hashes.SHA256(), 32, salt, ITERATIONS).derive(password.encode())
@@ -104,7 +214,7 @@ def main():
 
     OUT.write_text(TEMPLATE.replace("__PAYLOAD__", payload).replace("__ITER__", str(ITERATIONS)),
                    encoding="utf-8")
-    print(f"{len(gm_pages)} pages -> {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)")
+    print(f"{len(docs)} files, {len(entries)} entries -> {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)")
 
 
 TEMPLATE = """<!DOCTYPE html>
@@ -113,42 +223,101 @@ TEMPLATE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GM Notes</title>
 <style>
-body{margin:0;background:#161214;color:#e8dfd2;font:16px/1.6 Georgia,serif}
+:root{--bg:#161214;--panel:#1d1719;--line:#3a2a2d;--red:#8a3232;--gold:#d9a35c;--text:#e8dfd2;--dim:#a99c8e}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--hh,60px) + 10px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Georgia,serif}
 #lock{max-width:340px;margin:20vh auto;text-align:center}
-#lock input[type=password]{width:100%;padding:.6em;font-size:1em;background:#241c1f;color:#e8dfd2;border:1px solid #6b2a2a;border-radius:4px;box-sizing:border-box}
-#lock button{margin-top:.8em;padding:.5em 1.4em;background:#6b2a2a;color:#fff;border:0;border-radius:4px;font-size:1em;cursor:pointer}
+#lock input[type=password]{width:100%;padding:.6em;font-size:1em;background:#241c1f;color:var(--text);border:1px solid var(--red);border-radius:4px}
+#lock button{margin-top:.8em;padding:.5em 1.4em;background:var(--red);color:#fff;border:0;border-radius:4px;font-size:1em;cursor:pointer}
 #err{color:#e07070;min-height:1.4em}
 #notes{display:none}
-nav{position:fixed;top:0;left:0;bottom:0;width:260px;overflow:auto;padding:1em;background:#1d1719;border-right:1px solid #3a2a2d;font-size:.85em;box-sizing:border-box}
-nav ul{padding-left:1em}
-main{margin-left:280px;max-width:900px;padding:1em 2em}
-a{color:#d9a35c}
-h1.page{border-bottom:2px solid #6b2a2a;margin-top:2.5em}
-table{border-collapse:collapse;margin:1em 0}td,th{border:1px solid #3a2a2d;padding:.3em .6em}
-blockquote{border-left:3px solid #6b2a2a;margin-left:0;padding-left:1em;color:#c9bcae}
-#out{position:fixed;top:.5em;right:1em}
-@media(max-width:800px){nav{position:static;width:auto;border:0}main{margin:0}}
+a{color:var(--gold)}
+a.wiki::after{content:" ↗";font-size:.75em}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:.5em 1em;align-items:center;padding:.5em 1em;background:#120e10;border-bottom:2px solid var(--red)}
+header b{color:var(--gold);letter-spacing:.1em}
+.tabs{display:flex;flex-wrap:wrap;gap:.3em}
+.tabs a{padding:.2em .7em;border-radius:3px;text-decoration:none;font-size:.9em;color:var(--text);background:#2a2023}
+.tabs a.on{background:var(--red);color:#fff}
+.tools{margin-left:auto;display:flex;gap:.3em;align-items:center}
+.tools input{width:14em;padding:.3em .6em;background:#241c1f;color:var(--text);border:1px solid var(--line);border-radius:3px;font:inherit;font-size:.9em}
+.tools button{background:#2a2023;color:var(--text);border:1px solid var(--line);border-radius:3px;padding:.25em .6em;cursor:pointer;font:inherit;font-size:.85em}
+#hits{font-size:.8em;color:var(--dim);min-width:4.5em;text-align:right}
+aside{position:fixed;top:var(--hh,60px);left:0;bottom:0;width:270px;overflow:auto;padding:.5em 1em 2em;background:var(--panel);border-right:1px solid var(--line);font-size:.85em}
+aside ul{list-style:none;padding-left:.8em;margin:.2em 0 .6em}
+aside li{margin:.15em 0}
+aside li.grp{color:var(--dim);font-variant:small-caps;margin-top:.5em}
+aside a{text-decoration:none}
+aside a.on{color:#fff;font-weight:bold}
+aside summary{cursor:pointer;font-weight:bold;margin-top:.5em}
+aside .n{color:var(--dim);font-weight:normal;font-size:.85em}
+.built{color:var(--dim);font-size:.85em;margin:.3em 0}
+main{margin-left:290px;max-width:960px;padding:0 2em 40vh}
+section.sec>h1{color:var(--gold);border-bottom:2px solid var(--red);margin-top:1.6em}
+h2.grp{color:var(--dim);font-variant:small-caps;font-size:1.05em;margin:1.4em 0 .4em}
+details.doc{border:1px solid var(--line);border-radius:5px;margin:.7em 0;background:#1a1517}
+details.doc>summary{cursor:pointer;padding:.5em .9em;font-size:1.15em;list-style-position:inside}
+details.doc>summary .t{font-weight:bold}
+details.doc>summary .src{float:right;font-size:.65em;color:var(--dim);margin-top:.5em}
+details.doc>summary .pin{margin-left:.5em;font-size:.8em;opacity:0;text-decoration:none}
+details.doc>summary:hover .pin{opacity:1}
+details.doc .body{padding:0 1.2em .6em;border-top:1px solid var(--line)}
+table{border-collapse:collapse;margin:1em 0;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:.3em .6em}
+blockquote{border-left:3px solid var(--red);margin-left:0;padding-left:1em;color:#c9bcae}
+mark{background:#8a6a1f;color:#fff}mark.cur{background:var(--gold);color:#000}
+#top{position:fixed;right:1em;bottom:1em;padding:.3em .8em;background:var(--red);color:#fff;border-radius:3px;text-decoration:none;font-size:.85em}
+@media(max-width:900px){aside{display:none}main{margin:0;padding:0 1em 40vh}.tools input{width:9em}}
 </style></head><body>
 <div id="lock"><h1>GM Notes</h1>
 <form id="f"><input type="password" id="pw" placeholder="Password" autofocus>
 <label><input type="checkbox" id="rem"> Remember on this device</label><br>
 <button>Open</button></form><p id="err"></p></div>
-<div id="notes"><button id="out">Lock</button><div id="body"></div></div>
+<div id="notes"></div>
 <script>
-const P=__PAYLOAD__,b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const P=__PAYLOAD__,b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),$=s=>document.querySelector(s);
 async function open_(pw){
   const k=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
   const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:b(P.salt),iterations:__ITER__,hash:"SHA-256"},k,{name:"AES-GCM",length:256},false,["decrypt"]);
   const html=new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b(P.iv)},key,b(P.data)));
-  document.getElementById("body").innerHTML=html;
-  document.getElementById("lock").style.display="none";
-  document.getElementById("notes").style.display="block";
-  if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
+  $("#notes").innerHTML=html;$("#lock").style.display="none";$("#notes").style.display="block";
+  setup();
 }
-document.getElementById("f").onsubmit=async e=>{e.preventDefault();const pw=document.getElementById("pw").value;
-  try{await open_(pw);if(document.getElementById("rem").checked)localStorage.setItem("gmpw",pw)}
-  catch{document.getElementById("err").textContent="Wrong password."}};
-document.getElementById("out").onclick=()=>{localStorage.removeItem("gmpw");location.reload()};
+function reveal(el){for(let d=el.closest("details");d;d=d.parentElement.closest("details"))d.open=true}
+function jump(){if(!location.hash)return;const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t){reveal(t);t.scrollIntoView()}}
+function setup(){
+  const hh=()=>document.documentElement.style.setProperty("--hh",$("header").offsetHeight+"px");hh();addEventListener("resize",hh);
+  jump();addEventListener("hashchange",jump);
+  // which section and page is on screen
+  const tabs=[...document.querySelectorAll(".tabs a")],links=[...document.querySelectorAll("aside a")];
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+    const id=e.target.id,sec=e.target.closest("section").dataset.sec;
+    tabs.forEach(a=>a.classList.toggle("on",a.dataset.sec===sec));
+    links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id));}),{rootMargin:"-60px 0px -70% 0px"});
+  document.querySelectorAll("details.doc").forEach(d=>spy.observe(d));
+  // fold or open every page
+  $("#fold").onclick=()=>{const ds=[...document.querySelectorAll("details.doc")],open=ds.some(d=>d.open);
+    ds.forEach(d=>d.open=!open);$("#fold").textContent=open?"Open all":"Fold all"};
+  // search
+  let marks=[],cur=-1,timer;
+  const clear=()=>{marks.forEach(m=>m.replaceWith(m.textContent));document.querySelector("main").normalize();marks=[];cur=-1};
+  const go=step=>{if(!marks.length)return;marks[cur]?.classList.remove("cur");cur=(cur+step+marks.length)%marks.length;
+    const m=marks[cur];m.classList.add("cur");reveal(m);m.scrollIntoView({block:"center"});$("#hits").textContent=(cur+1)+" / "+marks.length};
+  const find=()=>{clear();const q=$("#q").value.trim().toLowerCase();if(q.length<2){$("#hits").textContent="";return}
+    const w=document.createTreeWalker(document.querySelector("main"),NodeFilter.SHOW_TEXT),nodes=[];
+    while(w.nextNode())if(w.currentNode.nodeValue.toLowerCase().includes(q))nodes.push(w.currentNode);
+    nodes.forEach(n=>{let t=n.nodeValue,i,frag=document.createDocumentFragment();
+      while((i=t.toLowerCase().indexOf(q))>-1){frag.append(t.slice(0,i));const m=document.createElement("mark");m.textContent=t.slice(i,i+q.length);frag.append(m);marks.push(m);t=t.slice(i+q.length)}
+      frag.append(t);n.replaceWith(frag)});
+    $("#hits").textContent=marks.length?marks.length+" found":"none";if(marks.length)go(1)};
+  $("#q").oninput=()=>{clearTimeout(timer);timer=setTimeout(find,250)};
+  $("#q").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go(e.shiftKey?-1:1)}if(e.key==="Escape"){$("#q").value="";clear();$("#hits").textContent=""}};
+  $("#prev").onclick=()=>go(-1);$("#next").onclick=()=>go(1);
+  addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement!==$("#q")){e.preventDefault();$("#q").focus()}});
+  $("#out").onclick=()=>{localStorage.removeItem("gmpw");location.reload()};
+}
+$("#f").onsubmit=async e=>{e.preventDefault();const pw=$("#pw").value;
+  try{await open_(pw);if($("#rem").checked)localStorage.setItem("gmpw",pw)}
+  catch{$("#err").textContent="Wrong password."}};
 const saved=localStorage.getItem("gmpw");if(saved)open_(saved).catch(()=>localStorage.removeItem("gmpw"));
 </script></body></html>
 """

@@ -50,7 +50,7 @@ Andoran was a Chelish province when [[House Thrune]] took the throne. Two years 
 
 Cheliax, still weak from its civil war, blockaded Andoran by sea from 4669 to 4689. Andoran broke the blockade in a battle that sank three imperial ships, and open fighting stopped until [[Breachill]].
 
-Escaped conscripts, defectors and freed slaves flee to Andoran, and Chelish bounty hunters follow. The Lamplighters' [[Almas Chapter]] is young but already the guild's second largest.
+Escaped conscripts, defectors and freed slaves flee to Andoran, and Chelish bounty hunters follow. <span class="bf-mark" tabindex="0" data-c="III · FREE">❀</span> The Lamplighters' [[Almas Chapter]] is young but already the guild's second largest.
 
 ## Twilight Talons
 

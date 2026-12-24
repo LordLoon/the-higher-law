@@ -35,6 +35,9 @@ jobs:
         run: node ./quartz/bootstrap-cli.mjs build
         working-directory: ./source
 
+      - name: Build hidden ARG pages
+        run: python3 ../scripts/arg_build.py public
+
       - name: Copy raw HTML folder
         run: cp -r raw_html/* public/ || true
         working-directory: ./source
