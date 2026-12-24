@@ -64,6 +64,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Winter Grove | 1950 | 2780 | place | [[Winter Grove]] |  |
 | Belde | 1560 | 2300 | place | [[Belde]] |  |
 | Sedna River | 2260 | 2350 | place | [[Sedna River]] |  |
+| Jeni River | 2554 | 2184 | place | [[Jeni River]] |  |
 | Menador Mountains | 3300 | 1880 | place | [[Menador Mountains]] |  |
 | Menador Gap | 1820 | 1800 | place | [[Menador Gap]] |  |
 | Saint Ilnea's Fountain | 2820 | 1870 | place | [[Saint Ilnea's Fountain]] |  |
