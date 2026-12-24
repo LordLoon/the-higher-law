@@ -62,7 +62,13 @@ See [[Chapters and Outposts]]. The party belongs to the [[Kantaria Outpost]].
 
 ## Reputation
 
-To the common folk of Cheliax the Lamplighters are close to beloved: when the militia is three hundred miles away and something is eating shepherds on the north road, it is often a Lamplighter who comes. To the regime they are a tolerated irritant. The [[Pathfinder Society]], the more famous guild of explorers and lore-hunters, sees them as simple-minded goblin-slayers, though it hires them as local guides. The two cross paths often.
+It depends on who you ask.
+
+- **The common folk** of Cheliax come close to loving them. When the militia is three hundred miles away and something is eating shepherds on the north road, it is often a Lamplighter who comes.
+- **Those who join** are often the ones society left behind: people who drifted too far downriver, with nowhere else to go. For many the guild is the last place to find a community. It often brings out the best in them. Sometimes it brings out the worst, and they get very good at it.
+- **Runaways and conscripts** fear them. The same open board that offers honest work also posts bounties on slaves and deserters fleeing to [[Andoran]], and some Lamplighters take them.
+- **The regime** sees a tolerated irritant, and the [[Order of the Rack]] watches it closely.
+- **The [[Pathfinder Society]]**, the more famous guild of explorers and lore-hunters, sees them as simple-minded goblin-slayers, though it hires them as local guides. The two cross paths often.
 
 ## The founders
 
