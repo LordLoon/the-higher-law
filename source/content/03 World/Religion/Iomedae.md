@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Honor", "justice", "rulership", "valor"]
-standing: "Deep roots; growing tension with the church of Asmodeus"
+standing: "Legal, but watched by inquisitors"
 description: "The goddess of righteous valor, justice and honor."
 ---
 
@@ -32,7 +32,7 @@ description: "The goddess of righteous valor, justice and honor."
 > | **Titles** | The Inheritor, Light of the Sword, Lady of Valor |
 > | **Knowledge** | common |
 > | **Areas of concern** | Honor, justice, rulership, valor |
-> | **Standing** | Deep roots; growing tension with the church of Asmodeus |
+> | **Standing** | Legal, but watched by inquisitors |
 
 The goddess of righteous valor, justice and honor. She was [[Aroden]]'s herald, and on his death she inherited many of his followers, hence her title, the Inheritor. Her faithful are asked to be temperate, to fight for justice and honor, and never to abandon a companion in need.
 
@@ -46,7 +46,7 @@ Her herald is a mortal, the dwarf [[Kragnak Onyxborn]], called the Dawnshield, c
 
 Her faith runs deep in the land of her birth, and nowhere deeper than in [[Kantaria]], which she ruled as a mortal for a year and a day in 3830–3831 AR. Her house there, [[Iomedae's Home]], is a place of pilgrimage, as is [[Saint Ilnea's Fountain]], where her first saint, [[Ilnea]], died. Over the [[Barrowood]] she brought down [[Segruchen the Iron Gargoyle]].
 
-The [[Glorious Reclamation]] rose under her banner in 4715 and was crushed. Since then, tension between her church and that of [[Asmodeus]] has grown. The hand and sword have been broken off her statue in [[Inheritor's Square]]. The [[Order of the Yoke]] counts her as its just queen.
+The [[Glorious Reclamation]] rose under her banner in 4715 and was crushed, and her faith was outlawed while the fighting lasted. It is legal again, but her faithful are watched closely by inquisitors and forbidden to criticize the crown. Since then, tension between her church and that of [[Asmodeus]] has grown. The hand and sword have been broken off her statue in [[Inheritor's Square]]. The [[Order of the Yoke]] counts her as its just queen.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Iomedae](https://pathfinderwiki.com/wiki/Iomedae). Where they differ, this codex is canon for The Higher Law.*

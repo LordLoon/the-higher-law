@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Greed", "murder", "poison", "secrets"]
-standing: "Hidden"
+standing: "Hunted in Cheliax"
 description: "The god of secrets, thievery, poison and murder, worshiped as four faces."
 ---
 
@@ -31,11 +31,13 @@ description: "The god of secrets, thievery, poison and murder, worshiped as four
 > | **Titles** | The Reaper of Reputation |
 > | **Knowledge** | common |
 > | **Areas of concern** | Greed, murder, poison, secrets |
-> | **Standing** | Hidden |
+> | **Standing** | Hunted in Cheliax |
 
 The god of secrets, thievery, poison and murder. Once a mortal, he passed the Test of the Starstone in 1893 AR, and no one knows who he was before; his faithful kill to keep it that way. He is worshiped as four faces: the Reaper of Reputation (secrets), the Gray Master (thieves), Blackfingers (poisoners) and Father Skinsaw (murderers). His symbol is a featureless black mask.
 
 He is fascinated by [[Mephistopheles]], and wonders what secrets the archdevil holds.
+
+In [[Cheliax]], worship of evil gods outside Hell is hunted. The Asmodean clergy see them as rivals for mortal souls, and the [[Order of the Pyre]] hunts their cults.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Norgorber](https://pathfinderwiki.com/wiki/Norgorber). Where they differ, this codex is canon for The Higher Law.*

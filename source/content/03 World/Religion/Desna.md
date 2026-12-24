@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 areas: ["Dreams", "luck", "stars", "travel"]
-standing: "Tolerated in Cheliax; hunted in Nidal"
+standing: "Outlawed in Cheliax; hunted in Nidal"
 description: "An ancient goddess of dreams, luck, stars, travelers and freedom, said to have built the heavens while the other gods built the world."
 ---
 
@@ -32,9 +32,9 @@ description: "An ancient goddess of dreams, luck, stars, travelers and freedom, 
 > | **Titles** | Song of the Spheres, Lady Luck |
 > | **Knowledge** | common |
 > | **Areas of concern** | Dreams, luck, stars, travel |
-> | **Standing** | Tolerated in Cheliax; hunted in Nidal |
+> | **Standing** | Outlawed in Cheliax; hunted in Nidal |
 
-An ancient goddess of dreams, luck, stars, travelers and freedom, said to have built the heavens while the other gods built the world. Her faithful help fellow travelers and explore new places. Her worship is hunted in [[Nidal]], where an underground called the Whispered Song survives. The [[Bellflower Network]] is said to favor her. <span class="bf-mark" tabindex="0" data-c="I · STAR">❀</span>
+An ancient goddess of dreams, luck, stars, travelers and freedom, said to have built the heavens while the other gods built the world. Her faithful help fellow travelers and explore new places. In [[Cheliax]] her worship is outlawed as seditious, a god of freedom and the open road. It is hunted in [[Nidal]] as well, where an underground called the Whispered Song survives. The [[Bellflower Network]] is said to favor her. <span class="bf-mark" tabindex="0" data-c="I · STAR">❀</span>
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Desna](https://pathfinderwiki.com/wiki/Desna). Where they differ, this codex is canon for The Higher Law.*

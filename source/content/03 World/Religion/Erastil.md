@@ -40,5 +40,7 @@ He is popular across [[Cheliax]], and especially around the [[Barrowood]].
 
 One of his generals, the angel [[Doloras]], fell and became a Queen of the Night in Hell.
 
+In [[Cheliax]] his clergy must register with the state, obey its laws, keep shrines modest beside Asmodeus's cathedrals, and never challenge Asmodeus's place as foremost.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Erastil](https://pathfinderwiki.com/wiki/Erastil). Where they differ, this codex is canon for The Higher Law.*

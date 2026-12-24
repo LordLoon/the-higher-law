@@ -42,5 +42,7 @@ To [[House Thrune]], a goddess of uprisings is a goddess of treason. Her worship
 
 [[Sairah Dosseri]] of the [[Halfmortals]] was blessed by her.
 
+House Thrune and the Hellknights treat her, like [[Desna]] and [[Cayden Cailean]], as a seditious threat.
+
 ---
 *Adapted for this campaign from [PathfinderWiki: Milani](https://pathfinderwiki.com/wiki/Milani). Where they differ, this codex is canon for The Higher Law.*
