@@ -56,4 +56,4 @@ He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, an
 
 Those who have met him describe an old, gray, kind, but quiet dwarf in a traveling cloak. Where he is now is not known. He has said nothing of the war between Cheliax and [[Andoran]].
 
-> *"Stand between. Hold. Leave no one behind. Choose the highest road."*
+> *"She stood tall and held the line. She did well today."*
