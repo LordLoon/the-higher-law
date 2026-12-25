@@ -88,7 +88,8 @@ Write the way the GM writes: plain sentences that state a fact and stop.
 - The password is in `source/content/private/.gm-password` (gitignored). CI can't build the page because `private/` isn't in the repo.
 - **Always rebuild it in the same commit whenever you change the world bible, anything in `private/`, or any `draft: true` page** (including `Misc/TODO.md` and `GM - Events to Come.md`), then commit `source/quartz/static/gm-notes.html`:
   `uv run --with cryptography --with markdown python3 scripts/gm_notes.py`
-- It sorts pages into sections (General Information, World Notes, Secret Info, Player Related, Plot Hooks, Decisions Log, Draft Pages, Work Lists). New World Bible `## ` headings are filed by `BIBLE_SECTIONS` in the script; add a heading there when the script prints it as unfiled.
+- It is built for session prep around `private/GM - Prep Book.md`: Ideas Inbox, At the Table Now, Secrets, Open Hooks, Still Undecided, then Coming Events, Party Mentions, Unpublished Pages and World Notes. Each `## ` heading in the Prep Book is a card, filed by `PREP_SECTIONS` (prefixes "Secrets: ", "Hooks: "). World Bible headings are filed by `BIBLE_SECTIONS`; "skip" leaves build notes and decision logs out. `SKIP_FILES` leaves out the TODO, reviews, diffs and cut AI pages.
+- **Keep the Prep Book current.** Every time the GM decides a secret, a hook or an open question, add it to the right Prep Book heading in the same commit (and remove it from Still Undecided when settled). Items the GM drops in the Ideas Inbox get filed under the right heading on the next pass.
 
 ## Bellflower ARG (hidden puzzle)
 

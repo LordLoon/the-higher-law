@@ -8,8 +8,11 @@ source/quartz/static/gm-notes.html (served at /static/gm-notes.html).
 Run from the repo root after changing the bible or any draft:
   uv run --with cryptography --with markdown python3 scripts/gm_notes.py
 
-To file a new World Bible heading under a section, add it to BIBLE_SECTIONS.
-Unlisted headings fall into General Information (the script prints them).
+The page is built around private/GM - Prep Book.md (secrets, hooks, undecided
+things, ideas inbox): each of its "## " headings becomes a card, filed by
+PREP_SECTIONS. World Bible headings are filed by BIBLE_SECTIONS ("skip" leaves
+build notes out). Work lists and review files are left out by SKIP_FILES.
+Unlisted headings fall into World Notes (the script prints them).
 """
 
 import base64
@@ -34,40 +37,55 @@ ITERATIONS = 600_000
 BIBLE = "private/GM - World Bible.md"
 PARTY = ["Wyatt", "Astoria", "Na'amah", "Tallow", "Smirr", "Corvin and Eve"]
 
+PREP = "private/GM - Prep Book.md"
 SECTIONS = [
-    ("general", "General Information"),
+    ("inbox", "Ideas Inbox"),
+    ("now", "At the Table Now"),
+    ("secret", "Secrets"),
+    ("hooks", "Open Hooks"),
+    ("undecided", "Still Undecided"),
+    ("events", "Coming Events"),
+    ("players", "Party Mentions"),
+    ("drafts", "Unpublished Pages"),
     ("world", "World Notes"),
-    ("secret", "Secret Info"),
-    ("players", "Player Related"),
-    ("hooks", "Plot Hooks"),
-    ("decisions", "Decisions Log"),
-    ("drafts", "Draft Pages"),
-    ("work", "Work Lists"),
 ]
+
+# Prep Book "## " headings (lowercase prefix) -> section key
+PREP_SECTIONS = {"ideas": "inbox", "at the table": "now", "secrets": "secret",
+                 "hooks": "hooks", "still undecided": "undecided"}
+
+# Files left out of the page (work lists and build notes, not for the table)
+SKIP_FILES = ("Misc/TODO", "Misc/Draft Pages", "private/GM - Path of the Hellknight Review",
+              "private/GM - Hellknight Orders Diff", "private/GM - Hellknight Drafts",
+              "private/GM - Order of the Yoke", "03 World/Places/Kantaria/Kantaria in Lamashan 4726",
+              # Pages the GM cut (AI inventions kept as drafts)
+              "03 World/People/Kantaria/Bertrand Oszek", "03 World/People/Kantaria/Halvard Rusk",
+              "03 World/People/Kantaria/Ezio Mardane", "03 World/People/Kantaria/Mags Tellerin",
+              "03 World/Places/Neighbors/Citadel Dinyar")
 
 # World Bible "## " headings (lowercase prefix) -> section key
 BIBLE_SECTIONS = {
-    "clan ashgrade": "world", "the scalebearers corps": "secret",
-    "what the campaign is": "general", "themes": "general", "cheliax at this table": "general",
-    "the land": "general", "faith": "general", "no good kingdoms": "general",
-    "the nobility": "general", "the wilds": "general", "how the wiki reads": "general",
-    "lines and limits": "general", "rules for the writing": "general",
-    "where the wiki came from": "general", "gm-authored canon": "general",
-    "the lamplighters": "world", "kantaria": "world", "the hellfire crisis": "world",
-    "hellknights": "world", "the jarbati campaign": "world", "warshards": "world",
-    "big secrets": "secret", "noble houses": "secret",
-    "the party": "players",
-    "round ": "decisions", "kantaria rewrite notes": "decisions", "hellknight decisions": "decisions", "path of the hellknight decisions": "decisions",
+    "what the campaign is": "world", "themes": "world", "cheliax at this table": "world",
+    "the land": "world", "faith": "world", "no good kingdoms": "world",
+    "the nobility": "world", "the wilds": "world", "lines and limits": "world",
+    "rules for the writing": "world", "the lamplighters": "world", "kantaria": "world",
+    "the hellfire crisis": "world", "hellknights": "world", "the jarbati campaign": "world",
+    "warshards": "world", "the party": "world",
+    # Build notes and decision logs: their secrets and hooks live in the Prep Book.
+    "how the wiki reads": "skip", "where the wiki came from": "skip", "gm-authored canon": "skip",
+    "big secrets": "skip", "noble houses": "skip", "round ": "skip", "kantaria rewrite notes": "skip",
+    "hellknight decisions": "skip", "path of the hellknight decisions": "skip",
+    "clan ashgrade": "skip", "the scalebearers corps": "skip",
 }
 
 
 def file_section(rel):
-    if rel.startswith(("Misc/GM - Events to Come", "Misc/ARG", "03 World/Rumors/")):
+    if rel.startswith("Misc/GM - Events to Come"):
+        return "events"
+    if rel.startswith(("Misc/ARG", "03 World/Rumors/")):
         return "hooks"
-    if rel.startswith("private/GM - Order of the Yoke"):
+    if rel.startswith("private/"):
         return "secret"
-    if rel.startswith(("Misc/TODO", "Misc/Draft Pages", "private/")):
-        return "work"
     return "drafts"
 
 
@@ -111,7 +129,8 @@ def main():
             continue
         fm, body = split_frontmatter(path.read_text(encoding="utf-8"))
         if rel.startswith("private/") or re.search(r"^draft:\s*true", fm, re.M):
-            docs.append((rel, body))
+            if not rel.startswith(SKIP_FILES):
+                docs.append((rel, body))
         else:
             published.setdefault(path.stem.lower(), slug(rel))
 
@@ -119,25 +138,30 @@ def main():
     entries = []
     for rel, body in docs:
         name = Path(rel).stem
-        if rel == BIBLE:
+        if rel in (BIBLE, PREP):
+            table = BIBLE_SECTIONS if rel == BIBLE else PREP_SECTIONS
             parts = re.split(r"^## (.+)$", body, flags=re.M)
-            intro = re.sub(r"^# .*$", "", parts[0], flags=re.M).strip()
-            if intro:
-                entries.append(("general", "World Bible", "About the bible", "bible-about", intro, rel))
             for i in range(1, len(parts), 2):
                 head, text = parts[i].strip(), parts[i + 1]
-                key = next((BIBLE_SECTIONS[k] for k in sorted(BIBLE_SECTIONS, key=len, reverse=True)
+                key = next((table[k] for k in sorted(table, key=len, reverse=True)
                             if head.lower().startswith(k)), None)
                 if key is None:
-                    print(f"  unfiled bible heading -> General Information: {head}")
-                    key = "general"
-                entries.append((key, "World Bible", head, "bible-" + ident(head), text, rel))
+                    print(f"  unfiled heading in {name} -> World Notes: {head}")
+                    key = "world"
+                if key == "skip":
+                    continue
+                if rel == PREP:
+                    head = re.sub(r"^(Secrets|Hooks): ", "", head)
+                    head = head[0].upper() + head[1:]
+                entries.append((key, "World Bible" if rel == BIBLE else "", head.title() if head.islower() else head,
+                                ("bible-" if rel == BIBLE else "prep-") + ident(head), text, rel))
         else:
             sec = file_section(rel)
             group = rel.split("/")[-2] if sec == "drafts" else ""
             text = re.sub(r"^# .*$", "", body, count=1, flags=re.M)
             entries.append((sec, group, name, "p-" + ident(rel), text, rel))
 
+    entries.sort(key=lambda e: e[5] != PREP)  # Prep Book cards first in each section
     anchors = {}
     for sec, group, title, a, _, rel in entries:
         if rel != BIBLE:
