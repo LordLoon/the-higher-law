@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "https://pathfinderwiki.com/wiki/Shamira"
 first_seen: ""
-image: ""
+image: "assets/paizo/shamira.webp"
 tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A Queen of the Night: a fallen angel of Sarenrae who delights in s
 ---
 
 > [!infobox] Shamira
-> ![[placeholder.svg]]
+> ![[shamira.webp]]
+> <span class="thl-art-credit">Art: © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
