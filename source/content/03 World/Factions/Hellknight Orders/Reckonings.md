@@ -50,4 +50,3 @@ A reckoning is private. The knight takes off their armor and meditates on some p
 | [[Order of the Scourge]] | Lashing oneself with a scourge, a short whip made to cut, while repeating memorized laws. Both halves of the order keep it. |
 | [[Order of the Torrent]] | Nearly drowning, then being revived. |
 | [[Order of the Yoke]] | Dragging a plow in harness, from the order's tenet "plow the field". The fields around [[Citadel Onus]] are always freshly plowed. |
-| Order of the Godclaw (gone) | Lashing the shoulders, back and chest with a five-tailed lash while reciting the Measure and the Chain. |
