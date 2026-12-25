@@ -146,6 +146,9 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
   - End an item with `⚭ Spouse Name` (the name exactly as it shows on the spouse's card) to draw a dotted gold marriage line. Their children, listed under either spouse, sit centred under the couple and drop from the middle of the line.
 - **The Web** (`web.inline.ts`): a graph of every page, with nested folder filters (all open by default), coloured by subfolder by default, with tag chips grouped by prefix.
 
+- **Home page campaign state** (`index.md`): the board's kicker is always "Party Location - Month Year - What Doing", with the location linked. The "Last Session" notice links the newest session page. Update both whenever a session is added.
+- **Atlas war deep link:** `The-Atlas#war-latest` flies to the war row with the latest Date (Golarion month names are parsed). The home war feed links it.
+
 ### Quartz quirks to remember
 
 - Tables are wrapped in `div.table-container`, so use `querySelector("table")`, not a sibling check.
