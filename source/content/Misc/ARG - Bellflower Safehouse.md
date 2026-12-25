@@ -26,9 +26,9 @@ If you are tired, or you are hunted, or you are one of us, then you have found t
 
 **I.** While the others built the world, I built the sky. I keep its distant lamps lit for anyone who walks at night, but by day my lights are hidden. Who am I?
 
-**II.** The crown left this city for another and never came back. It still sits by its bay, as if the crown might return.
+**II.** I wore the crown for centuries. House Thrune took it to Egorian, and left me only the name. Where am I?
 
-**III.** It broke its chain when the devils took the throne, and calls itself the birthplace of freedom. Every road we walk ends there.
+**III.** When House Thrune took the throne, I slipped my chain. Now my eagles hunt tyrants. Every road we walk ends with me. Who am I?
 
 Put the three together, in order, and the door will open.
 
