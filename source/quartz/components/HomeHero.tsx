@@ -26,6 +26,18 @@ const defaultOptions: Options = {
 interface Quote {
   text: string
   cite?: string
+  href?: string
+}
+
+// The last link in a bullet, made relative to the site root (the home page).
+function lastHref(node: Element): string | undefined {
+  let found: string | undefined
+  const walk = (n: Element) => {
+    if (n.tagName === "a" && typeof n.properties?.href === "string") found = n.properties.href
+    for (const c of n.children ?? []) if (c.type === "element") walk(c as Element)
+  }
+  walk(node)
+  return found?.replace(/^(\.\.\/)+/, "./")
 }
 
 // Collect every top-level bullet in the quotes note. "Quote text -- Who said it" splits off a citation.
@@ -39,7 +51,7 @@ function extractQuotes(tree: Root | undefined): Quote[] {
       const raw = toString(li).trim()
       if (!raw) continue
       const [text, cite] = raw.split(/\s+(?:--|—)\s+/, 2)
-      quotes.push({ text: text.replace(/^["“]|["”]$/g, ""), cite })
+      quotes.push({ text: text.replace(/^["“]|["”]$/g, ""), cite, href: cite ? lastHref(li as Element) : undefined })
     }
   }
   return quotes
@@ -71,7 +83,7 @@ export default ((userOpts?: Partial<Options>) => {
             {quotes.map((q, i) => (
               <blockquote class={i === 0 ? "thl-slide active" : "thl-slide"} aria-hidden={i !== 0}>
                 <p>{q.text}</p>
-                {q.cite && <cite>{q.cite}</cite>}
+                {q.cite && <cite>{q.href ? <a href={q.href}>{q.cite}</a> : q.cite}</cite>}
               </blockquote>
             ))}
           </div>

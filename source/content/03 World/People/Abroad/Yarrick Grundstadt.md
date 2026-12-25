@@ -37,6 +37,8 @@ description: "A dead crusader of Drezen, raised by the Whispering Way and reclai
 
 A crusader who died at the founding of Drezen in the [[Worldwound|Worldwound Crisis]]. The Whispering Way raised him into undeath as an insult to [[Torag]], and Torag took him back under his wing. He became one of the [[Halfmortals]] who held [[Jarbati]], and the Father of Creation granted him Kaglemeros, Torag's own hammer. In Dwarven the name means "maker of many weapons." In Yarrick's hand it became a legendary breaker of men.
 
+> *"Simply living his tenets and being of service until the day the sun goes out. I don't yearn for glory."*
+
 The songs remember him as the dead man who fought for the living, a man whose soul burned with such holy fire that it could not stay dead. He gave years of his own unlife to save an Asmodean Hellknight, and memories to learn what the war demanded he know. He always offered his own life before anyone else's. He fought beside [[Kragnak Onyxborn]], [[Magnus Brightburn]] and [[Lystra]] through the siege, and helped Magnus reforge a holy sword.
 
 The dead do not age. What became of him after Jarbati is not known.

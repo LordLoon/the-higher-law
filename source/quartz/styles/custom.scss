@@ -2519,3 +2519,11 @@ body[data-slug$="-Family-Tree"] {
 
 // Whole-word wrapping everywhere: no hyphen breaks (Quartz base sets hyphens: auto).
 *, *::before, *::after { hyphens: manual !important; -webkit-hyphens: manual !important; }
+
+.thl-slides cite a {
+  color: inherit;
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}

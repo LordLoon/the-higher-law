@@ -34,7 +34,9 @@ description: "A strix of Jarbati, one of the Halfmortals, who rang the Bell of M
 > | **Status** | Dead |
 > | **Knowledge** | common |
 
-A strix of [[Jarbati]] and one of the [[Halfmortals]] who held the city through the [[Worldwound|Worldwound Crisis]]. She was exiled from her clan as a young woman, and when her people came to Jarbati as refugees, she took up the crusade for them. She wrestled demons with her bare hands, and the songs say she once dragged a demon lord's general out of the sky.
+A strix of [[Jarbati]] and one of the [[Halfmortals]] who held the city through the [[Halfmortal War]]. She was exiled from her clan as a young woman, and when her people came to Jarbati as refugees, she took up the crusade for them. She wrestled demons with her bare hands, and the songs say she once dragged a demon lord's general out of the sky.
+
+> *"For those who fell early and for those who come after."*
 
 The war took her brother, her wings, and once her life. She was brought back. In the last days of the siege she found the lost Bell of Mercy of her ancestors, repaired it, and rang it for the first time in ages. The strix say it called them home.
 

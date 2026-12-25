@@ -34,7 +34,9 @@ description: "A half-dwarf blessed by Irori, who left her traitorous family's hi
 > | **Status** | Unknown, possibly alive |
 > | **Knowledge** | common |
 
-A half-dwarf, half-human woman and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Worldwound|Worldwound Crisis]]. She was young for a dwarf when she sat on the council. [[Irori]] blessed her for her pursuit of self-perfection, and she was stoic by nature.
+A half-dwarf, half-human woman and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Halfmortal War]]. She was young for a dwarf when she sat on the council. [[Irori]] blessed her for her pursuit of self-perfection, and she was stoic by nature.
+
+> *"When nothing is left but that sole, shining star above, you reach out, you take it in your hands, and you build the world you want."*
 
 Her clan shunned her for her mixed blood. During the siege the Hollowmores, the bloodstone house of the city, were exposed as traitors. She left her family's history behind and made her own. When the [[Sword of Jarbati]] was forged, the bloodstone in its pommel came from her own ring.
 

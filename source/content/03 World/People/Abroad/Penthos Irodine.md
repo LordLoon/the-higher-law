@@ -36,7 +36,9 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 > | **Status** | Dead |
 > | **Knowledge** | common |
 
-A golden kobold of the banking house of Irodine and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Worldwound|Worldwound Crisis]]. He was blessed by [[Cayden Cailean]], and called himself "the Younger" for love of the father he lost in the war.
+A golden kobold of the banking house of Irodine and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Halfmortal War]]. He was blessed by [[Cayden Cailean]], and called himself "the Younger" for love of the father he lost in the war.
+
+> *"While good and evil may be simple, the men who choose them are not."*
 
 For generations a dragon had ruled the Irodines. Penthos killed it and took its sword, and gave his blood the freedom to choose its own path. Jarbati loved him for his quick wit and his jokes, and for a courage nobody expected of a kobold.
 
