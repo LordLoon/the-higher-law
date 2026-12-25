@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Galfrey"
 first_seen: ""
-image: ""
+image: "assets/art/galfrey.webp"
 tags: ["type/person", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,7 +21,7 @@ description: "The crusader queen of Mendev, a paladin of Iomedae well over a cen
 ---
 
 > [!infobox] Galfrey
-> ![[placeholder.svg]]
+> ![[galfrey.webp]]
 >
 > | | |
 > |---|---|
