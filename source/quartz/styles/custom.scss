@@ -2589,7 +2589,8 @@ table.thl-ho.thl-ho-focus {
   table.thl-ho .thl-ho-icon, table.thl-ho .thl-ho-link { display: none !important; }
   table.thl-ho { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
   .table-container:has(> table.thl-ho) { margin-left: 0 !important; margin-right: 0 !important; padding: 0 !important; width: 100%; }
-  table.thl-ho td { overflow-wrap: normal; word-break: normal; }
+  table.thl-ho { padding: 0.4rem !important; }
+  table.thl-ho td, table.thl-ho td a { overflow-wrap: normal !important; word-break: normal !important; }
   body[data-slug="index"] {
     .center > article { padding: 0 1rem; }
     footer { box-sizing: border-box; padding: 0 1rem; }
