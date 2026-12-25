@@ -33,8 +33,8 @@ description: "Mercenaries who called themselves Hellknights during the civil war
 > | **Status** | destroyed |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Leader** | [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]] |
-> | **Seat** | [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] |
+> | **Leader** | [[Order of the Crux#Enwar Shokneir\|Enwar Shokneir]] |
+> | **Seat** | [[Order of the Crux#Citadel Gheisteno\|Citadel Gheisteno]] |
 
 Mercenaries who called themselves Hellknights during the [[Chelaxian Civil War|civil war]] and refused to disband after it. They were branded apostates, and in 4663 AR the [[Order of the Scourge]] burned their [[Order of the Crux#Citadel Gheisteno|Citadel Gheisteno]] and killed them all. During the war they guarded the [[Archduchy of Menador|Menador]] passes into [[Nidal]] and butchered those fleeing. They burned the mining towns of Quarry and Coppertine, and forced captives to build Citadel Gheisteno in Coppertine's ruins. See [[Order of the Crux#Enwar Shokneir|Enwar Shokneir]].
 

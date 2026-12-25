@@ -33,8 +33,8 @@ description: "An isolated island nation in the Steaming Sea, founded by the gold
 > | **Region** | Steaming Sea |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Leader** | [[Hermea#Inizra Arumelo|Inizra Arumelo]] (interim) |
-> | **Seat** | [[Hermea#Promise|Promise]] |
+> | **Leader** | [[Hermea#Inizra Arumelo\|Inizra Arumelo]] (interim) |
+> | **Seat** | [[Hermea#Promise\|Promise]] |
 > | **Goals** | The Glorious Endeavor |
 > | **Atlas** | [[The Atlas#at-hermea\|Show on the Atlas]] |
 

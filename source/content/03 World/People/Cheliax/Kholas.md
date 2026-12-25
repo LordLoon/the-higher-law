@@ -30,7 +30,7 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 > | **Type** | person |
 > | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
-> | **Factions** | [[Nidal#Black Triune|Black Triune]] |
+> | **Factions** | [[Nidal#Black Triune\|Black Triune]] |
 > | **Status** | alive |
 > | **Knowledge** | common |
 > | **Faith** | [[Zon-Kuthon]] |

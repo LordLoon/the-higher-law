@@ -32,7 +32,7 @@ description: "A Chelish house with a strong presence in Absalom, where it keeps 
 > | **Type** | faction |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Leader** | [[House Caperina#Annalia Caperina|Annalia Caperina]] |
+> | **Leader** | [[House Caperina#Annalia Caperina\|Annalia Caperina]] |
 > | **Seat** | Absalom |
 > | **Known for** | Narrow eyes, high cheekbones |
 

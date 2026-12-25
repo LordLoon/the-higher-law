@@ -34,8 +34,8 @@ description: "A military nation on the southern shore of Lake Encarthan, ruled f
 > | **Region** | Avistan |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
-> | **Leader** | [[Molthune#Markwin Teldas|Markwin Teldas]] |
-> | **Seat** | [[Molthune#Canorate|Canorate]] |
+> | **Leader** | [[Molthune#Markwin Teldas\|Markwin Teldas]] |
+> | **Seat** | [[Molthune#Canorate\|Canorate]] |
 > | **Goals** | Reconquer Nirmathas |
 > | **Atlas** | [[The Atlas#at-molthune\|Show on the Atlas]] |
 

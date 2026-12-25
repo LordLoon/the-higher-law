@@ -33,7 +33,7 @@ description: "Count Varian Jeggare is a Chelish noble of House Jeggare and a ven
 > | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Jeggare]], [[Pathfinder Society]] |
-> | **Connections** | [[House Jeggare#Pontia Jeggare|Pontia Jeggare]] |
+> | **Connections** | [[House Jeggare#Pontia Jeggare\|Pontia Jeggare]] |
 > | **Status** | alive |
 > | **Knowledge** | common |
 > | **Ancestry** | Aiuvarin |

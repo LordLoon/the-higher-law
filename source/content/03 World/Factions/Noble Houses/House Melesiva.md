@@ -31,7 +31,7 @@ description: "A house that fell hard when its patriarch was executed for opening
 > | **Type** | faction |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |
-> | **Leader** | [[House Melesiva#Raaven Melesiva|Raaven Melesiva]] |
+> | **Leader** | [[House Melesiva#Raaven Melesiva\|Raaven Melesiva]] |
 > | **Known for** | A patriarch executed for overstepping |
 
 A house that fell hard when its patriarch was executed for opening diplomatic relations with the Umbral Court of [[Nidal]] without telling [[House Thrune]] first. Its members have wanted revenge for years.

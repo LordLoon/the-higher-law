@@ -34,8 +34,8 @@ description: "A small, enormously rich merchant nation north of Isger, ruled fro
 > | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
-> | **Leader** | [[Druma#Kelldor|Kelldor]] |
-> | **Seat** | [[Druma#Kerse|Kerse]] |
+> | **Leader** | [[Druma#Kelldor\|Kelldor]] |
+> | **Seat** | [[Druma#Kerse\|Kerse]] |
 > | **Goals** | Profit |
 > | **Atlas** | [[The Atlas#at-druma\|Show on the Atlas]] |
 

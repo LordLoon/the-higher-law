@@ -42,7 +42,7 @@ Hellknights do not worship devils. No one wears Hellknight armor until they have
 
 ## Origins
 
-In 4575 a demon cult killed the family of [[Daidian Ruel]] in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, [[Merciless|*Merciless*]], and ordered him to found a knightly order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult, but the knights made it a badge of pride.
+In 4575 a demon cult killed the family of [[Daidian Ruel]] in Westcrown, and the city's corrupt elite denied him justice, so he took it himself. King Gaspodar pardoned him after his speech on law and order, *[[Merciless]]*, and ordered him to found a knightly order. *Merciless* is still the Hellknights' founding text. Ruel turned from [[Aroden]] and adopted a law of no tolerance. "Hellknights" began as an insult, but the knights made it a badge of pride.
 
 Every order follows the [[The Measure and the Chain|Measure]], a shared code of law drawn from Taldan, Chelish and older laws, and the [[The Measure and the Chain|Chain]], the three virtues of order, discipline and mercilessness.
 
@@ -84,7 +84,7 @@ The lictors meet in a bare domed hall at [[Citadel Demain]], above the Vault of 
 <tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Manacle">Order of the Manacle</a></td><td>—</td><td>Hunts Andoren soldiers for the crown</td></tr>
 </tbody><tbody>
 <tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Gate">Order of the Gate</a></td><td><a href="./03-World/Places/Menador/Citadel-Enferac">Citadel Enferac</a>, near <a href="./03-World/Places/Cheliax/Pezzack">Pezzack</a></td><td>Magic and fiend summoning</td></tr>
-<tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Yoke">Order of the Yoke</a></td><td><a href="./03-World/Places/Menador/Citadel-Onus">Citadel Onus</a>, [[Archduchy of Menador|Menador]]</td><td>Religious zeal and lawful crusade</td></tr>
+<tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Yoke">Order of the Yoke</a></td><td><a href="./03-World/Places/Menador/Citadel-Onus">Citadel Onus</a>, <a href="./03-World/Places/Menador/Archduchy-of-Menador">Menador</a></td><td>Religious zeal and lawful crusade</td></tr>
 <tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Pyre">Order of the Pyre</a></td><td><a href="./03-World/Places/Cheliax/Citadel-Krane">Citadel Krane</a>, near <a href="./03-World/Places/Cheliax/Ostenso">Ostenso</a></td><td>Hunts cultists and witches</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Scourge schism">
 <tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Scourge-(Crown)">Order of the Scourge (Crown)</a></td><td><a href="./03-World/Places/Heartlands/Citadel-Demain">Citadel Demain</a>, near <a href="./03-World/Places/Heartlands/Egorian">Egorian</a></td><td>Hunts corruption and theft, now for the crown</td></tr>

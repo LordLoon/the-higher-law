@@ -41,7 +41,7 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 > | **Rank** | Archducal house |
 > | **Archduchy** | [[Archduchy of Longmarch]] |
 > | **Known for** | Superhuman insight, bought from Hell |
-> | **Notable members** | [[House Charthagnion#Isair Charthagnion|Isair Charthagnion]] |
+> | **Notable members** | [[House Charthagnion#Isair Charthagnion\|Isair Charthagnion]] |
 > | **Diabolic patron** | An infernal pact, its terms unknown |
 
 One of three ruling families from before the [[Thrune Ascendancy]] that still hold an archduchy. House Charthagnion rules the [[Archduchy of Longmarch]] from [[Corentyn]]. The name is also spelled Carthagnian.

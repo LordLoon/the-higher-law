@@ -34,7 +34,7 @@ description: "The oldest continuous civilization in Avistan."
 > | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
-> | **Leader** | [[Nidal#Black Triune|Black Triune]] |
+> | **Leader** | [[Nidal#Black Triune\|Black Triune]] |
 > | **Seat** | Pangolais |
 > | **Goals** | Crush the horselord rebellion |
 > | **Atlas** | [[The Atlas#at-nidal\|Show on the Atlas]] |

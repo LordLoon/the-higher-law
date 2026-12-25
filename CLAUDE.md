@@ -127,7 +127,7 @@ templates/      Obsidian templates, with tag lines filled in
   - plain topic tags (stub, family-tree, warshards, in-character)
 - Wikilinks resolve by shortest path (`markdownLinkResolution: "shortest"`). If two files share a name, such as an image in both `assets/art/` and `assets/portraits/`, embed the full path (`![[assets/art/x.webp]]`).
 - In raw HTML in a page, write links from the vault root (`./03-World/...`, `../assets/...`); Quartz rewrites them.
-- Inside a table, escape the pipe in a wikilink: `[[Page\|text]]`.
+- Inside a table, escape the pipe in a wikilink: `[[Page\|text]]`. Quartz escapes it for you in plain tables, but not in callout tables (`> |`), so always escape there. Wikilinks inside raw HTML and markdown inside an alias (`[[X|*X*]]`) are not parsed: use `<a href>` and `*[[X]]*`. Run a link crawl after big edits; it also flags literal `[[` left on pages.
 - The writing is plain and direct: no em-dashes, no filler. Canon facts come from PathfinderWiki, and invented facts are allowed for the table, but say which is which in commits and when reporting to the GM.
 - PathfinderWiki lookups: `https://pathfinderwiki.com/w/api.php?action=parse&page=X&prop=wikitext&format=json&formatversion=2&redirects=1`
 
