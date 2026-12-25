@@ -2531,15 +2531,15 @@ body[data-slug$="-Family-Tree"] {
 // Home page audit (Dec 2026)
 .thl-quest-kicker a { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
 .thl-war-more { text-align: center; margin: 0.8rem 0 0; font-family: var(--headerFont); letter-spacing: 0.12em; a { color: #f3d9a8; } }
-.thl-ho-icon.photo { object-fit: cover; object-position: top; border-radius: 50%; }
+img.thl-ho-icon.photo { object-fit: cover !important; object-position: top; border-radius: 50%; }
 .thl-heraldry.thl-strip {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem 0.7rem;
-  a.thl-banner-flag { width: 84px; }
+  a.thl-banner-flag { width: 96px; }
   .thl-flag-frame { padding: 0.45rem 0.4rem 1rem; }
-  .thl-flag-name { font-size: 0.74rem; margin-top: 0.3rem; }
+  .thl-flag-name { font-size: 0.7rem; letter-spacing: 0.03em; margin-top: 0.3rem; }
   .thl-flag-sub { font-size: 0.68rem; line-height: 1.25; }
   .thl-strip-gap { flex-basis: 100%; height: 0; }
 }
