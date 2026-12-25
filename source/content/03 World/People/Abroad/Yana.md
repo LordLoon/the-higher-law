@@ -2,7 +2,7 @@
 title: "Yana"
 aliases: []
 type: "person"
-titles: []
+titles: ["Knight Commander"]
 region: ""
 location: ""
 factions: []
@@ -17,7 +17,7 @@ tags: ["type/person", "canon/campaign", "stub"]
 hidden: false
 publish: true
 draft: false
-description: "A figure of the Halfmortal War."
+description: "A squire of Jarbati who rose to knight commander in the Halfmortal War, bore Serithtial and led the Mazebreakers into the Abyss."
 ---
 
 > [!infobox] Yana
@@ -26,9 +26,15 @@ description: "A figure of the Halfmortal War."
 > | | |
 > |---|---|
 > | **Type** | person |
+> | **Titles** | Knight Commander |
+> | **Faith** | [[Iomedae]] |
+> | **Weapon** | Serithtial |
+> | **Led** | The Mazebreakers |
 > | **Knowledge** | common |
 
-A figure of the [[Halfmortal War]] at [[Jarbati]].
+A crusader of [[Iomedae]] in the [[Halfmortal War]]. She began as a squire at [[Jarbati]] and rose to knight commander. She fought in every battle for the city and was there when the [[Worldwound]] closed.
+
+She followed the [[Halfmortals]]' guidance but refused their orders when she thought another path more noble. When the council invaded the Abyss she led the crusaders who went with them, and after Mazrathul fell [[Magnus Brightburn]] gave her Serithtial, Iomedae's sword, for her bravery. When the council meant to enter Baphomet's Ivory Labyrinth alone, she stood against them and demanded that she and the crusaders face it too. The council named them the Mazebreakers, and they came out with the Hand of the Inheritor freed.
 
 > [!stub] Stub
-> More to come.
+> Her life in the 88 years since the war is still to be written.
