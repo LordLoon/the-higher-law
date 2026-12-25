@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Glyph"
 first_seen: ""
-image: ""
+image: "assets/paizo/hellknight-of-the-glyph.webp"
 tags: ["type/faction", "faction/hellknights", "canon/mixed"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "A small, secretive lesser order founded by House Thrune to guard t
 ---
 
 > [!infobox] Order of the Glyph
-> ![[placeholder.svg]]
+> ![[hellknight-of-the-glyph.webp]]
+> <span class="thl-art-credit">Art: © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
