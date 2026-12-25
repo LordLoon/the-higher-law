@@ -2580,3 +2580,18 @@ table.thl-ho.thl-ho-focus {
   th:nth-child(3), td:nth-child(3) { width: 48%; }
   th, td { white-space: normal; }
 }
+
+/* Phones: nothing on the home page may be wider than the screen */
+.thl-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media #{$mobile} {
+  .thl-columns { grid-template-columns: minmax(0, 1fr); }
+  table.thl-ho th, table.thl-ho td { white-space: normal; }
+  body[data-slug="index"] {
+    .center > article { padding: 0 1rem; }
+    footer { box-sizing: border-box; padding: 0 1rem; }
+  }
+  .thl-search-slot .search > .search-button { padding: 0 1rem;
+    p { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    p::after { content: " people, places…"; }
+  }
+}
