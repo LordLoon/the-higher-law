@@ -103,4 +103,4 @@ One row per front, battle or blockade. *Points* are `x,y` pairs separated by spa
 | Breachill | battle | 4800,1450 | 4725 AR | yes | [[Hellfire Crisis]] | Where the war began. |
 | Augustana | siege | 4800,2830 | Lamashan 4725 AR | yes | [[Hellfire Crisis]] | Shelled by Chelish navy shortly after Breachill |
 | Blockade of the Arch | blockade | 1180,3595 1215,3660 1255,3735 | Since Kuthona 4725 AR | yes | [[Arch of Aroden]] | The Chelish navy holds the strait under its flagship, the *Impervious*. Nothing passes without the crown's leave. |
-| Free Isger | freed | 4480,1700 | 4726 AR | yes | [[Isger]] | Isger declares its independence after Hedvend VI is assassinated. |
+| Free Isger | freed | 4480,1700 | Lamashan 4726 AR | yes | [[Isger]] | Isger declares its independence after Hedvend VI is assassinated. |

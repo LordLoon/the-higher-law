@@ -992,6 +992,18 @@ document.addEventListener("nav", async () => {
       const t = window.setTimeout(() => (measure(), select(hit.key, true)), 350)
       cleanups.push(() => clearTimeout(t))
     }
+    // The-Atlas#war-latest flies to the most recent war row (by its Date column).
+    if (location.hash === "#war-latest" && wars.length) {
+      const months = ["abadius", "calistril", "pharast", "gozran", "desnus", "sarenith", "erastus", "arodus", "rova", "lamashan", "neth", "kuthona"]
+      const when = (d: string) => {
+        const y = Number(d.match(/\d{4}/)?.[0] ?? 0)
+        return y * 13 + months.findIndex((m) => d.toLowerCase().includes(m)) + 1
+      }
+      let best = 0
+      wars.forEach((w, i) => { if (when(w.date) >= when(wars[best].date)) best = i })
+      const t = window.setTimeout(() => (measure(), selectWar(best)), 350)
+      cleanups.push(() => clearTimeout(t))
+    }
   }
 })
 
