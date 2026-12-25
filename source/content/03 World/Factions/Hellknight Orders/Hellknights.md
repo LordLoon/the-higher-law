@@ -34,7 +34,7 @@ description: "Hellknights are not paladins."
 
 Hellknights are not paladins. They do not care about good or evil, only law. If people will not obey out of decency, they will obey out of fear. They study the armies of Hell and emulate them, most hellknights would say they are a greater force of true Law than even Hell. They judge by results, not methods.
 
-Most Hellknights are neither good nor evil. The evil ones are the best known.
+Most Hellknights are neither good nor evil.
 
 Every order takes one philosophy of lawfullness and follows it to its furthest point. The [[Order of the Chain|Chain]] believes everyone has a predefined place. The [[Order of the Rack|Rack]] believes nothing should change. The [[Order of the Scourge|Scourge]] believes no one is above punishment. Some of those ideas do real good, but these ideas are followed to their furthest extinct. For example, the Chain's belief of place is not one where everyone belongs, but rather a world where you are born either slave or master. 
 
