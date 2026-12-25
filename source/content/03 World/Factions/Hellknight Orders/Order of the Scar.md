@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Scar"
 first_seen: ""
-image: ""
+image: "assets/art/hellknight-of-the-scar.webp"
 tags: ["type/faction", "faction/hellknights", "canon/mixed"]
 hidden: false
 publish: true
@@ -24,7 +24,7 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 ---
 
 > [!infobox] Order of the Scar
-> ![[placeholder.svg]]
+> ![[hellknight-of-the-scar.webp]]
 >
 > | | |
 > |---|---|
