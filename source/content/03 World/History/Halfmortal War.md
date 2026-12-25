@@ -39,9 +39,9 @@ The war fought around [[Jarbati]] in the last years of the [[Worldwound|Worldwou
 
 ## The war
 
-- **The cults.** Demon cults of Kabriri, Baphomet and Deskari worked inside Jarbati, tied to the demon legions marching on it. The council rooted them out one by one.
-- **The Sunfall Crisis.** A ritual of Baphomet's cult turned the city into a labyrinth and filled it with demons. The sun seemed to drip from the sky and turned black. It was the worst death toll in the city's history. The council raised the [[Sword of Valor]] over the city and broke the cult's magic. An angel of [[Iomedae]] knighted all seven, and the crusade named them the Halfmortals.
-- **The siege.** After reinforcements came from Brevoy, the Undying, a balor, laid siege to Jarbati with his legions. Fire giants from the Plane of Fire and earth elementals from the Plane of Earth came to the city's aid. The Astral Tree grew over the oasis around the Sword of Valor, and the city held.
+- **The cults.** Demon cults of Kabriri, [[Baphomet]] and Deskari worked inside Jarbati, tied to the demon legions marching on it. The council rooted them out one by one.
+- **The [[Sunfall Crisis]].** A ritual of Baphomet's cult turned the city into a labyrinth and filled it with demons. The sun seemed to drip from the sky and turned black. It was the worst death toll in the city's history. The council raised the [[Sword of Valor]] over the city and broke the cult's magic. An angel of [[Iomedae]] knighted all seven, and the crusade named them the Halfmortals.
+- **The siege.** After reinforcements came from Brevoy, [[The Undying|the Undying]], a balor, laid siege to Jarbati with his legions. Fire giants from the Plane of Fire and earth elementals from the Plane of Earth came to the city's aid. The Astral Tree grew over the oasis around the Sword of Valor, and the city held.
 - **The closing.** The Undying was destroyed. A last crusade marched from Jarbati into the Worldwound and closed it, and Jarbati became a holy land in its place.
 
 ## Who fought
@@ -49,8 +49,8 @@ The war fought around [[Jarbati]] in the last years of the [[Worldwound|Worldwou
 - The [[Halfmortals]]: [[Kragnak Onyxborn]], [[Magnus Brightburn]], [[Yarrick Grundstadt]], [[Lystra]], [[Penthos Irodine]], [[Sairah Dosseri]] and [[Zemila Hollowmore]].
 - [[Promise of the Unyielding]], then the Hand of the Inheritor, herald of [[Iomedae]]. Changed by his time in the Abyss, he gave up his heraldship of his own will at Jarbati. Iomedae chose Kragnak as her herald on the last night of the siege.
 - The Order of the Godclaw. Its founder, Seldinin Choaz, died in the Worldwound, and Baphomet took [[Decimus Brightburn]] at Jarbati. [[Tetvalus]] was crippled there. Tetvalus, [[Miron Vagaul]] and [[Renrallie Dinyar]] survived.
-- The Mazebreakers, elite crusaders of Jarbati.
-- [[Yana]], a squire who rose to knight commander, bore Serithtial and led the Mazebreakers into Baphomet's Labyrinth. She is now Queen [[Galfrey]]'s bodyguard.
+- The [[Mazebreakers]], elite crusaders of Jarbati.
+- [[Yana]], a squire who rose to knight commander, bore [[Serithtial]] and led the Mazebreakers into Baphomet's Labyrinth. She is now Queen [[Galfrey]]'s bodyguard.
 - The crusader [[Matej Bednar]], who later painted the war from memory.
 
 ## After

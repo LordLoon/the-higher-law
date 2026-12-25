@@ -27,25 +27,25 @@ description: "Queen Galfrey's bodyguard and closest friend; a squire of Jarbati 
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Knight Commander; bodyguard to Queen [[Galfrey]] |
-> | **Location** | Nerosyan, Mendev |
+> | **Location** | Nerosyan, [[Mendev]] |
 > | **Faith** | [[Iomedae]] |
-> | **Weapon** | Serithtial |
-> | **Formerly** | Leader of the Mazebreakers |
+> | **Weapon** | [[Serithtial]] |
+> | **Formerly** | Leader of the [[Mazebreakers]] |
 > | **Status** | alive |
 > | **Knowledge** | common |
 
-Queen [[Galfrey]]'s bodyguard, closest friend and advisor, and a knight commander of the [[Halfmortal War]]. She rose from the ranks further than anyone else in that war.
+Queen [[Galfrey]]'s bodyguard, closest friend and advisor, and a knight commander of the [[Halfmortal War]]. She rose from an orphan of [[Sarkoris]], fleeing the destruction of the [[Worldwound]], to a hero of the war and a figure of faith and knightly virtue, known for her bravery, nobility and honor.
 
 ## In the war
 
-Yana began as a squire at [[Jarbati]], fighting the undead on Soot Street beside the [[Halfmortals]] before they held the council. After the Dawnshield Ward was retaken she asked the council if they were the seven chosen. [[Magnus Brightburn]] answered, "We are what the times called for." She was knighted later in the war.
+Yana began as a squire at [[Jarbati]], where she joined the crusade's fight against the undead on Soot Street beside the [[Halfmortals]]. She survived the [[Sunfall Crisis]] and distinguished herself in the fighting. She was knighted by [[Kragnak Onyxborn|Kragnak]] after the city was retaken.
 
-When the council went into the Abyss, three hundred crusaders volunteered to follow, knowing it was the deadliest thing the crusade had tried. Yana led them. One of their four companies was destroyed on the way, and the 225 who reached [[Torag]]'s sanctuary received his blessing, the Wrath of Many Faiths. After Mazrathul fell, Magnus gave her Serithtial, Iomedae's sword, for her bravery. It was consecrated again and woke with an angel's mind inside, and the council used it to bring [[Lystra]] back from death.
+When the council invaded the Abyss, three hundred crusaders volunteered to follow, knowing it was the deadliest thing the crusade had tried. Yana led them through the Abyss, where they were blessed by [[Torag]] and faced a general of [[The Undying]]'s legions: [[Mazrathul]], a nalfeshnee with ivory skin. [[Magnus Brightburn|Magnus]] gave her [[Serithtial]], Iomedae's sword, for her bravery. It was consecrated again and woke with an angel's soul within, and in Yana's hand it was used to revive [[Lystra]].
 
-She followed the council's guidance, but refused their orders when she thought another path more noble. When the council meant to enter Baphomet's Ivory Labyrinth alone and send the crusaders back with Lystra, the crusaders refused, and Yana spoke for them: if saving the Hand of the Inheritor was the council's religious duty, it was hers too, and Serithtial, the Hand's own sword, might help. The council named them the Mazebreakers. She led them through the Labyrinth, and they marched out behind the freed Hand.
+She followed the council's guidance, but refused their orders when she thought another path more noble. When the council meant to enter [[Baphomet]]'s Ivory Labyrinth alone and send the crusaders back with Lystra, the crusaders refused, and Yana spoke for them. The Halfmortals named them the [[Mazebreakers]] for this bravery. She led them through the Labyrinth, and they marched out behind the freed Hand of the Inheritor, now [[Promise of the Unyielding]].
 
-On the last night of the siege she marched with the main crusade. Serithtial was one of the three swords of the prophecy, carried by three worthy hands: Yana's, the Brevoyan knight Orvolosky's with Radiance, and Magnus's with [[Heart's Edge]]. She was there when the [[Worldwound]] closed.
+On the last night of the siege she marched with the main crusade. She was there when the [[Worldwound]] closed.
 
 ## Since the war
 
-Yana did not go south with Magnus. She stayed in Mendev and became the personal bodyguard of Queen Galfrey, and in time her closest friend and advisor. Like the queen, she is kept alive and young by sun orchid elixir. She still carries Serithtial at Galfrey's side in Nerosyan.
+Yana did not go south with Magnus and most of the Mazebreakers to form the [[Order of the Yoke]]. She stayed in Mendev and became the personal bodyguard of Queen Galfrey, and in time her closest friend and advisor. Like the queen, she is kept alive and young by sun orchid elixir. She still carries Serithtial at Galfrey's side in Nerosyan.

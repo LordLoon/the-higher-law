@@ -30,13 +30,13 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 > | **Place type** | Holy city |
 > | **Knowledge** | common |
 
-The holy city the [[Halfmortal War]] made famous. It began as a small trade city in the desert outside Sarkoris, a territory of Mendev, built around a horseshoe-shaped oasis. When the [[Worldwound]] opened, Jarbati sat near its border and became the crusaders' last stop before it. The crusade made it large.
+The holy city the [[Halfmortal War]] made famous. It began as a small trade city in the desert outside [[Sarkoris]], a territory of [[Mendev]], built around a horseshoe-shaped oasis. When the [[Worldwound]] opened, Jarbati sat near its border and became the crusaders' last stop before it. The crusade made it large.
 
 The city's poorest quarter is Pauper's Burrow. [[Sairah Dosseri]] spoke for it on the council. In her youth she led its people against the West End merchants who hoarded water, on the Night of Broken Casks.
 
 ## The war
 
-In the last years of the Worldwound Crisis the city elected a council to run it, later called the [[Halfmortals]]. They held Jarbati through the [[Halfmortal War]]: the demon cults inside the city, the Sunfall Crisis, the siege by the balor called the Undying, and the last crusade that closed the Worldwound about 4638 AR, 88 years before the campaign.
+In the last years of the Worldwound Crisis the city elected a council to run it, later called the [[Halfmortals]]. They held Jarbati through the [[Halfmortal War]]: the demon cults inside the city, the [[Sunfall Crisis]], the siege by the balor called [[The Undying|the Undying]], and the last crusade that closed the Worldwound about 4638 AR, 88 years before the campaign.
 
 ## The Bednar paintings
 

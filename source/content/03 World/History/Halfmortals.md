@@ -32,7 +32,7 @@ description: "The councilors who held Jarbati through the last years of the Worl
 > | **Status** | Long disbanded |
 > | **Knowledge** | common |
 
-The councilors who held [[Jarbati]] through the [[Halfmortal War]], in the last years of the [[Worldwound|Worldwound Crisis]]. There were seven of them. The name comes from the Sunfall Crisis: when the council raised the [[Sword of Valor]] over Jarbati, broke the cult's magic and was knighted by an angel of [[Iomedae]], the crusade chanted "Halfmortals".
+The councilors who held [[Jarbati]] through the [[Halfmortal War]], in the last years of the [[Worldwound|Worldwound Crisis]]. There were seven of them. The name comes from the [[Sunfall Crisis]]: when the council raised the [[Sword of Valor]] over Jarbati, broke the cult's magic and was knighted by an angel of [[Iomedae]], the crusade chanted "Halfmortals".
 
 ## The council
 

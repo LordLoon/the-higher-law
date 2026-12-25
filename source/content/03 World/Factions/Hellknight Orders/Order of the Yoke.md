@@ -45,7 +45,7 @@ description: "The Order of the Yoke operates from Citadel Onus in Menador, a day
 
 The Order of the Yoke operates from [[Citadel Onus]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
 
-[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the Order of the Godclaw, most of whom never came back from the Worldwound, and a band of elite, loyal crusaders of Jarbati known as the Mazebreakers. He founded it to settle a grudge against the demon lord Baphomet, who had taken his brother [[Decimus Brightburn]], and whose cult nearly destroyed Jarbati in the Sunfall Crisis. Since about 4723 it has been led by Lictor [[Severin Narikopolus]].
+[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the Order of the Godclaw, most of whom never came back from the Worldwound, and a band of elite, loyal crusaders of Jarbati known as the [[Mazebreakers]]. He founded it to settle a grudge against the demon lord [[Baphomet]], who had taken his brother [[Decimus Brightburn]], and whose cult nearly destroyed Jarbati in the [[Sunfall Crisis]]. Since about 4723 it has been led by Lictor [[Severin Narikopolus]].
 
 > *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*
 
