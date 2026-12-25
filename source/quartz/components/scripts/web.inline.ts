@@ -141,12 +141,12 @@ document.addEventListener("nav", async () => {
         <div class="thl-web-seg" data-k="colorBy">
           <button data-v="folder">Folder</button><button data-v="sub">Subfolder</button><button data-v="tag">Kind</button><button data-v="origin">Origin</button>
         </div></details>
-      <details open><summary>Folders</summary>
-        <div class="thl-web-row"><button class="thl-web-mini" data-all="folders">All</button><button class="thl-web-mini" data-none="folders">None</button></div>
-        <div class="thl-web-list" data-list="folders"></div></details>
       <details open><summary>Origin</summary>
         <p class="thl-web-hint">Pathfinder: Paizo canon. Mixed: canon with campaign changes. Campaign: made for this table.</p>
         <div class="thl-web-list" data-list="origins"></div></details>
+      <details open><summary>Folders</summary>
+        <div class="thl-web-row"><button class="thl-web-mini" data-all="folders">All</button><button class="thl-web-mini" data-none="folders">None</button></div>
+        <div class="thl-web-list" data-list="folders"></div></details>
       <details><summary>Tags</summary>
         <p class="thl-web-hint">Pick tags to show only pages with any of them.</p>
         <div class="thl-web-chips" data-list="tags"></div></details>
