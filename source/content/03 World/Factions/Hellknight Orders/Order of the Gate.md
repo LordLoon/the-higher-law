@@ -38,6 +38,7 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 > | **Citadel** | [[Citadel Enferac]] |
 > | **Lictor** | Vicarius [[Giordano Torchia]] |
 > | **Focus** | Magic and fiend summoning |
+> | **Reckoning** | Cutting symbols of penitence into the skin with a dagger |
 > | **Stance** | Accepted |
 
 > *"No one unwatched. No crime unknown. Not even before it is thought."*

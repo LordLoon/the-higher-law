@@ -38,6 +38,7 @@ description: "The Order of the Scourge fights the lawlessness in mortal hearts w
 > | **Citadel** | [[Citadel Demain]] |
 > | **Lictor** | [[Toulon Vidoc]] (contested) |
 > | **Focus** | Hunting corruption and theft |
+> | **Reckoning** | Lashing with a whip or scourge |
 > | **Stance** | Schism |
 
 > *"With anonymity and no consequences, every man becomes a criminal."*

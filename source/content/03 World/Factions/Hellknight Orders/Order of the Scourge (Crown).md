@@ -38,6 +38,7 @@ description: "The half of the Order of the Scourge that follows Paralictor Ivo E
 > | **Citadel** | [[Citadel Demain]] |
 > | **Lictor** | [[Ivo Elliendo]] (by royal appointment) |
 > | **Focus** | Hunting corruption and theft |
+> | **Reckoning** | Lashing with a whip or scourge |
 > | **Stance** | Accepted |
 
 > *"With anonymity and no consequences, every man becomes a criminal."*

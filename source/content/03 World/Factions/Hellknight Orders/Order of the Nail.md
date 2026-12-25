@@ -36,6 +36,7 @@ description: "One of the original Hellknight orders, now based at Citadel Vraid 
 > | **Citadel** | [[Citadel Vraid]] |
 > | **Lictor** | [[Severs DiViri]] |
 > | **Focus** | Quelling savagery, bringing civilization |
+> | **Reckoning** | Piercing the flesh with sharp metal |
 > | **Stance** | Refused |
 
 > *"The frontier must not exist."*

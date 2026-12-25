@@ -36,6 +36,7 @@ description: "The half of the Order of the Scourge that stayed loyal to Lictor T
 > | **Faction tier** | minor |
 > | **Lictor** | [[Toulon Vidoc]] |
 > | **Focus** | Hunting corruption and theft |
+> | **Reckoning** | Lashing with a whip or scourge |
 > | **Stance** | Refused |
 
 > *"With anonymity and no consequences, every man becomes a criminal."*

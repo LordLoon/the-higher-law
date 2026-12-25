@@ -38,6 +38,7 @@ description: "Cheliax's premier manhunters."
 > | **Citadel** | [[Citadel Gheradesca]] |
 > | **Lictor** | [[Uro Adom]] |
 > | **Focus** | Bounty hunting and prisons |
+> | **Reckoning** | Crushing the limbs with tightened chains |
 > | **Stance** | Schism |
 
 > *"Some men are born slaves. Some men are born masters. Some men are born Hellknights."*
