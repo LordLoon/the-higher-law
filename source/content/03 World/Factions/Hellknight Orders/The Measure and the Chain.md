@@ -32,7 +32,7 @@ description: "The shared law and philosophy every Hellknight order follows."
 
 Every Hellknight order follows the same two things, whatever else it believes.
 
-**The Measure** is the law: a code drawn from Taldan, Chelish and older laws. Every order is bound by it, and every order reads it its own way.
+**The Measure** is the law: a code drawn from Taldan, Chelish and older laws. Every order is bound by it.
 
 **The Chain** is the philosophy: the three virtues of order, discipline and mercilessness. A knight who keeps the Chain obeys, controls themselves, and does not flinch from what the law demands.
 

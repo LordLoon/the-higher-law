@@ -36,7 +36,6 @@ description: "The half of the Order of the Chain that answered Queen Abrogail II
 > | **Faction tier** | minor |
 > | **Lictor** | [[Ilaria Thrune]] |
 > | **Focus** | Hunting Andoren soldiers |
-> | **Reckoning** | Crushing the limbs with tightened chains, as in the [[Order of the Chain]] |
 > | **Stance** | Accepted |
 
 > *"The crown holds the chain."*
