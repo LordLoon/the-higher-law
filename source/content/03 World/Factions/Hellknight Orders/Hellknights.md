@@ -64,7 +64,7 @@ Three orders are gone: the Thorn, destroyed in the civil war; the Vise, wiped ou
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-test.webp" alt="An armiger fights a devil." loading="lazy"/><figcaption>An armiger fights a devil.</figcaption></figure>
 
-An armiger trains for about three years, at a citadel or under one knight in the field, then asks for the test. It is held at dawn, twice a year. The lictor oversees it, a signifer summons a devil, and the whole order watches. The armiger and the devil fight to the death. Those who win swear to uphold the Measure and live by the Chain, and take the armor. Those who lose are not mourned. Anyone who helps from outside the ring is executed with the armiger.
+An armiger trains for about three years, at a citadel or under one knight in the field, then asks for the test. It is held at dawn, twice a year. The lictor oversees it, a signifer summons a devil, and the whole order watches. The armiger and the devil fight to the death. Those who win swear to uphold the Measure and live by the Chain, and take the armor. Anyone who helps from outside the ring is executed with the armiger.
 
 A test can also happen in the field: any Hellknight can vouch for a soldier who kills a stronger devil in single combat.
 
