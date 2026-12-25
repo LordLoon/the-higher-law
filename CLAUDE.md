@@ -105,7 +105,7 @@ Write the way the GM writes: plain sentences that state a fact and stop.
 02 Lamplighters The guild (the party's employer): Code, Chapters, Founders, Kantaria Outpost
 03 World        People/ Places/ Factions/ Religion/ History/ Rumors/
 04 Lore         Artifacts/ Bestiary/ Quotes/ "Letters and Missives"/ (shown as "Letters & Missives")
-Misc            GM-only drafts, plus Home Designs and Homepage Quotes
+Misc            GM-only drafts, plus Homepage Quotes
 assets/         art/ maps/ paizo/ portraits/ (256px head crops for family trees)
 templates/      Obsidian templates, with tag lines filled in
 ```
