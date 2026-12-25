@@ -28,7 +28,7 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Nidal#Black Triune|Black Triune]] |
 > | **Status** | alive |

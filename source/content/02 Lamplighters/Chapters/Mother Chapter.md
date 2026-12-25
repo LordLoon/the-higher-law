@@ -28,7 +28,7 @@ description: "The largest chapter of The Lamplighters, in Egorian, the capital o
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[The Lamplighters]] |
 > | **Knowledge** | common |

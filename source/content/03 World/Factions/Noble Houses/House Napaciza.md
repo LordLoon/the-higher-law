@@ -28,7 +28,7 @@ description: "A Chelish noble house known for its bowmen, nicknamed \"the archer
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Known for** | Archers, trackers and huntsmen |

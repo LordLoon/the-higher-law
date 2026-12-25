@@ -28,7 +28,7 @@ description: "A nation that refused House Thrune and broke from Cheliax in 4667,
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Avistan, east of [[Andoran]] |
+> | **Region** | [[Avistan]], east of [[Andoran]] |
 > | **Knowledge** | common |
 > | **Government** | Revolutionary Council |
 > | **Leader** | Citizen Camilia Drannoch |

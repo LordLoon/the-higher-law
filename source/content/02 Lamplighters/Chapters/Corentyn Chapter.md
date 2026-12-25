@@ -27,7 +27,7 @@ description: "A port chapter at the mouth of the Inner Sea, in Corentyn, busy wi
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Longmarch |
+> | **Region** | [[Archduchy of Longmarch]] |
 > | **Location** | [[Corentyn]] |
 > | **Factions** | [[The Lamplighters]] |
 > | **Knowledge** | common |

@@ -30,7 +30,7 @@ description: "Most High Aspexia Rugatonn is the Grand High Priestess of Asmodeus
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Most High, Grand High Priestess of Asmodeus |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Church of Asmodeus]], [[Church of Asmodeus#Infernal Inquisition|Infernal Inquisition]] |
 > | **Status** | alive |

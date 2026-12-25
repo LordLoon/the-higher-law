@@ -29,7 +29,7 @@ description: "Mother Corisande Vell is the priest of Asmodeus at the Shrine of t
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Mother |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Shrine of the Hammer]] |
 > | **Factions** | [[Church of Asmodeus]] |
 > | **Status** | alive |

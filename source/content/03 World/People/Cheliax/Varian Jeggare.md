@@ -30,7 +30,7 @@ description: "Count Varian Jeggare is a Chelish noble of House Jeggare and a ven
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Count, Venture-Captain |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Jeggare]], [[Pathfinder Society]] |
 > | **Connections** | [[House Jeggare#Pontia Jeggare|Pontia Jeggare]] |

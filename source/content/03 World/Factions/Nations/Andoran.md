@@ -31,7 +31,7 @@ description: "Andoran broke from Cheliax after House Thrune took the throne, and
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Avistan |
+> | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
 > | **Leader** | [[Andira Marusek]] |

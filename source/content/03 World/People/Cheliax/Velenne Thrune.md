@@ -28,7 +28,7 @@ description: "A cousin of Queen Abrogail Thrune II, and a diabolist who negotiat
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Factions** | [[House Thrune]] |
 > | **Status** | alive |
 > | **Knowledge** | common |

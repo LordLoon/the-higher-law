@@ -80,7 +80,7 @@ The fifth Thrune monarch, who took the throne when his cousin [[House Thrune#Car
 
 ## Thrunes of note
 
-- [[Barzillai Thrune]], a distant cousin and High Inquisitor, the lord-mayor who lost Kintargo.
+- [[Barzillai Thrune]], a distant cousin and High Inquisitor, the lord-mayor who lost [[Kintargo]].
 - [[Druvalia Thrune]], admiral and inquisitor.
 - [[Ilaria Thrune]], Druvalia's elder sister, Lictor of the [[Order of the Manacle]].
 - [[Velenne Thrune]], diabolist and the house's negotiator.

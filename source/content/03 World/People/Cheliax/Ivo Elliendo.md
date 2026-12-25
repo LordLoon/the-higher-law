@@ -29,7 +29,7 @@ description: "Paralictor of the Order of the Scourge and its local commander in 
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Paralictor |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Order of the Scourge]] |
 > | **Connections** | [[Toulon Vidoc]] |

@@ -28,7 +28,7 @@ description: "The crown's military governor of Pezzack, which she has never set 
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Military Governor |
-> | **Region** | Archduchy of Hellcoast |
+> | **Region** | [[Archduchy of Hellcoast]] |
 > | **Location** | [[Pezzack]] |
 > | **Factions** | [[House Thrune]], [[Chelaxian Navy]] |
 > | **Status** | alive |

@@ -29,7 +29,7 @@ description: "A city in Varisia near Citadel Vraid."
 > | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-korvosa\|Show on the Atlas]] |
 
-A city in Varisia near [[Citadel Vraid]]. Its streets are kept by the [[Korvosan Guard]], and its skies by the hippogriff riders of the [[Sable Company]].
+A city in [[Varisia]] near [[Citadel Vraid]]. Its streets are kept by the [[Korvosan Guard]], and its skies by the hippogriff riders of the [[Sable Company]].
 
 > [!stub] Stub
 > More to come.

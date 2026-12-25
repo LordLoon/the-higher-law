@@ -27,7 +27,7 @@ description: "The Labor Guild decides who works the docks in Kantaria."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Kantaria Docks]] |
 > | **Connections** | [[Danilo Ferrante]] |
 > | **Knowledge** | regional |

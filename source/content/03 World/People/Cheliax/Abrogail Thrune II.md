@@ -47,7 +47,7 @@ Queen Abrogail II of the Thrice-Damned House of Thrune, great-granddaughter of [
 
 She is young, ruthless, a powerful sorceress and a vicious political player. Some say her fiendish advisors rein in her darker impulses. She is advised by General [[Gorthoklek]], a [[Nessari|nessari]] who also served her great-grandmother, and Contessa [[Lrilatha]], an [[Erinys|erinys]] sent by Asmodeus himself.
 
-She issued the [[Emancipation Edict]] in 4722. When Andoran's [[Eagle Knights]] intervened in [[Isger]], she declared the incursion an act of war and claimed every Hellknight order for Cheliax's army.
+She issued the [[Emancipation Edict]] in 4722. When [[Andoran]]'s [[Eagle Knights]] intervened in [[Isger]], she declared the incursion an act of war and claimed every Hellknight order for Cheliax's army.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Abrogail Thrune II](https://pathfinderwiki.com/wiki/Abrogail_Thrune_II). Where they differ, this codex is canon for The Higher Law.*

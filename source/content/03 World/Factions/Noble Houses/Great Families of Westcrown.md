@@ -59,7 +59,7 @@ Patriarch of [[Great Families of Westcrown#House Grulios|House Grulios]], one of
 
 ## House Arvanxi
 
-Once great, now fading. The house never recovered from the scandal of Ileosa Arvanxi, a favored daughter who ran off to marry the king of Korvosa; she died there as its hated queen. The house clung to influence through [[Great Families of Westcrown#Aberian Arvanxi|Aberian Arvanxi]], once mayor of [[Westcrown]], until he too was disgraced.
+Once great, now fading. The house never recovered from the scandal of Ileosa Arvanxi, a favored daughter who ran off to marry the king of [[Korvosa]]; she died there as its hated queen. The house clung to influence through [[Great Families of Westcrown#Aberian Arvanxi|Aberian Arvanxi]], once mayor of [[Westcrown]], until he too was disgraced.
 
 Unusually, its holdings are on the mainland rather than in the city's noble quarter. Three lesser houses are beholden to it: [[Great Families of Westcrown#Lesser houses|House Mhartis]], [[Great Families of Westcrown#Lesser houses|House Ciucci]] and [[Great Families of Westcrown#Lesser houses|House Rasdovian]]. It has a bloody rivalry with [[Great Families of Westcrown#Lesser houses|House Vyeron]].
 

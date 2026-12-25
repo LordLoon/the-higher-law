@@ -35,9 +35,9 @@ description: "An ancient house spread across all of Avistan but centered in Chel
 > | **Known for** | Enormous wealth |
 > | **Notable members** | [[House Jeggare#Pontia Jeggare|Pontia Jeggare]] |
 
-An ancient house spread across all of Avistan but centered in [[Cheliax]], and one of the wealthiest families on the continent. It helped [[House Thrune]] raise the great temple of [[Asmodeus]] in [[Westcrown]] between 4639 and 4677.
+An ancient house spread across all of [[Avistan]] but centered in [[Cheliax]], and one of the wealthiest families on the continent. It helped [[House Thrune]] raise the great temple of [[Asmodeus]] in [[Westcrown]] between 4639 and 4677.
 
-Its Korvosan branch descends from a nephew of the philanthropist Montlarion Jeggare. It owns the second-largest share of that city's docks and nearly a quarter of its private wealth, and keeps a line of credit open for the monarch and every other house worth knowing. Rivers and streets in Korvosa carry the family name.
+Its Korvosan branch descends from a nephew of the philanthropist Montlarion Jeggare. It owns the second-largest share of that city's docks and nearly a quarter of its private wealth, and keeps a line of credit open for the monarch and every other house worth knowing. Rivers and streets in [[Korvosa]] carry the family name.
 
 ## Pontia Jeggare
 

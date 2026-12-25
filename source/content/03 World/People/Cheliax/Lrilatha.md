@@ -31,7 +31,7 @@ description: "Contessa Lrilatha is an erinys sent by Asmodeus himself to serve H
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Contessa |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Thrune]] |
 > | **Connections** | [[Abrogail Thrune II]], [[Gorthoklek]] |

@@ -34,7 +34,7 @@ To a noble, all of this is a game: a chess match of control, power and capabilit
 
 Every great house keeps its own contracts with Hell, with archdevils, infernal dukes or lesser devils, so that its rivals and the crown do not leave it behind. Some deals are well known; others are kept quiet. See [[Archdevils]].
 
-The oldest houses existed before Thrune, when Cheliax worshipped [[Aroden]]. They do not talk about it now.
+The oldest houses existed before Thrune, when [[Cheliax]] worshipped [[Aroden]]. They do not talk about it now.
 
 The few who object to diabolism keep very quiet, since any hint of rebellion brings the [[Order of the Rack]] to murder the bloodline and erase it from the written histories. New editions of history are issued every three months; the Rack makes sure libraries and universities hold the current one and burns the old ones in [[Clarity Pyre|clarity pyres]].
 
@@ -59,7 +59,7 @@ Three ruling families from before the [[Thrune Ascendancy]] still hold their arc
 - **Hunters and archers:** [[House Narikopolus]] and [[House Napaciza]].
 - **Wealth and learning:** [[House Jeggare]], [[House Leroung]].
 - **The great families of the old capital:** see [[Great Families of Westcrown]].
-- **Houses of free Ravounel:** see [[Houses of Ravounel]].
+- **Houses of free [[Ravounel]]:** see [[Houses of Ravounel]].
 
 ## Fallen houses
 

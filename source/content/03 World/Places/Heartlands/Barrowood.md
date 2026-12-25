@@ -27,7 +27,7 @@ description: "The largest woodland in western Cheliax, between Lake Sorrow and t
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Knowledge** | regional |
 > | **Place type** | Forest |
 > | **Atlas** | [[The Atlas#at-barrowood\|Show on the Atlas]] |

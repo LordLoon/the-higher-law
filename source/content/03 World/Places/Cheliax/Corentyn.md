@@ -52,6 +52,6 @@ Only the [[Church of Asmodeus]] is legal, in public or in private. The ban is re
 
 ## Rulers
 
-The rest of Cheliax thinks of Corentyn as a backwater and its nobles as the bottom of the barrel. The great houses keep a few members here, partly for the money and partly to be rid of their embarrassments.
+The rest of [[Cheliax]] thinks of Corentyn as a backwater and its nobles as the bottom of the barrel. The great houses keep a few members here, partly for the money and partly to be rid of their embarrassments.
 
 The lord mayor is called the Archheathen, after a curse an Arodenite priest laid on the office before Aroden died. The queen appoints the holder, and the seat makes its holder rich through bribes, insider trading and taxes. The current Archheathen, Kettermaul Charthagnion of [[House Charthagnion]], is well liked among the nobles, cares only about keeping his seat, and does whatever the queen says. Duxator Nodinio Affiangas commands the Dottari, the city watch, which works hand in hand with the Asmodean church. Paracountess Vorrea Talminari commands the blockade fleet at the Arch.

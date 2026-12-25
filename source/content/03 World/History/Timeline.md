@@ -20,22 +20,22 @@ draft: false
 description: "All dates are Absalom Reckoning (AR)."
 ---
 
-All dates are Absalom Reckoning (AR). See also the [[Calendar]]. Drag or scroll the timeline sideways. Campaign events are marked in gold.
+All dates are [[Absalom]] Reckoning (AR). See also the [[Calendar]]. Drag or scroll the timeline sideways. Campaign events are marked in gold.
 
 <div class="thl-timeline" data-timeline data-ages="The Age of Enthronement|1|4605;The Age of Lost Omens|4606|9999" data-eras="The Chelish Empire|3800|4605;The Civil War|4606|4639;The Thrune Ascendancy|4640|4724;The Hellfire Crisis|4725|9999"></div>
 
 | Year | Event |
 |---|---|
-| About 3800 | [[Iomedae]] is born a mortal in Cheliax. |
+| About 3800 | [[Iomedae]] is born a mortal in [[Cheliax]]. |
 | 3830–3831 | Iomedae rules [[Kantaria]] for a year and a day. |
-| 3800s | [[House Narikopolus]] begins its rule of Menador. |
+| 3800s | [[House Narikopolus]] begins its rule of [[Archduchy of Menador\|Menador]]. |
 | 4081 | [[Aspex the Even-Tongued]] declares Cheliax free of Taldor, then takes [[Galt]] and [[Isger]]. |
 | 4137 | [[Haliad I]] takes Khari, giving Cheliax both ends of the [[Arch of Aroden]]. |
 | 4305 | [[Haliad III]] begins the Everwar. |
 | 4502 | [[Taggun Hold]] drives off an orc assault. |
 | 4576 | [[Daidian Ruel]] gives the [[Merciless]] speech. King [[Gaspodar]] orders him to found the [[Hellknights]]. |
 | 4589 | Ruel vanishes from [[Citadel Rivad]]. |
-| 4598 | [[Abrogail Thrune I]] is born in Westcrown. |
+| 4598 | [[Abrogail Thrune I]] is born in [[Westcrown]]. |
 | 4606 | The [[Death of Aroden]]. The [[Chelaxian Civil War]] begins. |
 | 4609 | The Hellknights are divided into orders. |
 | 4622 | King [[Gaspodar]] dies. |

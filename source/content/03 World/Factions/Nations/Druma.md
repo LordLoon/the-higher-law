@@ -31,7 +31,7 @@ description: "A small, enormously rich merchant nation north of Isger, ruled fro
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Avistan |
+> | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
 > | **Leader** | [[Druma#Kelldor|Kelldor]] |

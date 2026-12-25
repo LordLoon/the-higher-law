@@ -38,4 +38,4 @@ description: "The hills of Devil's Perch and the town of Pezzack, in the far wes
 
 The hills of [[Devil's Perch]] and the town of [[Pezzack]], in the far west of [[Cheliax]]. Home of the [[Strix|strix]], winged people who guard their homeland from any foreign rule as much as from [[House Thrune]].
 
-Hellcoast is the least obedient corner of the empire. Pezzack, its capital, has been in open rebellion since 4710 AR and has been under a naval blockade by [[Vedra Sawndannac]] ever since. The crown governs the archduchy, on paper, from [[Belde]] in the Heartlands, through its appointed Paraduke [[Marcellus Thurivan]], whose laws are ignored even there.
+Hellcoast is the least obedient corner of the empire. Pezzack, its capital, has been in open rebellion since 4710 AR and has been under a naval blockade by [[Vedra Sawndannac]] ever since. The crown governs the archduchy, on paper, from [[Belde]] in [[Archduchy of the Heartlands|the Heartlands]], through its appointed Paraduke [[Marcellus Thurivan]], whose laws are ignored even there.

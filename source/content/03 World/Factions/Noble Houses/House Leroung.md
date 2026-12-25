@@ -33,9 +33,9 @@ description: "An ancient and respected house of teachers and scholars, admired f
 > | **Faction tier** | moderate |
 > | **Known for** | Scholars, teachers and libraries |
 
-An ancient and respected house of teachers and scholars, admired for an impartial pursuit of knowledge that keeps it out of the dirt of court politics. It keeps great libraries in the three largest cities of [[Cheliax]], and its members control both the [[University of Egorian]] and Almas University in [[Andoran]], which is a rare thing in wartime. Its libraries are kept under contract with [[Titivilus]] the Scrivener, the infernal duke who records every debt owed to [[Mephistopheles]].
+An ancient and respected house of teachers and scholars, admired for an impartial pursuit of knowledge that keeps it out of the dirt of court politics. It keeps great libraries in the three largest cities of [[Cheliax]], and its members control both the [[University of Egorian]] and [[Almas]] University in [[Andoran]], which is a rare thing in wartime. Its libraries are kept under contract with [[Titivilus]] the Scrivener, the infernal duke who records every debt owed to [[Mephistopheles]].
 
-The house also has a strong branch in distant Korvosa, where a Leroung founded the university. It was House Leroung that began the practice of crewing trading ships with halflings, to cut costs.
+The house also has a strong branch in distant [[Korvosa]], where a Leroung founded the university. It was House Leroung that began the practice of crewing trading ships with halflings, to cut costs.
 
 The wizard [[Sheel Leroung]], founder of the [[Order of the Gate]], was of this house.
 

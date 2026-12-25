@@ -27,7 +27,7 @@ description: "An outpost in the naval town of Ostenso, near Citadel Krane and un
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Sirmium |
+> | **Region** | [[Archduchy of Sirmium]] |
 > | **Location** | [[Ostenso]] |
 > | **Factions** | [[The Lamplighters]] |
 > | **Knowledge** | common |

@@ -27,7 +27,7 @@ description: "The largest body of fresh water in Cheliax, just south of the Barr
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Knowledge** | regional |
 > | **Place type** | Lake |
 > | **Atlas** | [[The Atlas#at-lake-sorrow\|Show on the Atlas]] |

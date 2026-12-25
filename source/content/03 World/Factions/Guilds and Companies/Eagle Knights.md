@@ -38,4 +38,4 @@ description: "Andoran's elite knights, who work in small groups to undermine tyr
 
 - **Golden Legion.** Home defense, patrols, disaster relief, field fortifications and militia training. Its Platinum Wing develops firearms and weapons made from [[Warshards|warshards]].
 - **Steel Falcons.** Abolitionists who work abroad with the [[Bellflower Network]]. Their naval wing is the Grey Corsairs. Supreme Elect [[Andira Marusek]] once led them.
-- **Twilight Talons.** Spies. Their leader is unknown and few members have ever been named. Agents work alone, sometimes for years, from Cheliax to Taldor to the Shackles.
+- **Twilight Talons.** Spies. Their leader is unknown and few members have ever been named. Agents work alone, sometimes for years, from [[Cheliax]] to Taldor to the [[Shackles]].

@@ -38,7 +38,7 @@ The Everbloom, goddess of devotion, hope and uprisings. She stands with the oppr
 
 ## In Cheliax
 
-To [[House Thrune]], a goddess of uprisings is a goddess of treason. Her worship is outlawed, and her faithful keep their roses hidden. In [[Ravounel]], which won its freedom from Cheliax, she is honored openly.
+To [[House Thrune]], a goddess of uprisings is a goddess of treason. Her worship is outlawed, and her faithful keep their roses hidden. In [[Ravounel]], which won its freedom from [[Cheliax]], she is honored openly.
 
 [[Sairah Dosseri]] of the [[Halfmortals]] was blessed by her.
 

@@ -27,7 +27,7 @@ description: "The Labor Guild's factor on the docks, and landlord of the Kantari
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Kantaria Docks]] |
 > | **Factions** | [[Labor Guild]] |
 > | **Status** | alive |

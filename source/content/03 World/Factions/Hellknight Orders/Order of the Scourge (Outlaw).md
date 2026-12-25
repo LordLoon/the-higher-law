@@ -31,7 +31,7 @@ description: "The half of the Order of the Scourge that stayed loyal to Lictor T
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | minor |
 > | **Lictor** | [[Toulon Vidoc]] |

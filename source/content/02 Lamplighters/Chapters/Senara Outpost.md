@@ -27,7 +27,7 @@ description: "An outpost inland at Senara in the Whisperwood: monster clearings 
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Senara]] |
 > | **Factions** | [[The Lamplighters]] |
 > | **Knowledge** | common |

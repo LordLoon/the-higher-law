@@ -30,7 +30,7 @@ description: "A curator of the Grand Athenaeum in Egorian and a scholar of ancie
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Paracount |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Grand Athenaeum]] |
 > | **Status** | alive |

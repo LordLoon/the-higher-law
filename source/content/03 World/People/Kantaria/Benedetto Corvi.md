@@ -34,7 +34,7 @@ description: "The Narikopolus steward, who runs the manor and Kantaria's governi
 > | **Status** | alive |
 > | **Knowledge** | regional |
 
-The steward of [[House Narikopolus]]. With the family heads in [[Egorian]] for the war, he runs [[Narikopolus Manor]] and sits at the head of Kantaria's governing council, a seat the head of the family would normally hold.
+The steward of [[House Narikopolus]]. With the family heads in [[Egorian]] for the war, he runs [[Narikopolus Manor]] and sits at the head of [[Kantaria]]'s governing council, a seat the head of the family would normally hold.
 
 He is not good at it. Under him the roads have grown less safe, and complaints from the farms go unanswered. He is a devout Asmodean and looks after himself first, and he is making the most of his time in charge.
 

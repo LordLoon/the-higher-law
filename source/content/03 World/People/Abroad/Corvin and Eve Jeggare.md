@@ -43,6 +43,6 @@ They thought little of [[The Lamplighters]], but they let Wyatt leave with the g
 
 ## Two branches joined
 
-Eve is a Jeggare by birth, the daughter of Gellius Jeggare of the Chelish line, a diabolist who signed the Infernal Compact. Her marriage to Corvin tied the colony's dock money back to the house in Cheliax. It also makes Wyatt kin, through his mother, to Count [[Varian Jeggare]], whose grandfather passed over the other branches to name him sole heir.
+Eve is a Jeggare by birth, the daughter of Gellius Jeggare of the Chelish line, a diabolist who signed the Infernal Compact. Her marriage to Corvin tied the colony's dock money back to the house in [[Cheliax]]. It also makes Wyatt kin, through his mother, to Count [[Varian Jeggare]], whose grandfather passed over the other branches to name him sole heir.
 
 *See the [[Jeggare Family Tree]].*

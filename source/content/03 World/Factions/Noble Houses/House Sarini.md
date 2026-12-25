@@ -30,7 +30,7 @@ description: "One of the better-known noble families of Cheliax, called the \"Fo
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | minor |

@@ -31,7 +31,7 @@ description: "The Hellknight order the public most loathes."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Rivad]] |

@@ -29,7 +29,7 @@ description: "The crown-appointed lord-mayor of Egorian, and a lifelong appeaser
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Lord-Mayor of Egorian |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |

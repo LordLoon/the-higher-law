@@ -29,7 +29,7 @@ description: "The last of House Fex, once archbaron of Longacre, ruling from his
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Archbaron (stripped) |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Longacre]] |
 > | **Factions** | [[House Fex]] |
 > | **Status** | unknown |

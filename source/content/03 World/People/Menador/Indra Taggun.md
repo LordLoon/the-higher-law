@@ -29,7 +29,7 @@ description: "Mayor of Taggun Hold, and a descendant of the dwarf who gave the t
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Mayor |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Taggun Hold]] |
 > | **Factions** | [[Taggun Hold Mining Families]] |
 > | **Status** | alive |

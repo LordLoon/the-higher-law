@@ -28,7 +28,7 @@ description: "A minor house with long ties to House Thrune, based in the city of
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Longmarch |
+> | **Region** | [[Archduchy of Longmarch]] |
 > | **Location** | [[Hinji]] |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |

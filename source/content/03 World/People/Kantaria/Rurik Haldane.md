@@ -27,7 +27,7 @@ description: "Boss of the logging crews cutting barroak in the northern Barrowoo
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Barrowood]] |
 > | **Factions** | [[Chelaxian Navy]] |
 > | **Status** | alive |

@@ -27,7 +27,7 @@ description: "Innkeeper of The Day."
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[The Day]] |
 > | **Status** | alive |
 > | **Knowledge** | regional |

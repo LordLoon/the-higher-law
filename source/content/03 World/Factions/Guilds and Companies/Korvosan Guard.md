@@ -27,7 +27,7 @@ description: "The city guard and standing army of Korvosa."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Varisia |
+> | **Region** | [[Varisia]] |
 > | **Base** | [[Korvosa]] |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |

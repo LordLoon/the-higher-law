@@ -28,7 +28,7 @@ description: "Guildmaster Guy Beaumont leads the Mother Chapter in Egorian and i
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Guildmaster |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[The Lamplighters]], [[Mother Chapter]] |
 > | **Status** | alive |

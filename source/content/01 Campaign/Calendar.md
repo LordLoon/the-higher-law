@@ -20,7 +20,7 @@ draft: false
 description: "Cheliax reckons years Absalom Reckoning (AR), counted from the founding of Absalom."
 ---
 
-Cheliax reckons years **Absalom Reckoning (AR)**, counted from the founding of Absalom. The campaign opens in **Lamashan 4726 AR**.
+[[Cheliax]] reckons years **[[Absalom]] Reckoning (AR)**, counted from the founding of Absalom. The campaign opens in **Lamashan 4726 AR**.
 
 ## Months
 
@@ -41,6 +41,6 @@ Cheliax reckons years **Absalom Reckoning (AR)**, counted from the founding of A
 
 ## Days of the week
 
-Moonday, Toilday, Wealday, **Oathday**, Fireday, Starday, Sunday. Kantaria's [[Oathday Market]] is held each Oathday.
+Moonday, Toilday, Wealday, **Oathday**, Fireday, Starday, Sunday. [[Kantaria]]'s [[Oathday Market]] is held each Oathday.
 
 For events, see the [[Timeline]].

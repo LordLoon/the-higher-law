@@ -31,7 +31,7 @@ description: "General Gorthoklek is a powerful nessari who serves House Thrune i
 > |---|---|
 > | **Type** | person |
 > | **Titles** | General |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Thrune]] |
 > | **Connections** | [[Abrogail Thrune II]], [[Lrilatha]] |

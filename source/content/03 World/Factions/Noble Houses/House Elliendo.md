@@ -30,7 +30,7 @@ description: "One of the most influential noble families in modern Cheliax, seat
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |

@@ -27,7 +27,7 @@ description: "Korvosa's elite hippogriff-riding marines."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Varisia |
+> | **Region** | [[Varisia]] |
 > | **Base** | [[Korvosa]] |
 > | **Knowledge** | common |
 > | **Faction tier** | minor |

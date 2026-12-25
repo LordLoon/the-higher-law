@@ -24,7 +24,7 @@ description: "What is publicly known of the line of House Leroung."
 
 > [!family] House Leroung
 > - **UNKNOWN** *The founders*
->     - † **Jessa Leroung** *Founded the University of Korvosa, 4488*
+>     - † **Jessa Leroung** *Founded the University of [[Korvosa]], 4488*
 >     - † **Sheel Leroung** *Wizard and ally of Daidian Ruel, from 4581*
 >     - † **Skara Leroung** *Lord Magistrate of Korvosa, 4606*
 >     - **UNKNOWN** *Eliasia's parent*

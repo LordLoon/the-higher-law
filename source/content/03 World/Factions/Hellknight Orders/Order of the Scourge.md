@@ -32,7 +32,7 @@ description: "The Order of the Scourge fights the lawlessness in mortal hearts w
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Demain]] |
@@ -48,7 +48,7 @@ The oldest of the Hellknight organizations. The Scourge believes everyone is a c
 
 It runs a vast network of informants, pays bounties for proven accusations, and punishes in public. Its knights scourge themselves too, since they are no more above the lash than anyone else. Since the civil war its lictors have watched House Thrune for treachery. It is said they have dug a tunnel from [[Citadel Demain]] to a stronghold in the [[Barrowood]], in case the crown ever turns on them (see [[The Scourge's Hidden Road]]).
 
-In 4640 Queen [[Abrogail Thrune I]] ordered the Scourge to be her police. Lictor Jaisade refused, and she let it go. A semi-secret branch of senior knights tests the loyalty of the order's own members and publicly crushes traitors. Some knights take off their armor and go undercover in thieves' guilds. It raids the [[Bellflower Network]] around Egorian like any other criminal group. Master of Blades Uldrannas Haelcant has spent years hunting a noble family he believes has kidnapped people and harvested their organs for forty years.
+In 4640 Queen [[Abrogail Thrune I]] ordered the Scourge to be her police. Lictor Jaisade refused, and she let it go. A semi-secret branch of senior knights tests the loyalty of the order's own members and publicly crushes traitors. Some knights take off their armor and go undercover in thieves' guilds. It raids the [[Bellflower Network]] around [[Egorian]] like any other criminal group. Master of Blades Uldrannas Haelcant has spent years hunting a noble family he believes has kidnapped people and harvested their organs for forty years.
 
 ## The split
 

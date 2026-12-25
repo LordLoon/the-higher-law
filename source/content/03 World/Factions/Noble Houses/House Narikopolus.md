@@ -46,7 +46,7 @@ The house is famous for its archers, who start training on powerful bows as earl
 
 It was a Narikopolus patriarch, heirless and away, whose absence let [[Iomedae]] rule Kantaria for a year and a day in 3830–3831 AR.
 
-The family heads are now in [[Egorian]] for the war. Their steward, [[Benedetto Corvi]], runs [[Narikopolus Manor]] and leads Kantaria's governing council in their place. The family has hired the [[Graylance Company]] to hold the Sedna road while the regulars are away.
+The family heads are now in [[Egorian]] for the war. Their steward, [[Benedetto Corvi]], runs [[Narikopolus Manor]] and leads Kantaria's governing council in their place. The family has hired the [[Graylance Company]] to hold [[Sedna River|the Sedna]] road while the regulars are away.
 
 *See the [[Narikopolus Family Tree|family tree]].*
 

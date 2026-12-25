@@ -20,7 +20,7 @@ draft: false
 description: "What is publicly known of the line of House Napaciza."
 ---
 
-[[House Napaciza]], the archers of Cheliax.
+[[House Napaciza]], the archers of [[Cheliax]].
 
 > [!family] House Napaciza
 > - **UNKNOWN** *Head of the house*

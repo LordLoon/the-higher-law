@@ -29,7 +29,7 @@ description: "The capable captain of Egorian's watch, popular for rooting out co
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Captain, Duxotar |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Dottari]] |
 > | **Connections** | [[Ivo Elliendo]] |

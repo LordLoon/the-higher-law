@@ -29,7 +29,7 @@ description: "A town on the Maiestas River between the Menador Mountains and the
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Knowledge** | regional |
 > | **Place type** | Town, seat of the Archduchy of Hellcoast |
 > | **Population** | About 4,200 |

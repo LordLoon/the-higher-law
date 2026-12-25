@@ -29,7 +29,7 @@ description: "A minor house that rose by backing House Thrune in the civil war."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Longacre]] |
 > | **Status** | unknown |
 > | **Knowledge** | regional |

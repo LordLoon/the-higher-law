@@ -27,7 +27,7 @@ description: "The dwarven families of Taggun Hold hold the silver, and deal with
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Taggun Hold]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |

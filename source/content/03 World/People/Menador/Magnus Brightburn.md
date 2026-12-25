@@ -27,7 +27,7 @@ description: "A veteran of the Mendevian Crusades who founded the Order of the Y
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Factions** | [[Order of the Yoke]] |
 > | **Status** | Dead (about 4723) |
 > | **Knowledge** | regional |

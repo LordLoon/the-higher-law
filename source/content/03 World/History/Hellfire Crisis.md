@@ -63,7 +63,7 @@ Neither side has yet thrown its armies at the other. Cheliax has finished the [[
 
 ### Cheliax and Isger
 
-[[Isger]] was Cheliax's vassal, ruled for it by Steward [[Hedvend VI]]. The steward was assassinated in Elidir early in 4726. In Lamashan 4726 the [[Hellbreakers League]] beat back a regiment of Hellknights and declared Isger free, with Andoran's support.
+[[Isger]] was Cheliax's vassal, ruled for it by Steward [[Hedvend VI]]. The steward was assassinated in [[Elidir]] early in 4726. In Lamashan 4726 the [[Hellbreakers League]] beat back a regiment of Hellknights and declared Isger free, with Andoran's support.
 
 Cheliax does not recognize the new nation and calls the rising a "disorder among vassals". No major battle has followed yet. Who will govern Isger is not settled.
 

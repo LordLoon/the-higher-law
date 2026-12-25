@@ -27,7 +27,7 @@ description: "The last king of the old Chelish Empire before the civil war."
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Titles** | King of Cheliax |
+> | **Titles** | King of [[Cheliax]] |
 > | **Status** | dead |
 > | **Knowledge** | common |
 > | **Ancestry** | Human |

@@ -28,7 +28,7 @@ description: "The demon lord of beasts, labyrinths and minotaurs, whose cult nea
 > | **Type** | deity |
 > | **Title** | Demon lord |
 > | **Realm** | The Ivory Labyrinth, in the Abyss |
-> | **Standing in Cheliax** | Outlawed |
+> | **Standing in [[Cheliax]]** | Outlawed |
 > | **Knowledge** | common |
 
 The demon lord of beasts, labyrinths and minotaurs. His realm in the Abyss is the Ivory Labyrinth.

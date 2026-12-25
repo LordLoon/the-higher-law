@@ -31,7 +31,7 @@ description: "Founded in Kuthona of 4609 AR, the Order of the Pyre hunts fanatic
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Krane]] |
@@ -49,7 +49,7 @@ It holds [[Citadel Krane]] near [[Ostenso]], whose walls are black with the ash 
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-of-the-pyre.webp" alt="A knight of the Pyre." loading="lazy"/><figcaption>A knight of the Pyre.</figcaption></figure>
 
-Its knights pass their hands and forearms over a brazier as their reckoning. Its fleet is the largest of any order, led by the floating fortress *Nessian*; the caravel *Hellcat* is the fastest ship the Hellknights have. It counts Andoran's rule by the people and Galt's revolutions among the greatest threats to order. It rarely admits tieflings or aasimars, and distrusts gnomes and anyone from outside Avistan and Garund.
+Its knights pass their hands and forearms over a brazier as their reckoning. Its fleet is the largest of any order, led by the floating fortress *Nessian*; the caravel *Hellcat* is the fastest ship the Hellknights have. It counts [[Andoran]]'s rule by the people and [[Galt]]'s revolutions among the greatest threats to order. It rarely admits tieflings or aasimars, and distrusts gnomes and anyone from outside [[Avistan]] and [[Garund]].
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/pyre-reckoning.webp" alt="A knight of the Pyre at his reckoning." loading="lazy"/><figcaption>A knight of the Pyre at his reckoning.</figcaption></figure>
 

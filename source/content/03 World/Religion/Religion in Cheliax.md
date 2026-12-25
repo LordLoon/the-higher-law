@@ -20,9 +20,9 @@ draft: false
 ---
 
 - **[[Asmodeus]]**, Prince of Darkness and lord of Hell, is the state god.
-- **[[Diabolism]]** is the broader philosophy of Cheliax: that Hell is the right model for mortal society.
+- **[[Diabolism]]** is the broader philosophy of [[Cheliax]]: that Hell is the right model for mortal society.
 - **Other gods are tolerated, for now.** By the queen's edict, people may worship other gods so long as none displaces Asmodeus as foremost. Their clergy must register with the state, obey its laws and keep their shrines modest beside Asmodeus's cathedrals. This permission can be revoked at any moment. [[Abadar]], [[Erastil]] and other common gods remain popular, and most commoners make small offerings to several gods each day.
-- **Outlawed.** Gods of rebellion and freedom are treated as sedition by House Thrune and the Hellknights: [[Milani]], [[Cayden Cailean]] and [[Desna]]. The Mantis God Achaekek is not tolerated either, because his church backs the pirates of western Garund, though hidden shrines remain.
+- **Outlawed.** Gods of rebellion and freedom are treated as sedition by House Thrune and the Hellknights: [[Milani]], [[Cayden Cailean]] and [[Desna]]. The Mantis God Achaekek is not tolerated either, because his church backs the pirates of western [[Garund]], though hidden shrines remain.
 - **Hunted.** Evil gods outside Hell, such as Urgathoa, [[Norgorber]] and [[Szuriel]], are rivals for mortal souls. The Asmodean clergy hunt their cults, and so does the [[Order of the Pyre]].
 - **Watched.** [[Iomedae]]'s faith was outlawed during the [[Glorious Reclamation]]. It is legal again, but her faithful are watched by inquisitors and may not criticize the crown.
 - **Faith of the heart.** Many Chelaxians are true diabolists and sincere Asmodeans. Many others put Asmodeus first because the law says so, and because they would rather not be seen otherwise. Their real devotion may go to [[Desna]], [[Iomedae]], [[Erastil]], [[Cayden Cailean]] or another god, kept in house shrines, secret signs and quiet gatherings. For the tolerated gods it is rarely a matter of life and death; most would simply rather no one knew. For the outlawed ones it can be.
@@ -47,7 +47,7 @@ The crown keeps a record of every worshiper in Cheliax and of what they belong t
 | [[Gozreh]] | The Wind and the Waves | Legal |
 | [[Sarenrae]] | The Dawnflower | Legal |
 | [[Arazni]] | The Unyielding | Legal |
-| [[Zon-Kuthon]] | The Midnight Lord | Legal (state god of Nidal) |
+| [[Zon-Kuthon]] | The Midnight Lord | Legal (state god of [[Nidal]]) |
 | [[Desna]] | Song of the Spheres | Outlawed |
 | [[Cayden Cailean]] | The Drunken Hero | Outlawed |
 | [[Milani]] | The Everbloom | Outlawed |

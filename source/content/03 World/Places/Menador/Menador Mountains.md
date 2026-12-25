@@ -27,12 +27,12 @@ description: "One of the great mountain ranges of southwestern Avistan."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Knowledge** | regional |
 > | **Place type** | Mountain range |
 > | **Atlas** | [[The Atlas#at-menador-mountains\|Show on the Atlas]] |
 
-One of the great mountain ranges of southwestern Avistan. The Menadors run west from northern [[Isger]], form the southern borders of [[Molthune]], [[Nidal]] and [[Ravounel]], and cross [[Cheliax]] to end at the Arcadian Ocean.
+One of the great mountain ranges of southwestern [[Avistan]]. The Menadors run west from northern [[Isger]], form the southern borders of [[Molthune]], [[Nidal]] and [[Ravounel]], and cross [[Cheliax]] to end at the Arcadian Ocean.
 
 The peaks carry snow all year, and avalanches are a constant risk lower down where the snow half melts. The few paths through are far from safe, and cold often makes them one-way. Orc tribes, most notoriously the Severed Hand, have menaced the range for generations.
 

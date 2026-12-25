@@ -27,7 +27,7 @@ description: "Broad, open plains in central Cheliax, between the Barrowood to th
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Knowledge** | regional |
 > | **Place type** | Plains |
 > | **Atlas** | [[The Atlas#at-fields-of-chelam\|Show on the Atlas]] |

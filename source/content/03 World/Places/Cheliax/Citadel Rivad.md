@@ -28,7 +28,7 @@ description: "The oldest Hellknight citadel, a storm-swept fortress of black and
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Longmarch |
+> | **Region** | [[Archduchy of Longmarch]] |
 > | **Factions** | [[Order of the Rack]] |
 > | **Knowledge** | common |
 > | **Place type** | Hellknight citadel |

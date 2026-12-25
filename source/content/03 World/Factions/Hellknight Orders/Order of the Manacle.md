@@ -31,7 +31,7 @@ description: "The half of the Order of the Chain that answered Queen Abrogail II
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | minor |
 > | **Lictor** | [[Ilaria Thrune]] |

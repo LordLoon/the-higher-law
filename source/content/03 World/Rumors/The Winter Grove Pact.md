@@ -31,6 +31,6 @@ description: "The Winter Grove, a ruined druid grove in the southern Barrowood o
 > | **Knowledge** | rumor |
 
 > [!rumor] This is rumor
-> Saying this aloud in Cheliax is dangerous.
+> Saying this aloud in [[Cheliax]] is dangerous.
 
 The [[Winter Grove]], a ruined druid grove in the southern [[Barrowood]] older than the Taldan empire, holds an ancient summoning circle. They say it is where [[Abrogail Thrune I]] made her deal with [[Asmodeus]], and that members of the royal family still visit it in secret.

@@ -31,7 +31,7 @@ description: "The navy of Cheliax is blockading the Hespereth Strait and fightin
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 
-The navy of [[Cheliax]] is blockading the [[Hespereth Strait]] and fighting Andoran's privateers at sea. A Chelish war fleet was lost in the pirate-held [[Shackles]] in 4715–4716.
+The navy of [[Cheliax]] is blockading the [[Hespereth Strait]] and fighting [[Andoran]]'s privateers at sea. A Chelish war fleet was lost in the pirate-held [[Shackles]] in 4715–4716.
 
 ## The barroak buyers
 

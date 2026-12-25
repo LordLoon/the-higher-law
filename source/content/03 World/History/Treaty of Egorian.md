@@ -20,7 +20,7 @@ draft: false
 description: "The treaty signed on 19 Calistril 4640 AR that marked the Thrune Ascendancy."
 ---
 
-> [!infobox] Treaty of Egorian
+> [!infobox] Treaty of [[Egorian]]
 > ![[placeholder.svg]]
 >
 > | | |

@@ -30,7 +30,7 @@ description: "A narrow nation between mountains that controls the Conerica Strai
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Avistan |
+> | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
 > | **Seat** | [[Elidir]] |

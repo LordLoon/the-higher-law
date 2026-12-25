@@ -29,7 +29,7 @@ description: "A cousin of the queen and an ambitious, capable admiral of the Che
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Admiral |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Factions** | [[House Thrune]], [[Chelaxian Navy]] |
 > | **Connections** | [[Abrogail Thrune II]] |
 > | **Status** | unknown |

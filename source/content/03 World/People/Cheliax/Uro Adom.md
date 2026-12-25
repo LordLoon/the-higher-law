@@ -30,7 +30,7 @@ description: "The Osirion-born Lictor of the Order of the Chain."
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Lictor |
-> | **Region** | Archduchy of Longmarch |
+> | **Region** | [[Archduchy of Longmarch]] |
 > | **Location** | [[Citadel Gheradesca]] |
 > | **Factions** | [[Order of the Chain]] |
 > | **Status** | alive |
@@ -38,7 +38,7 @@ description: "The Osirion-born Lictor of the Order of the Chain."
 > | **Ancestry** | Human |
 > | **House** | [[Order of the Chain]] |
 
-The Lictor of the [[Order of the Chain]], a former constable of Merab in Thuvia. Years in Nidal earned him the name "the Panther of Pangolais". For the past decade he has offered governments across the Inner Sea a place for their most notorious criminals in [[Citadel Gheradesca]], in return for hefty annual tithes. He decides which requests for help the order takes, and weighs the profit along with the need.
+The Lictor of the [[Order of the Chain]], a former constable of Merab in Thuvia. Years in [[Nidal]] earned him the name "the Panther of Pangolais". For the past decade he has offered governments across the Inner Sea a place for their most notorious criminals in [[Citadel Gheradesca]], in return for hefty annual tithes. He decides which requests for help the order takes, and weighs the profit along with the need.
 
 ---
 *Adapted for this campaign from [PathfinderWiki: Uro Adom](https://pathfinderwiki.com/wiki/Uro_Adom). Where they differ, this codex is canon for The Higher Law.*

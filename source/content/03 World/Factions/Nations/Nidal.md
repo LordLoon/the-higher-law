@@ -31,7 +31,7 @@ description: "The oldest continuous civilization in Avistan."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Avistan |
+> | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
 > | **Leader** | [[Nidal#Black Triune|Black Triune]] |

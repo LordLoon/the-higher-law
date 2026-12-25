@@ -32,7 +32,7 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | moderate |
 > | **Citadel** | [[Citadel Enferac]] |

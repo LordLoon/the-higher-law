@@ -27,7 +27,7 @@ description: "Sellswords House Narikopolus hired to hold the Sedna road while th
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Sedna River]] |
 > | **Connections** | [[House Narikopolus]] |
 > | **Knowledge** | regional |

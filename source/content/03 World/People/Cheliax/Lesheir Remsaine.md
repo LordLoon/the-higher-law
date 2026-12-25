@@ -29,7 +29,7 @@ description: "Lesheir \"The Spear\" Remsaine is Lictor of the Order of the Pike,
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Lictor |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Senara]] |
 > | **Factions** | [[Order of the Pike]] |
 > | **Status** | alive |

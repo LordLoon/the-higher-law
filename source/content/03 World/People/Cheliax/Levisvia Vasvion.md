@@ -28,7 +28,7 @@ description: "Archcountess of House Vasvion, from Egorian."
 > |---|---|
 > | **Type** | person |
 > | **Titles** | Archcountess |
-> | **Region** | Archduchy of the Heartlands |
+> | **Region** | [[Archduchy of the Heartlands]] |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Vasvion]] |
 > | **Status** | alive |

@@ -31,7 +31,7 @@ description: "Nine years independent."
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Avistan |
+> | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
 > | **Leader** | [[Jilia Bainilus]] |

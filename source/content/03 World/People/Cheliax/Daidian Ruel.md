@@ -29,7 +29,7 @@ description: "The first Hellknight. Vanished in 4589 and was never seen on Golar
 > | **Type** | person |
 > | **Titles** | Founder of the Hellknights |
 > | **Factions** | [[Hellknights]] |
-> | **Location** | Westcrown |
+> | **Location** | [[Westcrown]] |
 > | **Status** | missing |
 > | **Knowledge** | regional |
 > | **Ancestry** | Human |

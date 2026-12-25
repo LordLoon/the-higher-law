@@ -24,12 +24,12 @@ Any Lamplighter of sufficient standing can open an outpost if there is enough lo
 
 | Name | Where | Kind |
 |---|---|---|
-| [[Mother Chapter]] | [[Egorian]], Cheliax | Chapter (the largest) |
-| [[Almas Chapter]] | [[Almas]], Andoran | Chapter |
+| [[Mother Chapter]] | [[Egorian]], [[Cheliax]] | Chapter (the largest) |
+| [[Almas Chapter]] | [[Almas]], [[Andoran]] | Chapter |
 | [[Corentyn Chapter]] | [[Corentyn]], Cheliax | Chapter |
-| [[Elidir Chapter]] | [[Elidir]], Isger | Chapter |
-| [[Kintargo Chapter]] | [[Kintargo]], Ravounel | Chapter |
+| [[Elidir Chapter]] | [[Elidir]], [[Isger]] | Chapter |
+| [[Kintargo Chapter]] | [[Kintargo]], [[Ravounel]] | Chapter |
 | [[Kantaria Outpost]] | [[Kantaria]], Cheliax | Outpost |
 | [[Ostenso Outpost]] | [[Ostenso]], Cheliax | Outpost |
 | [[Senara Outpost]] | [[Senara]], Cheliax | Outpost |
-| [[Nisroch Contact]] | [[Nisroch]], Nidal | A single contact |
+| [[Nisroch Contact]] | [[Nisroch]], [[Nidal]] | A single contact |

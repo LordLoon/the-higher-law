@@ -30,7 +30,7 @@ description: "What is publicly known of the line of House Charthagnion."
 >     - **Isair Charthagnion** *Lord-Admiral*
 >     - **Enlina Charthagnion** *Opera librettist*
 >     - **UNKNOWN** *Amyas's parent*
->         - **Amyas Charthagnion** *A fourth or fifth child, in Absalom*
+>         - **Amyas Charthagnion** *A fourth or fifth child, in [[Absalom]]*
 >     - **UNKNOWN** *The estranged branch*
 >         - **Kettermaul Charthagnion** *Archheathen of Corentyn, once a navy captain. Married to Iridelia*
 

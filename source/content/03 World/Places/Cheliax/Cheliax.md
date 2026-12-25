@@ -30,7 +30,7 @@ description: "Cheliax is still the most powerful nation in southwestern Avistan,
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Avistan |
+> | **Region** | [[Avistan]] |
 > | **Knowledge** | common |
 > | **Place type** | Empire |
 > | **Ruler** | [[Abrogail Thrune II]] |
@@ -77,7 +77,7 @@ For most of its history Cheliax ran on enslaved labor, much of it halfling and [
 
 [[Andoran]] and Cheliax's other enemies skirmish constantly along the borders and the southern sea. With soldiers and guards away, bandits and monsters stir unchecked. Problems that once belonged to the far archduchies now reach the heartland, even near [[Egorian]], and the nobles and the wealthy face them too.
 
-It is a war on two fronts: Cheliax against Andoran, and every kingdom against its own people. Rebellion simmers in Cheliax, [[Isger]], Nidal, Molthune and beyond.
+It is a war on two fronts: Cheliax against Andoran, and every kingdom against its own people. Rebellion simmers in Cheliax, [[Isger]], [[Nidal]], [[Molthune]] and beyond.
 
 An ordinary Chelaxian can still live a comfortable, even prosperous life. But the system tolerates no organized dissent, rewards informers, and saves spectacular public cruelty for anyone who steps outside the lines.
 
@@ -95,4 +95,4 @@ Cheliax is divided into five archduchies, each split into duchies, counties and 
 - **[[Archduchy of Sirmium]]:** the [[Aspodell Mountains]] and the [[Keld River]] form the eastern border.
 - **[[Archduchy of Longmarch]]:** the southern coast on the Inner Sea, with port cities built on bluffs.
 
-The capital, [[Egorian]], stands near the center of the nation on [[Lake Sorrow]]. North of the lake lies the [[Barrowood]]. The [[Adivian River]] flows south from the lake past [[Westpool]] and [[East Rikkan]] into [[Gemcrown Bay]] at [[Westcrown]]. Cheliax holds the southern end of the [[Arch of Aroden]] in Garund, the province of [[Kharijite]], and so controls access to the Inner Sea. Its most distant holding is [[Anchor's End]] in far Arcadia.
+The capital, [[Egorian]], stands near the center of the nation on [[Lake Sorrow]]. North of the lake lies the [[Barrowood]]. The [[Adivian River]] flows south from the lake past [[Westpool]] and [[East Rikkan]] into [[Gemcrown Bay]] at [[Westcrown]]. Cheliax holds the southern end of the [[Arch of Aroden]] in [[Garund]], the province of [[Kharijite]], and so controls access to the Inner Sea. Its most distant holding is [[Anchor's End]] in far Arcadia.

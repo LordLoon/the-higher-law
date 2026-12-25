@@ -26,7 +26,7 @@ description: "A shadow wizard of noble birth, trained at Dusk Hall in Nidal cent
 > | | |
 > |---|---|
 > | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Region** | [[Archduchy of Menador]] |
 > | **Location** | [[Menador Mountains]] |
 > | **Status** | dead |
 > | **Knowledge** | rumor |

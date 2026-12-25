@@ -32,7 +32,7 @@ description: "The half of the Order of the Scourge that follows Paralictor Ivo E
 > | | |
 > |---|---|
 > | **Type** | faction |
-> | **Region** | Cheliax |
+> | **Region** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Faction tier** | minor |
 > | **Citadel** | [[Citadel Demain]] |
