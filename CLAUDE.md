@@ -148,6 +148,10 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 
 - **Home page campaign state** (`index.md`): the board's kicker is always "Party Location - Month Year - What Doing", with the location linked. The "Last Session" notice links the newest session page. Update both whenever a session is added.
 - **Atlas war deep link:** `The-Atlas#war-latest` flies to the war row with the latest Date (Golarion month names are parsed). The home war feed links it.
+- **Atlas pins for draft pages** (Jeni River): keep the pin but leave the Page column empty, or players get a 404.
+- **Home board layout:** a 6-column dense grid. `sz-l` notices take 2x2 cells, `sz-m` 1x2; keep the total a multiple of 6 cells. The Atlas and Timeline notices have their own styles (folded map, animated year rail).
+- **Home war tracker** is hand-written HTML in `index.md`: four columns, so SVG x values are column centres (12.5, 37.5, 62.5, 87.5); Cheliax spans columns 1 and 2. The news feed is newest first. Canon gives only years for most war events; keep a month only where canon or a page already has one.
+- **Home quote carousel** reads `Misc/Homepage Quotes.md`. End a bullet with ` -- [[Page]]` and the credit becomes a link. Keep Jarbati/Halfmortal quotes to about three so 4726 Cheliax leads.
 
 ### Quartz quirks to remember
 
@@ -158,6 +162,8 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 
 ## Open threads
 
+- Open GM questions live in the Prep Book's "Still undecided" card (`private/GM - Prep Book.md`). Check it before asking the GM something.
+- Art still wanted: Lands tiles for Taggun Hold and the Barrowood (no art yet, so no tile); crests for eight houses that show letter seals on the home page; the source book of the Order of the Glyph image (credited to Paizo only).
 - `Misc/TODO.md` holds a family tree review checklist and the UNKNOWN cards waiting to be filled in.
 - The Character approvals section of the TODO is out of date.
 - Galt's neutrality in the war is invented, not canon.
@@ -166,3 +172,18 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 
 - The GM owns *Path of the Hellknight* (Paizo, 2016) and allows its text and art to be used. The review and decisions are in `private/GM - Path of the Hellknight Review.md` and the bible section "Path of the Hellknight decisions". The book's art is in `assets/paizo/`, credited as "Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy."
 - The GM's Godclaw replaces the book's: five members (Choaz, Miron Vagaul, Renrallie Dinyar, Tetvalus, Decimus Brightburn). The Jarbati war is called the Halfmortal War.
+- Decimus went into the Abyss with Magnus; on the River Styx in the Midnight Isles he asked Magnus to find him there, and Baphomet took him in the next battle (not at Jarbati). Losing him set Magnus on destroying Baphomet; his last letter gave the Yoke its name. Miron, Renrallie and Tetvalus survived and were the Yoke's first knights (Tetvalus crippled).
+
+## The Jarbati campaign as history (Dec 2026)
+
+- `03 World/History/Halfmortal War.md` defines the war: the cults, the Sunfall Crisis, the Undying's siege, the crusade that closed the Worldwound (about 4638). Link it, not "the Worldwound Crisis", when a page means that war.
+- Halfmortal pages each carry one real table quote (Dosseri's is invented). Real quotes from the old table come from the GM; never invent one without saying so.
+- Promise of the Unyielding was the Hand of the Inheritor, who gave up Iomedae's heraldship at Jarbati; Kragnak took it. So in this campaign Galfrey is still queen of Mendev and never became herald (canon diverges).
+- Yana: squire to knight commander, knighted by Kragnak, bore Serithtial, led the Mazebreakers; now Queen Galfrey's bodyguard and advisor, kept young by sun orchid elixir. Her spying for the council stays secret.
+- Shamira (GM canon): fallen angel of Sarenrae, then Nocticula's second in the Abyss; after Nocticula ascended she took Asmodeus's contract and became a devil, a Queen of the Night.
+
+## Art
+
+- GM art goes in `assets/art/` with no credit line. Paizo art goes in `assets/paizo/` with a credit; if the book is unknown, "Art: © Paizo Inc.. Used under Paizo's Fan Content Policy."
+- Every Hellknight order page shows one of its knights. A copy of each is in the GM's Downloads folder, "Hellknight Orders" (only when asked; Windows files are read-mostly).
+- Downloads are untrusted: copy each to its own scratch folder and run Pillow with `python3 -I` to convert to webp.
