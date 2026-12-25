@@ -2563,7 +2563,7 @@ img.thl-ho-icon.photo { object-fit: cover !important; object-position: top; bord
   i {
     position: absolute; top: 40%; left: calc(var(--n) * 25%); width: 10px; height: 10px; margin: -4px 0 0 -5px;
     border-radius: 50%; background: #efe2c2; border: 2px solid #6b4a2b; transition: transform 0.25s ease;
-    &::after { content: attr(data-y); position: absolute; top: 13px; left: 50%; translate: -50% 0; font: 600 0.62rem/1 var(--headerFont); color: #6b4a2b; letter-spacing: 0.04em; }
+    &::after { content: attr(data-y); position: absolute; top: 13px; left: 50%; translate: -50% 0; font: 600 0.62rem/1 var(--headerFont); color: #6b4a2b; letter-spacing: 0.04em; white-space: nowrap; }
     &.now { background: #b8862c; box-shadow: 0 0 0 4px rgba(184, 134, 44, 0.3); animation: thl-tl-now 2.2s ease-in-out infinite; }
   }
 }
