@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/crux-graveknight.webp"
 tags: ["type/faction", "status/destroyed", "canon/mixed"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "Mercenaries who called themselves Hellknights during the civil war
 ---
 
 > [!infobox] Order of the Crux
-> ![[placeholder.svg]]
+> ![[crux-graveknight.webp]]
+> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

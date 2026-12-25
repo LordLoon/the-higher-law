@@ -42,6 +42,8 @@ description: "The Order of the Scourge fights the lawlessness in mortal hearts w
 
 > *"With anonymity and no consequences, every man becomes a criminal."*
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-of-the-scourge.webp" alt="A Hellknight of the Scourge." loading="lazy"/><figcaption>A Hellknight of the Scourge.</figcaption></figure>
+
 The oldest of the Hellknight organizations. The Scourge believes everyone is a criminal waiting for the chance, so no one may go unwatched or unpunished: not thieves, not nobles, and not the crown. Taken to its end, no one, not even the throne, is beyond the lash.
 
 It runs a vast network of informants, pays bounties for proven accusations, and punishes in public. Its knights scourge themselves too, since they are no more above the lash than anyone else. Since the civil war its lictors have watched House Thrune for treachery. It is said they have dug a tunnel from [[Citadel Demain]] to a stronghold in the [[Barrowood]], in case the crown ever turns on them (see [[The Scourge's Hidden Road]]).

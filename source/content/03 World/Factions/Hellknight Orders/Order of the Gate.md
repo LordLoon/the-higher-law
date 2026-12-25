@@ -42,6 +42,8 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 
 > *"No one unwatched. No crime unknown. Not even before it is thought."*
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-signifer.webp" alt="A signifer of the Gate." loading="lazy"/><figcaption>A signifer of the Gate.</figcaption></figure>
+
 The Gate believes punishment is proof that the law already failed. Real order means stopping a crime before it happens, and better, before anyone thinks of it. Taken to its end, the Gate wants no one unwatched and nothing unknown.
 
 They are the thought police of Cheliax. Their signifers outnumber their knights three to one. They scry, they bargain with fiends for secrets, and their informants live quietly in ordinary towns. Other orders find their work unnerving. They also admit that the Gate's vague warnings, like a new type of prophecy, have a way of coming true.
