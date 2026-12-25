@@ -37,7 +37,7 @@ description: "The Hellknight order the public most loathes."
 > | **Citadel** | [[Citadel Rivad]] |
 > | **Lictor** | [[Darcyne Wrens]] |
 > | **Focus** | Suppressing dissent |
-> | **Reckoning** | Drinking a cup of boiling water |
+> | **[[Reckonings\|Reckoning]]** | Drinking a cup of boiling water |
 > | **Stance** | Accepted |
 
 > *"Every stone a brick. Every brick in the wall."*

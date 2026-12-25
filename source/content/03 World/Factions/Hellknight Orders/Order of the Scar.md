@@ -33,7 +33,7 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 > | **Faction tier** | minor |
 > | **Lictor** | [[Teodor Laskaris]] |
 > | **Focus** | Hunting assassins |
-> | **Reckoning** | A shallow cut to the palm or wrist |
+> | **[[Reckonings\|Reckoning]]** | A shallow cut to the palm or wrist |
 > | **Stance** | Refused |
 
 > *"No killer is better than the Scar."*

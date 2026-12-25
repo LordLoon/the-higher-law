@@ -35,7 +35,7 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 > | **Faction tier** | minor |
 > | **Lictor** | [[Octavio Sabinus]] |
 > | **Focus** | Hunting kidnappers, rescuing captives |
-> | **Reckoning** | Nearly drowning, then being revived |
+> | **[[Reckonings\|Reckoning]]** | Nearly drowning, then being revived |
 > | **Stance** | Refused |
 
 > *"No one taken is left behind."*

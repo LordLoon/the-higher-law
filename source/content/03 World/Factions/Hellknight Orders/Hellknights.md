@@ -68,7 +68,7 @@ An armiger trains for about three years, at a citadel or under one knight in the
 
 A test can also happen in the field: any Hellknight can vouch for a soldier who kills a stronger devil in single combat.
 
-Every knight also performs reckonings: private acts of pain, done while meditating on the Measure. Each order has its own.
+Every knight also performs [[Reckonings|reckonings]]: private acts of pain, done while meditating on the Measure. Each order has its own.
 
 ## The Council of Lictors
 

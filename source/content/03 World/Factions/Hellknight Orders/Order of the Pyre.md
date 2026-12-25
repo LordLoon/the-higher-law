@@ -37,7 +37,7 @@ description: "Founded in Kuthona of 4609 AR, the Order of the Pyre hunts fanatic
 > | **Citadel** | [[Citadel Krane]] |
 > | **Lictor** | [[Rouen Stought]] |
 > | **Focus** | Hunting cultists and witches |
-> | **Reckoning** | Holding the hands and forearms over a brazier |
+> | **[[Reckonings\|Reckoning]]** | Holding the hands and forearms over a brazier |
 > | **Stance** | Accepted |
 
 > *"Any faith that burns brighter than the state's is put out with fire."*

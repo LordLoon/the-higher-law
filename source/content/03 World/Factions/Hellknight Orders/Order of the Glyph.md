@@ -33,7 +33,7 @@ description: "A small, secretive lesser order founded by House Thrune to guard t
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 > | **Focus** | Guarding the vaults of Cheliax |
-> | **Reckoning** | Swallowing smouldering ash |
+> | **[[Reckonings\|Reckoning]]** | Swallowing smouldering ash |
 > | **Stance** | Accepted |
 
 > *"What is sealed stays sealed."*

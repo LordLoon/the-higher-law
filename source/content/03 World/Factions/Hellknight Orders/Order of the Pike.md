@@ -35,7 +35,7 @@ description: "A minor order of monster hunters."
 > | **Faction tier** | minor |
 > | **Lictor** | [[Lesheir Remsaine]] |
 > | **Focus** | Hunting monsters |
-> | **Reckoning** | Running a bone knife over the skin |
+> | **[[Reckonings\|Reckoning]]** | Running a bone knife over the skin |
 > | **Stance** | Refused |
 
 > *"Know the beast. End the beast."*
