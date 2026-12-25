@@ -13,7 +13,7 @@ canon: "wiki-edited"
 source: "Path of the Hellknight (Paizo, 2016); https://pathfinderwiki.com/wiki/Hellknight"
 first_seen: ""
 image: "assets/paizo/pyre-reckoning.webp"
-tags: ["type/concept", "faction/hellknights", "canon/pathfinder"]
+tags: ["type/concept", "faction/hellknights", "canon/mixed"]
 hidden: false
 publish: true
 draft: false
@@ -41,6 +41,7 @@ A reckoning is private. The knight takes off their armor and meditates on some p
 | [[Order of the Chain]] | Twisting a chain tight around a forearm or shin with an iron rod. Many have chain-shaped scars, and some limp or have weak arms from breaks. |
 | [[Order of the Gate]] | Cutting symbols of penitence into the forearms, chest and neck with a knife. The symbols come from occult and extraplanar scripts. |
 | [[Order of the Glyph]] | Swallowing smouldering ash. |
+| [[Order of the Manacle]] | Wearing manacles cinched too tight through a night of meditation. Many have scarred wrists. |
 | [[Order of the Nail]] | Driving nails through the skin, then pulling them out, while meditating on a world made civilized. Many have rows of puncture marks down their limbs. |
 | [[Order of the Pike]] | Running a bone knife over the skin. |
 | [[Order of the Pyre]] | Holding the hands and forearms over a brazier. Its knights carry a small brazier and coal for it. |
@@ -48,4 +49,5 @@ A reckoning is private. The knight takes off their armor and meditates on some p
 | [[Order of the Scar]] | A shallow cut to the palm or wrist. |
 | [[Order of the Scourge]] | Lashing oneself with a scourge, a short whip made to cut, while repeating memorized laws. Both halves of the order keep it. |
 | [[Order of the Torrent]] | Nearly drowning, then being revived. |
+| [[Order of the Yoke]] | Dragging a plow in harness, from the order's tenet "plow the field". The fields around [[Citadel Onus]] are always freshly plowed. |
 | Order of the Godclaw (gone) | Lashing the shoulders, back and chest with a five-tailed lash while reciting the Measure and the Chain. |

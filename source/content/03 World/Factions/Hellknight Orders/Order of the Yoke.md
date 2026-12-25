@@ -38,6 +38,7 @@ description: "The Order of the Yoke operates from Citadel Onus in Menador, a day
 > | **Citadel** | [[Citadel Onus]] |
 > | **Leader** | Lictor [[Severin Narikopolus]] |
 > | **Focus** | Religious zeal and lawful crusade |
+> | **[[Reckonings\|Reckoning]]** | Dragging a plow in harness through the fields around [[Citadel Onus]] |
 > | **Stance** | Undecided |
 
 > *"This path will claim its due; carved in red stone, or writ in vows."*
