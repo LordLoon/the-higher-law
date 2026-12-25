@@ -48,7 +48,7 @@ The war fought around [[Jarbati]] in the last years of the [[Worldwound|Worldwou
 
 - The [[Halfmortals]]: [[Kragnak Onyxborn]], [[Magnus Brightburn]], [[Yarrick Grundstadt]], [[Lystra]], [[Penthos Irodine]], [[Sairah Dosseri]] and [[Zemila Hollowmore]].
 - [[Promise of the Unyielding]], then the Hand of the Inheritor, herald of [[Iomedae]]. Changed by his time in the Abyss, he gave up his heraldship of his own will at Jarbati. Iomedae chose Kragnak as her herald on the last night of the siege.
-- The Order of the Godclaw. Its founder, Seldinin Choaz, died in the Worldwound, and Baphomet took [[Decimus Brightburn]] at Jarbati. [[Tetvalus]] was crippled there. Tetvalus, [[Miron Vagaul]] and [[Renrallie Dinyar]] survived.
+- The Order of the Godclaw. Its founder, Seldinin Choaz, died in the Worldwound, and Baphomet took [[Decimus Brightburn]] in the Abyss. [[Tetvalus]] was crippled at Jarbati. Tetvalus, [[Miron Vagaul]] and [[Renrallie Dinyar]] survived.
 - The [[Mazebreakers]], elite crusaders of Jarbati.
 - [[Yana]], a squire who rose to knight commander, bore [[Serithtial]] and led the Mazebreakers into Baphomet's Labyrinth. She is now Queen [[Galfrey]]'s bodyguard.
 - The crusader [[Matej Bednar]], who later painted the war from memory.

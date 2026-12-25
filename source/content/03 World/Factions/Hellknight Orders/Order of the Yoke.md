@@ -64,24 +64,20 @@ Where other orders lay the law upon the world, the Yoke shoulders it. Chains are
 
 > *"Run if you want, but we have seen your face, we have made your scars, and you will be hunted!"*
 >
-> [[Magnus Brightburn]]
+> [[Magnus Brightburn]], to the cultists of [[Baphomet]]
 
 ## History
 
 <figure class="thl-wrap right small"><img src="./assets/art/tetvalus.webp" alt="Tetvalus of the Godclaw." loading="lazy"/><figcaption>Tetvalus of the Godclaw.</figcaption></figure>
 
-**The Godclaw.** The Order of the Godclaw was founded by Seldinin Choaz, a paladin of [[Aroden]] who turned to [[Iomedae]] after Aroden died. It had five members: Choaz; the dwarf [[Miron Vagaul]], of [[Torag]]; the Sarkorian [[Renrallie Dinyar]], of [[Irori]]; [[Tetvalus]], a fighter of [[Asmodeus]]; and [[Decimus Brightburn]], Magnus's brother, who served both Iomedae and Asmodeus. They fought in the Worldwound, where Choaz died. Tetvalus was crippled at [[Jarbati]], in the [[Halfmortal War]], paralyzed below the waist. Baphomet took Decimus there, and his last letter asked Magnus to take up the order as a burden. Miron, Renrallie and Tetvalus survived the war and came south with Magnus as the Yoke's first knights; Tetvalus, though crippled, became a Yoke knight too.
+**The Godclaw.** The Order of the Godclaw was founded by Seldinin Choaz, a paladin of [[Aroden]] who turned to [[Iomedae]] after Aroden died. It had five members: Choaz; the dwarf [[Miron Vagaul]], of [[Torag]]; the Sarkorian [[Renrallie Dinyar]], of [[Irori]]; [[Tetvalus]], a fighter of [[Asmodeus]]; and [[Decimus Brightburn]], Magnus's brother, who served both Iomedae and Asmodeus. They fought in the Worldwound, where Choaz died. Tetvalus was crippled at [[Jarbati]], in the [[Halfmortal War]], paralyzed below the waist. Decimus went into the Abyss with Magnus, and Baphomet took him there. His last letter asked Magnus to take up the order as a burden. Miron, Renrallie and Tetvalus survived the war and came south with Magnus as the Yoke's first knights; Tetvalus, though crippled, became a Yoke knight too.
 
-> *"Take up the order, brother, and carry it as a burden. Burdens are what men are for."*
+> *"If it does happen, find me in the River Styx. Do not leave me in the Abyss."*
 >
-> [[Decimus Brightburn]]
+> [[Decimus Brightburn]], to Magnus on the River Styx, before the battle in which Baphomet took him
 
 
 **The charter.** Magnus came south from the crusades as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Thrune]] had all but won it. He had no wish to fight the new crown. In 4640 he took a Hellknight charter from it instead, and with it a burden. The order's name comes from that last letter from Decimus.
-
-> *"We have shown less mercy to those with less choice."*
->
-> [[Magnus Brightburn]]
 
 Keeping [[Asmodeus]] among the five gods was the price of the charter. Magnus did not mind it much. He hated demons above all things, and devils are the demons' oldest enemies.
 
