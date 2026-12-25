@@ -24,7 +24,7 @@ The Desna leaning of the Network is the GM's, not canon. The safehouse in the Bl
 
 If you are tired, or you are hunted, or you are one of us, then you have found the start of the path. So we ask three things to open the gate of freedom. Find the answer, go to it, and find the flower.
 
-**I.** While the others built the world, she built the sky. She keeps its lamps lit for anyone who walks at night.
+**I.** While the others built the world, I built the sky. I keep its distant lamps lit for anyone who walks at night, but by day my lights are hidden. Who am I?
 
 **II.** The crown left this city for another and never came back. It still sits by its bay, as if the crown might return.
 
