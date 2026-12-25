@@ -2585,7 +2585,8 @@ table.thl-ho.thl-ho-focus {
 .thl-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 @media #{$mobile} {
   .thl-columns { grid-template-columns: minmax(0, 1fr); }
-  table.thl-ho th, table.thl-ho td { white-space: normal; }
+  table.thl-ho th, table.thl-ho td { white-space: normal; padding-left: 0.3rem; padding-right: 0.3rem; font-size: 0.9rem; }
+  table.thl-ho .thl-ho-icon, table.thl-ho .thl-ho-link { display: none !important; }
   body[data-slug="index"] {
     .center > article { padding: 0 1rem; }
     footer { box-sizing: border-box; padding: 0 1rem; }
