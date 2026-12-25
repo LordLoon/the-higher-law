@@ -1,7 +1,7 @@
 ---
 title: "{{title}}"
 type: session
-tags: ["type/session"]  # also add "region/<name>" (e.g. region/cheliax) and, if true and public, "status/dead", "status/destroyed" or "status/missing"
+tags: ["type/session", "canon/campaign"]  # also add "region/<name>" (e.g. region/cheliax) and, if true and public, "status/dead", "status/destroyed" or "status/missing"
 session:
 date_played: "{{date:YYYY-MM-DD}}"
 date_in_world: ""

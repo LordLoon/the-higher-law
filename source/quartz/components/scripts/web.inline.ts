@@ -104,16 +104,22 @@ document.addEventListener("nav", async () => {
   const paths = [...pathCount.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
   const under = (k: string) => paths.filter((q) => q === k || q.startsWith(k + "/"))
   const folders = paths.filter((k) => !k.includes("/"))
-  const TAG_GROUPS: [string, string][] = [["type/", "Kind"], ["region/", "Region"], ["faction/", "Faction type"], ["status/", "Status"], ["canon/", "Origin"], ["", "Topic"]]
+  const TAG_GROUPS: [string, string][] = [["type/", "Kind"], ["region/", "Region"], ["faction/", "Faction type"], ["status/", "Status"], ["", "Topic"]]
   const groupOf = (t: string) => TAG_GROUPS.find(([pre]) => !pre || t.startsWith(pre))!
-  const tags = [...tagCount.keys()].sort((a, b) => tagCount.get(b)! - tagCount.get(a)! || a.localeCompare(b))
+  // Origin is its own filter, not a tag chip: every page is Pathfinder, Mixed, Campaign or untagged.
+  const ORIGINS: [string, string][] = [["canon/pathfinder", "Pathfinder"], ["canon/mixed", "Mixed"], ["canon/campaign", "Campaign"], ["", "No origin tag"]]
+  const originOf = (p: { tags: string[] }) => p.tags.find((t) => t.startsWith("canon/")) ?? ""
+  const originCount = new Map<string, number>()
+  for (const p of pages.values()) if (!p.hub) originCount.set(originOf(p), (originCount.get(originOf(p)) ?? 0) + 1)
+  const tags = [...tagCount.keys()].filter((t) => !t.startsWith("canon/")).sort((a, b) => tagCount.get(b)! - tagCount.get(a)! || a.localeCompare(b))
 
   // ---------- state ----------
   const st = {
     folders: new Set(paths),
     tags: new Set<string>(),
+    origins: new Set(ORIGINS.map(([k]) => k)),
     search: "",
-    colorBy: "sub" as "folder" | "sub" | "tag",
+    colorBy: "sub" as "folder" | "sub" | "tag" | "origin",
     showTags: false,
     hideOrphans: false,
     hubs: false,
@@ -133,11 +139,14 @@ document.addEventListener("nav", async () => {
       <div class="thl-web-stats"></div>
       <details open><summary>Color by</summary>
         <div class="thl-web-seg" data-k="colorBy">
-          <button data-v="folder">Folder</button><button data-v="sub">Subfolder</button><button data-v="tag">Kind</button>
+          <button data-v="folder">Folder</button><button data-v="sub">Subfolder</button><button data-v="tag">Kind</button><button data-v="origin">Origin</button>
         </div></details>
       <details open><summary>Folders</summary>
         <div class="thl-web-row"><button class="thl-web-mini" data-all="folders">All</button><button class="thl-web-mini" data-none="folders">None</button></div>
         <div class="thl-web-list" data-list="folders"></div></details>
+      <details open><summary>Origin</summary>
+        <p class="thl-web-hint">Pathfinder: Paizo canon. Mixed: canon with campaign changes. Campaign: made for this table.</p>
+        <div class="thl-web-list" data-list="origins"></div></details>
       <details><summary>Tags</summary>
         <p class="thl-web-hint">Pick tags to show only pages with any of them.</p>
         <div class="thl-web-chips" data-list="tags"></div></details>
@@ -175,7 +184,7 @@ document.addEventListener("nav", async () => {
   const colorMap = new Map<string, string>()
   const colorOf = (n: WNode) => {
     if (n.kind === "tag") return "#f3e6cb"
-    const key = st.colorBy === "folder" ? n.folder : st.colorBy === "sub" ? n.sub : n.tags.find((t) => t.startsWith("type/")) ?? "(none)"
+    const key = st.colorBy === "folder" ? n.folder : st.colorBy === "sub" ? n.sub : st.colorBy === "origin" ? originOf(n) || "(none)" : n.tags.find((t) => t.startsWith("type/")) ?? "(none)"
     const k = st.colorBy + ":" + key
     if (!colorMap.has(k)) {
       const used = [...colorMap.keys()].filter((x) => x.startsWith(st.colorBy + ":")).length
@@ -219,6 +228,16 @@ document.addEventListener("nav", async () => {
       }).join("")
     : `<p class="thl-web-hint">No tags yet.</p>`
 
+  const originList = $('[data-list="origins"]')
+  const paintOrigins = () =>
+    originList.querySelectorAll<HTMLElement>("i[data-odot]").forEach((i) => {
+      i.style.visibility = st.colorBy === "origin" ? "visible" : "hidden"
+      i.style.background = colorOf({ kind: "page", tags: i.dataset.odot ? [i.dataset.odot] : [] } as unknown as WNode)
+    })
+  originList.innerHTML = ORIGINS.filter(([k]) => originCount.get(k)).map(([k, label]) =>
+    `<label><b class="thl-web-caret"></b><input type="checkbox" checked data-origin="${esc(k)}"/><i data-odot="${esc(k)}"></i>${esc(label)}<span>${originCount.get(k)}</span></label>`).join("")
+  paintOrigins()
+
   // ---------- graph build ----------
   let nodes: WNode[] = []
   let links: WLink[] = []
@@ -228,7 +247,7 @@ document.addEventListener("nav", async () => {
 
   function compute() {
     let vis = [...pages.values()].filter(
-      (p) => st.folders.has(p.path) && (st.hubs || !p.hub) && (st.tags.size === 0 || p.tags.some((t) => st.tags.has(t))),
+      (p) => st.folders.has(p.path) && (st.hubs || !p.hub) && st.origins.has(originOf(p)) && (st.tags.size === 0 || p.tags.some((t) => st.tags.has(t))),
     )
     const ids = new Set(vis.map((p) => p.id))
     let ls: [string, string][] = []
@@ -449,7 +468,7 @@ document.addEventListener("nav", async () => {
       b.addEventListener("click", () => {
         ;(st as any)[k] = b.dataset.v
         sync()
-        if (k === "colorBy") { gN.selectAll<SVGCircleElement, WNode>("circle").attr("fill", colorOf); paintDots(); if (st.selected) select_(st.selected) }
+        if (k === "colorBy") { gN.selectAll<SVGCircleElement, WNode>("circle").attr("fill", colorOf); paintDots(); paintOrigins(); if (st.selected) select_(st.selected) }
         paint()
       }),
     )
@@ -507,6 +526,12 @@ document.addEventListener("nav", async () => {
       const t = b.dataset.tag!
       st.tags.has(t) ? st.tags.delete(t) : st.tags.add(t)
       b.classList.toggle("on", st.tags.has(t))
+      render()
+    }),
+  )
+  originList.querySelectorAll<HTMLInputElement>("input[data-origin]").forEach((cb) =>
+    cb.addEventListener("change", () => {
+      cb.checked ? st.origins.add(cb.dataset.origin!) : st.origins.delete(cb.dataset.origin!)
       render()
     }),
   )

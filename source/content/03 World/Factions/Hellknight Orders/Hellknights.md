@@ -76,7 +76,7 @@ The lictors meet in a bare domed hall at [[Citadel Demain]], above the Vault of 
 
 ## The orders
 
-<table class="thl-ho thl-ho-boxed"><thead><tr><th>Order</th><th>Citadel</th><th>Focus</th></tr></thead>
+<table class="thl-ho thl-ho-boxed thl-ho-focus"><thead><tr><th>Order</th><th>Citadel</th><th>Focus</th></tr></thead>
 <tbody>
 <tr><td><a href="./03-World/Factions/Hellknight-Orders/Order-of-the-Rack">Order of the Rack</a></td><td><a href="./03-World/Places/Cheliax/Citadel-Rivad">Citadel Rivad</a>, near <a href="./03-World/Places/Cheliax/Westcrown">Westcrown</a></td><td>Suppresses dissent and erases disloyal bloodlines</td></tr>
 </tbody><tbody class="thl-schism" data-label="The Chain schism">

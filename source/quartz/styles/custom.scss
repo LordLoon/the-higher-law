@@ -2571,3 +2571,12 @@ img.thl-ho-icon.photo { object-fit: cover !important; object-position: top; bord
 @keyframes thl-tl-run { 0% { left: 0; opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { left: 100%; opacity: 0; } }
 @keyframes thl-tl-now { 50% { box-shadow: 0 0 0 7px rgba(184, 134, 44, 0.15); } }
 @media (prefers-reduced-motion: reduce) { .thl-tl::after, .thl-tl i.now { animation: none; } }
+
+/* Hellknights page: narrow Order and Citadel columns, wide Focus column */
+table.thl-ho.thl-ho-focus {
+  table-layout: fixed;
+  th:nth-child(1), td:nth-child(1) { width: 27%; }
+  th:nth-child(2), td:nth-child(2) { width: 25%; }
+  th:nth-child(3), td:nth-child(3) { width: 48%; }
+  th, td { white-space: normal; }
+}

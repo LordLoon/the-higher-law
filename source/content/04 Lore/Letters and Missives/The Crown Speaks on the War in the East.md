@@ -1,7 +1,7 @@
 ---
 title: "The Crown Speaks on the War in the East"
 description: "A crown proclamation on the war with Andoran, orated in Egorian and posted in every square in Lamashan 4726 AR."
-tags: ["in-character"]
+tags: ["in-character", "canon/campaign"]
 date: "Lamashan 4726 AR"
 voice: "The crown of Cheliax"
 ---

@@ -9,6 +9,7 @@ party: []
 people_met: []
 places_visited: []
 description: "Before the first contract: the pitch, the table, and the characters."
+tags: ["type/session", "canon/campaign"]
 ---
 
 Session 0 is where we agree on the game before we play it. Read the [[Player Introduction]] first.

@@ -2,7 +2,7 @@
 title: "Houses of Ravounel"
 description: "The noble houses of Ravounel, Chelish until 4717."
 aliases: ["House Aulamaxa", "House Aulorian", "House Delronge", "House Jarvis", "House Jhaltero", "House Tanessen", "House Vashnarstill", "House Victocora"]
-tags: ["faction/noble-house"]
+tags: ["faction/noble-house", "canon/pathfinder"]
 ---
 
 These houses were Chelish until [[Ravounel]] broke free in 4717. Most sat on Kintargo's old Court of Coin, nine houses that ran the city's trade under the crown. Some backed the rebellion and now sit on the Silver Council; some stayed loyal to [[House Thrune]] and have paid for it.

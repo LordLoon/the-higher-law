@@ -1,7 +1,7 @@
 ---
 title: "Player Introduction"
 description: "The player introduction to The Higher Law: the setting, Cheliax and its neighbors, the Lamplighters, and character creation."
-tags: ["player-guide"]
+tags: ["player-guide", "canon/campaign"]
 ---
 
 # The Higher Law
