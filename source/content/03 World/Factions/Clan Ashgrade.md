@@ -21,7 +21,7 @@ description: "A small dwarven clan in Cheliax that worships Asmodeus and gives i
 ---
 
 > [!infobox] Clan Ashgrade
-> ![[placeholder.svg]]
+> ![[dwarven-smith-locked-manacle.webp]]
 >
 > | | |
 > |---|---|

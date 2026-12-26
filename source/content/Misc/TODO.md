@@ -184,7 +184,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 
 - [ ] [[Otho Ashgrade]], the outpost's dwarven wizard
 - [ ] [[Benedetto Corvi]], the Narikopolus steward
-- [ ] [[Clan Ashgrade]], a clan crest or a Hellknight-dwarf image
+- [x] [[Clan Ashgrade]], a clan crest or a Hellknight-dwarf image
 - [ ] [[Corisande Vell]], the Asmodean priest
 - [ ] [[Kantaria]] itself
 
@@ -250,141 +250,33 @@ The wiki has crests for only three houses. Original crests in a shared style wou
 
 ## Placeholder art
 
-These 198 pages still use `placeholder.svg`. Replace it with real art, then tick the page off.
+These 239 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it with real art, then tick the page off.
 
-### 03 World/People/Abroad
+### 02 Lamplighters
 
-- [ ] [[Andira Marusek]]
-- [ ] [[Hedvend VI]]
-- [ ] [[Jilia Bainilus]]
-- [ ] [[Reginald Cormoth]]
+- [ ] [[Kantaria Outpost]]
+- [ ] [[Warshard recovery]]
 
-### 03 World/People/Cheliax
+### 02 Lamplighters/Chapters
 
-- [ ] [[Alexeara Cansellarion]]
-- [ ] [[Aspexia Rugatonn]]
-- [ ] [[Darellus Fex]]
-- [ ] [[Druvalia Thrune]]
-- [ ] [[Gaspodar]]
-- [ ] [[Grachius Alazario]]
-- [ ] [[Guy Beaumont]]
-- [ ] [[Ivo Elliendo]]
-- [ ] [[Kholas]]
-- [ ] [[Lesheir Remsaine]]
-- [ ] [[Levisvia Vasvion]]
-- [ ] [[Marcellano Ratarion]]
-- [ ] [[Marcellus Thurivan]]
-- [ ] [[Uro Adom]]
-- [ ] [[Vedra Sawndannac]]
-- [ ] [[Velenne Thrune]]
+- [ ] [[Almas Chapter]]
+- [ ] [[Corentyn Chapter]]
+- [ ] [[Elidir Chapter]]
+- [ ] [[Kintargo Chapter]]
+- [ ] [[Mother Chapter]]
+- [ ] [[Nisroch Contact]]
+- [ ] [[Ostenso Outpost]]
+- [ ] [[Senara Outpost]]
 
-### 03 World/People/Kantaria
+### 02 Lamplighters/Founders
 
-- [ ] [[Anselm Coile]]
-- [ ] [[Bertrand Oszek]]
-- [ ] [[Corisande Vell]]
-- [ ] [[Danilo Ferrante]]
-- [ ] [[Halvard Rusk]]
-- [ ] [[Loredana]]
-- [ ] [[Mags Tellerin]]
-- [ ] [[Mirela Dask]]
-- [ ] [[Old Hobb]]
-- [ ] [[Rurik Haldane]]
-- [ ] [[Sabine Hollis]]
-- [ ] [[Silvio Arcan]]
-- [ ] [[Tamsin]]
-- [ ] [[Teo]]
-- [ ] [[Vey]]
+- [ ] [[Charles Logshure]]
+- [ ] [[Tim and Arnie]]
+- [ ] [[Vesper Voidwhisper]]
 
-### 03 World/People/Menador
+### 03 World/Factions
 
-- [ ] [[Ganderhal]]
-- [ ] [[Indra Taggun]]
-- [ ] [[Magnus Brightburn]]
-- [ ] [[Segruchen the Iron Gargoyle]]
-
-### 03 World/Places/Cheliax
-
-- [ ] [[Adivian River]]
-- [ ] [[Anchor's End]]
-- [ ] [[Archduchy of Hellcoast]]
-- [ ] [[Archduchy of Longmarch]]
-- [ ] [[Archduchy of Sirmium]]
-- [ ] [[Aspodean Wall]]
-- [ ] [[Aspodell Mountains]]
-- [ ] [[Corentyn]]
-- [ ] [[Devil's Perch]]
-- [ ] [[East Rikkan]]
-- [ ] [[Gemcrown Bay]]
-- [ ] [[Hespereth Strait]]
-- [ ] [[Hinji]]
-- [ ] [[Keld River]]
-- [ ] [[Ostenso]]
-- [ ] [[Pezzack]]
-- [ ] [[Westpool]]
-
-### 03 World/Places/Heartlands
-
-- [ ] [[Archduchy of the Heartlands]]
-- [ ] [[Barrowood]]
-- [ ] [[Belde]]
-- [ ] [[Citadel Darvhage]]
-- [ ] [[Citadel Demain]]
-- [ ] [[Dekarium]]
-- [ ] [[Fields of Chelam]]
-- [ ] [[Grand Athenaeum]]
-- [ ] [[Lake Sorrow]]
-- [ ] [[Longacre]]
-- [ ] [[Midnight Temple]]
-- [ ] [[Senara]]
-- [ ] [[University of Egorian]]
-- [ ] [[Whisperwood]]
-- [ ] [[Winter Grove]]
-
-### 03 World/Places/Kantaria
-
-- [ ] [[Hardship's Hearth]]
-- [ ] [[Inheritor's Square]]
-- [ ] [[Iomedae's Home]]
-- [ ] [[Kantaria Docks]]
-- [ ] [[Kantaria Historicum]]
-- [ ] [[Kantaria]]
-- [ ] [[Little Uskwood]]
-- [ ] [[Muster Field]]
-- [ ] [[Narikopolus Manor]]
-- [ ] [[Oathday Market]]
-- [ ] [[Shrine of the Hammer]]
-- [ ] [[The Blooming Caves]]
-- [ ] [[The Day]]
-- [ ] [[The Sword Towers]]
-- [ ] [[Valor's Fastness]]
-
-### 03 World/Places/Menador
-
-- [ ] [[Archduchy of Menador]]
-- [ ] [[Citadel Onus]]
-- [ ] [[Menador Gap]]
-- [ ] [[Menador Mountains]]
-- [ ] [[Saint Ilnea's Fountain]]
-- [ ] [[Sedna River]]
-- [ ] [[Taggun Hold]]
-
-### 03 World/Places/Neighbors
-
-- [ ] [[Absalom]]
-- [ ] [[Almas]]
-- [ ] [[Avistan]]
-- [ ] [[Breachill]]
-- [ ] [[Chitterwood]]
-- [ ] [[Citadel Dinyar]]
-- [ ] [[Citadel Vraid]]
-- [ ] [[Conerica Straits]]
-- [ ] [[Elidir]]
-- [ ] [[Korvosa]]
-- [ ] [[Nisroch]]
-- [ ] [[Numeria]]
-- [ ] [[Shackles]]
-- [ ] [[Uskwood]]
+- [ ] [[Mazebreakers]]
 
 ### 03 World/Factions/Churches
 
@@ -398,28 +290,20 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Bellflower Network]]
 - [ ] [[Chelaxian Navy]]
 - [ ] [[Dottari]]
-- [ ] [[Fenwick's Four]]
 - [ ] [[Graylance Company]]
-- [ ] [[Hollis Company]]
+- [ ] [[Korvosan Guard]]
 - [ ] [[Labor Guild]]
 - [ ] [[Mercenary League]]
 - [ ] [[Pathfinder Society]]
-- [ ] [[Sedna Pikes]]
+- [ ] [[Sable Company]]
+- [ ] [[Scalebearers Corps]]
 - [ ] [[Taggun Hold Mining Families]]
-
-### 03 World/Factions/Hellknight Orders
-
-- [ ] [[Order of the Glyph]]
-- [ ] [[Order of the Manacle]]
-- [ ] [[Order of the Scar]]
-- [ ] [[Order of the Scourge (Crown)]]
-- [ ] [[Order of the Scourge (Outlaw)]]
-- [ ] [[Order of the Yoke]]
 
 ### 03 World/Factions/Nations
 
 - [ ] [[Galt]]
 - [ ] [[Hellbreakers League]]
+- [ ] [[Hermea]]
 
 ### 03 World/Factions/Noble Houses
 
@@ -449,12 +333,6 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[House Narikopolus]]
 - [ ] [[House Vasvion]]
 
-### 03 World/Religion
-
-- [ ] [[Aroden]]
-- [ ] [[Ilnea]]
-- [ ] [[Promise of the Unyielding]]
-
 ### 03 World/History
 
 - [ ] [[Age of Lost Omens]]
@@ -465,56 +343,225 @@ These 198 pages still use `placeholder.svg`. Replace it with real art, then tick
 - [ ] [[Emancipation Edict]]
 - [ ] [[Goblinblood Wars]]
 - [ ] [[Godsrain]]
-- [ ] [[Jarbati]]
 - [ ] [[Kintargo Contract]]
-- [ ] [[Order of the Crux]]
+- [ ] [[Merciless]]
+- [ ] [[People's Revolt]]
+- [ ] [[Red Revolution]]
 - [ ] [[Starfall Doctrine]]
+- [ ] [[Sunfall Crisis]]
 - [ ] [[Three Damnations]]
 - [ ] [[Thrune Ascendancy]]
 - [ ] [[Treaty of Egorian]]
-- [ ] [[Warshards]]
 
-### 02 Lamplighters/Chapters
+### 03 World/People/Abroad
 
-- [ ] [[Almas Chapter]]
-- [ ] [[Corentyn Chapter]]
-- [ ] [[Elidir Chapter]]
-- [ ] [[Kintargo Chapter]]
-- [ ] [[Mother Chapter]]
-- [ ] [[Nisroch Contact]]
-- [ ] [[Ostenso Outpost]]
-- [ ] [[Senara Outpost]]
+- [ ] [[Andira Marusek]]
+- [ ] [[Corvin and Eve Jeggare]]
+- [ ] [[Darl Jubannich]]
+- [ ] [[Hedvend VI]]
+- [ ] [[Hosetter]]
+- [ ] [[Jilia Bainilus]]
+- [ ] [[Matej Bednar]]
+- [ ] [[Mazrathul]]
+- [ ] [[Reginald Cormoth]]
+- [ ] [[Teodor Laskaris]]
+- [ ] [[The Undying]]
 
-### 02 Lamplighters/Founders
+### 03 World/People/Cheliax
 
-- [ ] [[Charles Logshure]]
-- [ ] [[Tim and Arnie]]
-- [ ] [[Vesper Voidwhisper]]
+- [ ] [[Alexeara Cansellarion]]
+- [ ] [[Aspex the Even-Tongued]]
+- [ ] [[Aspexia Rugatonn]]
+- [ ] [[Darellus Fex]]
+- [ ] [[Druvalia Thrune]]
+- [ ] [[Gaspodar]]
+- [ ] [[Grachius Alazario]]
+- [ ] [[Guy Beaumont]]
+- [ ] [[Haliad I]]
+- [ ] [[Haliad III]]
+- [ ] [[Hosea Whitlock]]
+- [ ] [[Ilaria Thrune]]
+- [ ] [[Ivo Elliendo]]
+- [ ] [[Kholas]]
+- [ ] [[Lesheir Remsaine]]
+- [ ] [[Levisvia Vasvion]]
+- [ ] [[Marcellano Ratarion]]
+- [ ] [[Marcellus Thurivan]]
+- [ ] [[Octavio Sabinus]]
+- [ ] [[Reya Naulvaneti]]
+- [ ] [[Sheel Leroung]]
+- [ ] [[Vedra Sawndannac]]
+- [ ] [[Velenne Thrune]]
 
-### 02 Lamplighters
+### 03 World/People/Kantaria
 
-- [ ] [[Kantaria Outpost]]
-- [ ] [[The Lamplighters]]
-- [ ] [[Warshard recovery]]
+- [ ] [[Anselm Coile]]
+- [ ] [[Benedetto Corvi]]
+- [ ] [[Bertrand Oszek]] (unpublished draft)
+- [ ] [[Corisande Vell]]
+- [ ] [[Danilo Ferrante]]
+- [ ] [[Halvard Rusk]] (unpublished draft)
+- [ ] [[Loredana]]
+- [ ] [[Mags Tellerin]] (unpublished draft)
+- [ ] [[Otho Ashgrade]]
+- [ ] [[Rurik Haldane]]
+- [ ] [[Silvio Arcan]]
+
+### 03 World/People/Lamplighters
+
+- [ ] [[Fenwick's Four]] (unpublished draft)
+- [ ] [[Hollis Company]] (unpublished draft)
+- [ ] [[Mirela Dask]] (unpublished draft)
+- [ ] [[Old Hobb]] (unpublished draft)
+- [ ] [[Sabine Hollis]] (unpublished draft)
+- [ ] [[Sedna Pikes]] (unpublished draft)
+- [ ] [[Tamsin]] (unpublished draft)
+- [ ] [[Teo]] (unpublished draft)
+- [ ] [[Vey]] (unpublished draft)
+
+### 03 World/People/Menador
+
+- [ ] [[Ganderhal]]
+- [ ] [[Indra Taggun]]
+- [ ] [[Kradden Ashgrade]]
+- [ ] [[Segruchen the Iron Gargoyle]]
+
+### 03 World/Places/Cheliax
+
+- [ ] [[Adivian River]]
+- [ ] [[Anchor's End]]
+- [ ] [[Archduchy of Hellcoast]]
+- [ ] [[Archduchy of Longmarch]]
+- [ ] [[Archduchy of Sirmium]]
+- [ ] [[Aspodean Wall]]
+- [ ] [[Aspodell Mountains]]
+- [ ] [[Corentyn]]
+- [ ] [[Devil's Perch]]
+- [ ] [[East Rikkan]]
+- [ ] [[Gemcrown Bay]]
+- [ ] [[Hespereth Strait]]
+- [ ] [[Hinji]]
+- [ ] [[Keld River]]
+- [ ] [[Ostenso]]
+- [ ] [[Pezzack]]
+- [ ] [[Westpool]]
+
+### 03 World/Places/Heartlands
+
+- [ ] [[Archduchy of the Heartlands]]
+- [ ] [[Barrowood]]
+- [ ] [[Belde]]
+- [ ] [[Citadel Darvhage]]
+- [ ] [[Dekarium]]
+- [ ] [[Fields of Chelam]]
+- [ ] [[Grand Athenaeum]]
+- [ ] [[Lake Sorrow]]
+- [ ] [[Longacre]]
+- [ ] [[Midnight Temple]]
+- [ ] [[Senara]]
+- [ ] [[University of Egorian]]
+- [ ] [[Whisperwood]]
+- [ ] [[Winter Grove]]
+
+### 03 World/Places/Kantaria
+
+- [ ] [[Hardship's Hearth]]
+- [ ] [[Inheritor's Square]]
+- [ ] [[Iomedae's Home]]
+- [ ] [[Kantaria]]
+- [ ] [[Kantaria Docks]]
+- [ ] [[Kantaria Historicum]]
+- [ ] [[Little Uskwood]]
+- [ ] [[Muster Field]]
+- [ ] [[Narikopolus Manor]]
+- [ ] [[Oathday Market]]
+- [ ] [[Shrine of the Hammer]]
+- [ ] [[The Blooming Caves]]
+- [ ] [[The Day]]
+- [ ] [[The Sword Towers]]
+- [ ] [[Valor's Fastness]]
+
+### 03 World/Places/Menador
+
+- [ ] [[Archduchy of Menador]]
+- [ ] [[Menador Gap]]
+- [ ] [[Menador Mountains]]
+- [ ] [[Saint Ilnea's Fountain]]
+- [ ] [[Sedna River]]
+- [ ] [[Taggun Hold]]
+
+### 03 World/Places/Neighbors
+
+- [ ] [[Absalom]]
+- [ ] [[Almas]]
+- [ ] [[Avistan]]
+- [ ] [[Breachill]]
+- [ ] [[Chitterwood]]
+- [ ] [[Citadel Dinyar]] (unpublished draft)
+- [ ] [[Conerica Straits]]
+- [ ] [[Elidir]]
+- [ ] [[Korvosa]]
+- [ ] [[Mendev]]
+- [ ] [[Nisroch]]
+- [ ] [[Numeria]]
+- [ ] [[Sarkoris]]
+- [ ] [[Shackles]]
+- [ ] [[Uskwood]]
+- [ ] [[Vudra]]
+
+### 03 World/Religion/Devils
+
+- [ ] [[Alocer]]
+- [ ] [[Ardad Lili]]
+- [ ] [[Baalzebul]]
+- [ ] [[Barbatos]]
+- [ ] [[Belial]]
+- [ ] [[Dispater]]
+- [ ] [[Doloras]]
+- [ ] [[Eiseth]]
+- [ ] [[Geryon]]
+- [ ] [[Mahathallah]]
+- [ ] [[Mammon]]
+- [ ] [[Mephistopheles]]
+- [ ] [[Moloch]]
+- [ ] [[Nybbas]]
+- [ ] [[Sabnach]]
+- [ ] [[The Only Vow]]
+- [ ] [[Titivilus]]
+
+### 03 World/Religion/Gods
+
+- [ ] [[Aroden]]
+- [ ] [[Baphomet]]
+- [ ] [[Ilnea]]
+- [ ] [[Milani]]
+- [ ] [[Norgorber]]
+- [ ] [[Promise of the Unyielding]]
+- [ ] [[Sarenrae]]
 
 ### 03 World/Rumors
 
 - [ ] [[Fey of the Western Wood]]
 - [ ] [[The Changed Goblins]]
 - [ ] [[The Fall of Citadel Darvhage]]
+- [ ] [[The Farmer's Hammer]]
 - [ ] [[The Gray Griffon]]
 - [ ] [[The Scourge's Hidden Road]]
 - [ ] [[The Winter Grove Pact]]
+
+### 04 Lore/Artifacts
+
+- [ ] [[Final Blades]]
+- [ ] [[Heart's Edge]]
+- [ ] [[Serithtial]]
+- [ ] [[Sword of Jarbati]]
+- [ ] [[Sword of Valor]]
 
 ### 04 Lore/Bestiary
 
 - [ ] [[Cambion]]
 - [ ] [[Erinys]]
 - [ ] [[Faceless Stalker]]
-
-### Home page
-
-- [ ] [[index|Home page]] (Yoke and Torrent icons in the Hellknight table)
 
 ## Pages to review
 
