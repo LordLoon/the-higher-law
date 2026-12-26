@@ -22,7 +22,7 @@ description: "A dwarven wizard who has been a Lamplighter for nearly twenty year
 ---
 
 > [!infobox] Otho Ashgrade
-> ![[placeholder.svg]]
+> ![[otho-ashgrade.webp]]
 >
 > | | |
 > |---|---|

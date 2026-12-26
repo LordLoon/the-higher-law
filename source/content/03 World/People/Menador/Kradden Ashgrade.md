@@ -22,7 +22,7 @@ description: "The dwarf who led Clan Ashgrade out of Highhelm and founded Kradde
 ---
 
 > [!infobox] Kradden Ashgrade
-> ![[placeholder.svg]]
+> ![[kradden-ashgrade.webp]]
 >
 > | | |
 > |---|---|

@@ -182,7 +182,7 @@ Pages and page sections that still need art, from most to least important. 74 no
 ### 0. New from the Kantaria rewrite (Dec 2026)
 - [ ] [[Hosea Whitlock]]: art, and choose his village
 
-- [ ] [[Otho Ashgrade]], the outpost's dwarven wizard
+- [x] [[Otho Ashgrade]], the outpost's dwarven wizard
 - [ ] [[Benedetto Corvi]], the Narikopolus steward
 - [x] [[Clan Ashgrade]], a clan crest or a Hellknight-dwarf image
 - [ ] [[Corisande Vell]], the Asmodean priest
@@ -250,7 +250,7 @@ The wiki has crests for only three houses. Original crests in a shared style wou
 
 ## Placeholder art
 
-These 239 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it with real art, then tick the page off.
+These 237 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it with real art, then tick the page off.
 
 ### 02 Lamplighters
 
@@ -403,7 +403,6 @@ These 239 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it wi
 - [ ] [[Halvard Rusk]] (unpublished draft)
 - [ ] [[Loredana]]
 - [ ] [[Mags Tellerin]] (unpublished draft)
-- [ ] [[Otho Ashgrade]]
 - [ ] [[Rurik Haldane]]
 - [ ] [[Silvio Arcan]]
 
@@ -423,7 +422,6 @@ These 239 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it wi
 
 - [ ] [[Ganderhal]]
 - [ ] [[Indra Taggun]]
-- [ ] [[Kradden Ashgrade]]
 - [ ] [[Segruchen the Iron Gargoyle]]
 
 ### 03 World/Places/Cheliax
