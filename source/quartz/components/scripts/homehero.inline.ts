@@ -506,9 +506,11 @@ document.addEventListener("nav", async () => {
       <button type="button" data-act="reset" aria-label="Show the whole map" title="Show the whole map">⌂</button>
       <button type="button" data-act="full" aria-label="Full screen" title="Full screen">⛶</button>
       ${wars.length ? `<button type="button" data-act="war" aria-label="Show the war" aria-pressed="${warOn}" title="Show or hide the war">⚔</button>` : ""}
+      ${atlas ? `<button type="button" data-act="find" aria-label="Search the map" aria-expanded="false" title="Search the map"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button>` : ""}
       <button type="button" data-act="pick" aria-label="Pick coordinates" aria-pressed="false" title="Pick coordinates (or Alt+click)">⌖</button>
     </div>
     <div class="thl-jmap-mini" aria-hidden="true"></div>
+    ${atlas ? `<div class="thl-atlas-find" hidden><input type="text" role="combobox" placeholder="Find a place" aria-label="Find a place on the map" aria-autocomplete="list" aria-expanded="true" aria-controls="thl-atlas-found" autocomplete="off" spellcheck="false"/><ul id="thl-atlas-found" role="listbox" aria-label="Places"></ul></div>` : ""}
     <div class="thl-jmap-panel" hidden></div>
     <div class="thl-jmap-hint" aria-hidden="true">Hold Ctrl and scroll to zoom</div>
     <div class="thl-jmap-pick" role="status" aria-live="polite" hidden></div>
@@ -695,7 +697,7 @@ document.addEventListener("nav", async () => {
     stage,
     "wheel",
     (e: WheelEvent) => {
-      if ((e.target as HTMLElement).closest(".thl-jmap-dock, .thl-jmap-panel")) return
+      if ((e.target as HTMLElement).closest(".thl-jmap-dock, .thl-jmap-panel, .thl-atlas-find")) return
       if (!atlas && !isFull() && !e.ctrlKey && !e.metaKey) {
         hint.classList.add("show")
         clearTimeout(hintTimer)
@@ -779,7 +781,7 @@ document.addEventListener("nav", async () => {
   })
 
   on(stage, "keydown", (e: KeyboardEvent) => {
-    if ((e.target as HTMLElement).closest("a, .thl-jtl-item, .thl-jmarker, button")) {
+    if ((e.target as HTMLElement).closest("a, .thl-jtl-item, .thl-jmarker, button, input")) {
       if (e.key !== "Escape") return
     }
     const step = 80 / cam.k
@@ -836,6 +838,85 @@ document.addEventListener("nav", async () => {
     fullBtn.title = f ? "Leave full screen" : "Full screen"
     stage.focus({ preventScroll: true })
   })
+  function setWar(v: boolean) {
+    warOn = v
+    stage.classList.toggle("war-off", !v)
+    ui.querySelector('[data-act="war"]')?.setAttribute("aria-pressed", String(v))
+  }
+
+  // Atlas search: every pin, plus war markers whose name has no pin.
+  const findBox = ui.querySelector<HTMLElement>(".thl-atlas-find")
+  const findBtn = ui.querySelector<HTMLButtonElement>('[data-act="find"]')
+  function setFind(v: boolean) {
+    if (!findBox || !findBtn) return
+    findBox.hidden = !v
+    findBtn.setAttribute("aria-expanded", String(v))
+    if (v) {
+      const input = findBox.querySelector("input")!
+      input.value = ""
+      input.dispatchEvent(new Event("input"))
+      input.focus({ preventScroll: true })
+    }
+  }
+  if (findBox) {
+    const input = findBox.querySelector("input")!
+    const list = findBox.querySelector("ul")!
+    const plain = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f'’]/g, "").toLowerCase().trim().replace(/^the\s+/, "")
+    const kindName = { kingdom: "Kingdom", region: "Region", capital: "City or keep", place: "Place" }
+    const all = [...places.values()].map((p) => ({ name: p.name, kind: kindName[p.kind], go: () => select(p.key, true) }))
+    const taken = new Set(all.map((a) => plain(a.name)))
+    wars.forEach((w, n) => {
+      if (!taken.has(plain(w.name))) all.push({ name: w.name, kind: "War", go: () => (setWar(true), selectWar(n)) })
+    })
+    all.sort((a, b) => plain(a.name).localeCompare(plain(b.name)))
+    let found = all, at = 0
+    const mark = () => {
+      ;[...list.children].forEach((li, n) => li.setAttribute("aria-selected", String(n === at)))
+      const cur = list.children[at] as HTMLElement | undefined
+      if (cur?.id) input.setAttribute("aria-activedescendant", cur.id)
+      else input.removeAttribute("aria-activedescendant")
+      cur?.scrollIntoView({ block: "nearest" })
+    }
+    const choose = (n: number) => {
+      const hit = found[n]
+      if (!hit) return
+      setFind(false)
+      stage.focus({ preventScroll: true })
+      hit.go()
+    }
+    on(input, "input", () => {
+      const q = plain(input.value)
+      // Names that start with the search first, then words that do, then the rest.
+      const rank = (s: string) => (s.startsWith(q) ? 0 : s.includes(` ${q}`) ? 1 : s.includes(q) ? 2 : 3)
+      found = q ? all.filter((a) => rank(plain(a.name)) < 3).sort((a, b) => rank(plain(a.name)) - rank(plain(b.name))) : all
+      at = 0
+      list.innerHTML = found.length
+        ? found.map((a, n) => `<li role="option" id="thl-found-${n}" data-n="${n}"><b>${esc(a.name)}</b><span>${a.kind}</span></li>`).join("")
+        : `<li class="none">No place by that name on the map.</li>`
+      list.scrollTop = 0
+      mark()
+    })
+    on(input, "keydown", (e: KeyboardEvent) => {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault()
+        if (found.length) at = (at + (e.key === "ArrowDown" ? 1 : -1) + found.length) % found.length
+        mark()
+      } else if (e.key === "Enter") {
+        e.preventDefault()
+        choose(at)
+      } else if (e.key === "Escape") {
+        e.preventDefault()
+        setFind(false)
+        findBtn?.focus({ preventScroll: true })
+      }
+      e.stopPropagation()
+    })
+    on(list, "click", (e: MouseEvent) => {
+      const li = (e.target as HTMLElement).closest<HTMLElement>("[data-n]")
+      if (li) choose(Number(li.dataset.n))
+    })
+    on(svg, "pointerdown", () => setFind(false))
+  }
   on(ui.querySelector(".thl-jmap-tools")!, "click", (e: MouseEvent) => {
     const act = (e.target as HTMLElement).closest<HTMLElement>("[data-act]")?.dataset.act
     if (act === "in") zoomAt(cw / 2, ch / 2, 1.6)
@@ -843,10 +924,9 @@ document.addEventListener("nav", async () => {
     if (act === "reset") flyTo(MAP_W / 2, MAP_H / 2, kFit)
     if (act === "full") setFull(!isFull())
     if (act === "pick") setPick(!pickMode)
+    if (act === "find") setFind(!!findBox?.hidden)
     if (act === "war") {
-      warOn = !warOn
-      stage.classList.toggle("war-off", !warOn)
-      ui.querySelector('[data-act="war"]')!.setAttribute("aria-pressed", String(warOn))
+      setWar(!warOn)
       if (!warOn && warIcons.some((w) => w.g.classList.contains("active"))) closePanel()
     }
   })

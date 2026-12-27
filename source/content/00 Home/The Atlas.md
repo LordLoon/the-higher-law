@@ -5,7 +5,7 @@ description: "A zoomable map of Cheliax and its neighbors, with every kingdom, c
 
 <div class="thl-journey" data-journey data-atlas data-map="../assets/maps/cheliax-region.webp" data-map-width="6364" data-map-height="4144"></div>
 
-Drag to pan, scroll or pinch to zoom. Kingdoms show first; zoom in to reveal regions, capitals and keeps, then smaller places. Click a marker to open its page.
+Drag to pan, scroll or pinch to zoom. Kingdoms show first; zoom in to reveal regions, capitals and keeps, then smaller places. Click a marker to open its page, or use the magnifier button to search for a place.
 
 ## Markers on the map
 

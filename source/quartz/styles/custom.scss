@@ -1281,6 +1281,31 @@ body[data-slug="00-Home/The-Atlas"] {
   &.k-kingdom { background: #5a0b08; } &.k-region { background: #7d1a12; }
   &.k-place { background: #fbf6ec; color: #3a2a18; border: 1px solid #3a2a18; }
 }
+.thl-jmap-tools button[data-act="find"] {
+  display: grid; place-items: center;
+  svg { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+  &[aria-expanded="true"] { background: #7a2a1c; color: #f6e9cf; border-color: #4a160d; }
+}
+.thl-atlas-find {
+  @extend %thl-jcard;
+  position: absolute; top: 14px; right: 64px; z-index: 2; width: min(20rem, calc(100% - 78px)); padding: 0.5rem;
+  &[hidden] { display: none; }
+  input {
+    box-sizing: border-box; width: 100%; padding: 0.5rem 0.7rem; font: inherit; font-size: 1rem;
+    color: var(--ink); background: #fffaf0; border: 1px solid var(--edge); border-radius: 6px;
+    &:focus { outline: 2px solid #7a2a1c; outline-offset: 0; }
+  }
+  ul { list-style: none; margin: 0.4rem 0 0; padding: 0; max-height: min(20rem, 45vh); overflow-y: auto; overscroll-behavior: contain; }
+  li {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; margin: 0;
+    padding: 0.4rem 0.6rem; border-radius: 5px; cursor: pointer;
+    b { font-weight: 600; }
+    span { flex: none; font-size: 0.75rem; opacity: 0.75; }
+    &:hover { background: rgba(122, 42, 28, 0.1); }
+    &[aria-selected="true"] { background: rgba(122, 42, 28, 0.2); }
+    &.none { cursor: default; font-style: italic; background: none; }
+  }
+}
 .thl-atlas-note { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--ink) !important; }
 
 // Pick mode: read map coordinates for the places table.
