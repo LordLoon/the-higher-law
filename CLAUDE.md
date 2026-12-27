@@ -148,6 +148,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 
 - **Home page campaign state** (`index.md`): the board's kicker is always "Party Location - Month Year - What Doing", with the location linked. The "Last Session" notice links the newest session page. Update both whenever a session is added.
 - **Atlas war deep link:** `The-Atlas#war-latest` flies to the war row with the latest Date (Golarion month names are parsed). The home war feed links it.
+- **Atlas pin positions** follow PathfinderWiki's world map (audited Dec 2026). For a new pin, run `python3 scripts/atlas_xy.py "Page Name"` to get X and Y from the wiki page's embedded map (about 30 px of error; worse at the map's edges). The GM's own placements win: Ostenso, Jeni River and the cities printed on the map. Citadel Onus and Kradden's Hold are campaign places with no wiki position.
 - **Atlas pins for draft pages** (Jeni River): keep the pin but leave the Page column empty, or players get a 404.
 - **Home board layout:** a 6-column dense grid. `sz-l` notices take 2x2 cells, `sz-m` 1x2; keep the total a multiple of 6 cells. The Atlas and Timeline notices have their own styles (folded map, animated year rail).
 - **Home war tracker** is hand-written HTML in `index.md`: four columns, so SVG x values are column centres (12.5, 37.5, 62.5, 87.5); Cheliax spans columns 1 and 2. The news feed is newest first. Canon gives only years for most war events; keep a month only where canon or a page already has one.

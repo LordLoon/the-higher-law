@@ -28,10 +28,10 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Archduchy of the Heartlands | 2800 | 2300 | region | [[Archduchy of the Heartlands]] |  |
 | Archduchy of Menador | 2600 | 1980 | region | [[Archduchy of Menador]] |  |
 | Archduchy of Hellcoast | 1150 | 2650 | region | [[Archduchy of Hellcoast]] |  |
-| Archduchy of Longmarch | 3700 | 2900 | region | [[Archduchy of Longmarch]] |  |
+| Archduchy of Longmarch | 1750 | 3080 | region | [[Archduchy of Longmarch]] |  |
 | Archduchy of Sirmium | 4350 | 2550 | region | [[Archduchy of Sirmium]] |  |
 | Egorian | 2350 | 2759 | capital | [[Egorian]] | Capital of Cheliax. |
-| Westcrown | 2200 | 3270 | capital | [[Westcrown]] | The old capital. |
+| Westcrown | 2235 | 3278 | capital | [[Westcrown]] | The old capital. |
 | Kantaria | 2196 | 2111 | capital | [[Kantaria]] | Home of the Lamplighters' outpost. |
 | Kintargo | 1546 | 1459 | capital | [[Kintargo]] | Capital of Ravounel. |
 | Korvosa | 2450 | 246 | capital | [[Korvosa]] |  |
@@ -40,56 +40,56 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Elidir | 4512 | 1496 | capital | [[Elidir]] | Capital of Isger. |
 | Promise | 158 | 973 | capital |  | Capital of Hermea. |
 | Kerse | 5094 | 931 | capital |  | Capital of Druma. |
-| Highhelm | 5897 | 1230 | capital |  | Dwarven capital of the Five Kings Mountains. |
+| Highhelm | 5905 | 1414 | capital |  | Dwarven capital of the Five Kings Mountains. |
 | Almas | 5764 | 2822 | capital | [[Almas]] | Capital of Andoran. |
-| Absalom | 6140 | 3510 | capital | [[Absalom]] |  |
-| Pezzack | 1000 | 2780 | capital | [[Pezzack]] | Capital of the Hellcoast. |
-| Corentyn | 980 | 3540 | capital | [[Corentyn]] |  |
-| Ostenso | 700 | 2900 | capital | [[Ostenso]] |  |
-| Hinji | 3250 | 2760 | capital | [[Hinji]] |  |
+| Absalom | 6170 | 3615 | capital | [[Absalom]] |  |
+| Pezzack | 895 | 2159 | capital | [[Pezzack]] | Capital of the Hellcoast. |
+| Corentyn | 1009 | 3648 | capital | [[Corentyn]] |  |
+| Ostenso | 4409 | 3099 | capital | [[Ostenso]] |  |
+| Hinji | 1849 | 3339 | capital | [[Hinji]] |  |
 | Citadel Onus | 2080 | 1960 | capital | [[Citadel Onus]] | Order of the Yoke. |
 | Kradden's Hold | 2310 | 1940 | capital | [[Kradden's Hold]] | Fortress of Clan Ashgrade. |
 | Citadel Demain | 2245 | 2815 | capital | [[Citadel Demain]] | Order of the Scourge. |
-| Citadel Rivad | 2000 | 3080 | capital | [[Citadel Rivad]] | Order of the Rack. |
-| Citadel Krane | 800 | 3040 | capital | [[Citadel Krane]] | Order of the Pyre. |
-| Citadel Gheradesca | 900 | 3500 | capital | [[Citadel Gheradesca]] | Order of the Chain. |
-| Citadel Enferac | 1300 | 2150 | capital | [[Citadel Enferac]] | Order of the Gate. |
+| Citadel Rivad | 2047 | 3315 | capital | [[Citadel Rivad]] | Order of the Rack. |
+| Citadel Krane | 4345 | 3217 | capital | [[Citadel Krane]] | Order of the Pyre. |
+| Citadel Gheradesca | 945 | 3578 | capital | [[Citadel Gheradesca]] | Order of the Chain. |
+| Citadel Enferac | 1149 | 2133 | capital | [[Citadel Enferac]] | Order of the Gate. |
 | Citadel Darvhage | 2260 | 2640 | capital | [[Citadel Darvhage]] | In ruins. |
-| Citadel Vraid | 2750 | 350 | capital | [[Citadel Vraid]] | Order of the Nail. |
+| Citadel Vraid | 2423 | 333 | capital | [[Citadel Vraid]] | Order of the Nail. |
 | Ravounel Forest | 1163 | 1793 | place | [[Ravounel]] | The woods west of Kintargo. |
 | Lake Sorrow | 2330 | 2680 | place | [[Lake Sorrow]] |  |
-| Dekarium | 2225 | 2700 | place | [[Dekarium]] |  |
+| Dekarium | 2471 | 2595 | place | [[Dekarium]] |  |
 | Barrowood | 1950 | 2450 | place | [[Barrowood]] |  |
-| Everpine | 1720 | 2500 | place | [[Everpine]] |  |
-| Winter Grove | 1950 | 2780 | place | [[Winter Grove]] |  |
-| Belde | 1560 | 2300 | place | [[Belde]] |  |
-| Sedna River | 2260 | 2350 | place | [[Sedna River]] |  |
+| Everpine | 1756 | 2511 | place | [[Everpine]] |  |
+| Winter Grove | 1809 | 2760 | place | [[Winter Grove]] |  |
+| Belde | 1480 | 2751 | place | [[Belde]] |  |
+| Sedna River | 2306 | 2300 | place | [[Sedna River]] |  |
 | Jeni River | 2554 | 2184 | place |  |  |
-| Menador Mountains | 3300 | 1880 | place | [[Menador Mountains]] |  |
-| Menador Gap | 1820 | 1800 | place | [[Menador Gap]] |  |
-| Saint Ilnea's Fountain | 2820 | 1870 | place | [[Saint Ilnea's Fountain]] |  |
-| Taggun Hold | 2900 | 1850 | place | [[Taggun Hold]] |  |
-| Devil's Perch | 1250 | 2550 | place | [[Devil's Perch]] |  |
+| Menador Mountains | 3300 | 1790 | place | [[Menador Mountains]] |  |
+| Menador Gap | 1400 | 2046 | place | [[Menador Gap]] |  |
+| Saint Ilnea's Fountain | 2667 | 1960 | place | [[Saint Ilnea's Fountain]] |  |
+| Taggun Hold | 2751 | 1963 | place | [[Taggun Hold]] |  |
+| Devil's Perch | 1323 | 2322 | place | [[Devil's Perch]] |  |
 | Fields of Chelam | 2650 | 2500 | place | [[Fields of Chelam]] |  |
-| Whisperwood | 3400 | 2450 | place | [[Whisperwood]] |  |
-| Longacre | 2950 | 2380 | place | [[Longacre]] |  |
-| Senara | 3450 | 2620 | place | [[Senara]] |  |
+| Whisperwood | 3466 | 2340 | place | [[Whisperwood]] |  |
+| Longacre | 3029 | 2589 | place | [[Longacre]] |  |
+| Senara | 3696 | 2300 | place | [[Senara]] |  |
 | Adivian River | 2250 | 2950 | place | [[Adivian River]] |  |
-| Westpool | 2265 | 2880 | place | [[Westpool]] |  |
-| East Rikkan | 2220 | 3080 | place | [[East Rikkan]] |  |
+| Westpool | 2161 | 3095 | place | [[Westpool]] |  |
+| East Rikkan | 2225 | 3042 | place | [[East Rikkan]] |  |
 | Gemcrown Bay | 2190 | 3340 | place | [[Gemcrown Bay]] |  |
-| Arch of Aroden | 1050 | 3640 | place | [[Arch of Aroden]] |  |
-| Hespereth Strait | 1380 | 3660 | place | [[Hespereth Strait]] |  |
+| Arch of Aroden | 997 | 3669 | place | [[Arch of Aroden]] |  |
+| Hespereth Strait | 1090 | 3685 | place | [[Hespereth Strait]] |  |
 | Kharijite | 1000 | 3820 | place | [[Kharijite]] |  |
-| Aspodell Mountains | 4900 | 2300 | place | [[Aspodell Mountains]] |  |
+| Aspodell Mountains | 4648 | 2225 | place | [[Aspodell Mountains]] |  |
 | Aspodean Wall | 4513 | 2664 | place | [[Aspodean Wall]] |  |
-| Keld River | 4600 | 2650 | place | [[Keld River]] |  |
-| Brastlewark | 5000 | 2150 | place | [[Brastlewark]] |  |
+| Keld River | 4463 | 2240 | place | [[Keld River]] |  |
+| Brastlewark | 4349 | 2601 | place | [[Brastlewark]] |  |
 | Uskwood | 2560 | 1300 | place | [[Uskwood]] |  |
-| Nisroch | 1880 | 1080 | place | [[Nisroch]] |  |
+| Nisroch | 1842 | 1129 | place | [[Nisroch]] |  |
 | Chitterwood | 4380 | 1950 | place | [[Chitterwood]] |  |
-| Breachill | 4800 | 1450 | place | [[Breachill]] |  |
-| Conerica Straits | 4750 | 800 | place | [[Conerica Straits]] |  |
+| Breachill | 4832 | 1560 | place | [[Breachill]] |  |
+| Conerica Straits | 4650 | 1420 | place | [[Conerica Straits]] |  |
 
 ## War front
 
@@ -100,7 +100,7 @@ One row per front, battle or blockade. *Points* are `x,y` pairs separated by spa
 | Name | Type | Points | Date | Show | Page | Note |
 | --- | --- | --- | --- | --- | --- | --- |
 | The Aspodean Wall | front | 4470,2595 4500,2662 4560,2722 4637,2778 | Since 4725 AR | yes | [[Aspodean Wall]] | Cheliax's wall along the Andoren border. The two armies face each other across it, and constant skirmishes are fought here. |
-| Breachill | battle | 4800,1450 | 4725 AR | yes | [[Hellfire Crisis]] | Where the war began. |
-| Augustana | siege | 4800,2830 | Lamashan 4725 AR | yes | [[Hellfire Crisis]] | Shelled by Chelish navy shortly after Breachill |
+| Breachill | battle | 4832,1560 | 4725 AR | yes | [[Hellfire Crisis]] | Where the war began. |
+| Augustana | siege | 4918,2847 | Lamashan 4725 AR | yes | [[Hellfire Crisis]] | Shelled by Chelish navy shortly after Breachill |
 | Blockade of the Arch | blockade | 1180,3595 1215,3660 1255,3735 | Since Kuthona 4725 AR | yes | [[Arch of Aroden]] | The Chelish navy holds the strait under its flagship, the *Impervious*. Nothing passes without the crown's leave. |
 | Free Isger | freed | 4480,1700 | Lamashan 4726 AR | yes | [[Isger]] | Isger declares its independence after Hedvend VI is assassinated. |
