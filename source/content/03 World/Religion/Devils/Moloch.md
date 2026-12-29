@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Moloch"
 first_seen: ""
-image: ""
+image: "assets/paizo/moloch.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Archdevil of Malebolge, the sixth layer of Hell: war, discipline, 
 ---
 
 > [!infobox] Moloch
-> ![[placeholder.svg]]
+> ![[moloch.webp]]
+> <span class="thl-art-credit">Art: Kieran Yanner, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

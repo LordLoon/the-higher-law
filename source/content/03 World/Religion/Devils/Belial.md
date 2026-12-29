@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Belial"
 first_seen: ""
-image: ""
+image: "assets/paizo/belial.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Archdevil of Phlegethon, the fourth layer of Hell: desire, adulter
 ---
 
 > [!infobox] Belial
-> ![[placeholder.svg]]
+> ![[belial.webp]]
+> <span class="thl-art-credit">Art: William Liu, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

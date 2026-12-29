@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/kirii.webp"
 tags: ["type/place", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "The hills of Devil's Perch and the town of Pezzack, in the far wes
 ---
 
 > [!infobox] Archduchy of Hellcoast
-> ![[placeholder.svg]]
+> ![[kirii.webp]]
+> <span class="thl-art-credit">A strix of the Windspire tribe. Art: Alexandur Alexandrov, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

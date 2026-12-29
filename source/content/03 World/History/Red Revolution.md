@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/final-blade.webp"
 tags: ["type/event", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "The uprising of 4667 that overthrew the nobles of Galt and became 
 ---
 
 > [!infobox] Red Revolution
-> ![[placeholder.svg]]
+> ![[final-blade.webp]]
+> <span class="thl-art-credit">A Gray Gardener beside a final blade. Art: Andrea Tentori Montalto, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

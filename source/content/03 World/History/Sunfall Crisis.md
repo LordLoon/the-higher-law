@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "campaign"
 source: ""
 first_seen: ""
-image: ""
+image: "assets/art/jarbati-sunfall.webp"
 tags: ["type/event", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The Baphomet cult's ritual that turned Jarbati into a labyrinth, t
 ---
 
 > [!infobox] Sunfall Crisis
-> ![[placeholder.svg]]
+> ![[jarbati-sunfall.webp]]
+> <span class="thl-art-credit"><em>The Day the Sun Fell</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/korvosa.webp"
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A city in Varisia near Citadel Vraid."
 ---
 
 > [!infobox] Korvosa
-> ![[placeholder.svg]]
+> ![[korvosa.webp]]
+> <span class="thl-art-credit">Imps and pseudodragons fight over Korvosa. Art: Ben Wootten, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

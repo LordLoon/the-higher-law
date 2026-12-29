@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Archduchy_of_Menador"
 first_seen: ""
-image: ""
+image: "assets/art/menador-bard.jpg"
 tags: ["type/place", "region/cheliax", "region/menador", "canon/mixed"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "The Archduchy of Menador is named for the Menador Mountains that r
 ---
 
 > [!infobox] Archduchy of Menador
-> ![[placeholder.svg]]
+> ![[menador-bard.jpg]]
+> <span class="thl-art-credit">John Martin, <em>The Bard</em> (1817).</span>
 >
 > | | |
 > |---|---|

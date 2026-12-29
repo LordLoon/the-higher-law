@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Aspis_Consortium"
 first_seen: ""
-image: ""
+image: "assets/paizo/aspis-consortium-agent.webp"
 tags: ["type/faction", "faction/company", "canon/mixed"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "An unscrupulous trading company headquartered in Ostenso with inte
 ---
 
 > [!infobox] Aspis Consortium
-> ![[placeholder.svg]]
+> ![[aspis-consortium-agent.webp]]
+> <span class="thl-art-credit">An Aspis agent. Art: Katherine Laczin‎, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -31,6 +32,8 @@ description: "An unscrupulous trading company headquartered in Ostenso with inte
 > | **Knowledge** | common |
 > | **Faction tier** | moderate |
 > | **Seat** | [[Ostenso]] |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/aspis-badge.webp" alt="An Aspis agent's bronze badge." loading="lazy"/><figcaption>An Aspis agent's bronze badge.</figcaption></figure>
 
 An unscrupulous trading company headquartered in [[Ostenso]] with interests across the world, founded about two centuries ago. It profits from both sides of any war. Lately it buys salvage and [[Warshards|warshards]] cheap from desperate Isgeri.
 

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/sister-of-the-golden-erinyes.webp"
 tags: ["type/faction", "faction/church", "region/isger", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "An Asmodean order in Isger that runs orphanages."
 ---
 
 > [!infobox] Sisters of the Golden Erinyes
-> ![[placeholder.svg]]
+> ![[sister-of-the-golden-erinyes.webp]]
+> <span class="thl-art-credit">Art: Konstantinos Skenteridis, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

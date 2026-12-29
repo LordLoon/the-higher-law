@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/dwarf-miner.webp"
 tags: ["type/faction", "faction/company", "region/menador", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The dwarven families of Taggun Hold hold the silver, and deal with
 ---
 
 > [!infobox] Taggun Hold Mining Families
-> ![[placeholder.svg]]
+> ![[dwarf-miner.webp]]
+> <span class="thl-art-credit">A dwarven miner. Art: Greg Opalinski, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

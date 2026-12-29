@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Haliad_I"
 first_seen: ""
-image: ""
+image: "assets/paizo/vidrian.webp"
 tags: ["type/person", "region/cheliax", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The Chelish prince who took Khari in 4137 AR and gave Cheliax both
 ---
 
 > [!infobox] Haliad I
-> ![[placeholder.svg]]
+> ![[vidrian.webp]]
+> <span class="thl-art-credit">A crowd in Anthusis pulls down a statue of Haliad I. Art: Maichol Quinto, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

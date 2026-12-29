@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Vudra"
 first_seen: ""
-image: ""
+image: "assets/paizo/radripal.webp"
 tags: ["type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A vast peninsula far to the east, home to the Vudrani and the thou
 ---
 
 > [!infobox] Vudra
-> ![[placeholder.svg]]
+> ![[radripal.webp]]
+> <span class="thl-art-credit">The Vudran city of Radripal. Art: Ben Wootten, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

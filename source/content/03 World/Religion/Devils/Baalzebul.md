@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Baalzebul"
 first_seen: ""
-image: ""
+image: "assets/paizo/baalzebul.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Archdevil of Cocytus, the seventh layer of Hell: pride, arrogance,
 ---
 
 > [!infobox] Baalzebul
-> ![[placeholder.svg]]
+> ![[baalzebul.webp]]
+> <span class="thl-art-credit">Art: William Liu, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/nidal.webp"
 tags: ["type/place", "region/menador", "region/kantaria", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "A quarter of Kantaria where Nidalese shadow-masters stable their c
 ---
 
 > [!infobox] Little Uskwood
-> ![[placeholder.svg]]
+> ![[nidal.webp]]
+> <span class="thl-art-credit">A caravan on the road in Nidal. Art: Federico Musetti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

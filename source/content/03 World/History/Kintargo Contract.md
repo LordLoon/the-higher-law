@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/kintargo.webp"
 tags: ["type/event", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The infernal contract binding Kintargo and its archduchy to Chelia
 ---
 
 > [!infobox] Kintargo Contract
-> ![[placeholder.svg]]
+> ![[kintargo.webp]]
+> <span class="thl-art-credit">Kintargo, the city the contract bound. Art: Mirco Paganessi, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

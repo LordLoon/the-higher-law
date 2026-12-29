@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Avistan"
 first_seen: ""
-image: ""
+image: "assets/paizo/inner-sea-region-map-2019.webp"
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The northern continent of the Inner Sea region, home of Cheliax an
 ---
 
 > [!infobox] Avistan
-> ![[placeholder.svg]]
+> ![[inner-sea-region-map-2019.webp]]
+> <span class="thl-art-credit">The Inner Sea region. Avistan is the northern half. Art: Damien Mammoliti, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

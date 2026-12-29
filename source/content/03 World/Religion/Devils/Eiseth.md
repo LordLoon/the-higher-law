@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Eiseth"
 first_seen: ""
-image: ""
+image: "assets/paizo/eiseth.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A Queen of the Night: Hell's Valkyrie, mother of the erinyes, who 
 ---
 
 > [!infobox] Eiseth
-> ![[placeholder.svg]]
+> ![[eiseth.webp]]
+> <span class="thl-art-credit">Art: Eva Widermann, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

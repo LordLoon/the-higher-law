@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/council-of-thieves.webp"
 tags: ["type/faction", "status/destroyed", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "A criminal syndicate that ran beneath Westcrown for generations."
 ---
 
 > [!infobox] Council of Thieves
-> ![[placeholder.svg]]
+> ![[council-of-thieves.webp]]
+> <span class="thl-art-credit">Art: © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/abrogail-thrune-i.jpg"
 tags: ["type/event", "canon/mixed"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "In 4640 AR Abrogail Thrune I signed a pact with Hell."
 ---
 
 > [!infobox] Thrune Ascendancy
-> ![[placeholder.svg]]
+> ![[abrogail-thrune-i.jpg]]
+> <span class="thl-art-credit">Abrogail Thrune I. Art: Suzanne Helmigh, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

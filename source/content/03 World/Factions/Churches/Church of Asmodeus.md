@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/priestess-of-asmodeus.webp"
 tags: ["type/faction", "faction/church", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The state church of Cheliax, devoted to Asmodeus."
 ---
 
 > [!infobox] Church of Asmodeus
-> ![[placeholder.svg]]
+> ![[priestess-of-asmodeus.webp]]
+> <span class="thl-art-credit">A priestess of Asmodeus. Art: © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -30,6 +31,8 @@ description: "The state church of Cheliax, devoted to Asmodeus."
 > | **Region** | Cheliax |
 > | **Knowledge** | common |
 > | **Faction tier** | major |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/hierarch.webp" alt="A hierarch of Asmodeus." loading="lazy"/><figcaption>A hierarch of Asmodeus.</figcaption></figure>
 
 The state church of [[Cheliax]], devoted to [[Asmodeus]]. Its law is the [[Church of Asmodeus#Asmodean Disciplines|Asmodean Disciplines]]. Its priests serve in every town; in [[Kantaria]], Mother [[Corisande Vell]] holds the [[Shrine of the Hammer]].
 

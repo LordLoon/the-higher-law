@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/uskwood-shadow-hound.webp"
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A lightless forest in Nidal."
 ---
 
 > [!infobox] Uskwood
-> ![[placeholder.svg]]
+> ![[uskwood-shadow-hound.webp]]
+> <span class="thl-art-credit">An Uskwood druid and a shadow hound ambush Chelish soldiers. Art: Ian Perks, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

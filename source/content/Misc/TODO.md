@@ -171,7 +171,7 @@ These are minor or far from the party, so they were skipped for now. Ask for any
 
 ## Art sourcing
 
-Pages and page sections that still need art, from most to least important. 74 notes already have Pathfinder art (see [[Art Credits]]).
+The up-to-date list of pages without art is under Placeholder art, below. Pages and page sections that still need art, from most to least important. 74 notes already have Pathfinder art (see [[Art Credits]]).
 
 **How to add art:**
 - **Where files go:** put the image in `assets/` (`assets/art` for your own or public-domain art, `assets/paizo` for Paizo art).
@@ -250,14 +250,163 @@ The wiki has crests for only three houses. Original crests in a shared style wou
 
 ## Placeholder art
 
-These 237 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it with real art, then tick the page off.
+158 pages still use `placeholder.svg` (checked 28 Dec 2026 against PathfinderWiki). Replace it with real art, then tick the page off.
 
-### 02 Lamplighters
+### Needs your decision
+
+Something exists, but each has a catch.
+
+- [ ] [[Hellbreakers League]]: the only canon art is the cover of the *Hellbreakers* Adventure Path Player's Guide, title and all.
+- [ ] [[Segruchen the Iron Gargoyle]]: no portrait. *Gargoyle battle* shows ordinary gargoyles and a Paizo iconic character.
+- [ ] [[Winter Grove]]: no art of the grove. Generic druid art exists (an elf druid with a plant companion).
+- [ ] [[Kantaria]]: no canon art. The home page uses Friedrich's *The Abbey in the Oakwood* for it, which could stand in here.
+- [ ] [[Geryon]]: only a fan-made symbol (crimson serpent's head, CC BY), not Paizo art.
+- [ ] [[Mammon]]: only a fan-made symbol (devil-faced coin, CC BY-SA), not Paizo art.
+- [ ] [[The Only Vow]]: could share Geryon's symbol if you allow it.
+- [ ] [[The Gray Griffon]]: the wiki's good griffon is white and wears tribal harness, not gray.
+- [ ] [[The Winter Grove Pact]]: same as Winter Grove.
+- [ ] [[Heart's Edge]]: the only canon art of the sword shows Queen Abrogail II holding it. The page says it has been missing since 4716. That same picture is already her portrait on [[Abrogail Thrune II]], uncaptioned.
+- [ ] [[Faceless Stalker]]: only a photo of a miniature, which your art rules leave out.
+
+### Canon, but the wiki has no art
+
+90 pages. PathfinderWiki has no usable image of these.
+
+#### 03 World/Factions/Noble Houses
+
+- [ ] [[Arthrugge Family]]
+- [ ] [[Elberwick Family]]
+- [ ] [[House Arionne]]
+- [ ] [[House Asgavan]]
+- [ ] [[House Cansellarion]]
+- [ ] [[House Caperina]]
+- [ ] [[House Cartahegn]]
+- [ ] [[House Charthagnion]]
+- [ ] [[House Davian]]
+- [ ] [[House Deckland]]
+- [ ] [[House Dralneen]]
+- [ ] [[House Dureanz]]
+- [ ] [[House Elliendo]]
+- [ ] [[House Fex]]
+- [ ] [[House Fordyce]]
+- [ ] [[House Henderthane]]
+- [ ] [[House Junianis]]
+- [ ] [[House Kastner]]
+- [ ] [[House Melesiva]]
+- [ ] [[House Napaciza]]
+- [ ] [[House Narikopolus]]
+- [ ] [[House Vasvion]]
+
+#### 03 World/History
+
+- [ ] [[Battle of a Hundred Kings]]
+- [ ] [[Chelaxian Civil War]]
+- [ ] [[Treaty of Egorian]]
+
+#### 03 World/People/Abroad
+
+- [ ] [[Andira Marusek]]
+- [ ] [[Hedvend VI]]
+- [ ] [[Hosetter]]
+- [ ] [[Reginald Cormoth]]
+
+#### 03 World/People/Cheliax
+
+- [ ] [[Alexeara Cansellarion]]
+- [ ] [[Aspex the Even-Tongued]]
+- [ ] [[Aspexia Rugatonn]]
+- [ ] [[Darellus Fex]]
+- [ ] [[Gaspodar]]
+- [ ] [[Grachius Alazario]]
+- [ ] [[Haliad III]]
+- [ ] [[Ivo Elliendo]]
+- [ ] [[Kholas]]
+- [ ] [[Lesheir Remsaine]]
+- [ ] [[Levisvia Vasvion]]
+- [ ] [[Marcellano Ratarion]]
+- [ ] [[Marcellus Thurivan]]
+- [ ] [[Reya Naulvaneti]]
+- [ ] [[Sheel Leroung]]
+- [ ] [[Vedra Sawndannac]]
+- [ ] [[Velenne Thrune]]
+
+#### 03 World/People/Menador
+
+- [ ] [[Ganderhal]]
+- [ ] [[Indra Taggun]]
+
+#### 03 World/Places/Cheliax
+
+- [ ] [[Adivian River]]
+- [ ] [[Anchor's End]]
+- [ ] [[Archduchy of Longmarch]]
+- [ ] [[Archduchy of Sirmium]]
+- [ ] [[Aspodean Wall]]
+- [ ] [[Aspodell Mountains]]
+- [ ] [[East Rikkan]]
+- [ ] [[Gemcrown Bay]]
+- [ ] [[Hinji]]
+- [ ] [[Keld River]]
+- [ ] [[Ostenso]]
+- [ ] [[Pezzack]]
+- [ ] [[Westpool]]
+
+#### 03 World/Places/Heartlands
+
+- [ ] [[Barrowood]]
+- [ ] [[Belde]]
+- [ ] [[Citadel Darvhage]]
+- [ ] [[Dekarium]]
+- [ ] [[Fields of Chelam]]
+- [ ] [[Grand Athenaeum]]
+- [ ] [[Lake Sorrow]]
+- [ ] [[Senara]]
+- [ ] [[University of Egorian]]
+- [ ] [[Whisperwood]]
+
+#### 03 World/Places/Menador
+
+- [ ] [[Menador Gap]]
+- [ ] [[Saint Ilnea's Fountain]]
+- [ ] [[Sedna River]]
+- [ ] [[Taggun Hold]]
+
+#### 03 World/Places/Neighbors
+
+- [ ] [[Almas]]
+- [ ] [[Breachill]]
+- [ ] [[Conerica Straits]]
+- [ ] [[Elidir]]
+- [ ] [[Nisroch]]
+
+#### 03 World/Religion/Devils
+
+- [ ] [[Alocer]]
+- [ ] [[Ardad Lili]]
+- [ ] [[Doloras]]
+- [ ] [[Mahathallah]]
+- [ ] [[Nybbas]]
+- [ ] [[Sabnach]]
+- [ ] [[Titivilus]]
+
+#### 03 World/Religion/Gods
+
+- [ ] [[Ilnea]]
+- [ ] [[Promise of the Unyielding]]
+
+#### 04 Lore/Artifacts
+
+- [ ] [[Serithtial]]
+
+### Campaign originals
+
+57 pages. These are yours, so they need your art.
+
+#### 02 Lamplighters
 
 - [ ] [[Kantaria Outpost]]
-- [ ] [[Warshard recovery]]
 
-### 02 Lamplighters/Chapters
+#### 02 Lamplighters/Chapters
 
 - [ ] [[Almas Chapter]]
 - [ ] [[Corentyn Chapter]]
@@ -268,15 +417,97 @@ These 237 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it wi
 - [ ] [[Ostenso Outpost]]
 - [ ] [[Senara Outpost]]
 
-### 02 Lamplighters/Founders
+#### 02 Lamplighters/Founders
 
 - [ ] [[Charles Logshure]]
 - [ ] [[Tim and Arnie]]
 - [ ] [[Vesper Voidwhisper]]
 
-### 03 World/Factions
+#### 03 World/Factions
 
 - [ ] [[Mazebreakers]]
+
+#### 03 World/Factions/Guilds and Companies
+
+- [ ] [[Labor Guild]]
+- [ ] [[Scalebearers Corps]]
+
+#### 03 World/Factions/Noble Houses
+
+- [ ] [[House Etrovain]]
+- [ ] [[House Ivici]]
+- [ ] [[House Moragatalli]]
+
+#### 03 World/People/Abroad
+
+- [ ] [[Corvin and Eve Jeggare]]
+- [ ] [[Matej Bednar]]
+- [ ] [[Teodor Laskaris]]
+
+#### 03 World/People/Cheliax
+
+- [ ] [[Guy Beaumont]]
+- [ ] [[Hosea Whitlock]]
+- [ ] [[Ilaria Thrune]]
+
+#### 03 World/People/Kantaria
+
+- [ ] [[Anselm Coile]]
+- [ ] [[Benedetto Corvi]]
+- [ ] [[Bertrand Oszek]] (unpublished draft)
+- [ ] [[Corisande Vell]]
+- [ ] [[Danilo Ferrante]]
+- [ ] [[Halvard Rusk]] (unpublished draft)
+- [ ] [[Loredana]]
+- [ ] [[Mags Tellerin]] (unpublished draft)
+- [ ] [[Rurik Haldane]]
+- [ ] [[Silvio Arcan]]
+
+#### 03 World/People/Lamplighters
+
+- [ ] [[Fenwick's Four]] (unpublished draft)
+- [ ] [[Hollis Company]] (unpublished draft)
+- [ ] [[Mirela Dask]] (unpublished draft)
+- [ ] [[Old Hobb]] (unpublished draft)
+- [ ] [[Sabine Hollis]] (unpublished draft)
+- [ ] [[Sedna Pikes]] (unpublished draft)
+- [ ] [[Tamsin]] (unpublished draft)
+- [ ] [[Teo]] (unpublished draft)
+- [ ] [[Vey]] (unpublished draft)
+
+#### 03 World/Places/Kantaria
+
+- [ ] [[Hardship's Hearth]]
+- [ ] [[Iomedae's Home]]
+- [ ] [[Kantaria Docks]]
+- [ ] [[Kantaria Historicum]]
+- [ ] [[Muster Field]]
+- [ ] [[Narikopolus Manor]]
+- [ ] [[Oathday Market]]
+- [ ] [[The Blooming Caves]]
+- [ ] [[The Day]]
+- [ ] [[The Sword Towers]]
+- [ ] [[Valor's Fastness]]
+
+#### 03 World/Places/Neighbors
+
+- [ ] [[Citadel Dinyar]] (unpublished draft)
+
+#### 03 World/Rumors
+
+- [ ] [[The Fall of Citadel Darvhage]]
+
+#### 04 Lore/Artifacts
+
+- [ ] [[Sword of Jarbati]]
+
+## New art to check
+
+79 pages got art on 28 Dec 2026, nearly all of it Paizo art from PathfinderWiki. Tick each one you approve.
+
+### 02 Lamplighters
+
+- [ ] [[Warshard recovery]]
 
 ### 03 World/Factions/Churches
 
@@ -292,52 +523,19 @@ These 237 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it wi
 - [ ] [[Dottari]]
 - [ ] [[Graylance Company]]
 - [ ] [[Korvosan Guard]]
-- [ ] [[Labor Guild]]
 - [ ] [[Mercenary League]]
 - [ ] [[Pathfinder Society]]
 - [ ] [[Sable Company]]
-- [ ] [[Scalebearers Corps]]
 - [ ] [[Taggun Hold Mining Families]]
 
 ### 03 World/Factions/Nations
 
 - [ ] [[Galt]]
-- [ ] [[Hellbreakers League]]
 - [ ] [[Hermea]]
-
-### 03 World/Factions/Noble Houses
-
-- [ ] [[Arthrugge Family]]
-- [ ] [[Elberwick Family]]
-- [ ] [[House Arionne]]
-- [ ] [[House Asgavan]]
-- [ ] [[House Cansellarion]]
-- [ ] [[House Caperina]]
-- [ ] [[House Cartahegn]]
-- [ ] [[House Charthagnion]]
-- [ ] [[House Davian]]
-- [ ] [[House Deckland]]
-- [ ] [[House Dralneen]]
-- [ ] [[House Dureanz]]
-- [ ] [[House Elliendo]]
-- [ ] [[House Etrovain]]
-- [ ] [[House Fex]]
-- [ ] [[House Fordyce]]
-- [ ] [[House Henderthane]]
-- [ ] [[House Ivici]]
-- [ ] [[House Junianis]]
-- [ ] [[House Kastner]]
-- [ ] [[House Melesiva]]
-- [ ] [[House Moragatalli]]
-- [ ] [[House Napaciza]]
-- [ ] [[House Narikopolus]]
-- [ ] [[House Vasvion]]
 
 ### 03 World/History
 
 - [ ] [[Age of Lost Omens]]
-- [ ] [[Battle of a Hundred Kings]]
-- [ ] [[Chelaxian Civil War]]
 - [ ] [[Council of Thieves]]
 - [ ] [[Death of Aroden]]
 - [ ] [[Emancipation Edict]]
@@ -351,156 +549,51 @@ These 237 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it wi
 - [ ] [[Sunfall Crisis]]
 - [ ] [[Three Damnations]]
 - [ ] [[Thrune Ascendancy]]
-- [ ] [[Treaty of Egorian]]
 
 ### 03 World/People/Abroad
 
-- [ ] [[Andira Marusek]]
-- [ ] [[Corvin and Eve Jeggare]]
 - [ ] [[Darl Jubannich]]
-- [ ] [[Hedvend VI]]
-- [ ] [[Hosetter]]
 - [ ] [[Jilia Bainilus]]
-- [ ] [[Matej Bednar]]
 - [ ] [[Mazrathul]]
-- [ ] [[Reginald Cormoth]]
-- [ ] [[Teodor Laskaris]]
 - [ ] [[The Undying]]
 
 ### 03 World/People/Cheliax
 
-- [ ] [[Alexeara Cansellarion]]
-- [ ] [[Aspex the Even-Tongued]]
-- [ ] [[Aspexia Rugatonn]]
-- [ ] [[Darellus Fex]]
 - [ ] [[Druvalia Thrune]]
-- [ ] [[Gaspodar]]
-- [ ] [[Grachius Alazario]]
-- [ ] [[Guy Beaumont]]
 - [ ] [[Haliad I]]
-- [ ] [[Haliad III]]
-- [ ] [[Hosea Whitlock]]
-- [ ] [[Ilaria Thrune]]
-- [ ] [[Ivo Elliendo]]
-- [ ] [[Kholas]]
-- [ ] [[Lesheir Remsaine]]
-- [ ] [[Levisvia Vasvion]]
-- [ ] [[Marcellano Ratarion]]
-- [ ] [[Marcellus Thurivan]]
 - [ ] [[Octavio Sabinus]]
-- [ ] [[Reya Naulvaneti]]
-- [ ] [[Sheel Leroung]]
-- [ ] [[Vedra Sawndannac]]
-- [ ] [[Velenne Thrune]]
-
-### 03 World/People/Kantaria
-
-- [ ] [[Anselm Coile]]
-- [ ] [[Benedetto Corvi]]
-- [ ] [[Bertrand Oszek]] (unpublished draft)
-- [ ] [[Corisande Vell]]
-- [ ] [[Danilo Ferrante]]
-- [ ] [[Halvard Rusk]] (unpublished draft)
-- [ ] [[Loredana]]
-- [ ] [[Mags Tellerin]] (unpublished draft)
-- [ ] [[Rurik Haldane]]
-- [ ] [[Silvio Arcan]]
-
-### 03 World/People/Lamplighters
-
-- [ ] [[Fenwick's Four]] (unpublished draft)
-- [ ] [[Hollis Company]] (unpublished draft)
-- [ ] [[Mirela Dask]] (unpublished draft)
-- [ ] [[Old Hobb]] (unpublished draft)
-- [ ] [[Sabine Hollis]] (unpublished draft)
-- [ ] [[Sedna Pikes]] (unpublished draft)
-- [ ] [[Tamsin]] (unpublished draft)
-- [ ] [[Teo]] (unpublished draft)
-- [ ] [[Vey]] (unpublished draft)
-
-### 03 World/People/Menador
-
-- [ ] [[Ganderhal]]
-- [ ] [[Indra Taggun]]
-- [ ] [[Segruchen the Iron Gargoyle]]
 
 ### 03 World/Places/Cheliax
 
-- [ ] [[Adivian River]]
-- [ ] [[Anchor's End]]
 - [ ] [[Archduchy of Hellcoast]]
-- [ ] [[Archduchy of Longmarch]]
-- [ ] [[Archduchy of Sirmium]]
-- [ ] [[Aspodean Wall]]
-- [ ] [[Aspodell Mountains]]
 - [ ] [[Corentyn]]
 - [ ] [[Devil's Perch]]
-- [ ] [[East Rikkan]]
-- [ ] [[Gemcrown Bay]]
 - [ ] [[Hespereth Strait]]
-- [ ] [[Hinji]]
-- [ ] [[Keld River]]
-- [ ] [[Ostenso]]
-- [ ] [[Pezzack]]
-- [ ] [[Westpool]]
 
 ### 03 World/Places/Heartlands
 
 - [ ] [[Archduchy of the Heartlands]]
-- [ ] [[Barrowood]]
-- [ ] [[Belde]]
-- [ ] [[Citadel Darvhage]]
-- [ ] [[Dekarium]]
-- [ ] [[Fields of Chelam]]
-- [ ] [[Grand Athenaeum]]
-- [ ] [[Lake Sorrow]]
 - [ ] [[Longacre]]
 - [ ] [[Midnight Temple]]
-- [ ] [[Senara]]
-- [ ] [[University of Egorian]]
-- [ ] [[Whisperwood]]
-- [ ] [[Winter Grove]]
 
 ### 03 World/Places/Kantaria
 
-- [ ] [[Hardship's Hearth]]
 - [ ] [[Inheritor's Square]]
-- [ ] [[Iomedae's Home]]
-- [ ] [[Kantaria]]
-- [ ] [[Kantaria Docks]]
-- [ ] [[Kantaria Historicum]]
 - [ ] [[Little Uskwood]]
-- [ ] [[Muster Field]]
-- [ ] [[Narikopolus Manor]]
-- [ ] [[Oathday Market]]
 - [ ] [[Shrine of the Hammer]]
-- [ ] [[The Blooming Caves]]
-- [ ] [[The Day]]
-- [ ] [[The Sword Towers]]
-- [ ] [[Valor's Fastness]]
 
 ### 03 World/Places/Menador
 
 - [ ] [[Archduchy of Menador]]
-- [ ] [[Menador Gap]]
 - [ ] [[Menador Mountains]]
-- [ ] [[Saint Ilnea's Fountain]]
-- [ ] [[Sedna River]]
-- [ ] [[Taggun Hold]]
 
 ### 03 World/Places/Neighbors
 
 - [ ] [[Absalom]]
-- [ ] [[Almas]]
 - [ ] [[Avistan]]
-- [ ] [[Breachill]]
 - [ ] [[Chitterwood]]
-- [ ] [[Citadel Dinyar]] (unpublished draft)
-- [ ] [[Conerica Straits]]
-- [ ] [[Elidir]]
 - [ ] [[Korvosa]]
 - [ ] [[Mendev]]
-- [ ] [[Nisroch]]
 - [ ] [[Numeria]]
 - [ ] [[Sarkoris]]
 - [ ] [[Shackles]]
@@ -509,57 +602,38 @@ These 237 pages still use `placeholder.svg` (checked 26 Dec 2026). Replace it wi
 
 ### 03 World/Religion/Devils
 
-- [ ] [[Alocer]]
-- [ ] [[Ardad Lili]]
 - [ ] [[Baalzebul]]
 - [ ] [[Barbatos]]
 - [ ] [[Belial]]
 - [ ] [[Dispater]]
-- [ ] [[Doloras]]
 - [ ] [[Eiseth]]
-- [ ] [[Geryon]]
-- [ ] [[Mahathallah]]
-- [ ] [[Mammon]]
 - [ ] [[Mephistopheles]]
 - [ ] [[Moloch]]
-- [ ] [[Nybbas]]
-- [ ] [[Sabnach]]
-- [ ] [[The Only Vow]]
-- [ ] [[Titivilus]]
 
 ### 03 World/Religion/Gods
 
 - [ ] [[Aroden]]
 - [ ] [[Baphomet]]
-- [ ] [[Ilnea]]
 - [ ] [[Milani]]
 - [ ] [[Norgorber]]
-- [ ] [[Promise of the Unyielding]]
 - [ ] [[Sarenrae]]
 
 ### 03 World/Rumors
 
 - [ ] [[Fey of the Western Wood]]
 - [ ] [[The Changed Goblins]]
-- [ ] [[The Fall of Citadel Darvhage]]
 - [ ] [[The Farmer's Hammer]]
-- [ ] [[The Gray Griffon]]
 - [ ] [[The Scourge's Hidden Road]]
-- [ ] [[The Winter Grove Pact]]
 
 ### 04 Lore/Artifacts
 
 - [ ] [[Final Blades]]
-- [ ] [[Heart's Edge]]
-- [ ] [[Serithtial]]
-- [ ] [[Sword of Jarbati]]
 - [ ] [[Sword of Valor]]
 
 ### 04 Lore/Bestiary
 
 - [ ] [[Cambion]]
 - [ ] [[Erinys]]
-- [ ] [[Faceless Stalker]]
 
 ## Pages to review
 

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Longacre"
 first_seen: ""
-image: ""
+image: "assets/paizo/tannery-battle.webp"
 tags: ["type/place", "region/heartlands", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "A town on the Fields of Chelam near the western edge of the Whispe
 ---
 
 > [!infobox] Longacre
-> ![[placeholder.svg]]
+> ![[tannery-battle.webp]]
+> <span class="thl-art-credit">A fight at the Louslik Tannery, near Longacre. Art: Bryan Sola, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

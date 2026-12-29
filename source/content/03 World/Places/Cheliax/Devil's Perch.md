@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/strix-dropping-a-hellknight.webp"
 tags: ["stub", "type/place", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The hills of the Archduchy of Hellcoast, home of the strix."
 ---
 
 > [!infobox] Devil's Perch
-> ![[placeholder.svg]]
+> ![[strix-dropping-a-hellknight.webp]]
+> <span class="thl-art-credit">Strix drop a Hellknight from the air. Art: Wayne England, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Dispater"
 first_seen: ""
-image: ""
+image: "assets/paizo/dispater.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Archdevil of Dis, the second layer of Hell: cities, prisons, ruler
 ---
 
 > [!infobox] Dispater
-> ![[placeholder.svg]]
+> ![[dispater.webp]]
+> <span class="thl-art-credit">Art: Kieran Yanner, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

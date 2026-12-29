@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Norgorber"
 first_seen: ""
-image: ""
+image: "assets/paizo/norgorber-religious-symbol.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "The god of secrets, thievery, poison and murder, worshiped as four
 ---
 
 > [!infobox] Norgorber
->  ![[placeholder.svg]]
+> ![[norgorber-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -32,6 +33,8 @@ description: "The god of secrets, thievery, poison and murder, worshiped as four
 > | **Knowledge** | common |
 > | **Areas of concern** | Greed, murder, poison, secrets |
 > | **Standing** | Actively hunted |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/priest-of-norgorber.webp" alt="A priest of Norgorber." loading="lazy"/><figcaption>A priest of Norgorber.</figcaption></figure>
 
 The god of secrets, thievery, poison and murder. Once a mortal, he passed the Test of the Starstone in 1893 AR, and no one knows who he was before; his faithful kill to keep it that way. He is worshiped as four faces: the Reaper of Reputation (secrets), the Gray Master (thieves), Blackfingers (poisoners) and Father Skinsaw (murderers). His symbol is a featureless black mask.
 

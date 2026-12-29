@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Sarenrae"
 first_seen: ""
-image: ""
+image: "assets/paizo/sarenrae-religious-symbol.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "The Dawnflower, goddess of healing, honesty, redemption and the su
 ---
 
 > [!infobox] Sarenrae
->  ![[placeholder.svg]]
+> ![[sarenrae-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -32,6 +33,8 @@ description: "The Dawnflower, goddess of healing, honesty, redemption and the su
 > | **Knowledge** | common |
 > | **Areas of concern** | Healing, honesty, redemption, the sun |
 > | **Standing** | Legal |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/sarenrae.webp" alt="Sarenrae." loading="lazy"/><figcaption>Sarenrae.</figcaption></figure>
 
 The Dawnflower, goddess of healing, honesty, redemption and the sun, and one of the oldest gods. She teaches patience and compassion, and that enemies who can be redeemed should be. Those who cannot, she meets with the scimitar, quickly.
 

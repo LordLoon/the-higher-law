@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Baphomet"
 first_seen: ""
-image: ""
+image: "assets/paizo/baphomet-cultist.webp"
 tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The demon lord of beasts, labyrinths and minotaurs, whose cult nea
 ---
 
 > [!infobox] Baphomet
-> ![[placeholder.svg]]
+> ![[baphomet-cultist.webp]]
+> <span class="thl-art-credit">A cultist of Baphomet. Art: Ekaterina Burmak, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

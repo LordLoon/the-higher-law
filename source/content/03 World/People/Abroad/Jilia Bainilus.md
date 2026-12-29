@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/dance-of-the-damned.webp"
 tags: ["stub", "type/person", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Domina of Ravounel."
 ---
 
 > [!infobox] Jilia Bainilus
-> ![[placeholder.svg]]
+> ![[dance-of-the-damned.webp]]
+> <span class="thl-art-credit">Art: Wayne Reynolds, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/apocalypse-riders.jpg"
 tags: ["type/faction", "faction/church", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "Since the Godsrain, worship of Szuriel, the Rider of War, has spre
 ---
 
 > [!infobox] Cult of Szuriel
-> ![[placeholder.svg]]
+> ![[apocalypse-riders.jpg]]
+> <span class="thl-art-credit">The Riders of the Apocalypse, with Szuriel at top right. Art: Paizo, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

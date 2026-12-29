@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/andoran-symbol.webp"
 tags: ["type/event", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "The uprising of 4669 that broke Andoran from Cheliax and made it t
 ---
 
 > [!infobox] People's Revolt
-> ![[placeholder.svg]]
+> ![[andoran-symbol.webp]]
+> <span class="thl-art-credit">The arms of Andoran. Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

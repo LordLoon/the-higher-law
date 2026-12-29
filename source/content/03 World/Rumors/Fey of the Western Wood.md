@@ -12,7 +12,7 @@ knowledge: "rumor"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/lini-entices-fey.webp"
 tags: ["type/rumor", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Fey live hidden in the western Barrowood."
 ---
 
 > [!infobox] Fey of the Western Wood
-> ![[placeholder.svg]]
+> ![[lini-entices-fey.webp]]
+> <span class="thl-art-credit">A druid meets a fey in the woods. Art: Roberto Pitturru, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/shackles-symbol.webp"
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Pirate-held waters where a Chelish war fleet was lost in 4715–47
 ---
 
 > [!infobox] Shackles
-> ![[placeholder.svg]]
+> ![[shackles-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

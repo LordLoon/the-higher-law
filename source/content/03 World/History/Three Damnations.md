@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/asmodeus.webp"
 tags: ["type/event", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The three contracts Abrogail Thrune I made on her way to power."
 ---
 
 > [!infobox] Three Damnations
-> ![[placeholder.svg]]
+> ![[asmodeus.webp]]
+> <span class="thl-art-credit">Asmodeus with an infernal contract. Art: Tyler Walpole, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

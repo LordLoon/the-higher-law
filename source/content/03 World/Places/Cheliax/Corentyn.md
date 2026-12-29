@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/arch-of-aroden.jpg"
 tags: ["type/place", "region/longmarch", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The City of Nine Forts, a steep, walled port beneath the Arch of A
 ---
 
 > [!infobox] Corentyn
-> ![[placeholder.svg]]
+> ![[arch-of-aroden.jpg]]
+> <span class="thl-art-credit">The Arch of Aroden, above the city. Art: Caio Maciel Monteiro, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

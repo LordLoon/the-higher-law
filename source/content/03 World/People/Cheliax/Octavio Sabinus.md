@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Octavio_Sabinus"
 first_seen: ""
-image: ""
+image: "assets/paizo/lictor-octavio-sabinus.jpg"
 tags: ["type/person", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Lictor of the Order of the Torrent, who called the queen a tyrant.
 ---
 
 > [!infobox] Octavio Sabinus
-> ![[placeholder.svg]]
+> ![[lictor-octavio-sabinus.jpg]]
+> <span class="thl-art-credit">Art: Ekaterina Burmak, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

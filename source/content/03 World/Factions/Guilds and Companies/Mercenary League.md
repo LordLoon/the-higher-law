@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/etrim.webp"
 tags: ["stub", "type/faction", "faction/company", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Druma's army, the black-uniformed Blackjackets, among the best pai
 ---
 
 > [!infobox] Mercenary League
-> ![[placeholder.svg]]
+> ![[etrim.webp]]
+> <span class="thl-art-credit">A Blackjacket. Art: Dion Harris, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

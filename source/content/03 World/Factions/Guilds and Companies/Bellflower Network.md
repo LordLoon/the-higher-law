@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Bellflower_Network"
 first_seen: ""
-image: ""
+image: "assets/paizo/landry-tethertine.webp"
 tags: ["type/faction", "faction/company", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "A secret society of halfling smugglers of people, long devoted to 
 ---
 
 > [!infobox] Bellflower Network
-> ![[placeholder.svg]]
+> ![[landry-tethertine.webp]]
+> <span class="thl-art-credit">Landry Tethertine, who leads the network in Nidal. Art: © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

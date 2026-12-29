@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/naval-battle.webp"
 tags: ["stub", "type/event", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The age that began with the Death of Aroden in 4606 AR, and the ag
 ---
 
 > [!infobox] Age of Lost Omens
-> ![[placeholder.svg]]
+> ![[naval-battle.webp]]
+> <span class="thl-art-credit">Ships in the Eye of Abendego, the storm that began when Aroden died. Art: Yasen Stoilov, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

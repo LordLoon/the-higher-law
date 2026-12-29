@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Hermea"
 first_seen: ""
-image: ""
+image: "assets/paizo/hermea-symbol.webp"
 tags: ["type/faction", "faction/nation", "region/steaming-sea", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -25,7 +25,8 @@ description: "An isolated island nation in the Steaming Sea, founded by the gold
 ---
 
 > [!infobox] Hermea
-> ![[placeholder.svg]]
+> ![[hermea-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -37,6 +38,8 @@ description: "An isolated island nation in the Steaming Sea, founded by the gold
 > | **Seat** | [[Hermea#Promise\|Promise]] |
 > | **Goals** | The Glorious Endeavor |
 > | **Atlas** | [[The Atlas#at-hermea\|Show on the Atlas]] |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/mengkare.webp" alt="Mengkare." loading="lazy"/><figcaption>Mengkare.</figcaption></figure>
 
 An isolated island nation in the Steaming Sea, southwest of [[Varisia]]. The gold dragon Mengkare founded it in 4552 as the home of the Glorious Endeavor, an attempt to make each generation of humans healthier, wiser and more talented than the last. Its people call it the envy of the world. Many outsiders call it a breeding pen with a dragon for a master.
 

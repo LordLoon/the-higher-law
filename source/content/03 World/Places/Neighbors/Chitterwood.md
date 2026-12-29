@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/chitterwood-goblins.webp"
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A forest in Isger."
 ---
 
 > [!infobox] Chitterwood
-> ![[placeholder.svg]]
+> ![[chitterwood-goblins.webp]]
+> <span class="thl-art-credit">Goblins and zombies clash in the Chitterwood. Art: Michele Giorgi, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

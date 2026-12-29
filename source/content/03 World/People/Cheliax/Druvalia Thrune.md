@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Druvalia_Thrune"
 first_seen: ""
-image: ""
+image: "assets/paizo/the-price-of-infamy.webp"
 tags: ["type/person", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "A cousin of the queen and an ambitious, capable admiral of the Che
 ---
 
 > [!infobox] Druvalia Thrune
-> ![[placeholder.svg]]
+> ![[the-price-of-infamy.webp]]
+> <span class="thl-art-credit">Art: Daryl Mandryk, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

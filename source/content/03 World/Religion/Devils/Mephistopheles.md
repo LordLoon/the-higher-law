@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Mephistopheles"
 first_seen: ""
-image: ""
+image: "assets/paizo/breaking-the-bones-of-hell.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Archdevil of Caina, the eighth layer of Hell: secrets, contracts, 
 ---
 
 > [!infobox] Mephistopheles
-> ![[placeholder.svg]]
+> ![[breaking-the-bones-of-hell.webp]]
+> <span class="thl-art-credit">Art: Wayne Reynolds, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

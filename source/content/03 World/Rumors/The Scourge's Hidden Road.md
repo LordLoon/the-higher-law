@@ -12,7 +12,7 @@ knowledge: "rumor"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/orderofthescourge.jpg"
 tags: ["type/rumor", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The Order of the Scourge is digging a hidden redoubt and an underg
 ---
 
 > [!infobox] The Scourge's Hidden Road
-> ![[placeholder.svg]]
+> ![[orderofthescourge.jpg]]
+> <span class="thl-art-credit">The symbol of the Order of the Scourge. Art: Damien Mammoliti, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "campaign"
 source: ""
 first_seen: ""
-image: ""
+image: "assets/paizo/nalfeshnee.webp"
 tags: ["type/person", "canon/campaign", "status/dead"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A nalfeshnee general of the Undying's legions, killed in the Abyss
 ---
 
 > [!infobox] Mazrathul
-> ![[placeholder.svg]]
+> ![[nalfeshnee.webp]]
+> <span class="thl-art-credit">A nalfeshnee. Art: Tyler Walpole, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

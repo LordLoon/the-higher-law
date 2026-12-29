@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/aroden.webp"
 tags: ["type/event", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "For centuries Cheliax believed the Starfall Doctrine: that Aroden,
 ---
 
 > [!infobox] Death of Aroden
-> ![[placeholder.svg]]
+> ![[aroden.webp]]
+> <span class="thl-art-credit">Aroden, the Last Azlanti. Art: Matias Tapia, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

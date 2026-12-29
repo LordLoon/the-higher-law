@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Milani"
 first_seen: ""
-image: ""
+image: "assets/paizo/milani-religious-symbol.webp"
 tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "The Everbloom, goddess of devotion, hope and uprisings, who stands
 ---
 
 > [!infobox] Milani
-> ![[placeholder.svg]]
+> ![[milani-religious-symbol.webp]]
+> <span class="thl-art-credit">Art: © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
@@ -33,6 +34,8 @@ description: "The Everbloom, goddess of devotion, hope and uprisings, who stands
 > | **Areas of concern** | Devotion, hope, uprisings |
 > | **Symbol** | A rose |
 > | **Standing** | Outlawed |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/milani.webp" alt="Milani." loading="lazy"/><figcaption>Milani.</figcaption></figure>
 
 The Everbloom, goddess of devotion, hope and uprisings. She stands with the oppressed against those who rule them by cruelty, and asks her faithful to defend the helpless, keep hope alive where it is hardest, and rise when there is no other way. Her sign is a rose.
 

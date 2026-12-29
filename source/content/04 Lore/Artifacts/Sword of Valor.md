@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "Sword of Valor (adventure), p. 63; The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/art/jarbati-sword-of-valor-siege.webp"
 tags: ["type/artifact", "region/jarbati", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Iomedae's crimson banner from the Shining Crusade. It flies over J
 ---
 
 > [!infobox] Sword of Valor
-> ![[placeholder.svg]]
+> ![[jarbati-sword-of-valor-siege.webp]]
+> <span class="thl-art-credit"><em>We Held</em>, by <a href="./03-World/People/Abroad/Matej-Bednar">Matej Bednar</a>.</span>
 >
 > | | |
 > |---|---|

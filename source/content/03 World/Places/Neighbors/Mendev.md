@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Mendev"
 first_seen: ""
-image: ""
+image: "assets/paizo/mendev-symbol.webp"
 tags: ["type/place", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The crusader nation north of the Worldwound's old border, ruled by
 ---
 
 > [!infobox] Mendev
-> ![[placeholder.svg]]
+> ![[mendev-symbol.webp]]
+> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Final_blade"
 first_seen: ""
-image: ""
+image: "assets/paizo/razor-jenni.webp"
 tags: ["type/artifact", "region/galt", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The soul-trapping guillotines of Galt, symbols of the Red Revoluti
 ---
 
 > [!infobox] Final Blades
-> ![[placeholder.svg]]
+> ![[razor-jenni.webp]]
+> <span class="thl-art-credit">The final blade called Razor Jenni. Art: Mike Capprotti, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

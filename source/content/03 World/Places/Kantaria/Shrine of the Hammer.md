@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/torag.webp"
 tags: ["type/place", "region/menador", "region/kantaria", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "A former temple of Asmodeus that the Glorious Reclamation gave to 
 ---
 
 > [!infobox] Shrine of the Hammer
-> ![[placeholder.svg]]
+> ![[torag.webp]]
+> <span class="thl-art-credit">Torag at his anvil. Art: Emile Denis, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

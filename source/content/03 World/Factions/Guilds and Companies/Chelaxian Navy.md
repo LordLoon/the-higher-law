@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/shackles-battle.webp"
 tags: ["type/faction", "faction/company", "region/cheliax", "canon/mixed"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "The navy of Cheliax is blockading the Hespereth Strait and fightin
 ---
 
 > [!infobox] Chelaxian Navy
-> ![[placeholder.svg]]
+> ![[shackles-battle.webp]]
+> <span class="thl-art-credit">A Chelish warship fires on a pirate sloop in the Shackles. Art: Pixoloid Studios, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

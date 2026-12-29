@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/arch-of-aroden.jpg"
 tags: ["stub", "type/place", "region/cheliax", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The only western entrance to the Inner Sea, under the Arch of Arod
 ---
 
 > [!infobox] Hespereth Strait
-> ![[placeholder.svg]]
+> ![[arch-of-aroden.jpg]]
+> <span class="thl-art-credit">Ships in the strait, under the Arch of Aroden. Art: Caio Maciel Monteiro, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

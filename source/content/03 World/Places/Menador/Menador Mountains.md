@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Menador_Mountains"
 first_seen: ""
-image: ""
+image: "assets/art/menador-bard.jpg"
 tags: ["type/place", "region/menador", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,7 +22,8 @@ description: "One of the great mountain ranges of southwestern Avistan."
 ---
 
 > [!infobox] Menador Mountains
-> ![[placeholder.svg]]
+> ![[menador-bard.jpg]]
+> <span class="thl-art-credit">John Martin, <em>The Bard</em> (1817).</span>
 >
 > | | |
 > |---|---|

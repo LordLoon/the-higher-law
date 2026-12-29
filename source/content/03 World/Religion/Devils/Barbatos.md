@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Barbatos"
 first_seen: ""
-image: ""
+image: "assets/paizo/goat-throne.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Archdevil of Avernus, the first layer of Hell: keys to hell's gate
 ---
 
 > [!infobox] Barbatos
-> ![[placeholder.svg]]
+> ![[goat-throne.webp]]
+> <span class="thl-art-credit">The Shepherd, a manifestation of Barbatos. Art: Eric Belisle, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

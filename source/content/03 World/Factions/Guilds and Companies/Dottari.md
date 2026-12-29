@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/kintargan-dottari.webp"
 tags: ["stub", "type/faction", "faction/company", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "The city watch of Chelish cities such as Egorian."
 ---
 
 > [!infobox] Dottari
-> ![[placeholder.svg]]
+> ![[kintargan-dottari.webp]]
+> <span class="thl-art-credit">A dottari of Kintargo. Art: Will O'Brien, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

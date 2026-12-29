@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Archduchy_of_the_Heartlands"
 first_seen: ""
-image: ""
+image: "assets/art/heartlands-arcadian.jpg"
 tags: ["type/place", "region/cheliax", "region/heartlands", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -24,7 +24,8 @@ description: "The largest of Cheliax's archduchies, often just called the Heartl
 ---
 
 > [!infobox] Archduchy of the Heartlands
-> ![[placeholder.svg]]
+> ![[heartlands-arcadian.jpg]]
+> <span class="thl-art-credit">Thomas Cole, <em>The Arcadian or Pastoral State</em> (1834).</span>
 >
 > | | |
 > |---|---|

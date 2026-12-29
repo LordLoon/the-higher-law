@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Merciless_(speech)"
 first_seen: ""
-image: ""
+image: "assets/paizo/daidian-ruel-wiki.webp"
 tags: ["type/concept", "faction/hellknights", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Daidian Ruel's speech to King Gaspodar in 4576, the founding text 
 ---
 
 > [!infobox] Merciless
-> ![[placeholder.svg]]
+> ![[daidian-ruel-wiki.webp]]
+> <span class="thl-art-credit">Daidian Ruel. Art: Roberto Pitturru, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

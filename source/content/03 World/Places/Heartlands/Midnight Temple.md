@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/old-cheliax.webp"
 tags: ["type/place", "region/heartlands", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -23,7 +23,8 @@ description: "The great temple of Asmodeus in Egorian, headquarters of the Churc
 ---
 
 > [!infobox] Midnight Temple
-> ![[placeholder.svg]]
+> ![[old-cheliax.webp]]
+> <span class="thl-art-credit">An Asmodean cathedral in Cheliax. Art: Roman Roland Kuteynikov, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

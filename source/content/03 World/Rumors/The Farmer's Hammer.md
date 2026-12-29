@@ -12,7 +12,7 @@ knowledge: "rumor"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/skinsaw-murders-cover-detail.webp"
 tags: ["type/rumor", "region/isger", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "Dead men saved a farmer from ghouls in northern Isger, then left h
 ---
 
 > [!infobox] The Farmer's Hammer
-> ![[placeholder.svg]]
+> ![[skinsaw-murders-cover-detail.webp]]
+> <span class="thl-art-credit">Ghouls at a well. Art: Wayne Reynolds, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

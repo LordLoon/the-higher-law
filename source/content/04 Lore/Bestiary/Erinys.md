@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: ""
+image: "assets/paizo/cheliax-the-infernal-empire.jpg"
 tags: ["type/creature", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,7 +21,8 @@ description: "A kind of devil, winged and beautiful, often seen in Cheliax."
 ---
 
 > [!infobox] Erinys
-> ![[placeholder.svg]]
+> ![[cheliax-the-infernal-empire.jpg]]
+> <span class="thl-art-credit">An erinys (top) on the cover of <em>Cheliax, The Infernal Empire</em>. Art: Arman Akopian, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
