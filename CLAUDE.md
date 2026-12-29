@@ -166,9 +166,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 
 - Open GM questions live in the Prep Book's "Still undecided" card (`private/GM - Prep Book.md`). Check it before asking the GM something.
 - Art still wanted: Lands tiles for Taggun Hold and the Barrowood (no art yet, so no tile); crests for eight houses that show letter seals on the home page; the source book of the Order of the Glyph image (credited to Paizo only).
-- `Misc/TODO.md` holds a family tree review checklist and the UNKNOWN cards waiting to be filled in.
-- `Misc/TODO.md` opens with an Index of its `##` sections; update it when you add, rename or remove one.
-- The Character approvals section of the TODO is out of date.
+- `Misc/TODO.md` has only four sections (GM's choice): Family tree review, List of placeholders (one list, most important first), Gods missing a symbol or an image, Wiki porting progress, with an Index on top. Don't add others. When a page gets real art, delete its line; open questions go in the Prep Book.
 - Galt's neutrality in the war is invented, not canon.
 
 ## Path of the Hellknight (GM's own copy)
@@ -189,7 +187,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 
 - GM art goes in `assets/art/` with no credit line. Paizo art goes in `assets/paizo/` with a credit; if the book is unknown, "Art: © Paizo Inc.. Used under Paizo's Fan Content Policy."
 - Every Hellknight order page shows one of its knights. A copy of each is in the GM's Downloads folder, "Hellknight Orders" (only when asked; Windows files are read-mostly).
-- Canon art comes from PathfinderWiki file pages marked `{{Paizo CUP}}` only (no miniature photos, fan-made symbols or cropping). Every placeholder page was checked on 28 Dec 2026; the TODO's "Placeholder art" says which have nothing. Under a sidebar image, put a short caption before "Art:" when the picture isn't of the page's own subject, and add a row to `Misc/Art Credits.md`.
+- Canon art comes from PathfinderWiki file pages marked `{{Paizo CUP}}` only (no miniature photos, fan-made symbols or cropping). Every placeholder page was checked on 28 Dec 2026; the TODO's "List of placeholders" has the ones left. Under a sidebar image, put a short caption before "Art:" when the picture isn't of the page's own subject, and add a row to `Misc/Art Credits.md`.
 - Rumor pages have no images at all, not even a placeholder.
 - Every god's page has the holy symbol in the sidebar and a picture of the god in the text. The TODO lists the ones still missing one.
 - The GM turned down generic stand-ins (a stock mercenary band, a random balor or guard, book covers for people). When only a stand-in exists, leave the placeholder and ask.
