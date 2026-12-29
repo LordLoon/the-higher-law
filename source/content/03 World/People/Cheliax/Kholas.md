@@ -23,7 +23,8 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 ---
 
 > [!infobox] Kholas
-> ![[placeholder.svg]]
+> ![[mtg-strefan-maurer-progenitor-voc.webp]]
+> <span class="thl-art-credit">Art: Chris Rallis, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

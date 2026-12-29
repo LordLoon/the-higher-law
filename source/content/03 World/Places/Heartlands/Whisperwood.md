@@ -22,7 +22,8 @@ description: "A forest of the Archduchy of the Heartlands, east of the Fields of
 ---
 
 > [!infobox] Whisperwood
-> ![[placeholder.svg]]
+> ![[mtg-sapseep-forest-shm.webp]]
+> <span class="thl-art-credit">Art: Aleksi Briclot, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

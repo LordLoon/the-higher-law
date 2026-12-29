@@ -21,7 +21,8 @@ description: "Archdevil of Stygia, the fifth layer of Hell: heresy, lies, false 
 ---
 
 > [!infobox] Geryon
-> ![[placeholder.svg]]
+> ![[mtg-gyrus-waker-of-corpses-c18.webp]]
+> <span class="thl-art-credit">Art: Slawomir Maniak, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

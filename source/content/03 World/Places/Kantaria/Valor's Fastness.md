@@ -23,7 +23,8 @@ description: "The town's fortress."
 ---
 
 > [!infobox] Valor's Fastness
-> ![[placeholder.svg]]
+> ![[mtg-slayers-stronghold-avr.webp]]
+> <span class="thl-art-credit">Art: Karl Kopinski, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -21,7 +21,8 @@ description: "The mountains on Cheliax's eastern border with Andoran."
 ---
 
 > [!infobox] Aspodell Mountains
-> ![[placeholder.svg]]
+> ![[mtg-mountain-dom.webp]]
+> <span class="thl-art-credit">Art: Jonas De Ro, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

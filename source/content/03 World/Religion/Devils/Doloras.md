@@ -21,7 +21,8 @@ description: "A Queen of the Night: a fallen angel of Erastil who tortures souls
 ---
 
 > [!infobox] Doloras
-> ![[placeholder.svg]]
+> ![[mtg-darksteel-angel-frc.webp]]
+> <span class="thl-art-credit">Art: Chippy, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -22,7 +22,8 @@ description: "Broad, open plains in central Cheliax, between the Barrowood to th
 ---
 
 > [!infobox] Fields of Chelam
-> ![[placeholder.svg]]
+> ![[mtg-plains-ody.webp]]
+> <span class="thl-art-credit">Art: Rob Alexander, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

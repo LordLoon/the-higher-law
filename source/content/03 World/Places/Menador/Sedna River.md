@@ -22,7 +22,8 @@ description: "One of the major rivers of central Cheliax."
 ---
 
 > [!infobox] Sedna River
-> ![[placeholder.svg]]
+> ![[mtg-island-lrw.webp]]
+> <span class="thl-art-credit">Art: Martina Pilcerova, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

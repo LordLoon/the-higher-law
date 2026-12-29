@@ -22,7 +22,8 @@ description: "The largest woodland in western Cheliax, between Lake Sorrow and t
 ---
 
 > [!infobox] Barrowood
-> ![[placeholder.svg]]
+> ![[mtg-forest-s99.webp]]
+> <span class="thl-art-credit">Art: John Avon, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

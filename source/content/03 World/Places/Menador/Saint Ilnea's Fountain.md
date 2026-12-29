@@ -22,7 +22,8 @@ description: "An Iomedaean holy site in a rock-ringed vale in the Menador Mounta
 ---
 
 > [!infobox] Saint Ilnea's Fountain
-> ![[placeholder.svg]]
+> ![[mtg-fountain-of-renewal-m19.webp]]
+> <span class="thl-art-credit">Art: Adam Paquette, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

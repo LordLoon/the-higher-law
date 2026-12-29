@@ -22,7 +22,8 @@ description: "A small, secretive corps of dragon riders, named traitors to the c
 ---
 
 > [!infobox] Scalebearers Corps
-> ![[placeholder.svg]]
+> ![[mtg-abyssal-specter-mm3.webp]]
+> <span class="thl-art-credit">Art: Daarken, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

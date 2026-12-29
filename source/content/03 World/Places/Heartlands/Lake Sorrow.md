@@ -22,7 +22,8 @@ description: "The largest body of fresh water in Cheliax, just south of the Barr
 ---
 
 > [!infobox] Lake Sorrow
-> ![[placeholder.svg]]
+> ![[mtg-highland-lake-soi.webp]]
+> <span class="thl-art-credit">Art: Florian de Gesincourt, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

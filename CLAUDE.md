@@ -188,6 +188,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 - GM art goes in `assets/art/` with no credit line. Paizo art goes in `assets/paizo/` with a credit; if the book is unknown, "Art: © Paizo Inc.. Used under Paizo's Fan Content Policy."
 - Every Hellknight order page shows one of its knights. A copy of each is in the GM's Downloads folder, "Hellknight Orders" (only when asked; Windows files are read-mostly).
 - Canon art comes from PathfinderWiki file pages marked `{{Paizo CUP}}` only (no miniature photos, fan-made symbols or cropping). Every placeholder page was checked on 28 Dec 2026; the TODO's "List of placeholders" has the ones left. Under a sidebar image, put a short caption before "Art:" when the picture isn't of the page's own subject, and add a row to `Misc/Art Credits.md`.
+- Magic: The Gathering card art is allowed when the GM approves the picture (Dec 2026). It goes in `assets/mtg/` with the "© Wizards of the Coast LLC" credit used on Lake Sorrow and a row under "Magic: The Gathering art" in Art Credits. The GM turned down Magic art for The Undying, Baphomet and Serithtial.
 - Rumor pages have no images at all, not even a placeholder.
 - Every god's page has the holy symbol in the sidebar and a picture of the god in the text. The TODO lists the ones still missing one.
 - The GM turned down generic stand-ins (a stock mercenary band, a random balor or guard, book covers for people). When only a stand-in exists, leave the placeholder and ask.

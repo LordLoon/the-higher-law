@@ -21,7 +21,8 @@ description: "The wall along Cheliax's eastern border."
 ---
 
 > [!infobox] Aspodean Wall
-> ![[placeholder.svg]]
+> ![[mtg-plains-palp.webp]]
+> <span class="thl-art-credit">Art: Rebecca Guay, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

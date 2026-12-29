@@ -22,7 +22,8 @@ description: "A ruined Hellknight citadel on the north shore of Lake Sorrow, nea
 ---
 
 > [!infobox] Citadel Darvhage
-> ![[placeholder.svg]]
+> ![[mtg-evolving-wilds-dka.webp]]
+> <span class="thl-art-credit">Art: Cliff Childs, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

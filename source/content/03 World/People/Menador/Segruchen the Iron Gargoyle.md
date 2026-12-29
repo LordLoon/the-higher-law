@@ -21,7 +21,8 @@ description: "The self-styled King of Barrowood, brought down over the Barrowood
 ---
 
 > [!infobox] Segruchen the Iron Gargoyle
-> ![[placeholder.svg]]
+> ![[mtg-lumengrid-gargoyle-mbs.webp]]
+> <span class="thl-art-credit">Art: Randis Albion, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

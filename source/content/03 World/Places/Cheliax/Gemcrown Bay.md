@@ -21,7 +21,8 @@ description: "The bay at Westcrown where the Adivian River meets the sea."
 ---
 
 > [!infobox] Gemcrown Bay
-> ![[placeholder.svg]]
+> ![[mtg-island-afr.webp]]
+> <span class="thl-art-credit">Art: Titus Lunter, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

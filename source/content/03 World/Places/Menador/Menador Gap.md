@@ -22,7 +22,8 @@ description: "The only pass through the Menador Mountains and Ravounel Forest, l
 ---
 
 > [!infobox] Menador Gap
-> ![[placeholder.svg]]
+> ![[mtg-mountain-mid.webp]]
+> <span class="thl-art-credit">Art: Muhammad Firdaus, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

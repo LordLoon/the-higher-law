@@ -163,6 +163,32 @@ These images are © Paizo Inc. (or Paizo Publishing, LLC) and are used unaltered
 | ![[worldwound-symbol.webp\|60]] | Jeff Carlisle | Campaign Setting | © 2008 Paizo Publishing, LLC | [Worldwound symbol.webp](https://pathfinderwiki.com/wiki/File%3AWorldwound_symbol.webp) |
 | ![[zon-kuthon-religious-symbol.webp\|60]] | Jeff Carlisle | Gazetteer | © 2008 Paizo Publishing, LLC | [Zon-Kuthon religious symbol.webp](https://pathfinderwiki.com/wiki/File%3AZon-Kuthon_religious_symbol.webp) |
 
+## Magic: The Gathering art
+
+The Higher Law is unofficial Fan Content permitted under the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+| Image | Used for | Artist | Card | Source |
+| --- | --- | --- | --- | --- |
+| ![[mtg-plains-palp.webp\|60]] | [[Aspodean Wall]] | Rebecca Guay | Plains, Asia Pacific Land Program (1998) | [Scryfall](https://scryfall.com/card/palp/14/plains) |
+| ![[mtg-mountain-dom.webp\|60]] | [[Aspodell Mountains]] | Jonas De Ro | Mountain, Dominaria (2018) | [Scryfall](https://scryfall.com/card/dom/262/mountain) |
+| ![[mtg-forest-s99.webp\|60]] | [[Barrowood]] | John Avon | Forest, Starter 1999 (1999) | [Scryfall](https://scryfall.com/card/s99/173/forest) |
+| ![[mtg-evolving-wilds-dka.webp\|60]] | [[Citadel Darvhage]] | Cliff Childs | Evolving Wilds, Dark Ascension (2012) | [Scryfall](https://scryfall.com/card/dka/155/evolving-wilds) |
+| ![[mtg-darksteel-angel-frc.webp\|60]] | [[Doloras]] | Chippy | Darksteel Angel, Reality Fracture Commander (2026) | [Scryfall](https://scryfall.com/card/frc/13/darksteel-angel) |
+| ![[mtg-plains-ody.webp\|60]] | [[Fields of Chelam]] | Rob Alexander | Plains, Odyssey (2001) | [Scryfall](https://scryfall.com/card/ody/334/plains) |
+| ![[mtg-island-afr.webp\|60]] | [[Gemcrown Bay]] | Titus Lunter | Island, Adventures in the Forgotten Realms (2021) | [Scryfall](https://scryfall.com/card/afr/268/island) |
+| ![[mtg-gyrus-waker-of-corpses-c18.webp\|60]] | [[Geryon]] | Slawomir Maniak | Gyrus, Waker of Corpses, Commander 2018 (2018) | [Scryfall](https://scryfall.com/card/c18/41/gyrus-waker-of-corpses) |
+| ![[mtg-rain-of-blades-scg.webp\|60]] | [[Godsrain]] | Rob Alexander | Rain of Blades, Scourge (2003) | [Scryfall](https://scryfall.com/card/scg/20/rain-of-blades) |
+| ![[mtg-strefan-maurer-progenitor-voc.webp\|60]] | [[Kholas]] | Chris Rallis | Strefan, Maurer Progenitor, Crimson Vow Commander (2021) | [Scryfall](https://scryfall.com/card/voc/2/strefan-maurer-progenitor) |
+| ![[mtg-highland-lake-soi.webp\|60]] | [[Lake Sorrow]] | Florian de Gesincourt | Highland Lake, Shadows over Innistrad (2016) | [Scryfall](https://scryfall.com/card/soi/277/highland-lake) |
+| ![[mtg-mountain-mid.webp\|60]] | [[Menador Gap]] | Muhammad Firdaus | Mountain, Innistrad: Midnight Hunt (2021) | [Scryfall](https://scryfall.com/card/mid/383/mountain) |
+| ![[mtg-kessig-malcontents-avr.webp\|60]] | [[People's Revolt]] | John Stanko | Kessig Malcontents, Avacyn Restored (2012) | [Scryfall](https://scryfall.com/card/avr/142/kessig-malcontents) |
+| ![[mtg-fountain-of-renewal-m19.webp\|60]] | [[Saint Ilnea's Fountain]] | Adam Paquette | Fountain of Renewal, Core Set 2019 (2018) | [Scryfall](https://scryfall.com/card/m19/235/fountain-of-renewal) |
+| ![[mtg-abyssal-specter-mm3.webp\|60]] | [[Scalebearers Corps]] | Daarken | Abyssal Specter, Modern Masters 2017 (2017) | [Scryfall](https://scryfall.com/card/mm3/59/abyssal-specter) |
+| ![[mtg-island-lrw.webp\|60]] | [[Sedna River]] | Martina Pilcerova | Island, Lorwyn (2007) | [Scryfall](https://scryfall.com/card/lrw/288/island) |
+| ![[mtg-lumengrid-gargoyle-mbs.webp\|60]] | [[Segruchen the Iron Gargoyle]] | Randis Albion | Lumengrid Gargoyle, Mirrodin Besieged (2011) | [Scryfall](https://scryfall.com/card/mbs/112/lumengrid-gargoyle) |
+| ![[mtg-slayers-stronghold-avr.webp\|60]] | [[Valor's Fastness]] | Karl Kopinski | Slayers' Stronghold, Avacyn Restored (2012) | [Scryfall](https://scryfall.com/card/avr/229/slayers-stronghold) |
+| ![[mtg-sapseep-forest-shm.webp\|60]] | [[Whisperwood]] | Aleksi Briclot | Sapseep Forest, Shadowmoor (2008) | [Scryfall](https://scryfall.com/card/shm/279/sapseep-forest) |
+
 ## Other art
 
 | Used for | Artwork | Copyright |

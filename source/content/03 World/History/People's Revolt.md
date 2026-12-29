@@ -23,7 +23,8 @@ description: "The uprising of 4669 that broke Andoran from Cheliax and made it t
 ---
 
 > [!infobox] People's Revolt
-> ![[placeholder.svg]]
+> ![[mtg-kessig-malcontents-avr.webp]]
+> <span class="thl-art-credit">Art: John Stanko, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

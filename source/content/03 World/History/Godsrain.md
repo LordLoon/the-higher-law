@@ -25,7 +25,8 @@ description: "In 4724 AR Gorum, the Lord in Iron, god of battle, was slain, and 
 ---
 
 > [!infobox] The Godsrain
-> ![[placeholder.svg]]
+> ![[mtg-rain-of-blades-scg.webp]]
+> <span class="thl-art-credit">Art: Rob Alexander, © Wizards of the Coast LLC. Unofficial Fan Content, used under the Wizards Fan Content Policy.</span>
 >
 > | | |
 > |---|---|
