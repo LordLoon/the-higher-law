@@ -12,7 +12,7 @@ knowledge: "lamplighter"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/art/warshard-hillside-village.webp"
+image: "assets/art/warshard-fall.webp"
 tags: ["type/concept", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,14 +21,12 @@ description: "How the Lamplighters treat contracts to recover warshards."
 ---
 
 > [!infobox] Warshard recovery
-> ![[warshard-hillside-village.webp]]
+> ![[warshard-fall.webp]]
 >
 > | | |
 > |---|---|
 > | **Type** | concept |
 > | **Knowledge** | lamplighter |
-
-<figure class="thl-wrap right"><img src="./assets/art/warshard-fall.webp" alt="Where a shard came down." loading="lazy"/><figcaption>Where a shard came down.</figcaption></figure>
 
 Contracts to recover [[Warshards|warshards]] go up on Lamplighter boards now and then. They are extremely lethal.
 
