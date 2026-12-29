@@ -22,7 +22,7 @@ description: "The camp on the east bank of the Sedna River that holds Kantaria's
 ---
 
 > [!infobox] Muster Field
-> ![[placeholder.svg]]
+> ![[muster-field.webp]]
 >
 > | | |
 > |---|---|

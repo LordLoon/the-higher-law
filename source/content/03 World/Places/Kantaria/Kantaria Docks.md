@@ -23,7 +23,7 @@ description: "The river harbor on the Sedna River."
 ---
 
 > [!infobox] Kantaria Docks
-> ![[placeholder.svg]]
+> ![[kantaria-docks.webp]]
 >
 > | | |
 > |---|---|

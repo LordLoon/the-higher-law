@@ -22,7 +22,7 @@ description: "Three towers on the approaches to Kantaria."
 ---
 
 > [!infobox] The Sword Towers
-> ![[placeholder.svg]]
+> ![[sword-towers.webp]]
 >
 > | | |
 > |---|---|

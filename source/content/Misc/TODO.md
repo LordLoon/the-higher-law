@@ -25,7 +25,7 @@ Check each tree for correct names, portrait images and death info (a skull means
 
 ## List of placeholders
 
-Most important first. 152 pages.
+Most important first. 149 pages.
 
 - [[Kantaria Outpost]]
 - [[House Narikopolus]]
@@ -33,7 +33,6 @@ Most important first. 152 pages.
 - [[Inheritor's Square]]
 - [[Iomedae's Home]]
 - [[The Day]]
-- [[Kantaria Docks]]
 - [[Benedetto Corvi]]
 - [[Corisande Vell]]
 - [[Loredana]]
@@ -43,8 +42,6 @@ Most important first. 152 pages.
 - [[Anselm Coile]]
 - [[Silvio Arcan]]
 - [[Narikopolus Manor]]
-- [[The Sword Towers]]
-- [[Muster Field]]
 - [[Hardship's Hearth]]
 - [[Oathday Market]]
 - [[Kantaria Historicum]]
