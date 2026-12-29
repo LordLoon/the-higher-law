@@ -79,7 +79,7 @@ description: "Faces and scenes of Cheliax and the Inner Sea."
 <a class="thl-scene" href="../03-World/Places/Heartlands/Archduchy-of-the-Heartlands"><img src="../assets/art/heartlands-arcadian.jpg" alt="The Heartlands" loading="lazy"/><span>The Heartlands</span></a>
 <a class="thl-scene" href="../03-World/Places/Heartlands/Egorian"><img src="../assets/art/egorian-consummation.jpg" alt="Egorian" loading="lazy"/><span>Egorian</span></a>
 <a class="thl-scene" href="../03-World/Places/Menador/Archduchy-of-Menador"><img src="../assets/art/menador-bard.jpg" alt="Menador" loading="lazy"/><span>Menador</span></a>
-<a class="thl-scene" href="../03-World/Places/Kantaria/Kantaria"><img src="../assets/art/kantaria-abbey.jpg" alt="Kantaria" loading="lazy"/><span>Kantaria</span></a>
+<a class="thl-scene" href="../03-World/Places/Kantaria/Kantaria"><img src="../assets/art/kantaria-river-town.webp" alt="Kantaria" loading="lazy"/><span>Kantaria</span></a>
 <a class="thl-scene" href="../03-World/Religion/Gods/Asmodeus"><img src="../assets/art/hell-pandemonium.jpg" alt="Hell" loading="lazy"/><span>Hell</span></a>
 <a class="thl-scene" href="../03-World/Factions/Nations/Nidal"><img src="../assets/art/nidal-isle.jpg" alt="Nidal" loading="lazy"/><span>Nidal</span></a>
 <a class="thl-scene" href="../03-World/Factions/Nations/Isger"><img src="../assets/art/isger-hannibal.jpg" alt="Isger" loading="lazy"/><span>Isger</span></a>
