@@ -34,6 +34,8 @@ description: "The most powerful of Hell's nine archdevils, and the only one to c
 > | **Areas of concern** | Contracts, pride, slavery, tyranny |
 > | **Standing** | State god |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/asmodeus.webp" alt="Asmodeus." loading="lazy"/><figcaption>Asmodeus.</figcaption></figure>
+
 The most powerful of Hell's nine archdevils, and the only one to claim full godhood. He is credited with writing the contract of creation that every god agreed to; his faithful believe it hides the means of his eventual rise above them all. When the gods caged [[Rovagug]], they trusted him with the only key.
 
 He can take any form, but art shows him as a tall, red-skinned man with cloven hooves, black hair and horns, wreathed in pale flame and holding a contract.

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Mephistopheles"
 first_seen: ""
-image: "assets/paizo/breaking-the-bones-of-hell.webp"
+image: "assets/paizo/mephistopheles.webp"
 tags: ["type/deity", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,8 +21,8 @@ description: "Archdevil of Caina, the eighth layer of Hell: secrets, contracts, 
 ---
 
 > [!infobox] Mephistopheles
-> ![[breaking-the-bones-of-hell.webp]]
-> <span class="thl-art-credit">Art: Wayne Reynolds, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+> ![[mephistopheles.webp]]
+> <span class="thl-art-credit">Mephistopheles (top) and Charon in his boat. Art: Wayne Reynolds, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

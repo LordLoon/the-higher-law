@@ -34,6 +34,8 @@ description: "The goddess of righteous valor, justice and honor."
 > | **Areas of concern** | Honor, justice, rulership, valor |
 > | **Standing** | Legal (watched by inquisitors) |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/iomedae.webp" alt="Iomedae." loading="lazy"/><figcaption>Iomedae.</figcaption></figure>
+
 The goddess of righteous valor, justice and honor. She was [[Aroden]]'s herald, and on his death she inherited many of his followers, hence her title, the Inheritor. Her faithful are asked to be temperate, to fight for justice and honor, and never to abandon a companion in need.
 
 She was born a mortal in [[Cheliax]] around 3800 AR, and fought in the Shining Crusade against the Whispering Tyrant before passing the Test of the Starstone and becoming a god.

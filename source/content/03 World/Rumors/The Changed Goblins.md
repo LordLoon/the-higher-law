@@ -12,7 +12,7 @@ knowledge: "rumor"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/goblin-mutant.webp"
+image: ""
 tags: ["type/rumor", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,8 +21,6 @@ description: "Goblins in the northern Barrowood have been changed into something
 ---
 
 > [!infobox] The Changed Goblins
-> ![[goblin-mutant.webp]]
-> <span class="thl-art-credit">A mutant goblin. Art: Jason Rainville, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

@@ -34,6 +34,8 @@ description: "The Eternal Rose, goddess of art, beauty, love and music, who teac
 > | **Areas of concern** | Art, beauty, love, music |
 > | **Standing** | Legal |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/shelyn-harp.webp" alt="Shelyn." loading="lazy"/><figcaption>Shelyn.</figcaption></figure>
+
 The Eternal Rose, goddess of art, beauty, love and music, who teaches that true beauty is found within. She is the half-sister of [[Zon-Kuthon]], whom she still hopes to redeem.
 
 One of her angels, [[Ardad Lili]], fell and became a Queen of the Night in Hell.

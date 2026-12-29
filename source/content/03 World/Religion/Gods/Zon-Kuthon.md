@@ -34,6 +34,8 @@ description: "The Midnight Lord, god of pain, darkness and envy."
 > | **Areas of concern** | Darkness, envy, loss, pain |
 > | **Standing** | Legal (state god of Nidal) |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/shelyn-vs-zon-kuthon.webp" alt="Zon-Kuthon fights his sister Shelyn." loading="lazy"/><figcaption>Zon-Kuthon fights his sister Shelyn.</figcaption></figure>
+
 The Midnight Lord, god of pain, darkness and envy. Once he was Dou-Bral, a good god and brother to [[Shelyn]]; he left for the dark places beyond the world and came back changed. Nearly ten thousand years ago, the chieftains of [[Nidal]] gave their land to him in exchange for survival, and his faith has ruled it ever since.
 
 In [[Cheliax]] his clergy must register with the state, obey its laws, keep shrines modest beside Asmodeus's cathedrals, and never challenge Asmodeus's place as foremost.

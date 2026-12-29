@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "campaign"
 source: ""
 first_seen: ""
-image: "assets/paizo/balor-fight.webp"
+image: ""
 tags: ["type/person", "canon/campaign", "status/dead"]
 hidden: false
 publish: true
@@ -21,8 +21,7 @@ description: "The balor whose legions besieged Jarbati in the Halfmortal War."
 ---
 
 > [!infobox] The Undying
-> ![[balor-fight.webp]]
-> <span class="thl-art-credit">A balor. Art: Craig J Spearing, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

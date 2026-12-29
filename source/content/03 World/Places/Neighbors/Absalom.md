@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/absalom-skyline.webp"
+image: ""
 tags: ["stub", "type/place", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -21,16 +21,13 @@ description: "The City at the Center of the World, home of the Pathfinder Societ
 ---
 
 > [!infobox] Absalom
-> ![[absalom-skyline.webp]]
-> <span class="thl-art-credit">Art: Ben Wootten, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-absalom\|Show on the Atlas]] |
-
-<figure class="thl-wrap right small"><img src="./assets/paizo/starstone-cathedral.webp" alt="The Starstone Cathedral." loading="lazy"/><figcaption>The Starstone Cathedral.</figcaption></figure>
 
 The City at the Center of the World, home of the [[Pathfinder Society]]. It has declared neutrality in the [[Hellfire Crisis]].
 

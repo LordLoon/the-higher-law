@@ -34,6 +34,8 @@ description: "The dual god of nature, storm and sky and goddess of wave and surf
 > | **Areas of concern** | Nature, the sea, weather |
 > | **Standing** | Legal |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/gozreh-smash.webp" alt="The wrath of Gozreh." loading="lazy"/><figcaption>The wrath of Gozreh.</figcaption></figure>
+
 The dual god of nature, storm and sky and goddess of wave and surf, fickle as weather. Sailors and those who live by the land pray to Gozreh for fair winds.
 
 ---

@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/the-alchymical-wedding.webp"
+image: ""
 tags: ["type/person", "status/dead", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,8 +22,7 @@ description: "The poet of Woodsedge, whose book On Government inspired the found
 ---
 
 > [!infobox] Darl Jubannich
-> ![[the-alchymical-wedding.webp]]
-> <span class="thl-art-credit">A copy of Jubannich's <em>The Alchymical Wedding</em>. Art: Kyushik Shin, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

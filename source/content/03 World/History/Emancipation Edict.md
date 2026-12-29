@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Emancipation_Edict"
 first_seen: ""
-image: "assets/paizo/abrogail-thrune-ii-wiki.webp"
+image: ""
 tags: ["type/event", "canon/mixed"]
 hidden: false
 publish: true
@@ -22,8 +22,7 @@ description: "In 4722 AR Queen Abrogail Thrune II declared every slave in Chelia
 ---
 
 > [!infobox] Emancipation Edict
-> ![[abrogail-thrune-ii-wiki.webp]]
-> <span class="thl-art-credit">Queen Abrogail Thrune II, who issued the edict. Art: Jim Nelson, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

@@ -34,6 +34,8 @@ description: "One of the oldest human gods still worshiped, a god of farmers and
 > | **Areas of concern** | Family, farming, hunting, community |
 > | **Standing** | Legal |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/fane-of-fangs.webp" alt="Erastil, on the cover of Fane of Fangs." loading="lazy"/><figcaption>Erastil, on the cover of Fane of Fangs.</figcaption></figure>
+
 One of the oldest human gods still worshiped, a god of farmers and hunters who leads by example rather than fine words. His faithful care for their homes and families, keep the peace and protect the community, and never abandon home in time of need.
 
 He is popular across [[Cheliax]], and especially around the [[Barrowood]].

@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/mercenary-band.webp"
+image: ""
 tags: ["type/faction", "faction/company", "region/menador", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,8 +22,7 @@ description: "Sellswords House Narikopolus hired to hold the Sedna road while th
 ---
 
 > [!infobox] Graylance Company
-> ![[mercenary-band.webp]]
-> <span class="thl-art-credit">Art: Ilina Naydenova, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

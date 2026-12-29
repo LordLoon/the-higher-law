@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Galt"
 first_seen: ""
-image: "assets/paizo/galt-symbol.webp"
+image: ""
 tags: ["type/faction", "faction/nation", "region/avistan", "canon/mixed"]
 hidden: false
 publish: true
@@ -23,8 +23,7 @@ description: "A nation that refused House Thrune and broke from Cheliax in 4667,
 ---
 
 > [!infobox] Galt
-> ![[galt-symbol.webp]]
-> <span class="thl-art-credit">Art: Jeff Carlisle, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|
@@ -34,8 +33,6 @@ description: "A nation that refused House Thrune and broke from Cheliax in 4667,
 > | **Government** | Revolutionary Council |
 > | **Leader** | Citizen Camilia Drannoch |
 > | **Seat** | Isarn |
-
-<figure class="thl-wrap right small"><img src="./assets/paizo/galt-abduction.webp" alt="Gray Gardeners take a man in Litran." loading="lazy"/><figcaption>Gray Gardeners take a man in Litran.</figcaption></figure>
 
 A nation that refused [[House Thrune]] and broke from [[Cheliax]] in 4667, then spent half a century devouring itself at the [[Final Blades|final blades]].
 

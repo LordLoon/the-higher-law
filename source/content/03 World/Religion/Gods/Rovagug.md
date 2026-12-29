@@ -34,6 +34,8 @@ description: "The Rough Beast, who seeks to destroy creation and the gods."
 > | **Areas of concern** | Destruction |
 > | **Standing** | Actively hunted |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/gods-magic-cover-clean.webp" alt="Sarenrae battles Rovagug." loading="lazy"/><figcaption>Sarenrae battles Rovagug.</figcaption></figure>
+
 The Rough Beast, who seeks to destroy creation and the gods. The gods caged him deep within the world at the dawn of time, and [[Asmodeus]] holds the only key. His stirrings are blamed for earthquakes and volcanoes.
 
 ---

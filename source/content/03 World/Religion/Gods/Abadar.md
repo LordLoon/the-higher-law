@@ -34,6 +34,8 @@ description: "The patient god of cities, law, merchants and wealth, who seeks to
 > | **Areas of concern** | Cities, law, merchants, wealth |
 > | **Standing** | Legal |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/abadar-2.webp" alt="Abadar." loading="lazy"/><figcaption>Abadar.</figcaption></figure>
+
 The patient god of cities, law, merchants and wealth, who seeks to spread civilization and order. His faithful are told to bring civilization to the frontier, earn wealth through work and trade, and obey the law; theft is anathema. He is popular in [[Cheliax]]. The [[Order of the Yoke]] honors him.
 
 In [[Cheliax]] his clergy must register with the state, obey its laws, keep shrines modest beside Asmodeus's cathedrals, and never challenge Asmodeus's place as foremost.

@@ -34,6 +34,8 @@ description: "The Lady of Graves, goddess of birth, death, fate and prophecy, wh
 > | **Areas of concern** | Birth, death, fate, prophecy |
 > | **Standing** | Legal |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/pharasma.webp" alt="Pharasma." loading="lazy"/><figcaption>Pharasma.</figcaption></figure>
+
 The Lady of Graves, goddess of birth, death, fate and prophecy, who judges every soul and sends it to its final home. She hates undeath.
 
 One of her servants, [[Mahathallah]], fled the sight of her own death and became a Queen of the Night in Hell.

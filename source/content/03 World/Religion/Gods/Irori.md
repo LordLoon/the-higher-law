@@ -34,6 +34,8 @@ description: "The god of enlightenment, self-perfection, knowledge and inner str
 > | **Areas of concern** | Enlightenment, self-perfection, knowledge |
 > | **Standing** | Legal |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/irori.webp" alt="Irori." loading="lazy"/><figcaption>Irori.</figcaption></figure>
+
 The god of enlightenment, self-perfection, knowledge and inner strength, said to have been a mortal who reached perfection of body and mind and so became a god. He asks his faithful for humility and discipline. The [[Order of the Yoke]] honors him.
 
 ---

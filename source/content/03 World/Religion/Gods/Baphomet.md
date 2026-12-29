@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Baphomet"
 first_seen: ""
-image: "assets/paizo/baphomet-cultist.webp"
+image: ""
 tags: ["type/deity", "canon/mixed"]
 hidden: false
 publish: true
@@ -21,8 +21,7 @@ description: "The demon lord of beasts, labyrinths and minotaurs, whose cult nea
 ---
 
 > [!infobox] Baphomet
-> ![[baphomet-cultist.webp]]
-> <span class="thl-art-credit">A cultist of Baphomet. Art: Ekaterina Burmak, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|
@@ -31,6 +30,10 @@ description: "The demon lord of beasts, labyrinths and minotaurs, whose cult nea
 > | **Realm** | The Ivory Labyrinth, in the Abyss |
 > | **Standing in [[Cheliax]]** | Outlawed |
 > | **Knowledge** | common |
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/baphomet-symbol.webp" alt="The symbol of Baphomet." loading="lazy"/><figcaption>The symbol of Baphomet.</figcaption></figure>
+
+<figure class="thl-wrap right small"><img src="./assets/paizo/baphomet-cultist.webp" alt="A cultist of Baphomet." loading="lazy"/><figcaption>A cultist of Baphomet.</figcaption></figure>
 
 The demon lord of beasts, labyrinths and minotaurs. His realm in the Abyss is the Ivory Labyrinth.
 

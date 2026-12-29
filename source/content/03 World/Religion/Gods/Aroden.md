@@ -35,6 +35,8 @@ description: "The god of humanity, who saw Cheliax as his chosen nation."
 > | **Areas of concern** | Humanity, history |
 > | **Standing** | Dead since 4606 |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/aroden.webp" alt="Aroden, the Last Azlanti." loading="lazy"/><figcaption>Aroden, the Last Azlanti.</figcaption></figure>
+
 <figure class="thl-wrap right small"><img src="./assets/paizo/aroden-founds-absalom.webp" alt="Aroden raises the Isle of Kortos and founds Absalom." loading="lazy"/><figcaption>Aroden raises the Isle of Kortos and founds Absalom.</figcaption></figure>
 
 The god of humanity, who saw [[Cheliax]] as his chosen nation. The [[Starfall Doctrine]] foretold his return and a new Age of Glory. In 4606 AR, the year he was to return, he died instead. See [[Death of Aroden]].

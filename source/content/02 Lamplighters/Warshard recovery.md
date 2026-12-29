@@ -12,7 +12,7 @@ knowledge: "lamplighter"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/shattered-gorum-with-warshard.webp"
+image: "assets/art/warshard-hillside-village.webp"
 tags: ["type/concept", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,8 +21,7 @@ description: "How the Lamplighters treat contracts to recover warshards."
 ---
 
 > [!infobox] Warshard recovery
-> ![[shattered-gorum-with-warshard.webp]]
-> <span class="thl-art-credit">Gorum's shattered armor beside a warshard. Art: Ivan Koritarev, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+> ![[warshard-hillside-village.webp]]
 >
 > | | |
 > |---|---|

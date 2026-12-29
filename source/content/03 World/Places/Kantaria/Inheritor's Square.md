@@ -12,7 +12,7 @@ knowledge: "regional"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/iomedae.webp"
+image: ""
 tags: ["type/place", "region/menador", "region/kantaria", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,8 +22,7 @@ description: "The square is named for Iomedae's title, the Inheritor."
 ---
 
 > [!infobox] Inheritor's Square
-> ![[iomedae.webp]]
-> <span class="thl-art-credit">Iomedae, the Inheritor. Art: Eva Widermann, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

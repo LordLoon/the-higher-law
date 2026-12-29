@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/paizo/korvosan-guard.webp"
+image: ""
 tags: ["type/faction", "faction/company", "region/varisia", "canon/pathfinder"]
 hidden: false
 publish: true
@@ -22,8 +22,7 @@ description: "The city guard and standing army of Korvosa."
 ---
 
 > [!infobox] Korvosan Guard
-> ![[korvosan-guard.webp]]
-> <span class="thl-art-credit">Art: © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

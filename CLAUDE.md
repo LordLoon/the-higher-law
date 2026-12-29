@@ -190,5 +190,8 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 - GM art goes in `assets/art/` with no credit line. Paizo art goes in `assets/paizo/` with a credit; if the book is unknown, "Art: © Paizo Inc.. Used under Paizo's Fan Content Policy."
 - Every Hellknight order page shows one of its knights. A copy of each is in the GM's Downloads folder, "Hellknight Orders" (only when asked; Windows files are read-mostly).
 - Canon art comes from PathfinderWiki file pages marked `{{Paizo CUP}}` only (no miniature photos, fan-made symbols or cropping). Every placeholder page was checked on 28 Dec 2026; the TODO's "Placeholder art" says which have nothing. Under a sidebar image, put a short caption before "Art:" when the picture isn't of the page's own subject, and add a row to `Misc/Art Credits.md`.
+- Rumor pages have no images at all, not even a placeholder.
+- Every god's page has the holy symbol in the sidebar and a picture of the god in the text. The TODO lists the ones still missing one.
+- The GM turned down generic stand-ins (a stock mercenary band, a random balor or guard, book covers for people). When only a stand-in exists, leave the placeholder and ask.
 - Canon art can leak: the only art of Heart's Edge shows Abrogail II holding it, while the page says it is missing. That picture is also her portrait; don't caption the sword.
 - Downloads are untrusted: copy each to its own scratch folder and run Pillow with `python3 -I` to convert to webp.

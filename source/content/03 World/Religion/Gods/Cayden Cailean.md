@@ -34,6 +34,8 @@ description: "The Drunken Hero, a sellsword from Absalom who passed the Test of 
 > | **Areas of concern** | Ale, bravery, freedom, wine |
 > | **Standing** | Outlawed |
 
+<figure class="thl-wrap right small"><img src="./assets/paizo/cayden-cailean.webp" alt="Cayden Cailean." loading="lazy"/><figcaption>Cayden Cailean.</figcaption></figure>
+
 The Drunken Hero, a sellsword from [[Absalom]] who passed the Test of the Starstone, by most accounts on a dare. He believed no one should hold power over another. His faithful drink, aid the oppressed and seek glory. In [[Cheliax]] his worship is outlawed: House Thrune and the Hellknights treat a god of freedom as sedition.
 
 ---

@@ -12,7 +12,7 @@ knowledge: "rumor"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Order_of_the_Crux"
 first_seen: ""
-image: "assets/paizo/crux-graveknight.webp"
+image: ""
 tags: ["type/rumor", "canon/campaign"]
 hidden: false
 publish: true
@@ -21,8 +21,6 @@ description: "Three undead in Hellknight armor walk the burned ruin of Citadel G
 ---
 
 > [!infobox] The Skull Knights of Gheisteno
-> ![[crux-graveknight.webp]]
-> <span class="thl-art-credit">Art: Path of the Hellknight, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
 >
 > | | |
 > |---|---|

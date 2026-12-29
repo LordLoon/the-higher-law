@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "wiki-edited"
 source: "https://pathfinderwiki.com/wiki/Godsrain_(event)"
 first_seen: ""
-image: "assets/paizo/shattered-gorum-with-warshard.webp"
+image: ""
 tags: ["type/event", "canon/mixed"]
 hidden: false
 publish: true
@@ -25,8 +25,7 @@ description: "In 4724 AR Gorum, the Lord in Iron, god of battle, was slain, and 
 ---
 
 > [!infobox] The Godsrain
-> ![[shattered-gorum-with-warshard.webp]]
-> <span class="thl-art-credit">Gorum's shattered armor beside a warshard. Art: Ivan Koritarev, © Paizo Inc.. Used under Paizo's Fan Content Policy.</span>
+> ![[placeholder.svg]]
 >
 > | | |
 > |---|---|

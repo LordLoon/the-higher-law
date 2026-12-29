@@ -21,10 +21,11 @@ War events to come, with dates: [[GM - Events to Come]].
 - [[#Home design and journey map]]
 - [[#Art sourcing]]
 - [[#Placeholder art]]
+    - [[#Placeholder art#You're finding art|You're finding art]]
+    - [[#Placeholder art#Gods missing a symbol or an image|Gods missing a symbol or an image]]
     - [[#Placeholder art#Needs your decision|Needs your decision]]
     - [[#Placeholder art#Canon, but the wiki has no art|Canon, but the wiki has no art]]
     - [[#Placeholder art#Campaign originals|Campaign originals]]
-- [[#New art to check]]
 - [[#Pages to review]]
 - [[#Wiki porting progress]]
 
@@ -251,9 +252,9 @@ The up-to-date list of pages without art is under Placeholder art, below. Pages 
 - [ ] History: [[Chelaxian Civil War]], [[Thrune Ascendancy]], [[Three Damnations]], [[Death of Aroden]], [[Godsrain]], [[Warshards]], [[Emancipation Edict]], [[Goblinblood Wars]], [[Council of Thieves]], [[Kintargo Contract]], [[Battle of a Hundred Kings]], [[Clarity Pyre]], [[Timeline]]
 - [ ] Religion: [[Religion in Cheliax]], [[Archdevils]], [[Aroden]], [[Church of Asmodeus#Asmodean Disciplines|Asmodean Disciplines]], [[Cult of Szuriel]], [[Sisters of the Golden Erinyes]]
 
-### 7. Rumors and bestiary
+### 7. Places and bestiary
 
-- [ ] [[The Gray Griffon]], [[The Fall of Citadel Darvhage]], [[Citadel Darvhage]], [[The Scourge's Hidden Road]], [[The Changed Goblins]], [[Fey of the Western Wood]], [[The Winter Grove Pact]], [[Winter Grove]], [[Cambion]], [[Erinys]], [[Faceless Stalker]]
+- [ ] [[Citadel Darvhage]], [[Winter Grove]], [[Cambion]], [[Erinys]], [[Faceless Stalker]]
 
 ### 8. Noble house crests
 
@@ -271,7 +272,38 @@ The wiki has crests for only three houses. Original crests in a shared style wou
 
 ## Placeholder art
 
-158 pages still use `placeholder.svg` (checked 28 Dec 2026 against PathfinderWiki). Replace it with real art, then tick the page off.
+172 pages still use `placeholder.svg` (checked 28 Dec 2026 against PathfinderWiki). Replace it with real art, then tick the page off.
+
+### You're finding art
+
+- [ ] [[Absalom]]
+- [ ] [[Baphomet]]
+- [ ] [[Corentyn]]
+- [ ] [[Darl Jubannich]]
+- [ ] [[Emancipation Edict]]
+- [ ] [[Galt]]
+- [ ] [[Godsrain]]
+- [ ] [[Graylance Company]]
+- [ ] [[Inheritor's Square]]
+- [ ] [[Jilia Bainilus]]
+- [ ] [[Korvosan Guard]]
+- [ ] [[Mazrathul]]
+- [ ] [[Mercenary League]]
+- [ ] [[Pathfinder Society]]
+- [ ] [[People's Revolt]]
+- [ ] [[Shrine of the Hammer]]
+- [ ] [[The Undying]]
+
+### Gods missing a symbol or an image
+
+Each god's page should have both. The wiki has no usable version of these.
+
+- [ ] [[Baphomet]]: image (his symbol is on the page)
+- [ ] [[Arazni]]: symbol
+- [ ] [[Szuriel]]: symbol
+- [ ] [[Talmandor]]: symbol
+- [ ] [[Ilnea]]: symbol and image
+- [ ] [[Promise of the Unyielding]]: symbol and image
 
 ### Needs your decision
 
@@ -284,8 +316,6 @@ Something exists, but each has a catch.
 - [ ] [[Geryon]]: only a fan-made symbol (crimson serpent's head, CC BY), not Paizo art.
 - [ ] [[Mammon]]: only a fan-made symbol (devil-faced coin, CC BY-SA), not Paizo art.
 - [ ] [[The Only Vow]]: could share Geryon's symbol if you allow it.
-- [ ] [[The Gray Griffon]]: the wiki's good griffon is white and wears tribal harness, not gray.
-- [ ] [[The Winter Grove Pact]]: same as Winter Grove.
 - [ ] [[Heart's Edge]]: the only canon art of the sword shows Queen Abrogail II holding it. The page says it has been missing since 4716. That same picture is already her portrait on [[Abrogail Thrune II]], uncaptioned.
 - [ ] [[Faceless Stalker]]: only a photo of a miniature, which your art rules leave out.
 
@@ -421,7 +451,7 @@ Something exists, but each has a catch.
 
 ### Campaign originals
 
-57 pages. These are yours, so they need your art.
+56 pages. These are yours, so they need your art.
 
 #### 02 Lamplighters
 
@@ -514,147 +544,9 @@ Something exists, but each has a catch.
 
 - [ ] [[Citadel Dinyar]] (unpublished draft)
 
-#### 03 World/Rumors
-
-- [ ] [[The Fall of Citadel Darvhage]]
-
 #### 04 Lore/Artifacts
 
 - [ ] [[Sword of Jarbati]]
-
-## New art to check
-
-79 pages got art on 28 Dec 2026, nearly all of it Paizo art from PathfinderWiki. Tick each one you approve.
-
-### 02 Lamplighters
-
-- [ ] [[Warshard recovery]]
-
-### 03 World/Factions/Churches
-
-- [ ] [[Church of Asmodeus]]
-- [ ] [[Cult of Szuriel]]
-- [ ] [[Sisters of the Golden Erinyes]]
-
-### 03 World/Factions/Guilds and Companies
-
-- [ ] [[Aspis Consortium]]
-- [ ] [[Bellflower Network]]
-- [ ] [[Chelaxian Navy]]
-- [ ] [[Dottari]]
-- [ ] [[Graylance Company]]
-- [ ] [[Korvosan Guard]]
-- [ ] [[Mercenary League]]
-- [ ] [[Pathfinder Society]]
-- [ ] [[Sable Company]]
-- [ ] [[Taggun Hold Mining Families]]
-
-### 03 World/Factions/Nations
-
-- [ ] [[Galt]]
-- [ ] [[Hermea]]
-
-### 03 World/History
-
-- [ ] [[Age of Lost Omens]]
-- [ ] [[Council of Thieves]]
-- [ ] [[Death of Aroden]]
-- [ ] [[Emancipation Edict]]
-- [ ] [[Goblinblood Wars]]
-- [ ] [[Godsrain]]
-- [ ] [[Kintargo Contract]]
-- [ ] [[Merciless]]
-- [ ] [[People's Revolt]]
-- [ ] [[Red Revolution]]
-- [ ] [[Starfall Doctrine]]
-- [ ] [[Sunfall Crisis]]
-- [ ] [[Three Damnations]]
-- [ ] [[Thrune Ascendancy]]
-
-### 03 World/People/Abroad
-
-- [ ] [[Darl Jubannich]]
-- [ ] [[Jilia Bainilus]]
-- [ ] [[Mazrathul]]
-- [ ] [[The Undying]]
-
-### 03 World/People/Cheliax
-
-- [ ] [[Druvalia Thrune]]
-- [ ] [[Haliad I]]
-- [ ] [[Octavio Sabinus]]
-
-### 03 World/Places/Cheliax
-
-- [ ] [[Archduchy of Hellcoast]]
-- [ ] [[Corentyn]]
-- [ ] [[Devil's Perch]]
-- [ ] [[Hespereth Strait]]
-
-### 03 World/Places/Heartlands
-
-- [ ] [[Archduchy of the Heartlands]]
-- [ ] [[Longacre]]
-- [ ] [[Midnight Temple]]
-
-### 03 World/Places/Kantaria
-
-- [ ] [[Inheritor's Square]]
-- [ ] [[Little Uskwood]]
-- [ ] [[Shrine of the Hammer]]
-
-### 03 World/Places/Menador
-
-- [ ] [[Archduchy of Menador]]
-- [ ] [[Menador Mountains]]
-
-### 03 World/Places/Neighbors
-
-- [ ] [[Absalom]]
-- [ ] [[Avistan]]
-- [ ] [[Chitterwood]]
-- [ ] [[Korvosa]]
-- [ ] [[Mendev]]
-- [ ] [[Numeria]]
-- [ ] [[Sarkoris]]
-- [ ] [[Shackles]]
-- [ ] [[Uskwood]]
-- [ ] [[Vudra]]
-
-### 03 World/Religion/Devils
-
-- [ ] [[Baalzebul]]
-- [ ] [[Barbatos]]
-- [ ] [[Belial]]
-- [ ] [[Dispater]]
-- [ ] [[Eiseth]]
-- [ ] [[Mephistopheles]]
-- [ ] [[Moloch]]
-
-### 03 World/Religion/Gods
-
-- [ ] [[Aroden]]
-- [ ] [[Baphomet]]
-- [ ] [[Milani]]
-- [ ] [[Norgorber]]
-- [ ] [[Sarenrae]]
-
-### 03 World/Rumors
-
-- [ ] [[Fey of the Western Wood]]
-- [ ] [[The Changed Goblins]]
-- [ ] [[The Farmer's Hammer]]
-- [ ] [[The Scourge's Hidden Road]]
-
-### 04 Lore/Artifacts
-
-- [ ] [[Final Blades]]
-- [ ] [[Sword of Valor]]
-
-### 04 Lore/Bestiary
-
-- [ ] [[Cambion]]
-- [ ] [[Erinys]]
 
 ## Pages to review
 
