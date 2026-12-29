@@ -25,9 +25,8 @@ Check each tree for correct names, portrait images and death info (a skull means
 
 ## List of placeholders
 
-Most important first. 172 pages.
+Most important first. 171 pages.
 
-- [[Kantaria]]
 - [[Kantaria Outpost]]
 - [[House Narikopolus]]
 - [[Shrine of the Hammer]]
