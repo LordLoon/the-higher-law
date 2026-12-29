@@ -167,6 +167,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 - Open GM questions live in the Prep Book's "Still undecided" card (`private/GM - Prep Book.md`). Check it before asking the GM something.
 - Art still wanted: Lands tiles for Taggun Hold and the Barrowood (no art yet, so no tile); crests for eight houses that show letter seals on the home page; the source book of the Order of the Glyph image (credited to Paizo only).
 - `Misc/TODO.md` holds a family tree review checklist and the UNKNOWN cards waiting to be filled in.
+- `Misc/TODO.md` opens with an Index of its `##` sections; update it when you add, rename or remove one.
 - The Character approvals section of the TODO is out of date.
 - Galt's neutrality in the war is invented, not canon.
 

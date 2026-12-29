@@ -7,6 +7,27 @@ Your manual checklist. This page is a draft: it never appears on the site, but i
 
 War events to come, with dates: [[GM - Events to Come]].
 
+## Index
+
+- [[#Family tree review]]
+- [[#Family tree unknowns]]
+- [[#Decisions from the build spec (Part 1)]]
+- [[#Contradictions to settle]]
+- [[#Character approvals]]
+- [[#Before Session 1]]
+- [[#Lore questions for you]]
+- [[#Deferred PathfinderWiki entries]]
+- [[#Warshards]]
+- [[#Home design and journey map]]
+- [[#Art sourcing]]
+- [[#Placeholder art]]
+    - [[#Placeholder art#Needs your decision|Needs your decision]]
+    - [[#Placeholder art#Canon, but the wiki has no art|Canon, but the wiki has no art]]
+    - [[#Placeholder art#Campaign originals|Campaign originals]]
+- [[#New art to check]]
+- [[#Pages to review]]
+- [[#Wiki porting progress]]
+
 ## Family tree review
 
 Check each tree for correct names, portrait images and death info (a skull means dead).
