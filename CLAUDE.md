@@ -186,6 +186,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 ## Art
 
 - GM art goes in `assets/art/` with no credit line. Paizo art goes in `assets/paizo/` with a credit; if the book is unknown, "Art: © Paizo Inc.. Used under Paizo's Fan Content Policy."
+- A page banner is `<figure class="thl-banner thl-place-banner"><img .../></figure>` above the infobox, and the infobox then has no image (see Kantaria). GM art only: it crops to 21:9, and Paizo art must not be cropped.
 - Every Hellknight order page shows one of its knights. A copy of each is in the GM's Downloads folder, "Hellknight Orders" (only when asked; Windows files are read-mostly).
 - Canon art comes from PathfinderWiki file pages marked `{{Paizo CUP}}` only (no miniature photos, fan-made symbols or cropping). Every placeholder page was checked on 28 Dec 2026; the TODO's "List of placeholders" has the ones left. Under a sidebar image, put a short caption before "Art:" when the picture isn't of the page's own subject, and add a row to `Misc/Art Credits.md`.
 - Magic: The Gathering card art is allowed when the GM approves the picture (Dec 2026). It goes in `assets/mtg/` with the "© Wizards of the Coast LLC" credit used on Lake Sorrow and a row under "Magic: The Gathering art" in Art Credits. The GM turned down Magic art for The Undying, Baphomet and Serithtial.

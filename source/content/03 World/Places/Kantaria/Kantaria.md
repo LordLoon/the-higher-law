@@ -24,9 +24,9 @@ factions_present: ["[[Order of the Rack]]", "[[The Lamplighters]]", "[[Labor Gui
 description: "Kantaria is a small town just west of the Sedna River, with the Menador Mountains to the north and the Barrowood to the south."
 ---
 
+<figure class="thl-banner thl-place-banner"><img src="../assets/art/kantaria-town.webp" alt="Kantaria seen from the east bank of the Sedna River"/></figure>
+
 > [!infobox] Kantaria
-> ![[kantaria-town.webp]]
->
 > | | |
 > |---|---|
 > | **Type** | place |

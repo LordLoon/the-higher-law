@@ -868,6 +868,16 @@ figure.thl-banner {
   }
 }
 
+// Place banner: a wide picture across the top of a page, above the infobox
+figure.thl-banner.thl-place-banner {
+  height: auto;
+  aspect-ratio: 21 / 9;
+  clear: both;
+  margin: 0.5rem 0 1.5rem;
+  img { object-position: 50% 45%; filter: none; max-width: none; }
+  &::after { display: none; }
+}
+
 .thl-credit {
   text-align: center;
   font-size: 0.8rem;
