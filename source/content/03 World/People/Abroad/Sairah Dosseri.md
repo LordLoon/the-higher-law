@@ -44,6 +44,8 @@ An old, white-scaled lizardfolk woman and one of the [[Halfmortals]] who held [[
 
 In her youth she was a rebel. She organized uprisings in Jarbati and riots against its elite, and she never stopped being one. On the council she spoke for the poor of Pauper's Burrow, who called her their queen. Her most famous uprising was the Night of Broken Casks: the Pauper's Burrow rose against the West End merchants who were hoarding water, broke into their warehouses and cellars, and smashed every cask.
 
+During the siege the cinder dragon [[Draz]] shielded her from a falling wall. Milani's blessing, given through her, brought him back as the first [[Rose Dragon|rose dragon]].
+
 She was already old when the siege ended, and died in 4688. The poor of Jarbati still leave roses at her shrine.
 
 Throughout their lives in Jarbati, it was often rumored that she and [[Penthos Irodine]] were lovers. Neither ever admitted it publicly. As both aged, Penthos became father to six boys, one of them with stark white scales like hers, and their parentage became abundantly clear.

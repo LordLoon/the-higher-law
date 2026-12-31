@@ -50,6 +50,7 @@ The war fought around [[Jarbati]] in the last years of the [[Worldwound|Worldwou
 - The Order of the Godclaw. Its founder, Seldinin Choaz, died in the Worldwound, and Baphomet took [[Decimus Brightburn]] in the Abyss. [[Tetvalus]] was crippled at Jarbati. Tetvalus, [[Miron Vagaul]] and [[Renrallie Dinyar]] survived.
 - The [[Mazebreakers]], elite crusaders of Jarbati.
 - [[Yana]], a squire who rose to knight commander, bore [[Serithtial]] and led the Mazebreakers into Baphomet's Labyrinth. She is now Queen [[Galfrey]]'s bodyguard.
+- [[Draz]], a cinder dragon from Brevoy, remade by [[Milani]]'s blessing as the first [[Rose Dragon|rose dragon]].
 - The crusader [[Matej Bednar]], who later painted the war from memory.
 
 ## After
