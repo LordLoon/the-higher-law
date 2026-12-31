@@ -88,8 +88,15 @@ Write the way the GM writes: plain sentences that state a fact and stop.
 - The password is in `source/content/private/.gm-password` (gitignored). CI can't build the page because `private/` isn't in the repo.
 - **Always rebuild it in the same commit whenever you change the world bible, anything in `private/`, or any `draft: true` page** (including `Misc/TODO.md` and `GM - Events to Come.md`), then commit `source/quartz/static/gm-notes.html`:
   `uv run --with cryptography --with markdown python3 scripts/gm_notes.py`
-- It is built for session prep around `private/GM - Prep Book.md`: Ideas Inbox, At the Table Now, Secrets, Open Hooks, Still Undecided, then Coming Events, Party Mentions, Unpublished Pages and World Notes. Each `## ` heading in the Prep Book is a card, filed by `PREP_SECTIONS` (prefixes "Secrets: ", "Hooks: "). World Bible headings are filed by `BIBLE_SECTIONS`; "skip" leaves build notes and decision logs out. `SKIP_FILES` leaves out the TODO, reviews, diffs and cut AI pages.
+- It is built for session prep around `private/GM - Prep Book.md`: Ideas Inbox, At the Table Now, The Party (dossiers), Secrets, Open Hooks, Still Undecided, then Coming Events, Party Mentions, Unpublished Pages and World Notes. Each `## ` heading in the Prep Book is a card, filed by `PREP_SECTIONS` (prefixes "Secrets: ", "Hooks: "). World Bible headings are filed by `BIBLE_SECTIONS`; "skip" leaves build notes and decision logs out. `SKIP_FILES` leaves out the TODO, reviews, diffs and cut AI pages.
 - **Keep the Prep Book current.** Every time the GM decides a secret, a hook or an open question, add it to the right Prep Book heading in the same commit (and remove it from Still Undecided when settled). Items the GM drops in the Ideas Inbox get filed under the right heading on the next pass.
+
+## Player characters
+
+- A new character goes through the `/new-character` skill (`.claude/skills/new-character/`): collect, check, GM review, write, verify. Nothing is written before the GM approves the review.
+- Each character has one private dossier, `private/Party/GM - <Name>.md`, shown as a card under "The Party" on the GM Notes page. New facts, decisions and arc ideas about a character go there; the Prep Book keeps a short entry. The "GM - " prefix stops `[[<Name>]]` links from hitting the dossier instead of the public page.
+- A dossier's `mentions: [...]` frontmatter lists the names the GM Notes page collects under Party Mentions.
+- GM decisions (Dec 2026): birth year and birthplace are public by default; ancestry stays off party pages for now; no player questionnaire.
 
 ## Bellflower ARG (hidden puzzle)
 

@@ -10,7 +10,8 @@ Run from the repo root after changing the bible or any draft:
 
 The page is built around private/GM - Prep Book.md (secrets, hooks, undecided
 things, ideas inbox): each of its "## " headings becomes a card, filed by
-PREP_SECTIONS. World Bible headings are filed by BIBLE_SECTIONS ("skip" leaves
+PREP_SECTIONS. Character dossiers in private/Party/ get one card each under
+"The Party". World Bible headings are filed by BIBLE_SECTIONS ("skip" leaves
 build notes out). Work lists and review files are left out by SKIP_FILES.
 Unlisted headings fall into World Notes (the script prints them).
 """
@@ -35,12 +36,12 @@ PASSWORD_FILE = CONTENT / "private" / ".gm-password"
 SITE = "/the-higher-law/"
 ITERATIONS = 600_000
 BIBLE = "private/GM - World Bible.md"
-PARTY = ["Wyatt", "Astoria", "Na'amah", "Tallow", "Smirr", "Corvin and Eve"]
 
 PREP = "private/GM - Prep Book.md"
 SECTIONS = [
     ("inbox", "Ideas Inbox"),
     ("now", "At the Table Now"),
+    ("party", "The Party"),
     ("secret", "Secrets"),
     ("hooks", "Open Hooks"),
     ("undecided", "Still Undecided"),
@@ -84,6 +85,8 @@ def file_section(rel):
         return "events"
     if rel.startswith(("Misc/ARG", "03 World/Rumors/")):
         return "hooks"
+    if rel.startswith("private/Party/"):
+        return "party"
     if rel.startswith("private/"):
         return "secret"
     return "drafts"
@@ -122,12 +125,16 @@ def fix_lists(md):
 def main():
     password = PASSWORD_FILE.read_text().strip()
 
-    published, docs = {}, []
+    # Names to collect under Party Mentions: each dossier's `mentions: ["..."]`
+    published, docs, party = {}, [], []
     for path in sorted(CONTENT.rglob("*.md")):
         rel = path.relative_to(CONTENT).as_posix()
         if rel.startswith((".obsidian", "templates")):
             continue
         fm, body = split_frontmatter(path.read_text(encoding="utf-8"))
+        if rel.startswith("private/Party/"):
+            m = re.search(r"^mentions:\s*(\[.*\])", fm, re.M)
+            party += json.loads(m.group(1)) if m else [path.stem.removeprefix("GM - ")]
         if rel.startswith("private/") or re.search(r"^draft:\s*true", fm, re.M):
             if not rel.startswith(SKIP_FILES):
                 docs.append((rel, body))
@@ -159,7 +166,8 @@ def main():
             sec = file_section(rel)
             group = rel.split("/")[-2] if sec == "drafts" else ""
             text = re.sub(r"^# .*$", "", body, count=1, flags=re.M)
-            entries.append((sec, group, name, "p-" + ident(rel), text, rel))
+            title = name.removeprefix("GM - ") if sec == "party" else name
+            entries.append((sec, group, title, "p-" + ident(rel), text, rel))
 
     entries.sort(key=lambda e: e[5] != PREP)  # Prep Book cards first in each section
     anchors = {}
@@ -188,17 +196,17 @@ def main():
         return markdown.markdown(md, extensions=["tables", "sane_lists"])
 
     # Player Related: every line anywhere that names a party member
-    party_re = re.compile(r"\b(" + "|".join(re.escape(n) for n in PARTY) + r")\b")
+    party_re = re.compile(r"\b(" + "|".join(re.escape(n) for n in party) + r")\b")
     mentions = []
     for sec, group, title, a, text, rel in entries:
-        if sec == "players":
+        if sec in ("players", "party"):
             continue
         for line in text.split("\n"):
             if party_re.search(line) and not line.lstrip().startswith("|"):
                 item = re.sub(r"^\s*([-*]|\d+\.)\s+", "", line).strip()
                 if item:
                     mentions.append(f"- {item} *(from [{title}](#{a}))*")
-    if mentions:
+    if party and mentions:
         entries.append(("players", "", "Every mention of the party", "party-mentions",
                         "Collected automatically from every other GM page.\n\n" + "\n".join(mentions), ""))
 
