@@ -28,15 +28,12 @@ description: "Lictor of the Order of the Scourge, and once a captain of Egorian'
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Region** | Cheliax |
-> | **Factions** | [[Order of the Scourge]] |
-> | **Connections** | [[Ivo Elliendo]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
+> | **Titles** | Lictor of the [[Order of the Scourge]]; captain of Egorian's [[Dottari]] (former) |
 > | **Ancestry** | Human |
-> | **House** | [[Order of the Scourge]] |
+> | **Status** | Alive, an outlaw |
+> | **Location** | In hiding; from [[Egorian]] |
+> | **Factions** | [[Order of the Scourge]], [[Dottari]] (former) |
+> | **Knowledge** | common |
 
 Lictor of the [[Order of the Scourge]], and once a captain of [[Egorian]]'s [[Dottari|dottari]], with a reputation as one of the best detectives in [[Cheliax]]. He was born to a prosperous merchant family and has spent his whole life in Egorian.
 

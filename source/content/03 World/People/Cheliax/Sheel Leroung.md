@@ -26,12 +26,12 @@ description: "Wizard of House Leroung, ally of Daidian Ruel, first Hellknight si
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Vicarius |
-> | **Factions** | [[Order of the Gate]], [[House Leroung]] |
-> | **Status** | dead (4621) |
-> | **Knowledge** | regional |
+> | **Titles** | Vicarius of the [[Order of the Gate]]; first Hellknight signifer |
 > | **Ancestry** | Human |
+> | **Status** | Dead (4621 AR, age 89) |
+> | **Born** | 4532 AR |
+> | **Factions** | [[Order of the Gate]], [[House Leroung]] |
+> | **Knowledge** | regional |
 
 A wizard of [[House Leroung]] and an ally of [[Daidian Ruel]]. From 4582 he summoned the devils Ruel questioned, and he was the first Hellknight signifer. In 4599 he took 20 knights to his family's lodge on Mount Nyisaid and paid for [[Citadel Enferac]]. He led the [[Order of the Gate]] from its founding in 4609 until he died in 4621, on his 89th birthday.
 

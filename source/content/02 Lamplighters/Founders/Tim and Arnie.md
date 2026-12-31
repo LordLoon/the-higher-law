@@ -26,11 +26,10 @@ description: "Tim and Arnie were the guild's soul: a human hermit druid with a g
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Founders of The Lamplighters; druid and nature spirit |
+> | **Ancestry** | Human (Tim), nature spirit (Arnie) |
+> | **Status** | Missing (since the Goblinblood Wars) |
 > | **Factions** | [[The Lamplighters]] |
-> | **Connections** | [[Charles Logshure]], [[Vesper Voidwhisper]] |
-> | **Status** | missing |
 > | **Knowledge** | common |
-> | **Profession** | Druid and nature spirit |
 
 Tim and Arnie were the guild's soul: a human hermit druid with a gift for growing things, fungus above all, and a small nature spirit. They cleared the first roads and kept the early guild fed. Tim lived far longer than a human should. They vanished during the [[Goblinblood Wars]].

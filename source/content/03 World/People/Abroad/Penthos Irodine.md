@@ -26,14 +26,13 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]] |
+> | **Titles** | The Younger; banker; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Kobold, with scales of real gold |
-> | **House** | Irodine, bankers of Jarbati |
-> | **Family** | Penthos Irodine the Elder (father, dead) |
-> | **Faith** | [[Cayden Cailean]] |
-> | **Arms** | Kobold's Height, a sword taken from the dragon that ruled his family |
 > | **Status** | Dead |
+> | **Factions** | [[Halfmortals]], House Irodine |
+> | **Faith** | [[Cayden Cailean]] |
+> | **Family** | Penthos Irodine the Elder (father, dead) |
+> | **Arms** | Kobold's Height, a sword taken from the dragon that ruled his family |
 > | **Knowledge** | common |
 
 A golden kobold of the banking house of Irodine and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Halfmortal War]]. He was blessed by [[Cayden Cailean]], and called himself "the Younger" for love of the father he lost in the war.

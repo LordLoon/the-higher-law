@@ -25,10 +25,9 @@ description: "A shadow wizard of noble birth, trained at Dusk Hall in Nidal cent
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Archduchy of Menador]] |
-> | **Location** | [[Menador Mountains]] |
-> | **Status** | dead |
+> | **Titles** | Shadow wizard |
+> | **Status** | Dead (killed by a rival) |
+> | **Location** | [[Menador Mountains]]; trained in [[Nidal]] |
 > | **Knowledge** | rumor |
 
 A shadow wizard of noble birth, trained at Dusk Hall in [[Nidal]] centuries ago, who built a lair in the [[Menador Mountains]] to chase immortality. His rival from Dusk Hall beat him to it, and killed him.

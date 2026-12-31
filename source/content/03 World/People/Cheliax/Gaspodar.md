@@ -26,11 +26,10 @@ description: "The last king of the old Chelish Empire before the civil war."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
 > | **Titles** | King of [[Cheliax]] |
-> | **Status** | dead |
-> | **Knowledge** | common |
 > | **Ancestry** | Human |
+> | **Status** | Dead (4622 AR) |
+> | **Knowledge** | common |
 
 The last king of the old Chelish Empire before the [[Chelaxian Civil War|civil war]]. A believer in the [[Starfall Doctrine]], he was ready to hand his crown to [[Aroden]] when the god returned.
 

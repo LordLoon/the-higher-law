@@ -28,14 +28,13 @@ description: "The first Thrune queen of Cheliax."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Queen of Cheliax, Her Infernal Majestrix |
-> | **Region** | Cheliax |
-> | **Factions** | [[House Thrune]] |
-> | **Status** | dead |
-> | **Knowledge** | common |
+> | **Titles** | Queen of [[Cheliax]]; Her Infernal Majestrix |
 > | **Ancestry** | Human |
-> | **House** | [[House Thrune]] |
+> | **Status** | Dead (4672 AR, age 74) |
+> | **Born** | 4598 AR in [[Westcrown]] |
+> | **Factions** | [[House Thrune]] |
+> | **Family** | [[Abrogail Thrune II]] (great-granddaughter) |
+> | **Knowledge** | common |
 
 The first Thrune queen of [[Cheliax]]. She was born in [[Westcrown]], then the capital, in 4598 AR.
 

@@ -26,12 +26,11 @@ description: "The Narikopolus steward, who runs the manor and Kantaria's governi
 >
 > | | |
 > |---|---|
-> | **Type** | person |
 > | **Titles** | Steward of [[Narikopolus Manor]] |
+> | **Status** | Alive |
 > | **Location** | [[Narikopolus Manor]] |
 > | **Factions** | [[House Narikopolus]] |
 > | **Faith** | [[Asmodeus]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
 
 The steward of [[House Narikopolus]]. With the family heads in [[Egorian]] for the war, he runs [[Narikopolus Manor]] and sits at the head of [[Kantaria]]'s governing council, a seat the head of the family would normally hold.

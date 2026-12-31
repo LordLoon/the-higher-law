@@ -28,15 +28,12 @@ description: "A curator of the Grand Athenaeum in Egorian and a scholar of ancie
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Paracount |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Paracount; curator of the [[Grand Athenaeum]]; Osirionologist |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Grand Athenaeum]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Asmodeus]] |
-> | **Profession** | Curator, Osirionologist |
+> | **Knowledge** | regional |
 
 A curator of the [[Grand Athenaeum]] in [[Egorian]] and a scholar of ancient Osirion. He leads Her Majestrix's Expeditionary, a band of adventurers and tomb raiders who bring home Osirian artifacts by any means. He hires adventurers.
 

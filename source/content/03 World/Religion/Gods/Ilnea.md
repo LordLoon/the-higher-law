@@ -26,11 +26,10 @@ description: "The first saint of Iomedae."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Saint |
-> | **Status** | dead |
-> | **Knowledge** | regional |
+> | **Titles** | Saint; squire to [[Iomedae]] (former) |
+> | **Status** | Dead (in the [[Menador Mountains]]) |
 > | **Faith** | [[Iomedae]] |
+> | **Knowledge** | regional |
 
 The first saint of [[Iomedae]]. A gentle, pious woman who became a warrior by necessity, she was Iomedae's squire before the goddess's ascension and helped found the first orders of her faithful.
 

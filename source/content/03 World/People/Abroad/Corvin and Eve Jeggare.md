@@ -26,14 +26,13 @@ description: "The parents of Wyatt Jeggare, two branches of House Jeggare joined
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **House** | [[House Jeggare]]: Corvin of the Korvosan branch, Eve of the Chelish line |
-> | **Home** | [[Korvosa]] |
-> | **Occupation** | Managers of the family's dock holdings |
-> | **Faith** | [[Asmodeus]] |
-> | **Eve's father** | Gellius Jeggare |
-> | **Child** | [[Wyatt Jeggare]] |
+> | **Titles** | Managers of House Jeggare's docks in Korvosa |
 > | **Status** | Alive |
+> | **Location** | [[Korvosa]] |
+> | **Factions** | [[House Jeggare]]: Corvin of the Korvosan branch, Eve of the Chelish line |
+> | **Faith** | [[Asmodeus]] |
+> | **Family** | [[Wyatt Jeggare]] (child); Gellius Jeggare (Eve's father) |
+> | **Knowledge** | regional |
 
 Corvin Jeggare of the Korvosan branch of [[House Jeggare]] and his wife Eve. They manage the family's holdings on the docks of [[Korvosa]], the second-largest share in the city.
 

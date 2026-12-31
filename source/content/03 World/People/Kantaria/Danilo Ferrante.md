@@ -26,12 +26,10 @@ description: "The Labor Guild's factor on the docks, and landlord of the Kantari
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Titles** | Labor Guild factor |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria Docks]] |
 > | **Factions** | [[Labor Guild]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Profession** | Labor Guild factor |
 
 The [[Labor Guild]]'s factor on the [[Kantaria Docks|docks]], and landlord of the [[Kantaria Outpost]].

@@ -25,9 +25,9 @@ description: "The balor whose legions besieged Jarbati in the Halfmortal War."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Creature** | Balor |
-> | **Status** | dead |
+> | **Titles** | Commander of the siege of [[Jarbati]] |
+> | **Ancestry** | Balor |
+> | **Status** | Dead (at the end of the [[Halfmortal War]]) |
 > | **Knowledge** | common |
 
 A balor who led the demon legions against [[Jarbati]] in the [[Halfmortal War]]. After the [[Sunfall Crisis]] he laid siege to the city. He was destroyed at the end of the war, and the [[Worldwound]] was closed.

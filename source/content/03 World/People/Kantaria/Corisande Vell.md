@@ -27,14 +27,11 @@ description: "Mother Corisande Vell is the priest of Asmodeus at the Shrine of t
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Mother |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Titles** | Mother; priest of the [[Shrine of the Hammer]] |
+> | **Status** | Alive |
 > | **Location** | [[Shrine of the Hammer]] |
 > | **Factions** | [[Church of Asmodeus]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Asmodeus]] |
-> | **Profession** | Priest |
+> | **Knowledge** | regional |
 
 Mother Corisande Vell is the priest of [[Asmodeus]] at the [[Shrine of the Hammer]]. She preaches from atop the anvil the Reclamation's dwarves set into the floor, because no one could move it.

@@ -26,13 +26,12 @@ description: "Leader of the Sedna Pikes, and sister of Kantaria's levy-master."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Titles** | Leader of the [[Sedna Pikes]] |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
-> | **Connections** | [[Old Hobb]], [[Teo]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Erastil]] |
+> | **Family** | Kantaria's levy-master (sibling) |
+> | **Knowledge** | regional |
 
 Leader of the [[Sedna Pikes]], and sister of [[Kantaria]]'s levy-master.

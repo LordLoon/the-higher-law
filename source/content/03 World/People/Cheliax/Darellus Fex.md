@@ -27,15 +27,12 @@ description: "The last of House Fex, once archbaron of Longacre, ruling from his
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Archbaron (stripped) |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Conjurer; Archbaron of [[Longacre]] (former, stripped 4716 AR) |
+> | **Ancestry** | Human |
+> | **Status** | Unknown |
 > | **Location** | [[Longacre]] |
 > | **Factions** | [[House Fex]] |
-> | **Status** | unknown |
 > | **Knowledge** | regional |
-> | **Ancestry** | Human |
-> | **Profession** | Conjurer |
 
 The last of [[House Fex]], once archbaron of [[Longacre]], ruling from his manor, Scarlet Crown. A loyal agent of [[House Thrune]] for years and a summoner by trade, he betrayed the crown in 4716 AR and was stripped of his titles. Where he is now is not publicly known.
 

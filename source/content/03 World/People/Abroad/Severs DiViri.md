@@ -26,13 +26,14 @@ description: "\"Boneclaw\", Lictor of the Order of the Nail in Korvosa since 468
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Factions** | [[Order of the Nail]] |
-> | **Location** | [[Citadel Vraid]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Lictor of the [[Order of the Nail]]; Boneclaw |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Location** | [[Citadel Vraid]] |
+> | **Factions** | [[Order of the Nail]] |
+> | **Family** | Three daughters, all Hellknights, among them Sharroa of the [[Order of the Rack]] |
+> | **Marks** | A magically withered right hand; a badly scarred face |
+> | **Knowledge** | regional |
 
 Lictor of the [[Order of the Nail]] since 4685, called "Boneclaw" for the magically withered right hand he keeps in a black gauntlet. His face is badly scarred. He rules from the Lictor's Keep at [[Citadel Vraid]] and rarely goes into [[Korvosa]]. A Skoan-Quah shaman cursed the hand. He has led many of the Nail's worst raids on the Shoanti, and hates [[Varisia]]. His three daughters are all Hellknights, each in a different order; Sharroa serves the [[Order of the Rack]].
 

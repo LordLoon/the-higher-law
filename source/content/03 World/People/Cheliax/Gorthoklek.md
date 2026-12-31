@@ -29,17 +29,13 @@ description: "General Gorthoklek is a powerful nessari who serves House Thrune i
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | General |
-> | **Region** | [[Cheliax]] |
+> | **Titles** | General; royal advisor |
+> | **Ancestry** | Nessari |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Thrune]] |
-> | **Connections** | [[Abrogail Thrune II]], [[Lrilatha]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
-> | **Ancestry** | Nessari |
-> | **Profession** | Royal advisor |
 > | **Faith** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 General Gorthoklek is a powerful [[Nessari|nessari]] who serves [[House Thrune]] in [[Egorian]] as advisor to Queen [[Abrogail Thrune II]] and as emissary to [[Asmodeus]]. He also served her great-grandmother.
 

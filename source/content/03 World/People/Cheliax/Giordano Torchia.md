@@ -26,13 +26,12 @@ description: "Vicarius of the Order of the Gate, a masked wizard more whispered 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Vicarius |
-> | **Factions** | [[Order of the Gate]] |
-> | **Location** | [[Citadel Enferac]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Vicarius of the [[Order of the Gate]] |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Location** | [[Citadel Enferac]] |
+> | **Factions** | [[Order of the Gate]] |
+> | **Knowledge** | regional |
 
 Vicarius of the [[Order of the Gate]]. He is rarely seen without his iron mask, and more whispered about than seen. The whispers say he is a powerful wizard who walks the planes, and still knows everything that happens inside the walls of [[Citadel Enferac]].
 

@@ -25,7 +25,10 @@ description: "Domina of Ravounel."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Domina of [[Ravounel]]; Lord-Mayor of [[Kintargo]] (former) |
+> | **Ancestry** | Human (vampire) |
+> | **Status** | Undead |
+> | **Location** | [[Kintargo]] |
 > | **Knowledge** | common |
 
 Domina of [[Ravounel]]. A former lord-mayor of [[Kintargo]], she was turned into a vampire against her will by [[Barzillai Thrune]].

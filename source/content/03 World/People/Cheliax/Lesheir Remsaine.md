@@ -27,15 +27,13 @@ description: "Lesheir \"The Spear\" Remsaine is Lictor of the Order of the Pike,
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Lictor of the [[Order of the Pike]]; The Spear |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
 > | **Location** | [[Senara]] |
 > | **Factions** | [[Order of the Pike]] |
-> | **Status** | alive |
+> | **Family** | The order's founder (mother, dead) |
 > | **Knowledge** | regional |
-> | **Ancestry** | Human |
-> | **House** | [[Order of the Pike]] |
 
 Lesheir "The Spear" Remsaine is Lictor of the [[Order of the Pike]], the monster-hunting Hellknights. She is the daughter of the order's founder and took command when her mother died. She is from [[Senara]], in the [[Whisperwood]], where the Lamplighters keep their [[Senara Outpost]].
 

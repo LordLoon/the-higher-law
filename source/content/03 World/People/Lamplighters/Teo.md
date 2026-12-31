@@ -26,13 +26,11 @@ description: "The youngest of the Sedna Pikes, sixteen years old."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Status** | Alive |
+> | **Born** | About 4710 AR (age 16) |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
-> | **Connections** | [[Mirela Dask]], [[Old Hobb]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Erastil]] |
+> | **Knowledge** | regional |
 
 The youngest of the [[Sedna Pikes]], sixteen years old.

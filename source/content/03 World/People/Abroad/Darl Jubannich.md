@@ -26,13 +26,10 @@ description: "The poet of Woodsedge, whose book On Government inspired the found
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Poet and philosopher; member of the first Revolutionary Council of Galt |
+> | **Status** | Dead (believed executed on the final blades) |
+> | **Location** | Woodsedge, [[Galt]] |
 > | **Knowledge** | common |
-> | **Hometown** | Woodsedge, [[Galt]] |
-> | **Profession** | Poet and philosopher |
-> | **Council** | First Revolutionary Council of Galt |
-> | **Known for** | *On Government* |
-> | **Status** | Dead |
 
 The poet of Woodsedge, in [[Galt]], whose book *On Government* inspired the founders of [[Andoran]].
 

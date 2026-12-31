@@ -26,12 +26,11 @@ description: "Lictor of the Order of the Rack since 4716, and a sorcerer."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Factions** | [[Order of the Rack]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Lictor of the [[Order of the Rack]]; sorcerer |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Factions** | [[Order of the Rack]] |
+> | **Knowledge** | regional |
 
 Lictor of the [[Order of the Rack]] since 4716, and a sorcerer. She is the first spellcaster to lead the order, and she despises wizards and other casters without inborn talent as "arcane thieves". Many of the order's wizards have left Rivad. She leads from [[Citadel Rivad]]. Some in the order question her leadership, chief among them Paravicar Vorcouis Perivala. She has had no time to deal with them: she is training hundreds of armigers for the war with [[Andoran]].
 

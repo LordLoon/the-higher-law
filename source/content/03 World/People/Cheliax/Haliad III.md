@@ -26,11 +26,10 @@ description: "The king who began the Everwar in 4305 AR."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | King of Cheliax |
-> | **Status** | dead |
-> | **Knowledge** | common |
+> | **Titles** | King of [[Cheliax]] |
 > | **Ancestry** | Human |
+> | **Status** | Dead |
+> | **Knowledge** | common |
 
 The king who began the Wars of Exploration in 4305 AR, later called the Everwar, which claimed the lands that became [[Molthune]], [[Molthune#Nirmathas|Nirmathas]] and [[Korvosa]] for [[Cheliax]].
 

@@ -26,11 +26,9 @@ description: "The archivist of the Kantaria Historicum."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Titles** | Archivist of the [[Kantaria Historicum]] |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria Historicum]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Profession** | Archivist |
 
 The archivist of the [[Kantaria Historicum]].

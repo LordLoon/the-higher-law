@@ -30,18 +30,15 @@ description: "Queen Abrogail II of the Thrice-Damned House of Thrune, great-gran
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Queen of Cheliax, Her Infernal Majestrix |
-> | **Region** | Cheliax |
+> | **Titles** | Queen of [[Cheliax]]; Her Infernal Majestrix; sorceress |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Born** | 4692 AR (age 34) |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Thrune]] |
-> | **Connections** | [[Gorthoklek]], [[Lrilatha]], [[Abrogail Thrune I]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
-> | **Ancestry** | Human |
-> | **Profession** | Queen, sorceress |
 > | **Faith** | [[Asmodeus]] |
-> | **House** | [[House Thrune]] |
+> | **Family** | [[Abrogail Thrune I]] (great-grandmother); [[Druvalia Thrune]], [[Velenne Thrune]] (cousins) |
+> | **Knowledge** | common |
 
 Queen Abrogail II of the Thrice-Damned House of Thrune, great-granddaughter of [[Abrogail Thrune I]], rules [[Cheliax]] as absolute monarch. She took the throne in 4709 AR, the sixth ruler of House Thrune. Her word is law and as binding as any devil's contract. She holds the unique authority, granted by [[Asmodeus]], to make infernal contracts with other mortals.
 

@@ -26,14 +26,12 @@ description: "Paraduke Marcellus Thurivan is the crown's appointed ruler of the 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Paraduke |
-> | **Region** | Archduchy of Hellcoast |
+> | **Titles** | Paraduke; ruler of the [[Archduchy of Hellcoast]] |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
 > | **Location** | [[Belde]] |
 > | **Factions** | [[House Thrune]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Ancestry** | Human |
 
 Paraduke Marcellus Thurivan is the crown's appointed ruler of the [[Archduchy of Hellcoast]], governing from [[Belde]]. House Thrune put him in place after [[Pezzack]], the old capital, rose in rebellion in 4710 AR. His charge is to win back Pezzack and the strix of [[Devil's Perch]]. He has done neither. Belde's people see him as a Thrune crony and openly ignore his laws and tax collectors.
 

@@ -18,6 +18,8 @@ All paths below are relative to `source/content` unless they start with `source/
 
 To keep it off the site while you work on it, set `draft: true` in its frontmatter.
 
+**Sidebar format for people.** Use these rows, in this order, and leave out any that are unknown: Titles (current, then former), Ancestry, Status, Born, Location, Factions, Faith, Family, Marks, Arms, Knowledge. The Person template has them. The full rules for each row are in `CLAUDE.md` under "Sidebar formats".
+
 ### 2. Edit a page
 
 - Open the note in Obsidian and edit it. The site matches the vault after the next push.

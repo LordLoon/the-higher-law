@@ -27,14 +27,11 @@ description: "The crown-appointed lord-mayor of Egorian, and a lifelong appeaser
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lord-Mayor of Egorian |
-> | **Region** | [[Archduchy of the Heartlands]] |
-> | **Location** | [[Egorian]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Lord-Mayor of [[Egorian]] |
 > | **Ancestry** | Human |
-> | **Profession** | Lord-mayor |
+> | **Status** | Alive |
+> | **Location** | [[Egorian]] |
+> | **Knowledge** | regional |
 
 The crown-appointed lord-mayor of [[Egorian]], and a lifelong appeaser who has survived ten years in office by balancing the new infernal nobility against the common people. The capital is being rebuilt in a new style; Alazario approves enough of the nobles' grand projects to keep them happy, and turns down the worst of them to keep the streets quiet.
 

@@ -25,10 +25,11 @@ description: "Sarkorian of Irori, knight of the Godclaw, one of the first knight
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Knight of the Godclaw |
+> | **Titles** | Knight of the Godclaw (former) |
+> | **Status** | Unknown |
+> | **Location** | From [[Sarkoris]] |
+> | **Factions** | [[Order of the Yoke]], Order of the Godclaw (former) |
 > | **Faith** | [[Irori]] |
-> | **Status** | unknown |
 > | **Knowledge** | regional |
 
 A Sarkorian of [[Irori]] and one of the five knights of the Order of the Godclaw. She survived the [[Halfmortal War]], came south with [[Magnus Brightburn]] and became one of the first knights of the [[Order of the Yoke]].

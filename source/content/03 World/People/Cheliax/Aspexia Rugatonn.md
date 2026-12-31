@@ -28,16 +28,13 @@ description: "Most High Aspexia Rugatonn is the Grand High Priestess of Asmodeus
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Most High, Grand High Priestess of Asmodeus |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Most High; Grand High Priestess of Asmodeus |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Church of Asmodeus]], [[Church of Asmodeus#Infernal Inquisition\|Infernal Inquisition]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
-> | **Ancestry** | Human |
 > | **Faith** | [[Asmodeus]] |
-> | **Profession** | Grand High Priestess |
+> | **Knowledge** | common |
 
 Most High Aspexia Rugatonn is the Grand High Priestess of [[Asmodeus]] on Golarion, ruling the [[Church of Asmodeus]] from its headquarters in [[Egorian]]. As head of the state religion she is respected and feared in equal measure, and only members of [[House Thrune]] would dare to challenge her openly.
 

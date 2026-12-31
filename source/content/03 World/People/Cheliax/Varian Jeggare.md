@@ -28,16 +28,13 @@ description: "Count Varian Jeggare is a Chelish noble of House Jeggare and a ven
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Count, Venture-Captain |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Count; Venture-Captain of the [[Pathfinder Society]]; wizard and investigator |
+> | **Ancestry** | Aiuvarin |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Jeggare]], [[Pathfinder Society]] |
-> | **Connections** | [[House Jeggare#Pontia Jeggare\|Pontia Jeggare]] |
-> | **Status** | alive |
+> | **Family** | [[House Jeggare#Pontia Jeggare\|Pontia Jeggare]] (mother) |
 > | **Knowledge** | common |
-> | **Ancestry** | Aiuvarin |
-> | **Profession** | Wizard, investigator |
 
 Count Varian Jeggare is a Chelish noble of [[House Jeggare]] and a venture-captain of the [[Pathfinder Society]], perhaps the most famous Pathfinder in [[Cheliax]]. Son of [[House Jeggare#Pontia Jeggare|Pontia Jeggare]], he has elven blood. With his hellspawn bodyguard, Radovan, he has a reputation for solving mysterious deaths among the aristocracy. He keeps an estate in [[Egorian]] called Greensteeples, staffed by halfling servants who are said to be fiercely loyal to him.
 

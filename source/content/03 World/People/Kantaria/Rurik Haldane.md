@@ -26,12 +26,10 @@ description: "Boss of the logging crews cutting barroak in the northern Barrowoo
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Titles** | Logging boss |
+> | **Status** | Alive |
 > | **Location** | [[Barrowood]] |
 > | **Factions** | [[Chelaxian Navy]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Profession** | Logging boss |
 
 Boss of the logging crews cutting barroak in the northern [[Barrowood]] for the navy's blockade hulls. He pays 2 sp a pair for goblin ears from the northern logging camp.

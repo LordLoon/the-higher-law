@@ -26,8 +26,10 @@ description: "The self-styled King of Barrowood, brought down over the Barrowood
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Status** | dead |
+> | **Titles** | Self-styled King of Barrowood |
+> | **Ancestry** | Gargoyle |
+> | **Status** | Dead (killed by [[Iomedae]]) |
+> | **Location** | [[Barrowood]] |
 > | **Knowledge** | common |
 
 The self-styled King of Barrowood, brought down over the [[Barrowood]] by [[Iomedae]].

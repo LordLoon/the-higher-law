@@ -28,15 +28,13 @@ description: "A one-armed Lamplighter out of the Senara Outpost, a follower of P
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
-> | **Location** | [[The Day]] |
+> | **Titles** | Charter holder of the [[Kantaria Outpost]] |
+> | **Status** | Alive |
+> | **Location** | [[The Day]]; from [[Senara]] |
 > | **Factions** | [[The Lamplighters]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
-> | **Profession** | Lamplighter, charter holder of the Kantaria outpost |
 > | **Faith** | [[Pharasma]] |
-> | **Home** | [[Senara]] |
+> | **Marks** | One arm |
+> | **Knowledge** | regional |
 
 A one-armed Lamplighter out of the [[Senara Outpost]], a follower of [[Pharasma]], who holds the [[Kantaria Outpost]]'s charter. He spends his days at [[The Day]] and signs whatever [[Mags Tellerin]] puts in front of him.
 

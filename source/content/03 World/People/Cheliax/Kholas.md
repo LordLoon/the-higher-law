@@ -28,14 +28,13 @@ description: "Nidal's ambassador to the court of Queen Abrogail Thrune II, and a
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Ambassador of [[Nidal]] |
+> | **Ancestry** | Said to be a vampire |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
-> | **Factions** | [[Nidal#Black Triune\|Black Triune]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
+> | **Factions** | [[Nidal#Black Triune\|Umbral Court]] |
 > | **Faith** | [[Zon-Kuthon]] |
-> | **Profession** | Ambassador of Nidal |
+> | **Knowledge** | common |
 
 [[Nidal]]'s ambassador to the court of Queen [[Abrogail Thrune II]], and a member of Nidal's ruling Umbral Court. He is urbane and polite, and is said to be a vampire. He leads the faction in Nidal that favors the alliance with [[Cheliax]], which he sees as a hard-won chance to spread [[Zon-Kuthon]]'s influence. Nidal's recall of its troops this year has made his job harder.
 

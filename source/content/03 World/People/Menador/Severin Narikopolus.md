@@ -26,13 +26,11 @@ description: "The third son of House Narikopolus, trained in the Order of the Ra
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Titles** | Lictor of the [[Order of the Yoke]] |
+> | **Status** | Alive |
 > | **Location** | [[Citadel Onus]] |
-> | **Factions** | [[Order of the Yoke]], [[House Narikopolus]] |
-> | **Status** | alive |
+> | **Factions** | [[Order of the Yoke]], [[House Narikopolus]], [[Order of the Rack]] (former) |
 > | **Knowledge** | regional |
-> | **Profession** | Lictor of the Order of the Yoke |
 
 The third son of [[House Narikopolus]], which rules [[Archduchy of Menador|Menador]] from [[Kantaria]], and since about 4723 lictor of the [[Order of the Yoke]]. He is about thirty-four. Like every Narikopolus child he has drawn a bow since the age of six, and he is a fine archer.
 

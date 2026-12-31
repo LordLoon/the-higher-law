@@ -26,8 +26,11 @@ description: "A Lamplighter of the Kantaria outpost."
 >
 > | | |
 > |---|---|
-> | **Type** | character |
-> | **Connections** | [[Smirr]] |
+> | **Titles** | Lamplighter of the [[Kantaria Outpost]] |
+> | **Status** | Alive |
+> | **Location** | [[Kantaria]] |
+> | **Factions** | [[The Lamplighters]] |
+> | **Family** | [[Smirr]] (companion) |
 
 ## Public bio
 

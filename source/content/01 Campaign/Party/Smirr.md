@@ -26,8 +26,9 @@ description: "Companion of Na'amah Tallow."
 >
 > | | |
 > |---|---|
-> | **Type** | character |
-> | **Connections** | [[Na'amah Tallow]] |
+> | **Titles** | Companion of [[Na'amah Tallow]] |
+> | **Status** | Alive |
+> | **Location** | [[Kantaria]] |
 
 Companion of [[Na'amah Tallow]].
 

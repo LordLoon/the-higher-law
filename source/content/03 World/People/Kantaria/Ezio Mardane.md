@@ -23,11 +23,10 @@ description: "A signifer of the Order of the Rack who brings the quarter's new e
 > [!infobox] Ezio Mardane
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Signifer |
+> | **Titles** | Signifer of the [[Order of the Rack]] |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Order of the Rack]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
 
 A signifer of the [[Order of the Rack]] who brings the quarter's new edition of Chelish history to [[Kantaria]] in a locked case. Polite. He asks Lamplighters to sign as witnesses to the [[Clarity Pyre|clarity pyre]].

@@ -25,10 +25,11 @@ description: "Knight of the Godclaw, brother of Magnus Brightburn, killed at Jar
 >
 > | | |
 > |---|---|
-> | **Type** | person |
 > | **Titles** | Knight of the Godclaw |
+> | **Status** | Dead (in the Abyss, during the [[Halfmortal War]]) |
+> | **Factions** | Order of the Godclaw |
 > | **Faith** | [[Iomedae]], [[Asmodeus]] |
-> | **Status** | dead |
+> | **Family** | [[Magnus Brightburn]] (brother) |
 > | **Knowledge** | regional |
 
 A knight of the Order of the Godclaw under Seldinin Choaz, and the brother of [[Magnus Brightburn]]. He served both [[Iomedae]] and [[Asmodeus]]. In the [[Halfmortal War]] he went into the Abyss with Magnus. As they traveled up the River Styx through Nocticula's realm, the Midnight Isles, he told Magnus: "If it does happen, find me in the River Styx. Do not leave me in the Abyss." [[Baphomet]] took him in the next battle. His last letter asked Magnus to take up the order as a burden, and gave the [[Order of the Yoke]] its name.

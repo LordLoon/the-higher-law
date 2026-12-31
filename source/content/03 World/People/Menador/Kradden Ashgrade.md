@@ -26,13 +26,12 @@ description: "The dwarf who led Clan Ashgrade out of Highhelm and founded Kradde
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Location** | [[Kradden's Hold]] |
-> | **Factions** | [[Clan Ashgrade]] |
+> | **Titles** | Founder of [[Clan Ashgrade]] |
 > | **Ancestry** | Dwarf |
-> | **Born** | About 4226 AR |
-> | **Profession** | Founder of [[Clan Ashgrade]] |
-> | **Status** | alive |
+> | **Status** | Alive |
+> | **Born** | About 4226 AR (age about 500) |
+> | **Location** | [[Kradden's Hold]] |
+> | **Factions** | [[Clan Ashgrade]], Clan Molgrade (former) |
 > | **Knowledge** | regional |
 
 The founder of [[Clan Ashgrade]]. He led the Ashgrades out of Clan Molgrade in Highhelm, and Highhelm says he took Molgrade's wealth with him. In 4624 AR, in the middle of the [[Chelaxian Civil War]], he brought the clan to [[Cheliax]] and spent that wealth on [[House Thrune]], which needed allies. He built [[Kradden's Hold]] in the [[Menador Mountains]], and when Thrune took the throne in 4640, the Ashgrades were on the winning side.

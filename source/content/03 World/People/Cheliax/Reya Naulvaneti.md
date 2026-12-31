@@ -25,12 +25,11 @@ description: "Founder and first lictor of the Order of the Torrent. Assassinated
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Factions** | [[Order of the Torrent]] |
-> | **Status** | dead |
-> | **Knowledge** | regional |
+> | **Titles** | Founder and first lictor of the [[Order of the Torrent]] |
 > | **Ancestry** | Human |
+> | **Status** | Dead (assassinated 4675 AR) |
+> | **Factions** | [[Order of the Torrent]] |
+> | **Knowledge** | regional |
 
 Founder and first lictor of the [[Order of the Torrent]]. She began as a knight of the [[Order of the Scourge]]. In 4644 she rescued the son of [[Kintargo]]'s lord-mayor, and her commanders ordered her to found a new order to do that work.
 

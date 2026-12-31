@@ -26,13 +26,13 @@ description: "A dead crusader of Drezen, raised by the Whispering Way and reclai
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]]; crusader of Drezen |
-> | **Nature** | Undead |
-> | **Faith** | [[Torag]] |
-> | **Arms** | Kaglemeros, the hammer of Torag |
-> | **Marks** | Torag's hammer |
+> | **Titles** | Councilor of [[Jarbati]] (former); crusader of Drezen (former) |
+> | **Ancestry** | Undead |
 > | **Status** | Unknown |
+> | **Factions** | [[Halfmortals]] |
+> | **Faith** | [[Torag]] |
+> | **Marks** | Torag's hammer |
+> | **Arms** | Kaglemeros, the hammer of Torag |
 > | **Knowledge** | common |
 
 A crusader who died at the founding of Drezen in the [[Worldwound|Worldwound Crisis]]. The Whispering Way raised him into undeath as an insult to [[Torag]], and Torag took him back under his wing. He became one of the [[Halfmortals]] who held [[Jarbati]], and the Father of Creation granted him Kaglemeros, Torag's own hammer. In Dwarven the name means "maker of many weapons." In Yarrick's hand it became a legendary breaker of men.

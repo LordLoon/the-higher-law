@@ -26,11 +26,11 @@ description: "A country priest of Asmodeus who keeps a small village fed."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Brother |
-> | **Location** | Unknown |
-> | **Factions** | [[Church of Asmodeus]] |
-> | **Status** | alive |
+> | **Titles** | Brother; country priest |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Factions** | [[Church of Asmodeus]] |
+> | **Faith** | [[Asmodeus]] |
+> | **Knowledge** | regional |
 
 Brother Hosea Whitlock is a country priest of [[Asmodeus]] in a small village. He keeps it fed and cared for. He draws on the church's grain, coin, and protection to see the village through bad harvests, brutal winters, sickness, and the war, and in return the village follows several church contracts and pays the church's tithes.

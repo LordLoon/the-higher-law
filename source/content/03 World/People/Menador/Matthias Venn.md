@@ -24,10 +24,9 @@ description: "A shepherd on the Sedna road past the second mill."
 > [!infobox] Matthias Venn
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Shepherd |
+> | **Status** | Alive |
 > | **Location** | [[Sedna River]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Profession** | Shepherd |
 
 A shepherd on the Sedna road past the second mill.

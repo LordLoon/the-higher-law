@@ -25,11 +25,9 @@ description: "A Nidalese shadow-master stuck in Little Uskwood for a month with 
 > [!infobox] Velaine Ostrovar
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Location** | [[Little Uskwood]] |
-> | **Status** | alive |
+> | **Titles** | Shadow-master |
+> | **Status** | Alive |
+> | **Location** | [[Little Uskwood]]; from [[Nidal]] |
 > | **Knowledge** | regional |
-> | **Home** | [[Nidal]] |
-> | **Profession** | Shadow-master |
 
 A Nidalese shadow-master stuck in [[Little Uskwood]] for a month with a caravan bound for [[Egorian]] and no escort. Hers was recalled to fight the horselords of the [[Nidal#Atteran Ranches|Atteran Ranches]].

@@ -26,12 +26,11 @@ description: "A dwarven wizard who has been a Lamplighter for nearly twenty year
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Leader of the [[Kantaria Outpost]]; wizard |
+> | **Ancestry** | Dwarf |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria Outpost]] |
 > | **Factions** | [[The Lamplighters]], [[Clan Ashgrade]] |
-> | **Ancestry** | Dwarf |
-> | **Profession** | Wizard, leader of the [[Kantaria Outpost]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
 
 A dwarven wizard who has been a [[The Lamplighters|Lamplighter]] for the better part of twenty years, and opened the [[Kantaria Outpost]]. He is friendly, well spoken and sharp. He hands out the contracts and now and then takes one himself.

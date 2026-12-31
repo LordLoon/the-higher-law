@@ -26,13 +26,10 @@ description: "One of two quiet Iomedaeans, with Vey, who guard pilgrim parties b
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[The Lamplighters]] |
-> | **Connections** | [[Vey]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Iomedae]] |
+> | **Knowledge** | regional |
 
 One of two quiet Iomedaeans, with [[Vey]], who guard pilgrim parties between [[Iomedae's Home]] and [[Saint Ilnea's Fountain]]. They pray at the [[Shrine of the Hammer]]'s anvil before dawn with the dwarves.

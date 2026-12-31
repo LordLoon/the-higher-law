@@ -25,13 +25,12 @@ description: "Queen Galfrey's bodyguard and closest friend; a squire of Jarbati 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Knight Commander; bodyguard to Queen [[Galfrey]] |
+> | **Titles** | Knight Commander; bodyguard to Queen [[Galfrey]]; leader of the [[Mazebreakers]] (former) |
+> | **Status** | Alive |
 > | **Location** | Nerosyan, [[Mendev]] |
+> | **Factions** | [[Mazebreakers]] (former) |
 > | **Faith** | [[Iomedae]] |
-> | **Weapon** | [[Serithtial]] |
-> | **Formerly** | Leader of the [[Mazebreakers]] |
-> | **Status** | alive |
+> | **Arms** | [[Serithtial]] |
 > | **Knowledge** | common |
 
 Queen [[Galfrey]]'s bodyguard, closest friend and advisor, and a knight commander of the [[Halfmortal War]]. She rose from an orphan of [[Sarkoris]], fleeing the destruction of the [[Worldwound]], to a hero of the war and a figure of faith and knightly virtue, known for her bravery, nobility and honor.

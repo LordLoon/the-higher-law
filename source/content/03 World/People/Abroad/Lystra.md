@@ -26,12 +26,12 @@ description: "A strix of Jarbati, one of the Halfmortals, who rang the Bell of M
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]] |
+> | **Titles** | The Bell-Ringer; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Strix |
+> | **Status** | Dead |
+> | **Factions** | [[Halfmortals]] |
 > | **Faith** | [[Desna]] |
 > | **Marks** | The golden butterfly of Desna; wings torn to stumps by hellhounds |
-> | **Status** | Dead |
 > | **Knowledge** | common |
 
 A strix of [[Jarbati]] and one of the [[Halfmortals]] who held the city through the [[Halfmortal War]]. She was exiled from her clan as a young woman, and when her people came to Jarbati as refugees, she took up the crusade for them. She wrestled demons with her bare hands, and the songs say she once dragged a demon lord's general out of the sky.

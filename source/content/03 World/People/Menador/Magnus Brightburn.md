@@ -26,12 +26,13 @@ description: "A veteran of the Mendevian Crusades who founded the Order of the Y
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Archduchy of Menador]] |
-> | **Factions** | [[Order of the Yoke]] |
-> | **Status** | Dead (about 4723) |
+> | **Titles** | Founder and first lictor of the [[Order of the Yoke]] |
+> | **Status** | Dead (about 4723 AR) |
+> | **Location** | [[Citadel Onus]] (tomb) |
+> | **Factions** | [[Order of the Yoke]], [[Halfmortals]] |
+> | **Family** | [[Decimus Brightburn]] (brother, dead) |
+> | **Arms** | [[Yoke of Man]], [[Sword of Jarbati]] |
 > | **Knowledge** | regional |
-> | **Profession** | Hellknight, founder of the Order of the Yoke |
 
 A veteran of the Mendevian Crusades who founded the [[Order of the Yoke]] from the remnants of the forgotten Order of the Godclaw and the crusaders called the [[Mazebreakers]]. In his youth he was one of the [[Halfmortals]] who held [[Jarbati]].
 

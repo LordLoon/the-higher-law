@@ -28,15 +28,11 @@ description: "A cousin of the queen and an ambitious, capable admiral of the Che
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Admiral |
-> | **Region** | [[Cheliax]] |
+> | **Titles** | Admiral of the [[Chelaxian Navy]]; inquisitor of House Thrune |
+> | **Status** | Unknown |
 > | **Factions** | [[House Thrune]], [[Chelaxian Navy]] |
-> | **Connections** | [[Abrogail Thrune II]] |
-> | **Status** | unknown |
+> | **Family** | [[Ilaria Thrune]] (elder sister); [[Abrogail Thrune II]] (cousin) |
 > | **Knowledge** | common |
-> | **House** | [[House Thrune]] |
-> | **Profession** | Admiral, inquisitor |
 
 A cousin of the queen and an ambitious, capable admiral of the [[Chelaxian Navy]], trained as an inquisitor of House Thrune. She made admiral by 32, and as of 4716 AR she commanded the flagship *Abrogail's Fury*. Her post in the current war is not publicly known.
 

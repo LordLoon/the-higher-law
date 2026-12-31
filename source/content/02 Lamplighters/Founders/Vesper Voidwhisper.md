@@ -27,12 +27,10 @@ description: "Vesper Voidwhisper was the founding party's blade, a cambion knigh
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Founder of The Lamplighters; knight |
+> | **Ancestry** | [[Cambion]] |
+> | **Status** | Unknown |
 > | **Factions** | [[The Lamplighters]] |
-> | **Connections** | [[Charles Logshure]], [[Tim and Arnie]] |
-> | **Status** | unknown |
 > | **Knowledge** | common |
-> | **Ancestry** | Cambion |
-> | **Profession** | Knight |
 
 Vesper Voidwhisper was the founding party's blade, a [[Cambion|cambion]] knight who held others to a high standard. She later founded a small knightly order of her own, which endures in a quiet corner of the Inner Sea.

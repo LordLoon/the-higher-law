@@ -27,16 +27,12 @@ description: "Paralictor of the Order of the Scourge and its local commander in 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Paralictor |
-> | **Region** | [[Cheliax]] |
-> | **Location** | [[Egorian]] |
-> | **Factions** | [[Order of the Scourge]] |
-> | **Connections** | [[Toulon Vidoc]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
+> | **Titles** | Paralictor of the [[Order of the Scourge]] |
 > | **Ancestry** | Human |
-> | **House** | [[Order of the Scourge]] |
+> | **Status** | Alive |
+> | **Location** | [[Egorian]] |
+> | **Factions** | [[Order of the Scourge]], [[House Elliendo]] |
+> | **Knowledge** | common |
 
 Paralictor of the [[Order of the Scourge]] and its local commander in [[Egorian]]: driven, dour, and credited with solving some of the city's most perplexing crimes. He has little patience for interference and routinely pushes the city's [[Dottari|dottari]] off cases that interest him.
 

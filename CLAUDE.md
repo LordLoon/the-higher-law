@@ -131,6 +131,30 @@ templates/      Obsidian templates, with tag lines filled in
 - The writing is plain and direct: no em-dashes, no filler. Canon facts come from PathfinderWiki, and invented facts are allowed for the table, but say which is which in commits and when reporting to the GM.
 - PathfinderWiki lookups: `https://pathfinderwiki.com/w/api.php?action=parse&page=X&prop=wikitext&format=json&formatversion=2&redirects=1`
 
+## Sidebar formats (infobox rows)
+
+Every sidebar follows the set format for its page type, in this row order. Leave out a row when nothing is known (Status is the one row a person always has). Don't add new row names: if a fact has no row, it goes in the page text. When a format changes, update this section, the page's template in `templates/` and the README together.
+
+**People** (`type: person` and `type: character`; GM approved, Dec 2026):
+
+| Row | Contents |
+|---|---|
+| Titles | Current first, then former with "(former)", separated by semicolons. Jobs and epithets count: "Innkeeper of [[The Day]]", "Boneclaw". Name the order or place: "Lictor of the [[Order of the Pike]]". A dead person's last titles are not "(former)" |
+| Ancestry | "Dwarf", "Human (vampire)". Creatures too: "Balor" |
+| Status | Alive, Undead, Dead, Missing or Unknown, with the year, age, place or cause if known: "Dead (4672 AR, age 74)" |
+| Born | Year and place, with the current age if alive: "4692 AR (age 34)". Ages count from 4726 AR; update them when the campaign year changes |
+| Location | Where they live now. "From X" when only the origin is known. Dead: tomb or last home |
+| Factions | Orders, guilds, churches, noble house; "(former)" where needed |
+| Faith | Their god |
+| Family | Name, then the relation: "[[Decimus Brightburn]] (brother, dead)". Only relatives who matter |
+| Marks | Scars, missing limbs, tattoos, holy marks. Only from the page text or the GM, never read off a portrait |
+| Arms | Named weapons and armor only |
+| Knowledge | common, regional, rumor or lamplighter |
+
+No Type, Region, Profession, Formerly, House, Home or Connections rows. Birth and death years come only from canon or the GM; never invent one.
+
+**Places:** the row order is under "Place infoboxes" above.
+
 ## Interactive features
 
 All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `nav` listener each, cleaned up with `window.addCleanup`), styled in `source/quartz/styles/custom.scss`.

@@ -25,11 +25,11 @@ description: "Lictor of the Order of the Manacle, a minor cousin of the queen, a
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Factions** | [[Order of the Manacle]], [[House Thrune]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Lictor of the [[Order of the Manacle]] |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Factions** | [[Order of the Manacle]], [[House Thrune]] |
+> | **Family** | [[Druvalia Thrune]] (younger sister); [[Abrogail Thrune II]] (cousin) |
+> | **Knowledge** | regional |
 
 Lictor of the [[Order of the Manacle]]. She is a minor cousin of the queen from a cadet branch of [[House Thrune]], and the elder sister of [[Druvalia Thrune]]. When half of the [[Order of the Chain]] broke away to serve the crown, the crown wanted family holding the leash, and she took the post.

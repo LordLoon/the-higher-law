@@ -28,13 +28,12 @@ description: "A distant cousin of Queen Abrogail Thrune II and a High Inquisitor
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | High Inquisitor, Paracount |
+> | **Titles** | High Inquisitor; Paracount; Lord-Mayor of [[Kintargo]] (former) |
+> | **Status** | Unknown |
 > | **Factions** | [[House Thrune]] |
-> | **Status** | unknown |
-> | **Knowledge** | common |
-> | **House** | [[House Thrune]] |
 > | **Faith** | [[Asmodeus]] |
+> | **Family** | [[Abrogail Thrune II]] (distant cousin) |
+> | **Knowledge** | common |
 
 A distant cousin of Queen [[Abrogail Thrune II]] and a High Inquisitor of [[Asmodeus]]. In 4715 AR the crown made him lord-mayor of [[Kintargo]]. His rule was a disaster: he outlawed the [[Order of the Torrent]], burned [[Houses of Ravounel#House Victocora|House Victocora]] out on the Night of Ashes, and turned Lord-Mayor [[Jilia Bainilus]] into a vampire against her will. The rebellion he provoked ended with the [[Kintargo Contract]] broken and [[Ravounel]] free.
 

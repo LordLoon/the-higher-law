@@ -25,7 +25,11 @@ description: "Supreme Elect of Andoran since 4716, a former slave and Eagle Knig
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Supreme Elect of [[Andoran]]; consul (former) |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Born** | 4687 AR (age 39) |
+> | **Factions** | [[Eagle Knights]] (former) |
 > | **Knowledge** | common |
 
 Supreme Elect of [[Andoran]] since 4716. A noblewoman by birth, she was enslaved in her youth and freed by the Grey Corsairs. She joined the [[Eagle Knights]], served with the Steel Falcons, and rose to consul.

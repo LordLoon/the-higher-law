@@ -27,12 +27,10 @@ description: "Charles Logshure drew up the first charter of The Lamplighters: ta
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Founder of The Lamplighters; gunslinger |
+> | **Status** | Dead |
+> | **Location** | From Numeria |
 > | **Factions** | [[The Lamplighters]] |
-> | **Connections** | [[Vesper Voidwhisper]], [[Tim and Arnie]] |
-> | **Status** | dead |
 > | **Knowledge** | common |
-> | **Profession** | Gunslinger |
-> | **Home** | Numeria |
 
 Charles Logshure drew up the first charter of [[The Lamplighters]]: take the work, take no sides, get paid. He was a quiet gunslinger from [[Numeria]], very hard to rattle. He disappeared a few years after the founding and was declared dead long ago.

@@ -26,14 +26,12 @@ description: "The crown's military governor of Pezzack, which she has never set 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Military Governor |
-> | **Region** | [[Archduchy of Hellcoast]] |
-> | **Location** | [[Pezzack]] |
+> | **Titles** | Military Governor of [[Pezzack]]; naval commander |
+> | **Status** | Alive |
+> | **Location** | Aboard the *Reprisal*, off [[Pezzack]] |
 > | **Factions** | [[House Thrune]], [[Chelaxian Navy]] |
-> | **Status** | alive |
+> | **Marks** | A scar across her throat |
 > | **Knowledge** | common |
-> | **Profession** | Military governor, naval commander |
 
 The crown's military governor of [[Pezzack]], which she has never set foot in. She was sent in 4710 AR to retake the rebel town and has held a stifling naval blockade around it ever since, from her flagship, the *Reprisal*. She is polite, ruthless and patient. A scar across her throat is from a mutineer who tried to strangle her.
 

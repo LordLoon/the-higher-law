@@ -26,13 +26,14 @@ description: "The first Hellknight. Vanished in 4589 and was never seen on Golar
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Founder of the Hellknights |
-> | **Factions** | [[Hellknights]] |
-> | **Location** | [[Westcrown]] |
-> | **Status** | missing |
-> | **Knowledge** | regional |
+> | **Titles** | Founder of the [[Hellknights]] |
 > | **Ancestry** | Human |
+> | **Status** | Missing (since 4589 AR) |
+> | **Born** | 4519 AR |
+> | **Location** | [[Westcrown]] |
+> | **Factions** | [[Hellknights]] |
+> | **Family** | Lileia (wife, dead); Eris (son, dead) |
+> | **Knowledge** | regional |
 
 The first Hellknight. In 4575, during the White Plague in Westcrown, his wife Lileia was murdered by the Path of Grace, a cult of false Arodenites who secretly worshiped the demon lord Sifkesh. Under the cult's influence, his son Eris died of a pesh overdose soon after. Cultists in the city government blocked every attempt at justice, so Ruel renounced [[Aroden]], gathered vigilantes, and hunted the cult himself. He was jailed in 4576, and his men broke him out against his orders.
 

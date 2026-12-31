@@ -26,14 +26,12 @@ description: "Archcountess of House Vasvion, from Egorian."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
 > | **Titles** | Archcountess |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Vasvion]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Ancestry** | Human |
 
 Archcountess of [[House Vasvion]], from [[Egorian]]. She helped rally the forces that crushed the [[Glorious Reclamation]], and her skill at finding traitors has made her name across [[Cheliax]]. She means to lift her house's old taint and restore it to its former standing.
 

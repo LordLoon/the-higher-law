@@ -26,12 +26,11 @@ description: "A half-dwarf blessed by Irori, who left her traitorous family's hi
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]] |
+> | **Titles** | Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Half-dwarf, half-human |
-> | **House** | Hollowmore, renounced |
-> | **Faith** | [[Irori]] |
 > | **Status** | Unknown, possibly alive |
+> | **Factions** | [[Halfmortals]], House Hollowmore (former) |
+> | **Faith** | [[Irori]] |
 > | **Knowledge** | common |
 
 A half-dwarf, half-human woman and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Halfmortal War]]. She was young for a dwarf when she sat on the council. [[Irori]] blessed her for her pursuit of self-perfection, and she was stoic by nature.

@@ -26,7 +26,10 @@ description: "A Lamplighter of the Kantaria outpost."
 >
 > | | |
 > |---|---|
-> | **Type** | character |
+> | **Titles** | Lamplighter of the [[Kantaria Outpost]] |
+> | **Status** | Alive |
+> | **Location** | [[Kantaria]] |
+> | **Factions** | [[The Lamplighters]] |
 
 ## Public bio
 

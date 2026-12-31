@@ -25,12 +25,11 @@ description: "Lictor of the Order of the Scar. He killed the last lictor to take
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Factions** | [[Order of the Scar]] |
-> | **Location** | Cassomir |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Lictor of the [[Order of the Scar]] |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Location** | From Cassomir, Taldor |
+> | **Factions** | [[Order of the Scar]] |
+> | **Knowledge** | regional |
 
 Lictor of the [[Order of the Scar]], from Cassomir in Taldor. The Scar is led by its best killer, and the way to prove it is to kill the lictor, in a duel or by assassination. Teodor killed the last one. Every knight of the order is free to try the same on him.

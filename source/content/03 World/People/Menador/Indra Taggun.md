@@ -27,15 +27,12 @@ description: "Mayor of Taggun Hold, and a descendant of the dwarf who gave the t
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Mayor |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Titles** | Mayor of [[Taggun Hold]] |
+> | **Ancestry** | Dwarf |
+> | **Status** | Alive |
 > | **Location** | [[Taggun Hold]] |
 > | **Factions** | [[Taggun Hold Mining Families]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Ancestry** | Dwarf |
-> | **Profession** | Mayor of Taggun Hold |
 
 Mayor of [[Taggun Hold]], and a descendant of the dwarf who gave the town its name. It is said that the town does very well out of the goods that come over the mountains from [[Nidal]] on her watch.
 

@@ -26,12 +26,9 @@ description: "Commandant Bertrand Oszek commands Kantaria's garrison at the Must
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Commandant |
-> | **Region** | Archduchy of Menador |
+> | **Titles** | Commandant of the Kantaria garrison |
+> | **Status** | Alive |
 > | **Location** | [[Muster Field]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Profession** | Commandant of the Kantaria garrison |
 
 Commandant Bertrand Oszek commands [[Kantaria]]'s garrison at the [[Muster Field]]. He runs it from a farmhouse with the doors taken off so he can hear the camp.

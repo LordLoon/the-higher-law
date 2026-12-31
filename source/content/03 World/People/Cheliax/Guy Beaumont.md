@@ -26,13 +26,10 @@ description: "Guildmaster Guy Beaumont leads the Mother Chapter in Egorian and i
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Guildmaster |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Guildmaster of the [[Mother Chapter]]; mapmaker |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[The Lamplighters]], [[Mother Chapter]] |
-> | **Status** | alive |
 > | **Knowledge** | common |
-> | **Profession** | Guildmaster, mapmaker |
 
 Guildmaster Guy Beaumont leads the [[Mother Chapter]] in [[Egorian]] and is the de facto head of [[The Lamplighters]] and its most famous living member. He is known as eccentric. Before he sat behind a desk he spent thirty years as a mapmaker and lamplighter in the field, and explored the width of the world. He still takes one contract a year and invites interesting members to join him.

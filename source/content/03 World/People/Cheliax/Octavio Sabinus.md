@@ -26,12 +26,12 @@ description: "Lictor of the Order of the Torrent, who called the queen a tyrant.
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Factions** | [[Order of the Torrent]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
+> | **Titles** | Lictor of the [[Order of the Torrent]] |
 > | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Factions** | [[Order of the Torrent]] |
+> | **Family** | Setrona Sabinus (cousin) |
+> | **Knowledge** | regional |
 
 Lictor of the [[Order of the Torrent]] since 4708. He only took command after the death of the old lictor, Arcamo Hyrmagus, whose family had feuded with his for years. His cousin Setrona Sabinus runs the Tooth and Nail tavern in [[Kintargo]] and calls him obstinate but honorable. He carries his late mother's dawnsilver shortsword.
 

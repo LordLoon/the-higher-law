@@ -26,11 +26,10 @@ description: "The first king of independent Cheliax, who broke it from Taldor in
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | King of Cheliax |
-> | **Status** | dead |
-> | **Knowledge** | common |
+> | **Titles** | King of [[Cheliax]]; governor of Cheliax for Taldor (former) |
 > | **Ancestry** | Human |
+> | **Status** | Dead |
+> | **Knowledge** | common |
 
 The first king of independent [[Cheliax]]. He began as the Taldan governor of the province, gathered Taldor's armies under his own command, and in 4081 AR declared Cheliax free of the empire. His first act was to destroy the Taldan garrison at [[Westcrown]]. In the following years he took [[Galt]] and [[Isger]] by force. Chelish schoolchildren learn his name as the founder of the nation.
 

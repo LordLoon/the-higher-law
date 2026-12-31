@@ -26,21 +26,15 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | The Dawnshield; Herald of Iomedae; Knight of the Sun |
-> | **Formerly** | Councilor of [[Jarbati]], one of the [[Halfmortals]]; Sword Knight Onyxborn |
+> | **Titles** | Herald of [[Iomedae]]; The Dawnshield; Knight of the Sun; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Dwarf |
-> | **Family** | Brunus Onyxborn (father), smith of Soot Street; Arco Onyxborn (brother, dead) |
-> | **Faith** | [[Iomedae]] |
-> | **Sanctification** | Holy |
-> | **Edicts** | Fight for justice and honor; be temperate; follow the law and respect legitimate authority |
-> | **Anathema** | Abandoning a companion in need; dishonoring yourself; refusing a challenge from an equal; cheating |
-> | **Vows** | Stand between harm and any life, even one. Never again bargain with the Abyss. |
-> | **Arms** | Brightmantle, the armor of Heaven; Brightsword, a shield of swords; his brother Arco's sword |
-> | **Marks** | One eye, taken by the nabasu Eye-Taker; the sunburst of Iomedae |
 > | **Status** | Alive, a mortal herald |
+> | **Factions** | [[Halfmortals]] |
+> | **Faith** | [[Iomedae]] |
+> | **Family** | Brunus Onyxborn (father), smith of Soot Street; Arco Onyxborn (brother, dead) |
+> | **Marks** | One eye, taken by the nabasu Eye-Taker; the sunburst of Iomedae |
+> | **Arms** | Brightmantle, the armor of Heaven; Brightsword, a shield of swords; his brother Arco's sword |
 > | **Knowledge** | common |
-> | **Profession** | Herald of Iomedae |
 
 The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[Jarbati]], he was one of the [[Halfmortals]] who held that city through the [[Halfmortal War]]. On the last night of the siege, Iomedae herself came down and chose him as her herald. The story goes that she said she needed neither a hand nor a sword, but a shield.
 
@@ -57,5 +51,13 @@ He did not make war on [[House Thrune]]. When the [[Glorious Reclamation]] rose,
 He and [[Magnus Brightburn]] stood side by side when Iomedae made her choice, and they remained friends until Magnus died. Since the [[Worldwound|Worldwound Crisis]] he has made only one public appearance, at [[Citadel Onus]] when Magnus was entombed. Otherwise he comes when he is needed, does what must be done, and is gone before anyone can thank him.
 
 Those who have met him describe an old, gray, kind, but quiet dwarf in a traveling cloak. Where he is now is not known. He has said nothing of the war between Cheliax and [[Andoran]].
+
+## His code
+
+Holy, by sanctification. He keeps the edicts and anathema of his faith, and two vows of his own.
+
+- **Edicts:** Fight for justice and honor; be temperate; follow the law and respect legitimate authority.
+- **Anathema:** Abandoning a companion in need; dishonoring yourself; refusing a challenge from an equal; cheating.
+- **Vows:** Stand between harm and any life, even one. Never again bargain with the Abyss.
 
 > *"Stand between. Hold. Leave no one behind. Choose the highest road."*

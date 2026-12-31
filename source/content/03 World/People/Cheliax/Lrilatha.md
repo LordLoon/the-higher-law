@@ -29,17 +29,13 @@ description: "Contessa Lrilatha is an erinys sent by Asmodeus himself to serve H
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Contessa |
-> | **Region** | [[Cheliax]] |
+> | **Titles** | Contessa; royal advisor |
+> | **Ancestry** | Erinys |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[House Thrune]] |
-> | **Connections** | [[Abrogail Thrune II]], [[Gorthoklek]] |
-> | **Status** | alive |
-> | **Knowledge** | common |
-> | **Ancestry** | Erinys |
-> | **Profession** | Royal advisor |
 > | **Faith** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 Contessa Lrilatha is an [[Erinys|erinys]] sent by [[Asmodeus]] himself to serve [[House Thrune]], charged above all with educating the young Queen [[Abrogail Thrune II]]. Her title fits no rank of the [[Chelish Nobility]] and is thought to be an infernal one.
 

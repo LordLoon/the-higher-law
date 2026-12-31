@@ -23,9 +23,8 @@ description: "Ruler of Everpine."
 > [!infobox] Mistress Vanessil
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Status** | Alive |
 > | **Location** | [[Everpine]] |
-> | **Status** | alive |
 > | **Knowledge** | rumor |
 
 Ruler of [[Everpine]].

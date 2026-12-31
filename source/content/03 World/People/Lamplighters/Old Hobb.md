@@ -26,13 +26,10 @@ description: "A member of the Sedna Pikes."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Sedna Pikes]], [[The Lamplighters]] |
-> | **Connections** | [[Mirela Dask]], [[Teo]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Erastil]] |
+> | **Knowledge** | regional |
 
 A member of the [[Sedna Pikes]]. He has a ruined knee.

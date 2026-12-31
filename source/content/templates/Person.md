@@ -18,24 +18,26 @@ hidden: false
 publish: true
 draft: false
 ancestry: ""
-profession: ""
 faith: ""
-home: ""
-house: ""
 ---
 
 > [!infobox] {{title}}
+> ![[placeholder.svg]]
+>
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
+> | **Titles** | |
 > | **Ancestry** | |
-> | **Profession** | |
+> | **Status** | |
+> | **Born** | |
+> | **Location** | |
+> | **Factions** | |
 > | **Faith** | |
-> | **Home** | |
-> | **House** | |
+> | **Family** | |
+> | **Marks** | |
+> | **Arms** | |
+> | **Knowledge** | |
+
 Who they are, in one or two sentences.
 
 ## Known for

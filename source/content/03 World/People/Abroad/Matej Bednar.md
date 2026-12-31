@@ -26,9 +26,8 @@ description: "A crusader who served at Jarbati in the Worldwound Crisis, and lat
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Formerly** | Crusader at [[Jarbati]] |
-> | **Known for** | Four paintings of Jarbati |
+> | **Titles** | Painter; crusader at [[Jarbati]] (former) |
+> | **Status** | Unknown |
 > | **Knowledge** | common |
 
 A crusader who served in [[Jarbati]] during the [[Halfmortal War]]. Some time after the war he painted four scenes of the city from memory, of what he saw there himself:

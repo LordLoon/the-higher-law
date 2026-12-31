@@ -25,9 +25,9 @@ description: "A nalfeshnee general of the Undying's legions, killed in the Abyss
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Creature** | Nalfeshnee |
-> | **Status** | dead |
+> | **Titles** | General of [[The Undying]]'s legions |
+> | **Ancestry** | Nalfeshnee |
+> | **Status** | Dead (in the Abyss, during the [[Halfmortal War]]) |
 > | **Knowledge** | regional |
 
 A nalfeshnee with ivory skin, a general of [[The Undying]]'s legions. The [[Halfmortals]] and [[Yana]]'s crusaders faced him in the Abyss during the [[Halfmortal War]], and he fell there.

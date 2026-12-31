@@ -27,14 +27,14 @@ description: "A retired general of Andoran's Eagle Knights, once their commander
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | General |
-> | **Region** | Andoran |
-> | **Factions** | [[Eagle Knights]] |
-> | **Status** | dead |
-> | **Knowledge** | common |
+> | **Titles** | General (retired); The Old Man |
 > | **Ancestry** | Human |
+> | **Status** | Dead (executed by the [[Order of the Rack]]) |
+> | **Born** | 4656 AR |
+> | **Location** | [[Andoran]] |
+> | **Factions** | [[Eagle Knights]] |
 > | **Faith** | [[Iomedae]] |
+> | **Knowledge** | common |
 
 A retired general of [[Andoran]]'s [[Eagle Knights]], once their commander, known as "The Old Man": a tobacco-smoking strategist who liked to go undercover to catch slack subordinates. He led Andoran's diplomatic mission to [[Breachill]] to plead for leniency, and the [[Order of the Rack]] publicly executed him. His death started the [[Hellfire Crisis]].
 

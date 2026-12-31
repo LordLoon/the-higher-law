@@ -27,16 +27,12 @@ description: "The capable captain of Egorian's watch, popular for rooting out co
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Captain, Duxotar |
-> | **Region** | [[Archduchy of the Heartlands]] |
+> | **Titles** | Captain of the Egorian watch; Duxotar |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
 > | **Location** | [[Egorian]] |
 > | **Factions** | [[Dottari]] |
-> | **Connections** | [[Ivo Elliendo]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Ancestry** | Human |
-> | **Profession** | Captain of the Egorian watch |
 
 The capable captain of [[Egorian]]'s watch, popular for rooting out corruption in the imperial bureaucracy. He and Paralictor [[Ivo Elliendo]] do not get along: the Hellknights regularly push his men off investigations they want for themselves.
 

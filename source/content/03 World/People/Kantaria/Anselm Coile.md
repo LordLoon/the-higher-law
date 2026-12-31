@@ -27,13 +27,10 @@ description: "Brother Anselm Coile keeps Iomedae's Home in Kantaria."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Brother |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Titles** | Brother; keeper of [[Iomedae's Home]] |
+> | **Status** | Alive |
 > | **Location** | [[Iomedae's Home]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
 > | **Faith** | [[Iomedae]] |
-> | **Profession** | Keeper of Iomedae's Home |
+> | **Knowledge** | regional |
 
 Brother Anselm Coile keeps [[Iomedae's Home]] in [[Kantaria]]. He is past seventy.

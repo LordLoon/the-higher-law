@@ -25,11 +25,11 @@ description: "The crusader queen of Mendev, a paladin of Iomedae well over a cen
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Crusader Queen of Mendev |
-> | **Location** | Nerosyan, Mendev |
+> | **Titles** | Crusader Queen of [[Mendev]] |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
+> | **Location** | Nerosyan, [[Mendev]] |
 > | **Faith** | [[Iomedae]] |
-> | **Status** | alive |
 > | **Knowledge** | common |
 
 The queen of [[Mendev]], crowned in 4601 AR after her father died on a mission to [[Sarkoris]]. She was a paladin of [[Aroden]] until his death, then turned to [[Iomedae]], and led the Mendevian Crusades against the [[Worldwound]] until it closed in the [[Halfmortal War]]. She still rules from Nerosyan. She is well over a century old and looks under thirty, kept young by sun orchid elixir.

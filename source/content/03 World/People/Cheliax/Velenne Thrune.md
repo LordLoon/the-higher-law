@@ -27,13 +27,11 @@ description: "A cousin of Queen Abrogail Thrune II, and a diabolist who negotiat
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | [[Cheliax]] |
+> | **Titles** | Diabolist and negotiator |
+> | **Status** | Alive |
 > | **Factions** | [[House Thrune]] |
-> | **Status** | alive |
+> | **Family** | [[Abrogail Thrune II]] (cousin) |
 > | **Knowledge** | common |
-> | **House** | [[House Thrune]] |
-> | **Profession** | Diabolist, negotiator |
 
 A cousin of Queen [[Abrogail Thrune II]], and a diabolist who negotiates on [[House Thrune]]'s behalf, with mortals and otherwise. She is small, pale and dark-haired, with a natural elegance. She has recently married; the queen is said to find the match absurd.
 

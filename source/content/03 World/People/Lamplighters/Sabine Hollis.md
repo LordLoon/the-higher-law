@@ -27,13 +27,11 @@ description: "Leader of the Hollis Company, four professional Lamplighters from 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Titles** | Leader of the [[Hollis Company]] |
+> | **Ancestry** | [[Cambion]] |
+> | **Status** | Alive |
 > | **Location** | [[Kantaria]] |
 > | **Factions** | [[Hollis Company]], [[The Lamplighters]] |
-> | **Status** | alive |
 > | **Knowledge** | regional |
-> | **Ancestry** | Cambion |
-> | **Profession** | Lamplighter |
 
 Leader of the [[Hollis Company]], four professional Lamplighters from the [[Mother Chapter]]. She is a [[Cambion|cambion]] who can quote the guild charter by clause.

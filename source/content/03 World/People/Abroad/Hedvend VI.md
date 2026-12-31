@@ -26,13 +26,11 @@ description: "The last Steward of Isger, who ruled from Elidir."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Steward of Isger |
-> | **Region** | Isger |
-> | **Location** | [[Elidir]] |
-> | **Status** | dead |
-> | **Knowledge** | common |
+> | **Titles** | Steward of [[Isger]] |
 > | **Ancestry** | Human |
+> | **Status** | Dead (assassinated 7 Abadius 4726 AR) |
+> | **Location** | [[Elidir]] |
+> | **Knowledge** | common |
 
 The last Steward of [[Isger]], who ruled from [[Elidir]]. Like his fathers before him he was beholden to [[Cheliax]], and answered House Thrune's summons to [[Egorian]] obediently. Many said his loyalty was bought with an infernal contract. He guarded the trade route and let banditry run wild elsewhere. He was assassinated in 4726.
 

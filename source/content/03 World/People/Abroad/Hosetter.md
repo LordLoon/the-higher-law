@@ -26,12 +26,10 @@ description: "A Galtan philosopher whose furious book Imperial Betrayal set the 
 >
 > | | |
 > |---|---|
-> | **Type** | person |
+> | **Titles** | Philosopher; member of the first Revolutionary Council of Galt |
+> | **Status** | Dead (executed on the final blade *Razor Jenni*) |
+> | **Location** | Edme, [[Galt]] |
 > | **Knowledge** | common |
-> | **Homeland** | [[Galt]] |
-> | **Profession** | Philosopher |
-> | **Known for** | *Imperial Betrayal* |
-> | **Status** | Dead |
 
 A Galtan philosopher whose furious book *Imperial Betrayal* set the [[Red Revolution]] alight.
 

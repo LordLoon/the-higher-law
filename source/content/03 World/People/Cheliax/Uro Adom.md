@@ -28,15 +28,12 @@ description: "The Osirion-born Lictor of the Order of the Chain."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Titles** | Lictor |
-> | **Region** | [[Archduchy of Longmarch]] |
+> | **Titles** | Lictor of the [[Order of the Chain]]; The Panther of Pangolais; constable of Merab (former) |
+> | **Ancestry** | Human |
+> | **Status** | Alive |
 > | **Location** | [[Citadel Gheradesca]] |
 > | **Factions** | [[Order of the Chain]] |
-> | **Status** | alive |
 > | **Knowledge** | common |
-> | **Ancestry** | Human |
-> | **House** | [[Order of the Chain]] |
 
 The Lictor of the [[Order of the Chain]], a former constable of Merab in Thuvia. Years in [[Nidal]] earned him the name "the Panther of Pangolais". For the past decade he has offered governments across the Inner Sea a place for their most notorious criminals in [[Citadel Gheradesca]], in return for hefty annual tithes. He decides which requests for help the order takes, and weighs the profit along with the need.
 

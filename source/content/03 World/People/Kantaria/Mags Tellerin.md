@@ -28,15 +28,14 @@ description: "The clerk of the Kantaria Outpost."
 >
 > | | |
 > |---|---|
-> | **Type** | person |
-> | **Region** | Archduchy of Menador |
+> | **Titles** | Clerk of the [[Kantaria Outpost]] |
+> | **Ancestry** | Halfling |
+> | **Status** | Alive |
+> | **Born** | About 4671 AR (age about 55) |
 > | **Location** | [[Kantaria Outpost]] |
 > | **Factions** | [[The Lamplighters]] |
-> | **Status** | alive |
-> | **Knowledge** | regional |
-> | **Ancestry** | Halfling |
-> | **Profession** | Clerk of the Kantaria outpost |
 > | **Faith** | [[Abadar]] |
+> | **Knowledge** | regional |
 
 The clerk of the [[Kantaria Outpost]]. A halfling of about fifty-five, and a follower of [[Abadar]].
 
