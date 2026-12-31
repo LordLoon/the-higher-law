@@ -43,9 +43,9 @@ Their magic is Milani's. They can take a wound, poison or curse from another cre
 
 A rose dragon's horns, crest and tail grow through its whole life. The tail is the easiest way to judge its age.
 
-### Young
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:1rem;clear:both;margin:1rem 0"><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-young.webp" alt="A young rose dragon." loading="lazy"/><figcaption>Young</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-adult.webp" alt="An adult rose dragon." loading="lazy"/><figcaption>Adult</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-ancient.webp" alt="An ancient rose dragon." loading="lazy"/><figcaption>Ancient</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-archdragon.webp" alt="A rose archdragon." loading="lazy"/><figcaption>Archdragon</figcaption></figure></div>
 
-<figure class="thl-wrap left small"><img src="./assets/art/rose-dragon-young.webp" alt="A young rose dragon." loading="lazy"/><figcaption>A young rose dragon.</figcaption></figure>
+### Young
 
 Lean and quick. The scales are small and lie close to the body, like a closed bud. It has two short, curved horns, and its tail ends in a tuft of pointed scales.
 
@@ -55,12 +55,8 @@ Heavier, with a deep chest and broad, lobed wings. The horns are long and hooked
 
 ### Ancient
 
-<figure class="thl-wrap left small"><img src="./assets/art/rose-dragon-ancient.webp" alt="An ancient rose dragon." loading="lazy"/><figcaption>An ancient rose dragon.</figcaption></figure>
-
 Massive, with thick, layered scales and wings wide enough to cover a crowd. The horns have begun to branch, and the end of the tail has closed into a heavy bud ringed with thorns.
 
 ### Archdragon
-
-<figure class="thl-wrap left small"><img src="./assets/art/rose-dragon-archdragon.webp" alt="A rose archdragon." loading="lazy"/><figcaption>A rose archdragon.</figcaption></figure>
 
 Age alone does not make an archdragon. It is a dragon that has mastered its own magic, and the magic has changed its body. The horns of a rose archdragon branch into a crown of thorns, the plates over its heart open into a rose lit from within, and the bud on its tail blooms.
