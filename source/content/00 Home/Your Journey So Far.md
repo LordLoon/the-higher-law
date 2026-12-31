@@ -20,6 +20,7 @@ X and Y are pixels on the map image (`assets/maps/cheliax-region.webp`, 6364 wid
 | Kintargo | 1546 | 1459 | [[Kintargo]] |
 | Korvosa | 2450 | 246 | [[Korvosa]] |
 | Hellcoast hills | 1330 | 2500 | [[Archduchy of Hellcoast]] |
+| Westcrown | 2235 | 3278 | [[Westcrown]] |
 
 ## The journey
 
@@ -27,11 +28,10 @@ One row per event, oldest first. *Who* is a character's name, or *Party* for eve
 
 | Date | Event | Place | Who | Links |
 | --- | --- | --- | --- | --- |
+| About 4690 AR | Kekalak is born in Westcrown | Westcrown | Kekalak | [[Westcrown]] |
 | About 4698 AR | Wyatt is born in Korvosa | Korvosa | Wyatt | [[Korvosa]] |
 | 4700 AR | Na'amah is born in Kintargo | Kintargo | Na'amah | [[Kintargo]] |
 | About 4704 AR | Astoria is born in a small town of the Hellcoast hills | Hellcoast hills | Astoria | [[Archduchy of Hellcoast]] |
-| Unknown | Kekalak is born |  | Kekalak |  |
-| By Lamashan 4726 AR | Kekalak comes to Kantaria | Kantaria | Kekalak | [[Kantaria]] |
 | Early Lamashan 4726 AR | The party is formed at the Lamplighters' Kantaria outpost | Kantaria | Party | [[Kantaria Outpost]], [[The Lamplighter's Purpose]] |
 
 ## Sessions

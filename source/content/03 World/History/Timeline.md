@@ -67,6 +67,7 @@ The party's own story. Add a row as things happen.
 
 | Date | Event |
 |---|---|
+| About 4690 | [[Kekalak]] is born in [[Westcrown]]. |
 | About 4698 | [[Wyatt Jeggare\|Wyatt]] is born in [[Korvosa]]. |
 | 4700 | [[Na'amah Tallow\|Na'amah]] is born in [[Kintargo]]. |
 | About 4704 | [[Astoria Degurachaff\|Astoria]] is born in the hills of the [[Archduchy of Hellcoast\|Hellcoast]]. |

@@ -19,7 +19,7 @@ Two rules above the rest:
 - Sort every fact:
   - **Public**: name, class, Lamplighter membership, birth year and birthplace (public by default), and anything the GM says is public.
   - **GM-only**: everything else, including anything you are unsure of. The portrait is GM-only until the GM clears it.
-- If a default-public fact points at a secret (a birthplace, a surname, a relative), say so in the review. Don't hide it on your own. The same goes for a birth year that gives away an unusual age: the journey row can read "Unknown" with the Place left blank, which lists it without a pin.
+- If a default-public fact points at a secret (a birthplace, a surname, a relative), say so in the review. Don't hide it on your own. The same goes for a birth year that gives away an unusual age: ask the GM what the public pages should show.
 - Leave ancestry off public pages for now (GM decision, Dec 2026). It goes in the dossier.
 
 ## 2. Check
