@@ -43,8 +43,6 @@ The Everbloom, goddess of devotion, hope and uprisings. She stands with the oppr
 
 Milani made the [[Rose Dragon|rose dragons]]. During the [[Halfmortal War]] the cinder dragon [[Draz]] died shielding her champion, [[Sairah Dosseri]], at [[Jarbati]]. Milani brought him back through Dosseri as the first of a new kind. His kind carry her magic and share her hatred of slavers and tyrants.
 
-It cost her the goodwill of [[Pharasma]], who holds that Draz's soul was hers to judge. Milani has never apologized for it.
-
 ## In Cheliax
 
 To [[House Thrune]], a goddess of uprisings is a goddess of treason. Her worship is outlawed, and her faithful keep their roses hidden. In [[Ravounel]], which won its freedom from [[Cheliax]], she is honored openly.
