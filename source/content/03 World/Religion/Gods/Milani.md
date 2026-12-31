@@ -37,7 +37,13 @@ description: "The Everbloom, goddess of devotion, hope and uprisings, who stands
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/milani.webp" alt="Milani." loading="lazy"/><figcaption>Milani.</figcaption></figure>
 
-The Everbloom, goddess of devotion, hope and uprisings. She stands with the oppressed against those who rule them by cruelty, and asks her faithful to defend the helpless, keep hope alive where it is hardest, and rise when there is no other way. Her sign is a rose. The rare [[Rose Dragon|rose dragons]] are tied to her.
+The Everbloom, goddess of devotion, hope and uprisings. She stands with the oppressed against those who rule them by cruelty, and asks her faithful to defend the helpless, keep hope alive where it is hardest, and rise when there is no other way. Her sign is a rose.
+
+## The rose dragons
+
+Milani made the [[Rose Dragon|rose dragons]]. During the [[Halfmortal War]] the cinder dragon [[Draz]] died shielding her champion, [[Sairah Dosseri]], at [[Jarbati]]. Milani brought him back through Dosseri as the first of a new kind. His kind carry her magic and share her hatred of slavers and tyrants.
+
+It cost her the goodwill of [[Pharasma]], who holds that Draz's soul was hers to judge. Milani has never apologized for it.
 
 ## In Cheliax
 
