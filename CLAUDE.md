@@ -180,6 +180,7 @@ All of these are in `source/quartz/components/scripts/homehero.inline.ts` (one `
 - `03 World/History/Halfmortal War.md` defines the war: the cults, the Sunfall Crisis, the Undying's siege, the crusade that closed the Worldwound (about 4638). Link it, not "the Worldwound Crisis", when a page means that war.
 - Halfmortal pages each carry one real table quote (Dosseri's is invented). Real quotes from the old table come from the GM; never invent one without saying so.
 - Promise of the Unyielding was the Hand of the Inheritor, who gave up Iomedae's heraldship at Jarbati; Kragnak took it. So in this campaign Galfrey is still queen of Mendev and never became herald (canon diverges).
+- Halfmortal pages: the sidebar shows them late in life (`*-old.webp`), and the text holds their picture from the war, captioned "during the Halfmortal War" (GM, Dec 2026). Kragnak is the other way round: his sidebar was already the older one, so the added file is `kragnak-onyxborn-young.webp`.
 - Yana: squire to knight commander, knighted by Kragnak, bore Serithtial, led the Mazebreakers; now Queen Galfrey's bodyguard and advisor, kept young by sun orchid elixir. Her spying for the council stays secret.
 - Shamira (GM canon): fallen angel of Sarenrae, then Nocticula's second in the Abyss; after Nocticula ascended she took Asmodeus's contract and became a devil, a Queen of the Night.
 

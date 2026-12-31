@@ -46,6 +46,8 @@ The mortal herald of [[Iomedae]], called the Dawnshield. A one-eyed dwarf of [[J
 
 > *"Hope is about all we have, so we must believe."*
 
+<figure class="thl-wrap left small"><img src="./assets/art/kragnak-onyxborn-young.webp" alt="Kragnak during the Halfmortal War." loading="lazy"/><figcaption>Kragnak during the Halfmortal War.</figcaption></figure>
+
 <figure class="thl-wrap right small"><img src="./assets/art/kragnak-brightmantle.webp" alt="Kragnak in Brightmantle." loading="lazy"/><figcaption>Kragnak in Brightmantle.</figcaption></figure>
 
 He took the name Dawnshield when he left Jarbati, after Saint Aurelian Dawnshield, an angel who died in the first days of the Worldwound. Since then he has walked the world among the living, guarding the realms of man from the evils outside them. He has done so for 88 years. The songs tell of demonic legions held back, cults broken, and a herald who would walk into the Abyss for a single life - even if it cost his own. It is said he made bargains with demon lords in Jarbati's war, and has sworn never to make another.

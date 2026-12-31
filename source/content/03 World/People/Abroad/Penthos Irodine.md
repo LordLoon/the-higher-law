@@ -12,7 +12,7 @@ knowledge: "common"
 canon: "table"
 source: "The Higher Law"
 first_seen: ""
-image: "assets/art/penthos-irodine.webp"
+image: "assets/art/penthos-irodine-old.webp"
 tags: ["type/person", "status/dead", "canon/campaign"]
 hidden: false
 publish: true
@@ -22,7 +22,7 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 ---
 
 > [!infobox] Penthos Irodine
-> ![[penthos-irodine.webp]]
+> ![[penthos-irodine-old.webp]]
 >
 > | | |
 > |---|---|
@@ -39,6 +39,8 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 A golden kobold of the banking house of Irodine and one of the [[Halfmortals]] who held [[Jarbati]] through the [[Halfmortal War]]. He was blessed by [[Cayden Cailean]], and called himself "the Younger" for love of the father he lost in the war.
 
 > *"While good and evil may be simple, the men who choose them are not."*
+
+<figure class="thl-wrap left small"><img src="./assets/art/penthos-irodine.webp" alt="Penthos during the Halfmortal War." loading="lazy"/><figcaption>Penthos during the Halfmortal War.</figcaption></figure>
 
 For generations a dragon had ruled the Irodines. Penthos killed it and took its sword, and gave his blood the freedom to choose its own path. Jarbati loved him for his quick wit and his jokes, and for a courage nobody expected of a kobold.
 
