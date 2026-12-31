@@ -1,23 +1,28 @@
 ---
-title: "Rose Dragon"
-aliases: ["rose dragons", "Rose Dragons"]
-type: "creature"
+title: Rose Dragon
+aliases:
+  - rose dragons
+  - Rose Dragons
+type: creature
 titles: []
 region: ""
 location: ""
 factions: []
-connections: ["[[Milani]]"]
+connections:
+  - "[[Milani]]"
 status: ""
-knowledge: "regional"
-canon: "table"
-source: "The Higher Law"
+knowledge: regional
+canon: table
+source: The Higher Law
 first_seen: ""
-image: "assets/art/rose-dragon-adult.webp"
-tags: ["type/creature", "canon/campaign"]
+image: assets/art/rose-dragon-adult.webp
+tags:
+  - type/creature
+  - canon/campaign
 hidden: false
 publish: true
 draft: false
-description: "A rare family of divine dragons tied to Milani, known by their petal-shaped scales and thorned horns."
+description: A rare family of divine dragons tied to Milani, known by their petal shaped scales, thorned horns, and bulb-like tail
 ---
 
 > [!infobox] Rose Dragon
@@ -29,13 +34,13 @@ description: "A rare family of divine dragons tied to Milani, known by their pet
 > | **Kind** | Dragon (divine, rare) |
 > | **Knowledge** | regional |
 
-A rare family of divine dragons, tied to [[Milani]], the Everbloom, as cinder dragons are to fire. Most people will never see one.
+A very rare family of divine dragons, tied to [[Milani]], the Everbloom.
 
-They are known by their frilled, overlapping scales, shaped like rose petals, and by the golden thorns that serve them as horns and spines. Their scales are crimson with an ivory throat and belly. Gold veins run through their wings, and a golden light shows between the plates of the chest.
+They are known by their frilled, overlapping scales, shaped like rose petals, and by the golden thorns that grow accross their bodies. Their scales are crimson with an ivory throat and belly. Gold veins run through their wings, and a golden light shows between the plates of the chest, in the middle of their crest.
 
 ## Temperament
 
-Rose dragons are drawn to people who are oppressed or hunted. They shelter refugees and fight beside rebels, and they ask for no fealty in return. They are still dragons, proud and territorial, and they are merciless to slavers and tyrants.
+Rose dragons are drawn to wars, siding with people who are oppressed or hunted. They shelter refugees and fight beside rebels, all they ask in return is for the downtrodden to stand with them. They are still dragons, proud and territorial, and they are merciless to slavers and tyrants.
 
 Their magic is Milani's. They can take a wound, poison or curse from another creature into their own body, and break magic that binds or controls.
 
@@ -47,15 +52,15 @@ A rose dragon's horns, crest and tail grow through its whole life. The tail is t
 
 ### Young
 
-Lean and quick. The scales are small and lie close to the body, like a closed bud. It has two short, curved horns, and its tail ends in a tuft of pointed scales.
+Lean and quick. The scales are small and lie close to the body, like a closed bud. It has two short, curved horns, and its tail ends in a tuft of pointed scales that is can propel from its body as a ranged attack.
 
 ### Adult
 
-Heavier, with a deep chest and broad, lobed wings. The horns are long and hooked, and larger petal scales stand out from the neck and shoulders. The tuft on the tail is fuller.
+Heavier, with a deep chest and broad, lobed wings. The horns are long and hooked, and larger petal scales stand out from the neck and shoulders. The tuft on the tail is fuller and begining to curve into itself.
 
 ### Ancient
 
-Massive, with thick, layered scales and wings wide enough to cover a crowd. The horns have begun to branch, and the end of the tail has closed into a heavy bud ringed with thorns.
+Huge, with thick, layered scales and wings wide enough to cover a crowd. The horns have begun to branch, and the end of the tail has closed into a heavy bud ringed with thorns. It uses this heavy, bulbed tail as a powerful flail that can demolish buildings and bones.
 
 ### Archdragon
 
