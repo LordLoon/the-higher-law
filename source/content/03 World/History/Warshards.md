@@ -25,11 +25,10 @@ description: "Fragments of Gorum's armor and flesh, scattered by the Godsrain: t
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Fragments of a dead god |
+> | **Used by** | [[Cheliax]], [[Andoran]], [[Aspis Consortium]], [[Hellbreakers League]], [[The Lamplighters\|Lamplighters]] |
+> | **Date** | 4724 AR, in the [[Godsrain]] |
 > | **Knowledge** | common |
-> | **Fell** | 4724 AR, in the [[Godsrain]] |
-> | **Factions** | [[Cheliax]], [[Andoran]], [[Aspis Consortium]], [[Hellbreakers League]], [[The Lamplighters\|Lamplighters]] |
-> | **Connections** | [[Gorum]], [[Szuriel]], [[Nidal#Iriatykis\|Iriatykis]] |
 
 Fragments of [[Gorum]]'s armor and flesh, scattered across the world by the [[Godsrain]]. They are the deadliest weapons in the world.
 

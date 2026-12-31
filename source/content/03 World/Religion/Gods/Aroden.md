@@ -28,12 +28,11 @@ description: "The god of humanity, who saw Cheliax as his chosen nation."
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Last Azlanti |
-> | **Status** | dead |
-> | **Knowledge** | common |
 > | **Areas of concern** | Humanity, history |
-> | **Standing** | Dead since 4606 |
+> | **Symbol** | The Eye of Aroden |
+> | **Status** | Dead (4606 AR) |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/aroden.webp" alt="Aroden, the Last Azlanti." loading="lazy"/><figcaption>Aroden, the Last Azlanti.</figcaption></figure>
 

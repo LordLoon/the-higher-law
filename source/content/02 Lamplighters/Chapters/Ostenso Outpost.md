@@ -26,11 +26,10 @@ description: "An outpost in the naval town of Ostenso, near Citadel Krane and un
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of Sirmium]] |
-> | **Location** | [[Ostenso]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | common |
+> | **Kind** | Lamplighter outpost |
+> | **Seat** | [[Ostenso]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 An outpost in the naval town of [[Ostenso]], near [[Citadel Krane]] and under the eye of the [[Order of the Pyre]]. Its work is occult: cult rumors, witch sightings, strange lights in the hills. It is the outpost closest to the front lines with [[Andoran]].

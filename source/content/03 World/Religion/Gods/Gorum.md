@@ -28,12 +28,11 @@ description: "The god of battle, Our Lord in Iron, whose faithful believed he wa
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Our Lord in Iron |
-> | **Status** | dead |
-> | **Knowledge** | common |
 > | **Areas of concern** | Battle, strength, weapons |
-> | **Standing** | Dead since 4724 |
+> | **Symbol** | A sword in a mountain |
+> | **Status** | Dead (4724 AR) |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/gorum.webp" alt="Gorum." loading="lazy"/><figcaption>Gorum.</figcaption></figure>
 

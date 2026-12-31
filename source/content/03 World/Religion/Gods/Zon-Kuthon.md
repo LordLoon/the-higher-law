@@ -28,11 +28,12 @@ description: "The Midnight Lord, god of pain, darkness and envy."
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Midnight Lord, The Prince of Pain |
-> | **Knowledge** | common |
 > | **Areas of concern** | Darkness, envy, loss, pain |
-> | **Standing** | Legal (state god of Nidal) |
+> | **Symbol** | A chained skull |
+> | **Realm** | Xovaikain, in the Netherworld |
+> | **Standing in Cheliax** | Legal (state god of Nidal) |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/shelyn-vs-zon-kuthon.webp" alt="Zon-Kuthon fights his sister Shelyn." loading="lazy"/><figcaption>Zon-Kuthon fights his sister Shelyn.</figcaption></figure>
 

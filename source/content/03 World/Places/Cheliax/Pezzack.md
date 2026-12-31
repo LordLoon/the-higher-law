@@ -27,7 +27,7 @@ description: "The capital of the Archduchy of Hellcoast, in open rebellion again
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Hellcoast |
+> | **Location** | [[Archduchy of Hellcoast]] |
 > | **Knowledge** | common |
 > | **Place type** | Rebel town under blockade |
 > | **Atlas** | [[The Atlas#at-pezzack\|Show on the Atlas]] |

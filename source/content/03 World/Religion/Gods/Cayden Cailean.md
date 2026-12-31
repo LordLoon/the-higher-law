@@ -28,11 +28,12 @@ description: "The Drunken Hero, a sellsword from Absalom who passed the Test of 
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Drunken Hero, The Accidental God |
-> | **Knowledge** | common |
 > | **Areas of concern** | Ale, bravery, freedom, wine |
-> | **Standing** | Outlawed |
+> | **Symbol** | A tankard |
+> | **Realm** | Cayden City, in Elysium |
+> | **Standing in Cheliax** | Outlawed |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/cayden-cailean.webp" alt="Cayden Cailean." loading="lazy"/><figcaption>Cayden Cailean.</figcaption></figure>
 

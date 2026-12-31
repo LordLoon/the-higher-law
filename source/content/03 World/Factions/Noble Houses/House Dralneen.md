@@ -27,10 +27,9 @@ description: "A minor family raised to the nobility for loyalty to House Thrune.
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Known for** | New titles, earned through loyalty |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor family raised to the nobility for loyalty to [[House Thrune]]. Its best-known member, Zarta Dralneen, left for [[Absalom]] after the government brought charges against her that most people consider trumped up.
 

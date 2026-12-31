@@ -26,11 +26,12 @@ description: "Archdevil of Dis, the second layer of Hell: cities, prisons, ruler
 >
 > | | |
 > |---|---|
-> | **Type** | archdevil |
-> | **Title** | The Iron Lord |
-> | **Layer** | Dis, layer 2 of Hell |
-> | **Areas** | Cities, prisons, rulership |
+> | **Titles** | The Iron Lord |
+> | **Rank** | Archdevil |
+> | **Areas of concern** | Cities, prisons, rulership |
+> | **Realm** | Dis, layer 2 of Hell |
 > | **Serves** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 Lord of Dis, the Iron City, and Hell's greatest jailer and politician. He is one of Asmodeus's oldest and closest allies, and one of the most active lords of Hell. He wears his scars and piercings as marks of pride, and a burning crown floats above his head. Mortals who rule cities or keep prisons pray to him.
 

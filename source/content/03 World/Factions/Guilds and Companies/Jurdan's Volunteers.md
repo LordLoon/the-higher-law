@@ -24,9 +24,9 @@ description: "The goblins of the northern Barrowood."
 > [!infobox] Jurdan's Volunteers
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Location** | [[Barrowood]] |
-> | **Knowledge** | rumor |
+> | **Kind** | Goblin band |
+> | **Seat** | [[Barrowood]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | rumor |
 
 The goblins of the northern [[Barrowood]]. Publicly known only as [[The Changed Goblins|a rumor]].

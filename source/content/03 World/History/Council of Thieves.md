@@ -27,9 +27,10 @@ description: "A criminal syndicate that ran beneath Westcrown for generations."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Status** | destroyed |
-> | **Knowledge** | common |
+> | **Kind** | Criminal syndicate |
+> | **Seat** | [[Westcrown]] |
+> | **Status** | Destroyed (about 4710 AR) |
 > | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 A criminal syndicate that ran beneath [[Westcrown]] for generations. It was exposed and torn out around 4710 AR.

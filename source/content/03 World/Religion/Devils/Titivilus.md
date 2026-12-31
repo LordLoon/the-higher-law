@@ -25,11 +25,12 @@ description: "Infernal duke and scribe of Mephistopheles, who keeps the record o
 >
 > | | |
 > |---|---|
-> | **Type** | infernal duke |
-> | **Title** | The Scrivener |
-> | **Home** | Caina |
-> | **Areas** | Lies, propaganda, rhetoric, truth |
+> | **Titles** | The Scrivener |
+> | **Rank** | Infernal duke |
+> | **Areas of concern** | Lies, propaganda, rhetoric, truth |
+> | **Realm** | Caina |
 > | **Serves** | [[Mephistopheles]] |
+> | **Knowledge** | common |
 
 An infernal duke in the service of [[Mephistopheles]]. He keeps the books: a careful record of everyone who owes his lord, or has promised him anything. He is also a patron of propaganda and rhetoric.
 

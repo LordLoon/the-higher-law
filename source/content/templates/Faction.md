@@ -28,16 +28,18 @@ attitude_to_lamplighters: ""
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
-> | **Tier** | |
+> | **Kind** | |
 > | **Leader** | |
 > | **Seat** | |
-> | **Symbol** | |
+> | **Part of** | |
 > | **Goals** | |
-> | **Attitude to lamplighters** | |
+> | **Faith** | |
+> | **Allies** | |
+> | **Notable members** | |
+> | **Status** | |
+> | **Faction tier** | |
+> | **Knowledge** | |
+
 What the faction is and what it wants.
 
 ## Members

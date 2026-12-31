@@ -27,10 +27,9 @@ description: "A minor house that once stood high in Absalom."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Known for** | A scandal in Absalom |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor house that once stood high in [[Absalom]]. Its patriarch, Orias Deckland, kept his distance from his Chelish relations and was hailed as a hero of the city, until he was found to have handed Absalom's defense plans to the Chelish government. The house has not recovered its name there.
 

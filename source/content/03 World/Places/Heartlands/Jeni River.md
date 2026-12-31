@@ -25,7 +25,7 @@ description: "The Jeni River hills and the people living there."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
+> | **Location** | [[Archduchy of Menador]] |
 > | **Knowledge** | regional |
 > | **Place type** | River and hills |
 > | **Atlas** | [[The Atlas#at-jeni-river\|Show on the Atlas]] |

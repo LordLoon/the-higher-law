@@ -28,11 +28,12 @@ description: "The Eternal Rose, goddess of art, beauty, love and music, who teac
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Eternal Rose |
-> | **Knowledge** | common |
 > | **Areas of concern** | Art, beauty, love, music |
-> | **Standing** | Legal |
+> | **Symbol** | A multicolored songbird |
+> | **Realm** | Blossomheart, in Nirvana |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/shelyn-harp.webp" alt="Shelyn." loading="lazy"/><figcaption>Shelyn.</figcaption></figure>
 

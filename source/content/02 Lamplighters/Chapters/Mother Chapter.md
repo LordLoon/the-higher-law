@@ -27,13 +27,12 @@ description: "The largest chapter of The Lamplighters, in Egorian, the capital o
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of the Heartlands]] |
-> | **Location** | [[Egorian]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | common |
-> | **Faction tier** | moderate |
+> | **Kind** | Lamplighter chapter, head of the guild |
 > | **Leader** | [[Guy Beaumont]] |
+> | **Seat** | [[Egorian]] |
+> | **Part of** | [[The Lamplighters]] |
+> | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 The largest chapter of [[The Lamplighters]], in [[Egorian]], the capital of [[Cheliax]]. It controls the guild's wealth, its ledgers and its delicate relationship with the crowns, and it decides which outposts live. It is led by Guildmaster [[Guy Beaumont]], the guild's de facto head.
 

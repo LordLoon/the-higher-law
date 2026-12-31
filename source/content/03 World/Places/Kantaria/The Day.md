@@ -28,7 +28,6 @@ description: "Kantaria's inn, kept by Loredana."
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Kantaria]] |
-> | **Connections** | [[Loredana]] |
 > | **Knowledge** | regional |
 > | **Place type** | Inn |
 > | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |

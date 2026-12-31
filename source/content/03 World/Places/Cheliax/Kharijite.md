@@ -27,7 +27,9 @@ description: "Cheliax's province at the southern end of the Arch of Aroden, in G
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Garund]] |
 > | **Knowledge** | common |
+> | **Place type** | Province of Cheliax |
 > | **Atlas** | [[The Atlas#at-kharijite\|Show on the Atlas]] |
 
 [[Cheliax]]'s province at the southern end of the [[Arch of Aroden]], in [[Garund]]. Its city, Khari, anchors the southern end of the blockade.

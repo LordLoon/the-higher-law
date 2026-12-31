@@ -27,12 +27,10 @@ description: "A minor house with long ties to House Thrune, based in the city of
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of Longmarch]] |
-> | **Location** | [[Hinji]] |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Seat** | [[Hinji]] |
+> | **Archduchy** | [[Archduchy of Longmarch]] |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor house with long ties to [[House Thrune]], based in the city of [[Hinji]]. As of 4721 AR it was led by Lady Victiria Junianis.
 

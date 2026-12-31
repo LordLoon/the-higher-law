@@ -28,10 +28,10 @@ description: "An ancient and respected house of teachers and scholars, admired f
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | moderate |
 > | **Known for** | Scholars, teachers and libraries |
+> | **Notable members** | [[Sheel Leroung]] |
+> | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 An ancient and respected house of teachers and scholars, admired for an impartial pursuit of knowledge that keeps it out of the dirt of court politics. It keeps great libraries in the three largest cities of [[Cheliax]], and its members control both the [[University of Egorian]] and [[Almas]] University in [[Andoran]], which is a rare thing in wartime. Its libraries are kept under contract with [[Titivilus]] the Scrivener, the infernal duke who records every debt owed to [[Mephistopheles]].
 

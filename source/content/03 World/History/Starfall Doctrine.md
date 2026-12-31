@@ -26,7 +26,8 @@ description: "The prophecy that Aroden would return and begin a new Age of Glory
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Prophecy |
+> | **Used by** | [[Cheliax]], before the [[Death of Aroden]] |
 > | **Knowledge** | common |
 
 The prophecy that [[Aroden]] would return and begin a new Age of Glory.

@@ -30,14 +30,13 @@ description: "The half of the Order of the Scourge that stayed loyal to Lictor T
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | minor |
 > | **Lictor** | [[Toulon Vidoc]] |
 > | **Focus** | Hunting corruption and theft |
 > | **[[Reckonings\|Reckoning]]** | Lashing oneself with a scourge or whip |
 > | **Stance** | Refused |
+> | **Status** | Outlawed (4726 AR) |
+> | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 > *"With anonymity and no consequences, every man becomes a criminal."*
 

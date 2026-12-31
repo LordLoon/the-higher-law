@@ -28,7 +28,7 @@ description: "One of the major rivers of central Cheliax."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Location** | [[Archduchy of Menador]] |
 > | **Knowledge** | regional |
 > | **Place type** | River |
 > | **Atlas** | [[The Atlas#at-sedna-river\|Show on the Atlas]] |

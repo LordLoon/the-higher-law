@@ -29,7 +29,7 @@ description: "A port city of the Archduchy of Longmarch on the Inner Sea."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Longmarch |
+> | **Location** | [[Archduchy of Longmarch]] |
 > | **Knowledge** | common |
 > | **Place type** | Port city |
 > | **Population** | About 14,456 |

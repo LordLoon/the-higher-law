@@ -30,9 +30,9 @@ description: "The great temple of Asmodeus in Egorian, headquarters of the Churc
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Egorian]] |
+> | **Major factions** | [[Church of Asmodeus]] |
 > | **Knowledge** | regional |
 > | **Place type** | Temple of Asmodeus |
-> | **Major factions** | [[Church of Asmodeus]] |
 > | **Atlas** | [[The Atlas#at-egorian\|Show on the Atlas]] |
 
 The great temple of [[Asmodeus]] in [[Egorian]], headquarters of the [[Church of Asmodeus]], nominally run by [[Aspexia Rugatonn]].

@@ -24,9 +24,8 @@ description: "The Order of the Scourge is digging a hidden redoubt and an underg
 >
 > | | |
 > |---|---|
-> | **Type** | rumor |
 > | **Location** | [[Barrowood]] |
-> | **Connections** | [[Order of the Scourge]], [[Citadel Demain]] |
+> | **About** | [[Order of the Scourge]], [[Citadel Demain]] |
 > | **Knowledge** | rumor |
 
 > [!rumor] This is rumor

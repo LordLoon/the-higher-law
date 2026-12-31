@@ -27,10 +27,9 @@ description: "A minor house with a reputation for ruthlessness, built on the sla
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Known for** | Slaving |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor house with a reputation for ruthlessness, built on the slave trade. Since the [[Emancipation Edict]] it has had to find other business. One of its scions is said to be studying magic in [[Absalom]].
 

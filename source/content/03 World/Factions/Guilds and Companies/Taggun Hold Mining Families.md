@@ -27,10 +27,9 @@ description: "The dwarven families of Taggun Hold hold the silver, and deal with
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of Menador]] |
-> | **Location** | [[Taggun Hold]] |
-> | **Knowledge** | regional |
+> | **Kind** | Mining families |
+> | **Seat** | [[Taggun Hold]] |
 > | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 The dwarven families of [[Taggun Hold]] hold the silver, and deal with whoever keeps the silver train moving down to [[Kantaria]].

@@ -28,11 +28,12 @@ description: "The Lady of Graves, goddess of birth, death, fate and prophecy, wh
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Lady of Graves, Mother of Souls |
-> | **Knowledge** | common |
 > | **Areas of concern** | Birth, death, fate, prophecy |
-> | **Standing** | Legal |
+> | **Symbol** | A spiraling comet |
+> | **Realm** | Pharasma's Palace, in the Boneyard |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/pharasma.webp" alt="Pharasma." loading="lazy"/><figcaption>Pharasma.</figcaption></figure>
 

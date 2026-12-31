@@ -25,10 +25,10 @@ description: "The single word by which Geryon swore himself to Asmodeus. No one 
 >
 > | | |
 > |---|---|
-> | **Type** | oath, and a religious text |
-> | **Sworn by** | [[Geryon]] |
-> | **Sworn to** | [[Asmodeus]] |
-> | **When** | The end of Asmodeus's conquest of Hell |
+> | **Kind** | Oath, and a religious text |
+> | **Used by** | [[Geryon]], sworn to [[Asmodeus]] |
+> | **Date** | The end of Asmodeus's conquest of Hell |
+> | **Knowledge** | common |
 
 The oath that made the serpent of Stygia into [[Geryon]], archdevil of the fifth layer of Hell.
 

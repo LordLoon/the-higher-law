@@ -29,11 +29,11 @@ description: "The war began in Isger."
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4725 AR to present |
+> | **Place** | [[Isger]], [[Cheliax]] and [[Andoran]] |
 > | **Sides** | Cheliax, Andoran, and their allies |
 > | **Outcome** | Ongoing |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/hellknights-devils-city.webp" alt="Hellknights and devils in battle." loading="lazy"/><figcaption>Hellknights and devils in battle.</figcaption></figure>
 

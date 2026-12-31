@@ -26,11 +26,10 @@ description: "An outpost inland at Senara in the Whisperwood: monster clearings 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of the Heartlands]] |
-> | **Location** | [[Senara]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | common |
+> | **Kind** | Lamplighter outpost |
+> | **Seat** | [[Senara]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 An outpost inland at [[Senara]] in the [[Whisperwood]]: monster clearings and ruin excavations. It runs lean and is considered cursed.

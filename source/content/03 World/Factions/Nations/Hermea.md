@@ -30,13 +30,11 @@ description: "An isolated island nation in the Steaming Sea, founded by the gold
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Steaming Sea |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Leader** | [[Hermea#Inizra Arumelo\|Inizra Arumelo]] (interim) |
 > | **Seat** | [[Hermea#Promise\|Promise]] |
 > | **Goals** | The Glorious Endeavor |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-hermea\|Show on the Atlas]] |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/mengkare.webp" alt="Mengkare." loading="lazy"/><figcaption>Mengkare.</figcaption></figure>

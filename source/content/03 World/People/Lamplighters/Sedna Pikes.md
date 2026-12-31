@@ -29,15 +29,14 @@ description: "Three Kantarians who stayed when the levy marched."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Menador |
-> | **Location** | [[Kantaria]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | minor |
+> | **Kind** | Lamplighter party |
 > | **Leader** | [[Mirela Dask]] |
-> | **Members** | [[Mirela Dask]], [[Old Hobb]], [[Teo]] |
+> | **Seat** | [[Kantaria]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faith** | [[Erastil]] |
+> | **Notable members** | [[Mirela Dask]], [[Old Hobb]], [[Teo]] |
+> | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 Three Kantarians who stayed when the levy marched. [[Mirela Dask]], the levy-master's sister, leads; [[Old Hobb]] has a ruined knee; [[Teo]] is sixteen. They follow [[Erastil]], are badly equipped and are loved in town.
 

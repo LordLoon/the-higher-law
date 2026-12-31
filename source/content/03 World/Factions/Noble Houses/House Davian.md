@@ -27,11 +27,10 @@ description: "House Davian was the last great rival of House Thrune in the civil
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Status** | destroyed |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Known for** | Losing the civil war |
+> | **Status** | Destroyed |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 House Davian was the last great rival of [[House Thrune]] in the [[Chelaxian Civil War|civil war]]. It made a real bid for the throne, funded in part from the treasury of the colony of Sargava, and for a time it looked like it might win.
 

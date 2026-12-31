@@ -26,9 +26,8 @@ description: "The Elberwicks once held the largest county in Cheliax, the County
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 The Elberwicks once held the largest county in [[Cheliax]], the County of Elberwick, in what is now [[Andoran]]. When the revolution came, Rochard Elberwick embraced it, gave up his claim to the land peacefully and sent his son into democratic politics in [[Almas]]. The family kept most of its wealth.
 

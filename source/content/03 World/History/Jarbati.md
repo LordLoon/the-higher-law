@@ -26,9 +26,9 @@ description: "The holy land whose rise ended the Worldwound Crisis about 4638 AR
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Location** | Mendev, on the edge of Sarkoris |
-> | **Place type** | Holy city |
+> | **Location** | [[Mendev]], on the edge of [[Sarkoris]] |
 > | **Knowledge** | common |
+> | **Place type** | Holy city |
 
 The holy city the [[Halfmortal War]] made famous. It began as a small trade city in the desert outside [[Sarkoris]], a territory of [[Mendev]], built around a horseshoe-shaped oasis. When the [[Worldwound]] opened, Jarbati sat near its border and became the crusaders' last stop before it. The crusade made it large.
 

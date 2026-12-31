@@ -28,7 +28,6 @@ description: "The town's archive and history hall, kept by the archivist Silvio 
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Kantaria]] |
-> | **Connections** | [[Silvio Arcan]] |
 > | **Knowledge** | regional |
 > | **Place type** | Archive and history hall |
 > | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |

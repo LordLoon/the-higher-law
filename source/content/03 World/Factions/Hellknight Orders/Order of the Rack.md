@@ -30,15 +30,14 @@ description: "The Hellknight order the public most loathes."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
-> | **Citadel** | [[Citadel Rivad]] |
 > | **Lictor** | [[Darcyne Wrens]] |
+> | **Citadel** | [[Citadel Rivad]] |
 > | **Focus** | Suppressing dissent |
 > | **[[Reckonings\|Reckoning]]** | Drinking a cup of boiling water |
 > | **Stance** | Accepted |
+> | **Notable members** | [[Daidian Ruel]] (founder) |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 > *"Every stone a brick. Every brick in the wall."*
 

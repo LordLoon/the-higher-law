@@ -26,11 +26,12 @@ description: "Archdevil of Cocytus, the seventh layer of Hell: pride, arrogance,
 >
 > | | |
 > |---|---|
-> | **Type** | archdevil |
-> | **Title** | The Lord of the Flies |
-> | **Layer** | Cocytus, layer 7 of Hell |
-> | **Areas** | Pride, arrogance, ambition |
+> | **Titles** | The Lord of the Flies |
+> | **Rank** | Archdevil |
+> | **Areas of concern** | Pride, arrogance, ambition |
+> | **Realm** | Cocytus, layer 7 of Hell |
 > | **Serves** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 Lord of Cocytus, Hell's frozen seventh layer. He was once among the first and most beautiful angels, and led Asmodeus's armies in the war in Heaven. When he demanded greater honors, Asmodeus turned him into a swarm of biting flies. He still wears an angel's shape, but it is made of flies. He is the patron of pride.
 

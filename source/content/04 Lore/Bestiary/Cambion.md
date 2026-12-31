@@ -26,7 +26,7 @@ description: "People with fiendish blood in their ancestry."
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Ancestry |
 > | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/jheraal.webp" alt="Jheraal, a cambion Hellknight." loading="lazy"/><figcaption>Jheraal, a cambion Hellknight.</figcaption></figure>

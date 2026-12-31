@@ -23,8 +23,8 @@ description: "The griffon over the Barrowood."
 > [!infobox] Ironwing Kazi
 > | | |
 > |---|---|
-> | **Type** | creature |
-> | **Location** | [[Barrowood]] |
+> | **Kind** | Griffon |
+> | **Found in** | [[Barrowood]] |
 > | **Knowledge** | rumor |
 
 The griffon over the [[Barrowood]]. Publicly known only as [[The Gray Griffon|a rumor]].

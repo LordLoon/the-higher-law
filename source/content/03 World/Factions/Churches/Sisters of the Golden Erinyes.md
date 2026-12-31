@@ -27,10 +27,11 @@ description: "An Asmodean order in Isger that runs orphanages."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Isger |
-> | **Factions** | [[Church of Asmodeus]] |
-> | **Knowledge** | common |
+> | **Kind** | Religious order |
+> | **Seat** | [[Isger]] |
+> | **Part of** | [[Church of Asmodeus]] |
+> | **Faith** | [[Asmodeus]] |
 > | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 An Asmodean order in [[Isger]] that runs orphanages. After the [[Goblinblood Wars]], the [[Church of Asmodeus]] raised many of the war's orphans in its monasteries.

@@ -26,11 +26,10 @@ description: "Sellswords House Narikopolus hired to hold the Sedna road while th
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of Menador]] |
-> | **Location** | [[Sedna River]] |
-> | **Connections** | [[House Narikopolus]] |
-> | **Knowledge** | regional |
+> | **Kind** | Mercenary company |
+> | **Seat** | [[Sedna River]] |
+> | **Allies** | [[House Narikopolus]] (employer) |
 > | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 Sellswords [[House Narikopolus]] hired to hold the Sedna road while the regulars are away. They have started charging tolls for themselves.

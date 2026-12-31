@@ -28,16 +28,17 @@ travel: ""
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
+> | **Type** | place |
 > | **Location** | |
+> | **Major factions** | |
+> | **Knowledge** | |
 > | **Place type** | |
 > | **Population** | |
 > | **Ruler** | |
-> | **Major factions** | |
 > | **Minor factions** | |
-> | **Notable places** | |
-> | **Travel** | |
+> | **Status** | |
+> | **Atlas** | |
+
 What it is and where.
 
 ## Notable places

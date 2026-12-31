@@ -26,9 +26,10 @@ description: "In 4722 AR Queen Abrogail Thrune II declared every slave in Chelia
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4722 AR |
+> | **Place** | [[Cheliax]] |
+> | **Outcome** | Slavery ends in Cheliax and its vassal states |
+> | **Knowledge** | common |
 
 In 4722 AR Queen [[Abrogail Thrune II]] declared every slave in [[Cheliax]] and its vassal states free. The document is long and complex, and its many unadvertised conditions are still being untangled: forced military conscription, legal protection for former slavers and payments to owners for their lost property.
 

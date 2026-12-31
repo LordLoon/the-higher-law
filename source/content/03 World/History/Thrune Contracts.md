@@ -25,10 +25,8 @@ description: "The infernal contracts that hold Cheliax together, from House Thru
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
-> | **Region** | [[Cheliax]] |
-> | **Parties** | [[House Thrune]], Hell, the people of Cheliax |
-> | **Witnessed by** | [[Church of Asmodeus]] |
+> | **Kind** | Infernal contracts |
+> | **Used by** | [[House Thrune]], Hell, the people of Cheliax |
 > | **Knowledge** | common |
 
 [[Cheliax]] is held together by contracts with Hell. [[House Thrune]] took the throne on one, rules the provinces through others, and lets its subjects sign their own.

@@ -28,11 +28,12 @@ description: "The Dawnflower, goddess of healing, honesty, redemption and the su
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Dawnflower |
-> | **Knowledge** | common |
 > | **Areas of concern** | Healing, honesty, redemption, the sun |
-> | **Standing** | Legal |
+> | **Symbol** | An angelic ankh |
+> | **Realm** | Everlight, in Nirvana |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/sarenrae.webp" alt="Sarenrae." loading="lazy"/><figcaption>Sarenrae.</figcaption></figure>
 

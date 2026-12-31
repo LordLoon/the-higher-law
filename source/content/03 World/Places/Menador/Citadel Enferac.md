@@ -29,7 +29,7 @@ description: "The stronghold of the Order of the Gate, on the slopes of Mount Ny
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Menador Mountains]] |
-> | **Factions** | [[Order of the Gate]] |
+> | **Major factions** | [[Order of the Gate]] |
 > | **Knowledge** | regional |
 > | **Place type** | Hellknight citadel |
 > | **Atlas** | [[The Atlas#at-citadel-enferac\|Show on the Atlas]] |

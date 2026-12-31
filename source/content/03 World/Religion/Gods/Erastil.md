@@ -28,11 +28,12 @@ description: "One of the oldest human gods still worshiped, a god of farmers and
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Old Deadeye, Elk Father |
-> | **Knowledge** | common |
 > | **Areas of concern** | Family, farming, hunting, community |
-> | **Standing** | Legal |
+> | **Symbol** | A bow and arrow |
+> | **Realm** | The Summerlands, in Heaven |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/fane-of-fangs.webp" alt="Erastil, on the cover of Fane of Fangs." loading="lazy"/><figcaption>Erastil, on the cover of Fane of Fangs.</figcaption></figure>
 

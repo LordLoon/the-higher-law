@@ -28,11 +28,12 @@ description: "The stern god of the forge, protection and strategy, and father of
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Father of Creation, Father of Dwarvenkind |
-> | **Knowledge** | common |
 > | **Areas of concern** | The forge, protection, strategy |
-> | **Standing** | Legal |
+> | **Symbol** | An iron hammer |
+> | **Realm** | Forgeheart, in Heaven |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/torag.webp" alt="Torag." loading="lazy"/><figcaption>Torag.</figcaption></figure>
 

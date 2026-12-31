@@ -26,8 +26,8 @@ description: "The shared law and philosophy every Hellknight order follows."
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
-> | **Factions** | [[Hellknights]] |
+> | **Kind** | Hellknight law and philosophy |
+> | **Used by** | [[Hellknights]] |
 > | **Knowledge** | regional |
 
 Every Hellknight order follows the same two things, whatever else it believes.

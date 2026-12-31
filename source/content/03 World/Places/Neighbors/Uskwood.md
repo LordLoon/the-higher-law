@@ -27,7 +27,9 @@ description: "A lightless forest in Nidal."
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Nidal]] |
 > | **Knowledge** | common |
+> | **Place type** | Forest |
 > | **Atlas** | [[The Atlas#at-uskwood\|Show on the Atlas]] |
 
 A lightless forest in [[Nidal]].

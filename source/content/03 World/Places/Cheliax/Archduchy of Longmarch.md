@@ -26,7 +26,9 @@ description: "The southern coast of Cheliax on the Inner Sea, with port cities b
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | common |
+> | **Place type** | Archduchy |
 > | **Atlas** | [[The Atlas#at-archduchy-of-longmarch\|Show on the Atlas]] |
 
 The southern coast of [[Cheliax]] on the Inner Sea, with port cities built on bluffs.

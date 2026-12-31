@@ -28,11 +28,12 @@ description: "An ancient goddess of dreams, luck, stars, travelers and freedom, 
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Song of the Spheres, Lady Luck |
-> | **Knowledge** | common |
 > | **Areas of concern** | Dreams, luck, stars, travel |
-> | **Standing** | Outlawed |
+> | **Symbol** | A butterfly |
+> | **Realm** | The star Cynosure |
+> | **Standing in Cheliax** | Outlawed |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/desna.webp" alt="Desna." loading="lazy"/><figcaption>Desna.</figcaption></figure>
 

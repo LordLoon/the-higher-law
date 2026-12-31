@@ -28,11 +28,10 @@ description: "The uprising of 4669 that broke Andoran from Cheliax and made it t
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4669 AR |
 > | **Place** | [[Andoran]] |
 > | **Outcome** | Andoran becomes a republic |
+> | **Knowledge** | common |
 
 The uprising of 4669 that broke [[Andoran]] from [[Cheliax]] and made it the first true democracy of the Inner Sea.
 

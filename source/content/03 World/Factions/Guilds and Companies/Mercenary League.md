@@ -25,7 +25,7 @@ description: "Druma's army, the black-uniformed Blackjackets, among the best pai
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
+> | **Kind** | Army of [[Druma]] |
 > | **Knowledge** | common |
 
 [[Druma]]'s army, the black-uniformed Blackjackets, among the best paid and equipped in the region.

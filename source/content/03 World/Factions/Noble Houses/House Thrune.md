@@ -32,15 +32,13 @@ description: "The ruling house of Cheliax, called the Thrice-Damned House."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Cheliax |
-> | **Knowledge** | common |
-> | **Faction tier** | major |
+> | **Rank** | The crown |
 > | **Leader** | [[Abrogail Thrune II]] |
 > | **Seat** | [[Egorian]] |
-> | **Rank** | The crown |
 > | **Archduchy** | [[Archduchy of the Heartlands]] |
 > | **Known for** | Diabolism, the Three Damnations |
+> | **Faction tier** | major |
+> | **Knowledge** | common |
 
 The ruling house of [[Cheliax]], called the Thrice-Damned House. It is an ancient noble family whose devotion to [[Diabolism|diabolism]] long predates the fall of [[Aroden]].
 

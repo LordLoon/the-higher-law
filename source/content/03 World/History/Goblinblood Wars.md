@@ -27,9 +27,9 @@ description: "In 4697 AR goblinoid tribes poured out of the Chitterwood into Isg
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4697 AR |
+> | **Place** | [[Isger]] |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/isgeri-army.webp" alt="The arms of the Isgeri Army." loading="lazy"/><figcaption>The arms of the Isgeri Army.</figcaption></figure>
 

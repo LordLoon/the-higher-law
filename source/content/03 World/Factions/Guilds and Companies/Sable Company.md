@@ -27,11 +27,10 @@ description: "Korvosa's elite hippogriff-riding marines."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Varisia]] |
-> | **Base** | [[Korvosa]] |
-> | **Knowledge** | common |
+> | **Kind** | Hippogriff-riding marines |
+> | **Seat** | Citadel Volshyenek, [[Korvosa]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/sable-company.webp" alt="The Sable Company's emblem." loading="lazy"/><figcaption>The Sable Company's emblem.</figcaption></figure>
 

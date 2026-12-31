@@ -30,13 +30,12 @@ description: "A small, enormously rich merchant nation north of Isger, ruled fro
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Avistan]] |
-> | **Knowledge** | common |
-> | **Faction tier** | major |
+> | **Government** | The Resplendent Bureaucracy |
 > | **Leader** | [[Druma#Kelldor\|Kelldor]] |
 > | **Seat** | [[Druma#Kerse\|Kerse]] |
 > | **Goals** | Profit |
+> | **Faction tier** | major |
+> | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-druma\|Show on the Atlas]] |
 
 A small, enormously rich merchant nation north of [[Isger]], ruled from [[Druma#Kerse|Kerse]] by High Prophet [[Druma#Kelldor|Kelldor]] and the Resplendent Bureaucracy. Nearly everyone follows the Prophecies of Kalistrade, a philosophy that treats wealth as a sign of virtue. Its [[Mercenary League]], the black-uniformed Blackjackets, is among the best paid and equipped armies in the region.

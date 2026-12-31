@@ -22,8 +22,13 @@ draft: false
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
+> | **Kind** | |
+> | **Maker** | |
+> | **Made** | |
+> | **Bearer** | |
 > | **Location** | |
+> | **Faith** | |
+> | **Status** | |
+> | **Knowledge** | |
+
 What it is.

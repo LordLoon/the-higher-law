@@ -29,7 +29,7 @@ description: "The seaside fortress of the Order of the Pyre, on Cape Erebus sout
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Ostenso]] |
-> | **Factions** | [[Order of the Pyre]] |
+> | **Major factions** | [[Order of the Pyre]] |
 > | **Knowledge** | common |
 > | **Place type** | Hellknight citadel |
 > | **Atlas** | [[The Atlas#at-citadel-krane\|Show on the Atlas]] |

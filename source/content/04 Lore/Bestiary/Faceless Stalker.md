@@ -25,7 +25,7 @@ description: "Boneless shapechangers whose true form is a mass of dark crimson, 
 >
 > | | |
 > |---|---|
-> | **Type** | creature |
+> | **Kind** | Shapechanger |
 > | **Knowledge** | regional |
 
 Boneless shapechangers whose true form is a mass of dark crimson, scaly flesh in a human shape with no face at all. Their flesh is pliant in a way no living body should be, and they can take on the look of others. Scholars say they were made long ago as weapons, to creep into human cities and destroy them from within.

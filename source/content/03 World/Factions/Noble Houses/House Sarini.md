@@ -29,13 +29,11 @@ description: "One of the better-known noble families of Cheliax, called the \"Fo
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of the Heartlands]] |
-> | **Location** | [[Egorian]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | minor |
 > | **Seat** | [[Egorian]] |
+> | **Archduchy** | [[Archduchy of the Heartlands]] |
 > | **Known for** | Cruel jesters |
+> | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 One of the better-known noble families of [[Cheliax]], called the "Fools of Thrune" or the "Lapdogs of Hell." House Sarini produces jesters for the crown: cruel, macabre fools who are sent to warm up the crowds at public executions in [[Egorian]]. Nobody knows whether they do it by choice or as punishment for some old offense against [[House Thrune]]. Some say the house's true patron is [[Nybbas]], the Laughing Duke, and that the jesting is his price.
 

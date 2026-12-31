@@ -20,6 +20,8 @@ To keep it off the site while you work on it, set `draft: true` in its frontmatt
 
 **Sidebar format for people.** Use these rows, in this order, and leave out any that are unknown: Titles (current, then former), Ancestry, Status, Born, Location, Factions, Faith, Family, Marks, Arms, Knowledge. The Person template has them. The full rules for each row are in `CLAUDE.md` under "Sidebar formats".
 
+**Every other page type has a set sidebar too.** Its template lists the rows in order: Place, Faction, Nation, Noble House, Hellknight Order, Deity, Devil, Event, Item, Creature, Concept and Rumor. Leave out rows you can't fill, and don't add new ones: put the extra fact in the page text.
+
 ### 2. Edit a page
 
 - Open the note in Obsidian and edit it. The site matches the vault after the next push.

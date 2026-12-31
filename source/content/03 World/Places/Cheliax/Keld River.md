@@ -26,7 +26,9 @@ description: "A river on Cheliax's eastern border, in the Archduchy of Sirmium."
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Archduchy of Sirmium]] |
 > | **Knowledge** | common |
+> | **Place type** | River |
 > | **Atlas** | [[The Atlas#at-keld-river\|Show on the Atlas]] |
 
 A river on [[Cheliax]]'s eastern border, in the [[Archduchy of Sirmium]].

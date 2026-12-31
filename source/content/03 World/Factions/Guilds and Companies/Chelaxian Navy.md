@@ -27,10 +27,9 @@ description: "The navy of Cheliax is blockading the Hespereth Strait and fightin
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Cheliax |
-> | **Knowledge** | common |
+> | **Kind** | Navy |
 > | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 The navy of [[Cheliax]] is blockading the [[Hespereth Strait]] and fighting [[Andoran]]'s privateers at sea. A Chelish war fleet was lost in the pirate-held [[Shackles]] in 4715–4716.
 

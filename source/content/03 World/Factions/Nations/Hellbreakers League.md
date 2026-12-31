@@ -28,12 +28,12 @@ description: "Revolutionaries who fought to end Cheliax's rule over Isger, under
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Isger |
-> | **Knowledge** | common |
-> | **Faction tier** | major |
+> | **Kind** | Revolutionaries |
 > | **Leader** | Not widely known |
+> | **Seat** | [[Isger]] |
 > | **Goals** | Free Isger from Cheliax |
+> | **Faction tier** | major |
+> | **Knowledge** | common |
 
 Revolutionaries who fought to end [[Cheliax]]'s rule over [[Isger]], under leaders whose names are not widely known. After the [[Godsrain]] they hunted [[Warshards|warshards]], believing the shards would give them an edge against the steward in [[Elidir]]. Fear of that brought the [[Order of the Rack]] to [[Breachill]] and began the [[Hellfire Crisis]].
 

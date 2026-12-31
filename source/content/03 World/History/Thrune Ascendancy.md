@@ -27,9 +27,9 @@ description: "In 4640 AR Abrogail Thrune I signed a pact with Hell."
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4640 AR |
+> | **Outcome** | [[House Thrune]] takes the throne |
+> | **Knowledge** | common |
 
 In 4640 AR [[Abrogail Thrune I]] signed a pact with Hell. Devils came as soldiers and advisors, and [[House Thrune]] crushed every rival. The [[Treaty of Egorian]] was signed on 19 Calistril 4640, now kept as Loyalty Day. The price was making [[Diabolism|diabolism]] the official way of [[Cheliax]]. It was the first of the [[Three Damnations]].
 

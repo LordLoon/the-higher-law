@@ -28,11 +28,12 @@ description: "The goddess of righteous valor, justice and honor."
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Inheritor, Light of the Sword, Lady of Valor |
-> | **Knowledge** | common |
 > | **Areas of concern** | Honor, justice, rulership, valor |
-> | **Standing** | Legal (watched by inquisitors) |
+> | **Symbol** | A sword and sun |
+> | **Realm** | Iomedae's Realm, in Heaven |
+> | **Standing in Cheliax** | Legal (watched by inquisitors) |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/iomedae.webp" alt="Iomedae." loading="lazy"/><figcaption>Iomedae.</figcaption></figure>
 

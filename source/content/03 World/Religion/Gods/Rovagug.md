@@ -28,11 +28,12 @@ description: "The Rough Beast, who seeks to destroy creation and the gods."
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Rough Beast, The Worldbreaker |
-> | **Knowledge** | common |
 > | **Areas of concern** | Destruction |
-> | **Standing** | Actively hunted |
+> | **Symbol** | A fanged spider |
+> | **Realm** | The Dead Vault |
+> | **Standing in Cheliax** | Actively hunted |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/gods-magic-cover-clean.webp" alt="Sarenrae battles Rovagug." loading="lazy"/><figcaption>Sarenrae battles Rovagug.</figcaption></figure>
 

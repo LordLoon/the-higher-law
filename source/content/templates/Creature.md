@@ -22,8 +22,8 @@ draft: false
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
+> | **Kind** | |
+> | **Found in** | |
+> | **Knowledge** | |
+
 What is commonly known about it.

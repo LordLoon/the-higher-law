@@ -29,14 +29,14 @@ description: "A small order of once-nomadic Hellknights who hunt kidnappers and 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Location** | [[Kintargo]] |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Lictor** | [[Octavio Sabinus]] |
+> | **Citadel** | Castle Kintargo, [[Kintargo]] |
 > | **Focus** | Hunting kidnappers, rescuing captives |
 > | **[[Reckonings\|Reckoning]]** | Nearly drowning, then being revived |
 > | **Stance** | Refused |
+> | **Notable members** | [[Reya Naulvaneti]] (founder) |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 > *"No one taken is left behind."*
 

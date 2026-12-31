@@ -30,15 +30,12 @@ description: "One of three ruling families from before the Thrune Ascendancy tha
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Sirmium |
-> | **Location** | [[Ostenso]] |
-> | **Knowledge** | common |
-> | **Faction tier** | moderate |
-> | **Seat** | [[Ostenso]] |
 > | **Rank** | Archducal house |
+> | **Seat** | [[Ostenso]] |
 > | **Archduchy** | [[Archduchy of Sirmium]] |
 > | **Known for** | Weapons, for a thousand years |
+> | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 One of three ruling families from before the [[Thrune Ascendancy]] that still hold an archduchy. House Henderthane rules the [[Archduchy of Sirmium]] from [[Ostenso]].
 

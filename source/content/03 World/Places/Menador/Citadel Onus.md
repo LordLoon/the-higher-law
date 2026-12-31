@@ -28,11 +28,10 @@ description: "The fortress of the Order of the Yoke, in Menador, a day's ride fr
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of Menador |
-> | **Factions** | [[Order of the Yoke]] |
+> | **Location** | [[Archduchy of Menador]] |
+> | **Major factions** | [[Order of the Yoke]] |
 > | **Knowledge** | regional |
 > | **Place type** | Hellknight citadel |
-> | **Travel from Kantaria** | A day's ride |
 > | **Atlas** | [[The Atlas#at-citadel-onus\|Show on the Atlas]] |
 
 The fortress of the [[Order of the Yoke]], in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]]. The order raised it after [[Magnus Brightburn]] took its charter in 4640. Plowed fields surround it on every side: the knights plow them as their [[Reckonings|reckoning]].

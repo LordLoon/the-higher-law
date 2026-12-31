@@ -26,7 +26,9 @@ description: "The Aspodell Mountains and the Keld River form Cheliax's eastern b
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | common |
+> | **Place type** | Archduchy |
 > | **Atlas** | [[The Atlas#at-archduchy-of-sirmium\|Show on the Atlas]] |
 
 The [[Aspodell Mountains]] and the [[Keld River]] form [[Cheliax]]'s eastern border here.

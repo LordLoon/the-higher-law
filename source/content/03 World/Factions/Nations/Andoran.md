@@ -30,13 +30,13 @@ description: "Andoran broke from Cheliax after House Thrune took the throne, and
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Avistan]] |
-> | **Knowledge** | common |
-> | **Faction tier** | major |
+> | **Government** | Democracy |
 > | **Leader** | [[Andira Marusek]] |
 > | **Seat** | [[Almas]] |
 > | **Goals** | Freedom from tyranny; war with Cheliax |
+> | **Status** | Independent since 4669 |
+> | **Faction tier** | major |
+> | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-andoran\|Show on the Atlas]] |
 
 Andoran broke from [[Cheliax]] after [[House Thrune]] took the throne, and the [[People's Revolt]] of 4669 made it the first true democracy of the Inner Sea. It calls itself the birthplace of freedom. It lies on the northern shore of the Inner Sea, east of Cheliax across the [[Aspodell Mountains]], and is governed from [[Almas]] by the People's Council and its Supreme Elect, [[Andira Marusek]]. Its people revere [[Talmandor]], the nation's celestial patron.

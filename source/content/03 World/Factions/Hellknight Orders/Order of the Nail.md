@@ -30,14 +30,13 @@ description: "One of the original Hellknight orders, now based at Citadel Vraid 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | moderate |
-> | **Citadel** | [[Citadel Vraid]] |
 > | **Lictor** | [[Severs DiViri]] |
+> | **Citadel** | [[Citadel Vraid]] |
 > | **Focus** | Quelling savagery, bringing civilization |
 > | **[[Reckonings\|Reckoning]]** | Driving nails through the skin, then pulling them out |
 > | **Stance** | Refused |
+> | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 > *"The frontier must not exist."*
 

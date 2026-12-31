@@ -28,9 +28,8 @@ description: "The war around Jarbati at the end of the Worldwound Crisis: the Su
 >
 > | | |
 > |---|---|
-> | **Type** | event |
 > | **Date** | Ended about 4638 AR |
-> | **Location** | [[Jarbati]] |
+> | **Place** | [[Jarbati]] |
 > | **Sides** | [[Jarbati]] and the crusade, against the Undying and the demon cults |
 > | **Outcome** | The [[Worldwound]] closed; Jarbati became a holy land |
 > | **Knowledge** | common |

@@ -28,6 +28,7 @@ description: "The only western entrance to the Inner Sea, under the Arch of Arod
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Place type** | Strait |
 > | **Atlas** | [[The Atlas#at-hespereth-strait\|Show on the Atlas]] |
 
 The only western entrance to the Inner Sea, under the [[Arch of Aroden]]. [[Cheliax]] has blockaded it.

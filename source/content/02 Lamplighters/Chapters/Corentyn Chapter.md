@@ -26,11 +26,10 @@ description: "A port chapter at the mouth of the Inner Sea, in Corentyn, busy wi
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of Longmarch]] |
-> | **Location** | [[Corentyn]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | common |
+> | **Kind** | Lamplighter chapter |
+> | **Seat** | [[Corentyn]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A port chapter at the mouth of the Inner Sea, in [[Corentyn]], busy with cargo escorts and investigations. It works in the shadow of [[Citadel Gheradesca]], and the [[Order of the Chain]] watches it for escaped conscripts.

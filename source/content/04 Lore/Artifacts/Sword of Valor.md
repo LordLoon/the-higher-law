@@ -26,10 +26,10 @@ description: "Iomedae's crimson banner from the Shining Crusade. It flies over J
 >
 > | | |
 > |---|---|
-> | **Type** | Major artifact, a banner |
-> | **Deity** | [[Iomedae]] |
-> | **First carried** | The Shining Crusade |
+> | **Kind** | Banner, major artifact |
+> | **Bearer** | [[Iomedae]], in the Shining Crusade (former) |
 > | **Location** | [[Jarbati]], atop the Astral Tree |
+> | **Faith** | [[Iomedae]] |
 > | **Knowledge** | common |
 
 Despite its name, the Sword of Valor is not a sword. It is a crimson banner that [[Iomedae]] carried into battle during the Shining Crusade.

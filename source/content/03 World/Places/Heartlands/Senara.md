@@ -29,9 +29,9 @@ description: "A town inland in the Whisperwood, home to the Lamplighters' Senara
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Whisperwood]] |
+> | **Major factions** | [[Senara Outpost]] |
 > | **Knowledge** | regional |
 > | **Place type** | Town |
-> | **Major factions** | [[Senara Outpost]] |
 > | **Atlas** | [[The Atlas#at-senara\|Show on the Atlas]] |
 
 A town inland in the [[Whisperwood]], home to the Lamplighters' [[Senara Outpost]].

@@ -27,12 +27,11 @@ description: "A nation that refused House Thrune and broke from Cheliax in 4667,
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Avistan]], east of [[Andoran]] |
-> | **Knowledge** | common |
 > | **Government** | Revolutionary Council |
 > | **Leader** | Citizen Camilia Drannoch |
 > | **Seat** | Isarn |
+> | **Status** | Independent since 4667 |
+> | **Knowledge** | common |
 
 A nation that refused [[House Thrune]] and broke from [[Cheliax]] in 4667, then spent half a century devouring itself at the [[Final Blades|final blades]].
 

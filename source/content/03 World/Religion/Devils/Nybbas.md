@@ -25,10 +25,11 @@ description: "A dead infernal duke, once Baalzebul's student. His ashes still fa
 >
 > | | |
 > |---|---|
-> | **Type** | infernal duke (dead) |
-> | **Title** | The Laughing Duke |
-> | **Home** | Cocytus (his ashes) |
-> | **Status** | Dead |
+> | **Titles** | The Laughing Duke |
+> | **Rank** | Infernal duke |
+> | **Realm** | Cocytus (his ashes) |
+> | **Status** | Dead (killed by [[Baalzebul]]) |
+> | **Knowledge** | common |
 
 Once an angel and a general in the service of [[Asmodeus]], trained by [[Baalzebul]]. He followed his masters into Hell when they fell. Baalzebul later killed him, and his ashes still fall without end on the fields of Cocytus.
 

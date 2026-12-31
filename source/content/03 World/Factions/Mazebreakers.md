@@ -25,9 +25,8 @@ description: "The crusaders who followed the Halfmortals through Baphomet's Laby
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Founded** | The [[Halfmortal War]] |
-> | **Led by** | [[Yana]] |
+> | **Kind** | Crusader company |
+> | **Leader** | [[Yana]] (in the [[Halfmortal War]]) |
 > | **Knowledge** | common |
 
 Elite crusaders of [[Jarbati]]. In the [[Halfmortal War]], three hundred crusaders volunteered to follow the [[Halfmortals]] into the Abyss, led by [[Yana]]. When the council meant to enter [[Baphomet]]'s Ivory Labyrinth alone, the crusaders refused to turn back, and the Halfmortals named them the Mazebreakers for their bravery. They marched out of the Labyrinth behind the freed Hand of the Inheritor.

@@ -30,16 +30,14 @@ description: "The Order of the Yoke operates from Citadel Onus in Menador, a day
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Menador |
-> | **Location** | [[Citadel Onus]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
+> | **Lictor** | [[Severin Narikopolus]] |
 > | **Citadel** | [[Citadel Onus]] |
-> | **Leader** | Lictor [[Severin Narikopolus]] |
 > | **Focus** | Religious zeal and lawful crusade |
 > | **[[Reckonings\|Reckoning]]** | Dragging a plow in harness through the fields around [[Citadel Onus]] |
 > | **Stance** | Undecided |
+> | **Notable members** | [[Magnus Brightburn]] (founder) |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 > *"This path will claim its due; carved in red stone, or writ in vows."*
 > (from the order's founding document)

@@ -29,7 +29,7 @@ description: "Headquarters of the Order of the Chain, near Corentyn, on a spit o
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Corentyn]] |
-> | **Factions** | [[Order of the Chain]] |
+> | **Major factions** | [[Order of the Chain]] |
 > | **Knowledge** | common |
 > | **Place type** | Hellknight citadel and prison |
 > | **Atlas** | [[The Atlas#at-citadel-gheradesca\|Show on the Atlas]] |

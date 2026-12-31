@@ -27,11 +27,10 @@ description: "The Imperial House of Asgavan once held the throne of Cheliax."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Status** | destroyed |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Known for** | Once held the throne |
+> | **Status** | Destroyed |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 The Imperial House of Asgavan once held the throne of [[Cheliax]]. Its last heir, Sheraya Solistar, was lost in 4638 AR on a [[Pathfinder Society]] expedition into the far north. With her gone, power shifted to [[House Thrune]].
 

@@ -26,7 +26,7 @@ description: "The age that began with the Death of Aroden in 4606 AR, and the ag
 >
 > | | |
 > |---|---|
-> | **Type** | event |
+> | **Date** | 4606 AR to present |
 > | **Knowledge** | common |
 
 The age that began with the [[Death of Aroden]] in 4606 AR, and the age the world lives in now.

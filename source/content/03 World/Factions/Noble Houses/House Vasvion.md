@@ -28,11 +28,10 @@ description: "A house that has been tied to the Abyss for generations and accuse
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Leader** | [[Levisvia Vasvion]] |
 > | **Known for** | An old taint of chaos |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A house that has been tied to the Abyss for generations and accused of treachery, murder and chaos, mostly without proof. Archcountess [[Levisvia Vasvion]] means to restore the house to its old standing. To prove it has broken with the Abyss, the house has made a very public contract with [[Moloch]], Hell's general and the demons' great enemy.
 

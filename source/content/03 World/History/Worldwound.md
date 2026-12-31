@@ -26,7 +26,8 @@ description: "The demon-infested wasteland that once tore open in Sarkoris, far 
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Planar rift, closed |
+> | **Date** | Closed about 4638 AR |
 > | **Knowledge** | common |
 
 The demon-infested wasteland that once tore open in [[Sarkoris]], far to the north of [[Cheliax]]. It was closed about 4638 AR, at the end of the [[Halfmortal War]], and the holy land of [[Jarbati]] rose in its place.

@@ -29,14 +29,12 @@ description: "One of the most influential noble families in modern Cheliax, seat
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of the Heartlands]] |
-> | **Location** | [[Egorian]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
 > | **Seat** | [[Egorian]] |
+> | **Archduchy** | [[Archduchy of the Heartlands]] |
 > | **Known for** | Influence at court |
 > | **Notable members** | [[Ivo Elliendo]] |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 One of the most influential noble families in modern [[Cheliax]], seated in the capital, [[Egorian]].
 

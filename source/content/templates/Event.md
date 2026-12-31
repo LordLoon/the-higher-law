@@ -25,11 +25,11 @@ outcome: ""
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
 > | **Date** | |
+> | **Place** | |
+> | **Part of** | |
 > | **Sides** | |
 > | **Outcome** | |
+> | **Knowledge** | |
+
 What happened.

@@ -27,7 +27,9 @@ description: "The old capital of Cheliax, on Gemcrown Bay."
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Gemcrown Bay]] |
 > | **Knowledge** | common |
+> | **Place type** | City, former capital |
 > | **Atlas** | [[The Atlas#at-westcrown\|Show on the Atlas]] |
 
 The old capital of [[Cheliax]], on [[Gemcrown Bay]]. [[House Thrune]] moved the capital to [[Egorian]]. <span class="bf-mark" tabindex="0" data-c="II · BELL">❀</span>

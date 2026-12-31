@@ -26,11 +26,12 @@ description: "Archdevil of Caina, the eighth layer of Hell: secrets, contracts, 
 >
 > | | |
 > |---|---|
-> | **Type** | archdevil |
-> | **Title** | The Crimson Son |
-> | **Layer** | Caina, layer 8 of Hell |
-> | **Areas** | Secrets, contracts, knowledge |
+> | **Titles** | The Crimson Son |
+> | **Rank** | Archdevil |
+> | **Areas of concern** | Secrets, contracts, knowledge |
+> | **Realm** | Caina, layer 8 of Hell |
 > | **Serves** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 Lord of Caina, where Hell keeps its greatest secrets and contracts. Before [[Asmodeus]] came, he was not a devil at all. He was the mind of Hell itself, with no body. When Asmodeus reached Caina, he made a pact with Hell called the Sealed Skein, then tore Hell's flesh from its bones and shaped it into a body. He named the result Mephistopheles, the first true devil, who swore to treat Asmodeus's enemies as his own. He is the archdevil of bargains made for knowledge, and his clerks record everyone who owes him anything. Of all the archdevils, he is the one most likely to want what you know.
 

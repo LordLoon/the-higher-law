@@ -27,9 +27,9 @@ description: "The crusader nation north of the Worldwound's old border, ruled by
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Knowledge** | common |
 > | **Place type** | Nation |
 > | **Ruler** | Queen [[Galfrey]] |
-> | **Knowledge** | common |
 
 A crusader nation far to the north of [[Cheliax]], ruled by Queen [[Galfrey]] from its capital, Nerosyan. For decades it was the base of the Mendevian Crusades against the [[Worldwound]] in neighboring [[Sarkoris]]. The holy city of [[Jarbati]] lies within its borders.
 

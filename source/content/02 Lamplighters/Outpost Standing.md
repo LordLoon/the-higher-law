@@ -23,7 +23,8 @@ description: "The Kantaria Outpost's standing with the Mother Chapter."
 > [!infobox] Outpost Standing
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Guild rule |
+> | **Used by** | [[Kantaria Outpost]] |
 > | **Knowledge** | lamplighter |
 
 The [[Kantaria Outpost]]'s standing with the [[Mother Chapter]]. To be written when it comes up at the table.

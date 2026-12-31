@@ -31,15 +31,14 @@ description: "The Hellknight order that summons and bargains with fiends, work t
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
-> | **Citadel** | [[Citadel Enferac]] |
 > | **Lictor** | Vicarius [[Giordano Torchia]] |
+> | **Citadel** | [[Citadel Enferac]] |
 > | **Focus** | Magic and fiend summoning |
 > | **[[Reckonings\|Reckoning]]** | Cutting symbols of penitence into the forearms, chest and neck with a knife |
 > | **Stance** | Accepted |
+> | **Notable members** | [[Sheel Leroung]] (founder) |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 > *"No one unwatched. No crime unknown. Not even before it is thought."*
 

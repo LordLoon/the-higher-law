@@ -29,17 +29,16 @@ diabolic_patron: ""
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
-> | **Tier** | |
-> | **Seat** | |
 > | **Rank** | |
+> | **Leader** | |
+> | **Seat** | |
 > | **Archduchy** | |
 > | **Known for** | |
 > | **Notable members** | |
-> | **Diabolic patron** | |
+> | **Status** | |
+> | **Faction tier** | |
+> | **Knowledge** | |
+
 The house and its standing.
 
 ## Members

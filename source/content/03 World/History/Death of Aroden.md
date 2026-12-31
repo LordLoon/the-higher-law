@@ -27,9 +27,8 @@ description: "For centuries Cheliax believed the Starfall Doctrine: that Aroden,
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4606 AR |
+> | **Knowledge** | common |
 
 For centuries [[Cheliax]] believed the [[Starfall Doctrine]]: that [[Aroden]], god of humanity, would return and begin a new Age of Glory. In 4606 AR, the year he was to return, he vanished. His clerics lost their power, and oracles of other gods received portents of his death. The Age of Enthronement ended and the [[Age of Lost Omens]] began. Cheliax fell into the [[Chelaxian Civil War|civil war]].
 

@@ -27,11 +27,9 @@ description: "A Chelish noble house known for its bowmen, nicknamed \"the archer
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
 > | **Known for** | Archers, trackers and huntsmen |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 A Chelish noble house known for its bowmen, nicknamed "the archers of Cheliax," and for its trackers. It sells its huntsmen to anyone with someone to catch. The [[Emancipation Edict]] made slave-catching illegal, so now they hunt deserters. The house's hunters pray to [[Alocer]], the Pack Lord, Hell's own huntsman, and the family holds a contract with him.
 

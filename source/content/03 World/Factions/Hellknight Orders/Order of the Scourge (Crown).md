@@ -31,15 +31,13 @@ description: "The half of the Order of the Scourge that follows Paralictor Ivo E
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | minor |
-> | **Citadel** | [[Citadel Demain]] |
 > | **Lictor** | [[Ivo Elliendo]] (by royal appointment) |
+> | **Citadel** | [[Citadel Demain]] |
 > | **Focus** | Hunting corruption and theft |
 > | **[[Reckonings\|Reckoning]]** | Lashing oneself with a scourge or whip |
 > | **Stance** | Accepted |
+> | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 > *"With anonymity and no consequences, every man becomes a criminal."*
 

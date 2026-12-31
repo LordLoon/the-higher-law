@@ -24,8 +24,7 @@ description: "Dead men saved a farmer from ghouls in northern Isger, then left h
 >
 > | | |
 > |---|---|
-> | **Type** | rumor |
-> | **Region** | [[Isger]] |
+> | **Location** | [[Isger]] |
 > | **Knowledge** | rumor |
 
 > [!rumor] This is rumor

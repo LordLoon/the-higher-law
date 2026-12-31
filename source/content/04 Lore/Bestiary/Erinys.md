@@ -26,7 +26,8 @@ description: "A kind of devil, winged and beautiful, often seen in Cheliax."
 >
 > | | |
 > |---|---|
-> | **Type** | creature |
+> | **Kind** | Devil |
+> | **Found in** | Hell, [[Cheliax]] |
 > | **Knowledge** | common |
 
 A kind of devil, winged and beautiful, often seen in [[Cheliax]]. Contessa [[Lrilatha]], advisor to the queen, is an erinys.

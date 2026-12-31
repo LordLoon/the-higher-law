@@ -26,11 +26,10 @@ description: "The Labor Guild decides who works the docks in Kantaria."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of Menador]] |
-> | **Location** | [[Kantaria Docks]] |
-> | **Connections** | [[Danilo Ferrante]] |
-> | **Knowledge** | regional |
+> | **Kind** | Labor guild |
+> | **Seat** | [[Kantaria Docks]] |
+> | **Notable members** | [[Danilo Ferrante]] (factor) |
 > | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 The Labor Guild decides who works the [[Kantaria Docks|docks]] in [[Kantaria]]. It rents the [[Kantaria Outpost]] a storeroom in one of its warehouses, through its factor, [[Danilo Ferrante]]. It posts work on the Lamplighters' board.

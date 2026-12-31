@@ -26,11 +26,10 @@ description: "The guild's only presence in Nidal is a single discreet contact in
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Nidal |
-> | **Location** | [[Nisroch]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | lamplighter |
+> | **Kind** | Lamplighter contact |
+> | **Seat** | [[Nisroch]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | lamplighter |
 
 The guild's only presence in [[Nidal]] is a single discreet contact in the port of [[Nisroch]]. Work in Nidal is rare and strange, often tangled with things from the lightless [[Uskwood]].

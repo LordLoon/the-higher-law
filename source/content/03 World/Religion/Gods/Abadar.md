@@ -28,11 +28,12 @@ description: "The patient god of cities, law, merchants and wealth, who seeks to
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Master of the First Vault, The Gold-Fisted, Judge of the Gods |
-> | **Knowledge** | common |
 > | **Areas of concern** | Cities, law, merchants, wealth |
-> | **Standing** | Legal |
+> | **Symbol** | A golden key |
+> | **Realm** | The First Vault, in Axis |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/abadar-2.webp" alt="Abadar." loading="lazy"/><figcaption>Abadar.</figcaption></figure>
 

@@ -30,13 +30,12 @@ description: "Nine years independent."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Avistan]] |
-> | **Knowledge** | common |
-> | **Faction tier** | major |
 > | **Leader** | [[Jilia Bainilus]] |
 > | **Seat** | [[Kintargo]] |
 > | **Goals** | Stay free; officially neutral |
+> | **Status** | Independent since 4717 |
+> | **Faction tier** | major |
+> | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-ravounel\|Show on the Atlas]] |
 
 Nine years independent. Once [[Cheliax]]'s northernmost archduchy, Ravounel broke free in 4717 when adventurers found a centuries-old error in Cheliax's founding documents (see [[Kintargo Contract]]). Its capital, [[Kintargo]], the Silver City, is an Arcadian port known for its art.

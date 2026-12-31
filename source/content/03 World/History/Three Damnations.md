@@ -26,7 +26,7 @@ description: "The three contracts Abrogail Thrune I made on her way to power."
 >
 > | | |
 > |---|---|
-> | **Type** | event |
+> | **Outcome** | The [[Thrune Ascendancy]] |
 > | **Knowledge** | common |
 
 The three contracts [[Abrogail Thrune I]] made on her way to power. The first was the pact with Hell that won the [[Thrune Ascendancy]]. The third Damnation is still unknown. Together they gave [[House Thrune]] its name, the Thrice-Damned House.

@@ -27,7 +27,9 @@ description: "A gnome city whose builders worked on the Aspodean Wall for decade
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | common |
+> | **Place type** | Gnome city |
 > | **Atlas** | [[The Atlas#at-brastlewark\|Show on the Atlas]] |
 
 A gnome city whose builders worked on the [[Aspodean Wall]] for decades.

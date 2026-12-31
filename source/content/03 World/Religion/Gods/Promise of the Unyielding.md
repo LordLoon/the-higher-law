@@ -25,7 +25,7 @@ description: "The herald of Arazni, and patron saint of the Order of the Yoke."
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
+> | **Titles** | Herald of [[Arazni]]; patron saint of the [[Order of the Yoke]]; Hand of the Inheritor, herald of [[Iomedae]] (former) |
 > | **Knowledge** | regional |
 
 The herald of [[Arazni]], and patron saint of the [[Order of the Yoke]].

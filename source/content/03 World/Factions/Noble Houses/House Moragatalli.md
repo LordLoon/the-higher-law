@@ -26,9 +26,9 @@ description: "A minor house of Longmarch that stayed neutral in the civil war."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Status** | destroyed |
-> | **Knowledge** | common |
+> | **Archduchy** | [[Archduchy of Longmarch]] |
+> | **Status** | Destroyed (about 4656 AR) |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor house of Longmarch that stayed neutral in the [[Chelaxian Civil War|civil war]]. Around 4656 AR it was mostly wiped out by a fire widely believed to have been set. [[House Thrune]] gave its lands to [[House Fex]].

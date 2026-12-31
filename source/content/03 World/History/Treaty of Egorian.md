@@ -25,7 +25,9 @@ description: "The treaty signed on 19 Calistril 4640 AR that marked the Thrune A
 >
 > | | |
 > |---|---|
-> | **Type** | event |
+> | **Date** | 19 Calistril 4640 AR |
+> | **Place** | [[Egorian]] |
+> | **Outcome** | The worship of [[Asmodeus]] becomes the faith of the state |
 > | **Knowledge** | common |
 
 The treaty signed on 19 Calistril 4640 AR that marked the [[Thrune Ascendancy]]. Its anniversary is Loyalty Day.

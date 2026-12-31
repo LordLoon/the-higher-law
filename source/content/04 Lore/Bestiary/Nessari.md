@@ -26,7 +26,8 @@ description: "A powerful kind of devil, from the lowest layer of Hell."
 >
 > | | |
 > |---|---|
-> | **Type** | creature |
+> | **Kind** | Devil |
+> | **Found in** | The lowest layer of Hell |
 > | **Knowledge** | common |
 
 A powerful kind of devil, from the lowest layer of Hell. General [[Gorthoklek]], advisor to the queen, is a nessari.

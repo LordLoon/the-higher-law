@@ -27,10 +27,12 @@ description: "The state church of Cheliax, devoted to Asmodeus."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Cheliax |
-> | **Knowledge** | common |
+> | **Kind** | State church of [[Cheliax]] |
+> | **Leader** | [[Aspexia Rugatonn]] |
+> | **Seat** | [[Midnight Temple]], [[Egorian]] |
+> | **Faith** | [[Asmodeus]] |
 > | **Faction tier** | major |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/hierarch.webp" alt="A hierarch of Asmodeus." loading="lazy"/><figcaption>A hierarch of Asmodeus.</figcaption></figure>
 

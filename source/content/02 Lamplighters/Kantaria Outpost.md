@@ -28,8 +28,7 @@ description: "Not a chapter: a rented storeroom in a dockside warehouse, a dwarv
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Kantaria]] |
-> | **Factions** | [[The Lamplighters]], [[Labor Guild]] |
-> | **Connections** | [[Otho Ashgrade]], [[Danilo Ferrante]] |
+> | **Major factions** | [[The Lamplighters]], [[Labor Guild]] |
 > | **Knowledge** | regional |
 > | **Place type** | Guild outpost |
 > | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |

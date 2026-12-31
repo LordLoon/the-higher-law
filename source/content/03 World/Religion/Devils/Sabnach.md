@@ -25,10 +25,11 @@ description: "Infernal duke of Phlegethon who builds weapons and engines out of 
 >
 > | | |
 > |---|---|
-> | **Type** | infernal duke |
-> | **Title** | Forgemaster of the Living |
-> | **Home** | The Prototypes, in Phlegethon |
-> | **Areas** | Construction, toil, parasites |
+> | **Titles** | Forgemaster of the Living |
+> | **Rank** | Infernal duke |
+> | **Areas of concern** | Construction, toil, parasites |
+> | **Realm** | The Prototypes, in Phlegethon |
+> | **Knowledge** | common |
 
 An infernal duke who runs the Prototypes, a fortress-workshop in Phlegethon. He and his fifty legions of hamatulas build their engines not from iron but from the souls of the damned: weapons, traps, vehicles, whole fortresses, all of them living and suffering.
 

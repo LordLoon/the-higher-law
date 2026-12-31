@@ -28,6 +28,7 @@ description: "Pirate-held waters where a Chelish war fleet was lost in 4715–47
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Place type** | Pirate-held waters |
 
 Pirate-held waters where a Chelish war fleet was lost in 4715–4716.
 

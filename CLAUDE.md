@@ -20,7 +20,7 @@ A Pathfinder 2e campaign wiki (Cheliax, the Hellfire Crisis era, ~4726 AR). The 
 - `source/content/private/GM - World Bible.md` (gitignored, local only) holds the GM's own vision: themes, tone, voice, what is canon, what is secret, and audit answers. Read it before writing or rewriting any page. Where a page disagrees with it, the bible wins.
 - The GM wrote the build spec the wiki grew from, but much of the wording and many details were filled in by AI. The GM is auditing every page against the bible. Flag invented details as invented; don't add new ones without saying so.
 - Keep pages short: one or two paragraphs for most people and places.
-- Place infoboxes: Type, Location (one linked place; no separate Region row), **Major factions**, Knowledge, Place type, Population, Ruler, **Minor factions** (only those not in Major). A building's Location is its town. Frontmatter keys stay `factions` (major) and `factions_present` (minor).
+- Place infoboxes: Type, Location (one linked place; no separate Region row), **Major factions**, Knowledge, Place type, Population, Ruler, **Minor factions** (only those not in Major), Status, Atlas. A building's Location is its town. Frontmatter keys stay `factions` (major) and `factions_present` (minor).
 - Art captions for in-world paintings use `<em>Title</em>, by <a href="./...">Painter</a>.` (see Jarbati and Matej Bednar).
 
 ## Banned: AI flourishes
@@ -153,7 +153,25 @@ Every sidebar follows the set format for its page type, in this row order. Leave
 
 No Type, Region, Profession, Formerly, House, Home or Connections rows. Birth and death years come only from canon or the GM; never invent one.
 
-**Places:** the row order is under "Place infoboxes" above.
+**Every other type** (GM approved, Dec 2026). Rows in order; Knowledge is last except where shown. No Type, Region or Connections rows outside places.
+
+| Page | Rows |
+|---|---|
+| Faction, guild, church, clan | Kind, Leader, Seat, Part of, Goals, Faith, Allies, Notable members, Status, Faction tier, Knowledge |
+| Nation (`Factions/Nations/`) | Government, Leader, Seat (the capital), Goals, Status, Faction tier, Knowledge, Atlas |
+| Noble house | Rank, Leader, Seat, Archduchy, Known for, Notable members, Status, Faction tier, Knowledge |
+| Hellknight order | Lictor, Citadel, Focus, Reckoning (label links to [[Reckonings]]), Stance, Notable members, Status, Faction tier, Knowledge |
+| God | Titles, Areas of concern, Symbol, Realm, Standing in Cheliax, Status, Knowledge |
+| Devil (`Religion/Devils/`) | Titles, Rank, Areas of concern, Realm, Serves, Once served, Status, Knowledge |
+| Event | Date, Place, Part of, Sides, Outcome, Knowledge |
+| Item | Kind, Maker, Made, Bearer (current, then former), Location, Faith, Status, Knowledge |
+| Creature | Kind, Found in, Knowledge |
+| Concept | Kind, Used by, Date, Knowledge |
+| Rumor | Location, About, Knowledge |
+| Place | Type, Location, Major factions, Knowledge, Place type, Population, Ruler, Minor factions, Status (only if ruined or destroyed), Atlas |
+
+- The Hellbreakers League sits in the Nations folder but uses the faction rows. The Order of the Crux uses the order rows.
+- Gods' symbols and realms come from PathfinderWiki.
 
 ## Interactive features
 

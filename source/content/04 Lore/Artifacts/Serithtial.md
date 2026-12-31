@@ -25,10 +25,10 @@ description: "Iomedae's intelligent sword, borne by Yana since the Halfmortal Wa
 >
 > | | |
 > |---|---|
-> | **Type** | artifact |
-> | **Weapon** | Bastard sword |
+> | **Kind** | Intelligent bastard sword, artifact |
+> | **Bearer** | [[Yana]]; [[Magnus Brightburn]] (former) |
+> | **Location** | Nerosyan, [[Mendev]] |
 > | **Faith** | [[Iomedae]] |
-> | **Bearer** | [[Yana]] |
 > | **Knowledge** | common |
 
 An intelligent bastard sword of [[Iomedae]], made as a weapon against [[Zon-Kuthon]]. It passed through the hands of Lastwall's heroes before the [[Halfmortal War]].

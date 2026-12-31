@@ -28,11 +28,11 @@ description: "A noble house of Westcrown that House Thrune stripped of its title
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
-> | **Notable members** | [[Alexeara Cansellarion]] |
+> | **Seat** | [[Westcrown]] (former) |
 > | **Known for** | The Glorious Reclamation |
+> | **Notable members** | [[Alexeara Cansellarion]] |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A noble house of [[Westcrown]] that [[House Thrune]] stripped of its titles after the [[Chelaxian Civil War|civil war]]. The family fled to [[Isger]] and never stopped hating the regime.
 

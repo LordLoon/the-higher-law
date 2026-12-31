@@ -30,12 +30,10 @@ description: "In 4724 AR Gorum, the Lord in Iron, god of battle, was slain, and 
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4724 AR |
 > | **Place** | All of Golarion |
-> | **Sides** | None |
 > | **Outcome** | Gorum is dead; warshards scattered across the world |
+> | **Knowledge** | common |
 
 In 4724 AR [[Gorum]], the Lord in Iron, god of battle, was slain. His death fell on Golarion as a shower of divine blood and the shattered metal of his living armor. Where the blood pooled, it warped magic and drew the violent and the ambitious. The fragments of his armor, called [[Warshards|warshards]], landed everywhere.
 

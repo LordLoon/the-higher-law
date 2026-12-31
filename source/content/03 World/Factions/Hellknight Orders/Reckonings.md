@@ -26,8 +26,8 @@ description: "The private rites of pain each Hellknight order performs, and what
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
-> | **Factions** | [[Hellknights]] |
+> | **Kind** | Rite of pain |
+> | **Used by** | [[Hellknights]] |
 > | **Knowledge** | regional |
 
 A reckoning is a rite of pain a Hellknight performs to focus the mind, drive out unwanted thoughts, and come closer to the knight their order holds up as its ideal. It is the Hellknight form of an ascetic's flagellation or a paladin's atonement. Every order has its own.

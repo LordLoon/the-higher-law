@@ -26,11 +26,10 @@ description: "The guild's second largest chapter, in Almas, capital of Andoran."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Andoran |
-> | **Location** | [[Almas]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | common |
+> | **Kind** | Lamplighter chapter |
+> | **Seat** | [[Almas]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 The guild's second largest chapter, in [[Almas]], capital of [[Andoran]]. It is young but busy: border escorts, refugee caravans and monsters the war has driven out of the [[Aspodell Mountains]]. The People's Council tolerates a guild born in [[Cheliax]], and the [[Eagle Knights]] watch the membership for Chelish spies.

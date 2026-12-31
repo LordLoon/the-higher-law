@@ -28,11 +28,10 @@ description: "A secret society of halfling smugglers of people, long devoted to 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Cheliax |
-> | **Knowledge** | common |
+> | **Kind** | Secret society |
+> | **Goals** | Free the enslaved and move the wanted out of [[Cheliax]] |
 > | **Faction tier** | moderate |
-> | **Symbol** | A blue bellflower |
+> | **Knowledge** | common |
 
 A secret society of halfling smugglers of people, long devoted to freeing halfling slaves, above all in [[Cheliax]]. It uses its own coded language and a blue bellflower as its sign, and its members know only their immediate contacts, so no captured member can betray many. Its routes run to [[Andoran]] and beyond.
 

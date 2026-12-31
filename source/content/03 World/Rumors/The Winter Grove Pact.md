@@ -24,9 +24,8 @@ description: "The Winter Grove, a ruined druid grove in the southern Barrowood o
 >
 > | | |
 > |---|---|
-> | **Type** | rumor |
 > | **Location** | [[Winter Grove]] |
-> | **Connections** | [[Abrogail Thrune I]], [[House Thrune]] |
+> | **About** | [[Abrogail Thrune I]], [[House Thrune]] |
 > | **Knowledge** | rumor |
 
 > [!rumor] This is rumor

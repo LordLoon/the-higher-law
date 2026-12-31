@@ -25,9 +25,11 @@ description: "The sword of Iomedae, reforged by Magnus Brightburn at Jarbati. Ta
 >
 > | | |
 > |---|---|
-> | **Type** | Holy sword, artifact |
+> | **Kind** | Holy sword, artifact |
 > | **Maker** | [[Iomedae]] |
-> | **Held by** | Unknown |
+> | **Made** | Fused back together in 3826 AR |
+> | **Bearer** | Unknown; [[Magnus Brightburn]] (former) |
+> | **Faith** | [[Iomedae]] |
 > | **Status** | Missing since 4716 |
 > | **Knowledge** | common |
 

@@ -27,9 +27,8 @@ description: "A noble house of Absalom of Chelish blood."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
+> | **Seat** | [[Absalom]] |
 > | **Faction tier** | minor |
-> | **Seat** | Absalom |
+> | **Knowledge** | common |
 
 A noble house of [[Absalom]] of Chelish blood. Its head, Lord Archych, sits on the city's Dock Council.

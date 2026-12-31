@@ -28,11 +28,12 @@ description: "The decisive battle of the civil war, fought near Corentyn, where 
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4639 AR |
+> | **Place** | Near [[Corentyn]] |
+> | **Part of** | The [[Chelaxian Civil War]] |
 > | **Sides** | [[House Thrune]], [[House Davian]] and their allies |
 > | **Outcome** | House Davian broken; House Thrune takes the throne the next year |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-camp-burning.webp" alt="Hellknights in a burning camp." loading="lazy"/><figcaption>Hellknights in a burning camp.</figcaption></figure>
 

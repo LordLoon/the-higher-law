@@ -26,12 +26,11 @@ description: "A Lamplighter party that signed a Taggun Hold silver run and never
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Menador |
-> | **Location** | [[Kantaria]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Status** | missing |
-> | **Knowledge** | regional |
+> | **Kind** | Lamplighter party |
+> | **Seat** | [[Kantaria]] |
+> | **Part of** | [[The Lamplighters]] |
+> | **Status** | Missing |
 > | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 A Lamplighter party that signed a [[Taggun Hold]] silver run and never reported back.

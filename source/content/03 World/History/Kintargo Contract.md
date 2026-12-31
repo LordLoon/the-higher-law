@@ -27,8 +27,9 @@ description: "The infernal contract binding Kintargo and its archduchy to Chelia
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4717 AR |
+> | **Place** | [[Kintargo]] |
+> | **Outcome** | [[Ravounel]] wins its independence |
+> | **Knowledge** | common |
 
 The infernal contract binding [[Kintargo]] and its archduchy to [[Cheliax]]. In 4717 AR adventurers found a centuries-old error in Cheliax's founding documents, and [[Ravounel]] used the loophole to win its independence.

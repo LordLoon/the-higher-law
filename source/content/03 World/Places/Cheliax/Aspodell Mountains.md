@@ -27,7 +27,9 @@ description: "The mountains on Cheliax's eastern border with Andoran."
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | common |
+> | **Place type** | Mountain range |
 > | **Atlas** | [[The Atlas#at-aspodell-mountains\|Show on the Atlas]] |
 
 The mountains on [[Cheliax]]'s eastern border with [[Andoran]].

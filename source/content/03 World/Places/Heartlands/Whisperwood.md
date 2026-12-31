@@ -28,7 +28,7 @@ description: "A forest of the Archduchy of the Heartlands, east of the Fields of
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Archduchy of the Heartlands |
+> | **Location** | [[Archduchy of the Heartlands]] |
 > | **Knowledge** | regional |
 > | **Place type** | Forest |
 > | **Atlas** | [[The Atlas#at-whisperwood\|Show on the Atlas]] |

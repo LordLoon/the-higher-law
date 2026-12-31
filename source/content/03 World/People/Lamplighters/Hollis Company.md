@@ -27,12 +27,11 @@ description: "Four professional Lamplighters from the Mother Chapter in Egorian,
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Menador |
-> | **Location** | [[Kantaria]] |
-> | **Factions** | [[The Lamplighters]], [[Mother Chapter]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | minor |
+> | **Kind** | Lamplighter party |
 > | **Leader** | [[Sabine Hollis]] |
+> | **Seat** | [[Kantaria]] |
+> | **Part of** | [[The Lamplighters]], [[Mother Chapter]] |
+> | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 Four professional Lamplighters from the [[Mother Chapter]] in [[Egorian]], now working out of [[Kantaria]]. They are led by [[Sabine Hollis]].

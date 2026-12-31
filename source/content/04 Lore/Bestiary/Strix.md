@@ -26,7 +26,7 @@ description: "Winged people of the Archduchy of Hellcoast and Ravounel Forest, w
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Ancestry |
 > | **Knowledge** | common |
 
 Winged people of the [[Archduchy of Hellcoast]] and [[Ravounel]] Forest, who guard their homeland from any foreign rule.

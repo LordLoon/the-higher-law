@@ -26,11 +26,10 @@ description: "The city guard and standing army of Korvosa."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Varisia]] |
-> | **Base** | [[Korvosa]] |
-> | **Knowledge** | common |
+> | **Kind** | City guard and army |
+> | **Seat** | Citadel Volshyenek, [[Korvosa]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 The city guard and standing army of [[Korvosa]], headquartered in Citadel Volshyenek. It keeps order in the streets, mans the city walls and trains young officers at its academy. Many sons and daughters of the city's noble houses serve a term in its ranks.
 

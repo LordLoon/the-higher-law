@@ -25,10 +25,11 @@ description: "Infernal duke of Malebolge, Hell's hunter, called the Pack Lord."
 >
 > | | |
 > |---|---|
-> | **Type** | infernal duke |
-> | **Title** | The Pack Lord |
-> | **Home** | Malebolge |
-> | **Areas** | Beasts, hunters, tradition |
+> | **Titles** | The Pack Lord |
+> | **Rank** | Infernal duke |
+> | **Areas of concern** | Beasts, hunters, tradition |
+> | **Realm** | Malebolge |
+> | **Knowledge** | common |
 
 An infernal duke and the most obedient hunter in Hell. He spent centuries in the forges of Malebolge. He appears as an armored, fire-breathing archer with a lion's head and an eagle's talons. Hunters pray to him, and so do the hunted.
 

@@ -31,15 +31,13 @@ description: "Cheliax's premier manhunters."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
-> | **Citadel** | [[Citadel Gheradesca]] |
 > | **Lictor** | [[Uro Adom]] |
+> | **Citadel** | [[Citadel Gheradesca]] |
 > | **Focus** | Bounty hunting and prisons |
 > | **[[Reckonings\|Reckoning]]** | Twisting a chain tight around a forearm or shin with an iron rod |
 > | **Stance** | Schism |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 > *"Some men are born slaves. Some men are born masters. Some men are born Hellknights."*
 

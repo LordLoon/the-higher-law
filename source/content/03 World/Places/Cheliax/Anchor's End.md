@@ -27,6 +27,7 @@ description: "Cheliax's most distant holding, in far Arcadia."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Place type** | Overseas holding |
 
 [[Cheliax]]'s most distant holding, in far Arcadia.
 

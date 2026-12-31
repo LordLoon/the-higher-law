@@ -27,11 +27,9 @@ description: "A minor house of Hinji, in the Archduchy of Longmarch."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Longmarch |
-> | **Location** | [[Hinji]] |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Seat** | [[Hinji]] |
+> | **Archduchy** | [[Archduchy of Longmarch]] |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor house of [[Hinji]], in the [[Archduchy of Longmarch]].

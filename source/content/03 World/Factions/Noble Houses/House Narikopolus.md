@@ -30,15 +30,13 @@ description: "The noble house that rules the Archduchy of Menador from Kantaria,
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Archduchy of Menador |
-> | **Location** | [[Kantaria]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
-> | **Seat** | [[Narikopolus Manor]], [[Kantaria]] |
 > | **Rank** | Archducal house |
+> | **Seat** | [[Narikopolus Manor]], [[Kantaria]] |
 > | **Archduchy** | [[Archduchy of Menador]] |
 > | **Known for** | Deadly archers |
+> | **Notable members** | [[Severin Narikopolus]] |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 The noble house that rules the [[Archduchy of Menador]] from [[Kantaria]], as it has since the 3800s AR. It was loyal to [[House Thrune]] in the [[Chelaxian Civil War|civil war]].
 

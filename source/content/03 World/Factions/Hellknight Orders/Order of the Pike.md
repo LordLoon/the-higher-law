@@ -30,13 +30,13 @@ description: "A minor order of monster hunters."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Lictor** | [[Lesheir Remsaine]] |
+> | **Citadel** | Tower of Ordeial, [[Senara]] |
 > | **Focus** | Hunting monsters |
 > | **[[Reckonings\|Reckoning]]** | Running a bone knife over the skin |
 > | **Stance** | Refused |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 > *"Know the beast. End the beast."*
 

@@ -28,11 +28,12 @@ description: "The dual god of nature, storm and sky and goddess of wave and surf
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Wind and the Waves |
-> | **Knowledge** | common |
 > | **Areas of concern** | Nature, the sea, weather |
-> | **Standing** | Legal |
+> | **Symbol** | A dripping leaf |
+> | **Realm** | None, a wanderer |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/gozreh-smash.webp" alt="The wrath of Gozreh." loading="lazy"/><figcaption>The wrath of Gozreh.</figcaption></figure>
 

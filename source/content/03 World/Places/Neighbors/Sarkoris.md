@@ -27,8 +27,9 @@ description: "The land of clans and witches destroyed when the Worldwound opened
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Place type** | Former nation |
+> | **Location** | [[Avistan]] |
 > | **Knowledge** | common |
+> | **Place type** | Former nation |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/sarkoris-scar.webp" alt="The Sarkoris Scar." loading="lazy"/><figcaption>The Sarkoris Scar.</figcaption></figure>
 

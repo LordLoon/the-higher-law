@@ -25,11 +25,11 @@ description: "A small dwarven clan in Cheliax that worships Asmodeus and gives i
 >
 > | | |
 > |---|---|
-> | **Type** | Dwarven clan |
-> | **Location** | [[Kradden's Hold]] |
+> | **Kind** | Dwarven clan |
+> | **Seat** | [[Kradden's Hold]] |
 > | **Faith** | [[Asmodeus]] |
-> | **Allied with** | [[Order of the Manacle]] |
-> | **Known members** | [[Kradden Ashgrade]] (founder), [[Otho Ashgrade]] |
+> | **Allies** | [[Order of the Manacle]] |
+> | **Notable members** | [[Kradden Ashgrade]] (founder), [[Otho Ashgrade]] |
 > | **Knowledge** | regional |
 
 A small dwarven clan in [[Cheliax]] that worships [[Asmodeus]], based at [[Kradden's Hold]] in the [[Menador Mountains]]. The Ashgrades, led by [[Kradden Ashgrade]], broke away from Clan Molgrade, the smiths and locksmiths of Highhelm in the Five Kings Mountains. They left in 4624 AR, during the [[Chelaxian Civil War]]. Highhelm says they stole from the clan on the way out and paid their way into Cheliax with it, backing [[House Thrune]] before it won the throne. The Ashgrades don't talk about it.

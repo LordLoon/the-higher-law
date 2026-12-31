@@ -28,11 +28,12 @@ description: "The most powerful of Hell's nine archdevils, and the only one to c
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Prince of Darkness, The Dark Prince, King of Hell, Lord of Darkness and Law |
-> | **Knowledge** | common |
 > | **Areas of concern** | Contracts, pride, slavery, tyranny |
-> | **Standing** | State god |
+> | **Symbol** | A red pentagram |
+> | **Realm** | The Catafalque, in Nessus, layer 9 of Hell |
+> | **Standing in Cheliax** | State god |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/asmodeus.webp" alt="Asmodeus." loading="lazy"/><figcaption>Asmodeus.</figcaption></figure>
 

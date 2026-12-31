@@ -31,15 +31,13 @@ description: "The Order of the Scourge fights the lawlessness in mortal hearts w
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Cheliax]] |
-> | **Knowledge** | regional |
-> | **Faction tier** | moderate |
-> | **Citadel** | [[Citadel Demain]] |
 > | **Lictor** | [[Toulon Vidoc]] (contested) |
+> | **Citadel** | [[Citadel Demain]] |
 > | **Focus** | Hunting corruption and theft |
 > | **[[Reckonings\|Reckoning]]** | Lashing oneself with a scourge or whip |
 > | **Stance** | Schism |
+> | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 > *"With anonymity and no consequences, every man becomes a criminal."*
 

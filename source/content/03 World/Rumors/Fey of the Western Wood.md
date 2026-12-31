@@ -24,7 +24,6 @@ description: "Fey live hidden in the western Barrowood."
 >
 > | | |
 > |---|---|
-> | **Type** | rumor |
 > | **Location** | [[Barrowood]] |
 > | **Knowledge** | rumor |
 

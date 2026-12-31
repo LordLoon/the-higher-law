@@ -28,13 +28,12 @@ description: "A nearly defunct order of assassin hunters, founded by King Gaspod
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Lictor** | [[Teodor Laskaris]] |
 > | **Focus** | Hunting assassins |
 > | **[[Reckonings\|Reckoning]]** | A shallow cut to the palm or wrist |
 > | **Stance** | Refused |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 > *"No killer is better than the Scar."*
 

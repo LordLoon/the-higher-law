@@ -28,12 +28,12 @@ description: "The Everbloom, goddess of devotion, hope and uprisings, who stands
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Everbloom |
-> | **Knowledge** | common |
 > | **Areas of concern** | Devotion, hope, uprisings |
-> | **Symbol** | A rose |
-> | **Standing** | Outlawed |
+> | **Symbol** | A rose on a bloody street |
+> | **Realm** | Milani's Garden, in Elysium |
+> | **Standing in Cheliax** | Outlawed |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/milani.webp" alt="Milani." loading="lazy"/><figcaption>Milani.</figcaption></figure>
 

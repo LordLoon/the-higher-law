@@ -27,10 +27,9 @@ description: "Hellknights are not paladins."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Cheliax |
-> | **Knowledge** | regional |
+> | **Kind** | Knightly orders |
 > | **Faction tier** | moderate |
+> | **Knowledge** | regional |
 
 Hellknights are not paladins. They do not care about good or evil, only law. If people will not obey out of decency, they will obey out of fear. They study the armies of Hell and emulate them, most hellknights would say they are a greater force of true Law than even Hell. They judge by results, not methods.
 

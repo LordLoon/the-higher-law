@@ -29,12 +29,11 @@ description: "A narrow nation between mountains that controls the Conerica Strai
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Avistan]] |
-> | **Knowledge** | common |
-> | **Faction tier** | major |
 > | **Seat** | [[Elidir]] |
 > | **Goals** | Hold its new independence |
+> | **Status** | Independent since 4726 |
+> | **Faction tier** | major |
+> | **Knowledge** | common |
 > | **Atlas** | [[The Atlas#at-isger\|Show on the Atlas]] |
 
 A narrow nation between mountains that controls the [[Conerica Straits]], the trade link between [[Cheliax]] and [[Druma]]. For centuries it was valued less as a nation than as a trade corridor, while its hinterlands were stripped and overrun by bandits. It had been a Chelish vassal since 4081, when Cheliax took it from Taldor.

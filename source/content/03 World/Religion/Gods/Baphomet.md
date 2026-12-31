@@ -25,10 +25,11 @@ description: "The demon lord of beasts, labyrinths and minotaurs, whose cult nea
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
-> | **Title** | Demon lord |
+> | **Titles** | Demon lord |
+> | **Areas of concern** | Beasts, labyrinths, minotaurs |
+> | **Symbol** | A brass bull's head |
 > | **Realm** | The Ivory Labyrinth, in the Abyss |
-> | **Standing in [[Cheliax]]** | Outlawed |
+> | **Standing in Cheliax** | Outlawed |
 > | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/baphomet-symbol.webp" alt="The symbol of Baphomet." loading="lazy"/><figcaption>The symbol of Baphomet.</figcaption></figure>

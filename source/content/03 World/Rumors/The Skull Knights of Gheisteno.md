@@ -24,7 +24,6 @@ description: "Three undead in Hellknight armor walk the burned ruin of Citadel G
 >
 > | | |
 > |---|---|
-> | **Type** | rumor |
 > | **Location** | [[Order of the Crux#Citadel Gheisteno\|Citadel Gheisteno]] |
 > | **Knowledge** | rumor |
 

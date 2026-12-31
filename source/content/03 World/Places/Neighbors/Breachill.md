@@ -28,7 +28,7 @@ description: "A small town in eastern Isger, in the foothills of the Five Kings 
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Isger |
+> | **Location** | [[Isger]] |
 > | **Knowledge** | common |
 > | **Place type** | Town |
 > | **Population** | About 1,300 |

@@ -26,9 +26,8 @@ description: "A wealthy family of druids who have tended farms and olive groves 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A wealthy family of druids who have tended farms and olive groves outside [[Westcrown]] for generations. They hold to political neutrality above everything. When the [[Glorious Reclamation]] came, they shut their gates and went to relatives in [[Isger]].
 

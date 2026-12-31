@@ -28,14 +28,13 @@ description: "A minor house that rose by backing House Thrune in the civil war."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | [[Archduchy of the Heartlands]] |
-> | **Location** | [[Longacre]] |
-> | **Status** | unknown |
-> | **Knowledge** | regional |
-> | **Faction tier** | minor |
 > | **Seat** | [[Longacre]] |
+> | **Archduchy** | [[Archduchy of the Heartlands]] |
 > | **Known for** | Thrune loyalty, then treason |
+> | **Notable members** | [[Darellus Fex]] |
+> | **Status** | Unknown |
+> | **Faction tier** | minor |
+> | **Knowledge** | regional |
 
 A minor house that rose by backing [[House Thrune]] in the [[Chelaxian Civil War|civil war]]. As a reward it was given the archbarony of [[Longacre]], with the lands of [[House Moragatalli]].
 

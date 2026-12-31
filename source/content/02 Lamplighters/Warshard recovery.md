@@ -25,7 +25,8 @@ description: "How the Lamplighters treat contracts to recover warshards."
 >
 > | | |
 > |---|---|
-> | **Type** | concept |
+> | **Kind** | Lamplighter contract |
+> | **Used by** | [[The Lamplighters]] |
 > | **Knowledge** | lamplighter |
 
 Contracts to recover [[Warshards|warshards]] go up on Lamplighter boards now and then. They are extremely lethal.

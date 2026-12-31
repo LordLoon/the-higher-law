@@ -28,11 +28,12 @@ description: "The god of enlightenment, self-perfection, knowledge and inner str
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Master of Masters |
-> | **Knowledge** | common |
 > | **Areas of concern** | Enlightenment, self-perfection, knowledge |
-> | **Standing** | Legal |
+> | **Symbol** | An open blue palm |
+> | **Realm** | The Serene Circle, in Axis |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/irori.webp" alt="Irori." loading="lazy"/><figcaption>Irori.</figcaption></figure>
 

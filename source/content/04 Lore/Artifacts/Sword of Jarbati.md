@@ -25,10 +25,10 @@ description: "A holy bastard sword made for Magnus Brightburn by six hands from 
 >
 > | | |
 > |---|---|
-> | **Type** | Holy sword |
-> | **Made in** | [[Jarbati]], during the [[Halfmortal War]] |
-> | **Smith** | Brunus Onyxborn, with five others of the city |
-> | **Bearer** | [[Magnus Brightburn]] |
+> | **Kind** | Holy bastard sword |
+> | **Maker** | Brunus Onyxborn, with five others of the city |
+> | **Made** | In [[Jarbati]], during the [[Halfmortal War]] |
+> | **Bearer** | [[Magnus Brightburn]] (former) |
 > | **Status** | Unknown |
 > | **Knowledge** | common |
 

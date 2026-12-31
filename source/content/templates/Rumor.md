@@ -22,10 +22,10 @@ draft: false
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
 > | **Location** | |
+> | **About** | |
+> | **Knowledge** | |
+
 > [!rumor] This is rumor
 
 What people say.

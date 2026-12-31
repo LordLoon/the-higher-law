@@ -26,11 +26,12 @@ description: "A Queen of the Night: a fallen angel of Erastil who tortures souls
 >
 > | | |
 > |---|---|
-> | **Type** | Queen of the Night |
-> | **Title** | Our Lady of Pain |
-> | **Home** | Spike of Our Lady's Pain, in Caina |
-> | **Areas** | Pain, detachment |
+> | **Titles** | Our Lady of Pain |
+> | **Rank** | Queen of the Night |
+> | **Areas of concern** | Pain, detachment |
+> | **Realm** | Spike of Our Lady's Pain, in Caina |
 > | **Once served** | [[Erastil]] |
+> | **Knowledge** | common |
 
 A Queen of the Night. She was a general of [[Erastil]]. When demons took her brothers, she went into the Abyss alone, caught the demons she blamed, and tortured them for 66 days. She found she liked it, and kept going after she learned they were the wrong demons. When three angels came to tell her that her brothers were safe, she killed them.
 

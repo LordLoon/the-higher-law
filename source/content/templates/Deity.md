@@ -24,12 +24,14 @@ standing: ""
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
+> | **Titles** | |
+> | **Areas of concern** | |
+> | **Symbol** | |
+> | **Realm** | |
+> | **Standing in Cheliax** | |
 > | **Status** | |
-> | **Region** | |
-> | **Location** | |
-> | **Areas** | |
-> | **Standing** | |
+> | **Knowledge** | |
+
 Who the god is.
 
 ## In Cheliax

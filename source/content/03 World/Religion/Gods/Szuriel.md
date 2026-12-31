@@ -28,11 +28,12 @@ description: "The Rider of War, one of the four Horsemen of the Apocalypse who r
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | Rider of War |
-> | **Knowledge** | common |
 > | **Areas of concern** | War, desolation |
-> | **Standing** | Actively hunted (but rising) |
+> | **Symbol** | A pale hand and black sword |
+> | **Realm** | The Cinder Furnace, in Abaddon |
+> | **Standing in Cheliax** | Actively hunted (but rising) |
+> | **Knowledge** | common |
 
 The Rider of War, one of the four Horsemen of the Apocalypse who rule the daemons of Abaddon. She appears as a black-winged woman with bleeding eyes and ragged teeth. Her creed is to end all mortal life through war.
 

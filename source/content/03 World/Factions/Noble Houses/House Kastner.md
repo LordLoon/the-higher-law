@@ -27,10 +27,9 @@ description: "A house with two branches, one in Cheliax and one in Taldor, each 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Known for** | A family feud across borders |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A house with two branches, one in [[Cheliax]] and one in Taldor, each famous for despising the other. The Taldan Kastners define themselves against their Chelish cousins: instead of dealing with devils, they are known as priests, healers and negotiators. The Chelish Kastners hold contracts with more devils than they can count, most of them written by contract devils.
 

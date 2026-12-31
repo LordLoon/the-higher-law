@@ -27,10 +27,10 @@ description: "With no god and no clear successor after the Death of Aroden, the 
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4606–4640 AR |
+> | **Place** | [[Cheliax]] |
 > | **Outcome** | House Thrune takes the throne |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/hellknight-camp-battle.webp" alt="Hellknights at war." loading="lazy"/><figcaption>Hellknights at war.</figcaption></figure>
 

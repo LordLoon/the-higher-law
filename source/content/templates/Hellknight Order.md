@@ -27,15 +27,16 @@ stance: ""
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
-> | **Tier** | |
-> | **Citadel** | |
 > | **Lictor** | |
+> | **Citadel** | |
 > | **Focus** | |
+> | **[[Reckonings\|Reckoning]]** | |
 > | **Stance** | |
+> | **Notable members** | |
+> | **Status** | |
+> | **Faction tier** | |
+> | **Knowledge** | |
+
 The order's creed and what it does.
 
 ## The war

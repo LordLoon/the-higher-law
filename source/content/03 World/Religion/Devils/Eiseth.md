@@ -26,10 +26,11 @@ description: "A Queen of the Night: Hell's Valkyrie, mother of the erinyes, who 
 >
 > | | |
 > |---|---|
-> | **Type** | Queen of the Night |
-> | **Title** | Hell's Valkyrie |
-> | **Home** | Valkyria Reforged, in Dis |
-> | **Areas** | Battle, revenge, wrath |
+> | **Titles** | Hell's Valkyrie |
+> | **Rank** | Queen of the Night |
+> | **Areas of concern** | Battle, revenge, wrath |
+> | **Realm** | Valkyria Reforged, in Dis |
+> | **Knowledge** | common |
 
 A Queen of the Night. She was an angel who murdered her commander for a decision she thought foolish, then fled Heaven before her sentence was read. She found her place in Dis, where [[Dispater]] took her in, though she defies him when she likes.
 

@@ -27,10 +27,9 @@ description: "Rulers of the Barony of Pamiatazova on the Andoren border, much sh
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Seat** | Barony of Pamiatazova |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 Rulers of the Barony of Pamiatazova on the Andoren border, much shrunk since [[Andoran]] broke away; it was once part of the County of Elberwick (see [[Elberwick Family]]). A Fordyce son once won [[Korvosa]]'s annual Breaching Festival, the only person ever to do it, and for a century the house stood among Korvosa's great families.
 

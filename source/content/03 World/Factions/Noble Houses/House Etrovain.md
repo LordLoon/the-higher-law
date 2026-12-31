@@ -26,8 +26,7 @@ description: "A Chelish house with members living in Nidal."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A Chelish house with members living in [[Nidal]].

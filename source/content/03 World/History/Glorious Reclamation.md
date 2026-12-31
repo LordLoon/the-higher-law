@@ -29,11 +29,11 @@ description: "An order of zealous Iomedaean knights in Cheliax that rose in revo
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4715–4716 AR |
+> | **Place** | [[Cheliax]] |
 > | **Sides** | Glorious Reclamation, House Thrune |
 > | **Outcome** | Crushed; leaders executed in 4716 |
+> | **Knowledge** | common |
 
 An order of zealous [[Iomedae|Iomedaean]] knights in [[Cheliax]] that rose in revolt under Iomedae's banner, led by the paladin Lord Marshal [[Alexeara Cansellarion]]. It raided [[Citadel Onus]] for [[Heart's Edge]] and marched toward [[Westcrown]], and came close to breaking the regime before Queen [[Abrogail Thrune II]]'s forces crushed it.
 

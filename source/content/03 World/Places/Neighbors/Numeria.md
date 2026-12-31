@@ -28,6 +28,7 @@ description: "A distant land, home of Charles Logshure."
 > |---|---|
 > | **Type** | place |
 > | **Knowledge** | common |
+> | **Place type** | Distant land |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/numerian-mecha-scorpion.webp" alt="A Kellid warrior fights a machine in Numeria." loading="lazy"/><figcaption>A Kellid warrior fights a machine in Numeria.</figcaption></figure>
 

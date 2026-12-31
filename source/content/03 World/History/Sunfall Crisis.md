@@ -27,9 +27,8 @@ description: "The Baphomet cult's ritual that turned Jarbati into a labyrinth, t
 >
 > | | |
 > |---|---|
-> | **Type** | event |
+> | **Place** | [[Jarbati]] |
 > | **Part of** | The [[Halfmortal War]] |
-> | **Location** | [[Jarbati]] |
 > | **Knowledge** | common |
 
 A ritual of [[Baphomet]]'s cult in the [[Halfmortal War]] that turned [[Jarbati]] into a labyrinth and filled it with demons. The sun seemed to drip from the sky and turned black. It was the worst death toll in the city's history.

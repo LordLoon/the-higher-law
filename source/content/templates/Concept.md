@@ -22,8 +22,8 @@ draft: false
 > [!infobox] {{title}}
 > | | |
 > |---|---|
-> | **Type** | |
-> | **Status** | |
-> | **Region** | |
-> | **Location** | |
+> | **Kind** | |
+> | **Used by** | |
+> | **Date** | |
+> | **Knowledge** | |
 

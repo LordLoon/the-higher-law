@@ -28,11 +28,12 @@ description: "The god of secrets, thievery, poison and murder, worshiped as four
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Reaper of Reputation |
-> | **Knowledge** | common |
 > | **Areas of concern** | Greed, murder, poison, secrets |
-> | **Standing** | Actively hunted |
+> | **Symbol** | A one-eyed mask |
+> | **Realm** | Duskfathom, in Axis |
+> | **Standing in Cheliax** | Actively hunted |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/bring-the-house-down.webp" alt="Norgorber, on the cover of Bring the House Down." loading="lazy"/><figcaption>Norgorber, on the cover of Bring the House Down.</figcaption></figure>
 

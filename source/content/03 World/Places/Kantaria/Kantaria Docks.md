@@ -29,9 +29,9 @@ description: "The river harbor on the Sedna River."
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Kantaria]] |
+> | **Major factions** | [[Labor Guild]] |
 > | **Knowledge** | regional |
 > | **Place type** | River harbor |
-> | **Major factions** | [[Labor Guild]] |
 > | **Minor factions** | [[The Lamplighters]] |
 > | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |
 

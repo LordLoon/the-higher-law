@@ -29,11 +29,10 @@ description: "An ancient house spread across all of Avistan but centered in Chel
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | moderate |
 > | **Known for** | Enormous wealth |
 > | **Notable members** | [[House Jeggare#Pontia Jeggare\|Pontia Jeggare]] |
+> | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 An ancient house spread across all of [[Avistan]] but centered in [[Cheliax]], and one of the wealthiest families on the continent. It helped [[House Thrune]] raise the great temple of [[Asmodeus]] in [[Westcrown]] between 4639 and 4677.
 

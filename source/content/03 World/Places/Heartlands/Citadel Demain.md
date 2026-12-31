@@ -29,7 +29,7 @@ description: "Just west of Egorian, the rebuilt Citadel Demain has been the head
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Egorian]] |
-> | **Factions** | [[Order of the Scourge]] |
+> | **Major factions** | [[Order of the Scourge]] |
 > | **Knowledge** | regional |
 > | **Place type** | Hellknight citadel |
 > | **Atlas** | [[The Atlas#at-citadel-demain\|Show on the Atlas]] |

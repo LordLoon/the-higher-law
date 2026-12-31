@@ -30,11 +30,10 @@ description: "The hills of Devil's Perch and the town of Pezzack, in the far wes
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Cheliax |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | common |
 > | **Place type** | Archduchy (in revolt) |
 > | **Ruler** | [[Marcellus Thurivan]] |
-> | **Notable places** | [[Pezzack]], [[Devil's Perch]], [[Belde]] |
 > | **Atlas** | [[The Atlas#at-archduchy-of-hellcoast\|Show on the Atlas]] |
 
 The hills of [[Devil's Perch]] and the town of [[Pezzack]], in the far west of [[Cheliax]]. Home of the [[Strix|strix]], winged people who guard their homeland from any foreign rule as much as from [[House Thrune]].

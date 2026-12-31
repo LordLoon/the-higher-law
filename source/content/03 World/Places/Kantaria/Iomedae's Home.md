@@ -28,7 +28,6 @@ description: "The narrow two-room stone house where Iomedae lived for her year a
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Kantaria]] |
-> | **Connections** | [[Anselm Coile]] |
 > | **Knowledge** | regional |
 > | **Place type** | Shrine, holy site |
 > | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |

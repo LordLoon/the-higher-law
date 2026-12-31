@@ -28,7 +28,6 @@ description: "A former temple of Asmodeus that the Glorious Reclamation gave to 
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Kantaria]] |
-> | **Connections** | [[Corisande Vell]] |
 > | **Knowledge** | regional |
 > | **Place type** | Shrine of Asmodeus |
 > | **Atlas** | [[The Atlas#at-kantaria\|Show on the Atlas]] |

@@ -26,10 +26,11 @@ description: "A Queen of the Night: a fallen angel of Sarenrae who delights in s
 >
 > | | |
 > |---|---|
-> | **Type** | Queen of the Night |
-> | **Title** | The Ardent Dream |
-> | **Areas** | Temptation, the fall of the good |
+> | **Titles** | The Ardent Dream |
+> | **Rank** | Queen of the Night |
+> | **Areas of concern** | Temptation, the fall of the good |
 > | **Once served** | [[Sarenrae]]; Nocticula, as her second in the Midnight Isles |
+> | **Knowledge** | common |
 
 A Queen of the Night, and a fallen angel of Sarenrae. She enjoys nothing more than watching the good falter and fall into depravity, and she is the greatest temptress among the powers of evil. She has been known to pose as a priestess of a good god to get close to her mark.
 

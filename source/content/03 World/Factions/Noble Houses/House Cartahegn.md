@@ -28,11 +28,10 @@ description: "A minor house that runs a food-trading company in the southern por
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Seat** | Bloodcove |
 > | **Known for** | Food trade |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A minor house that runs a food-trading company in the southern port of Bloodcove, so important there that many would go hungry without it. It competes hard with the [[Aspis Consortium]].
 

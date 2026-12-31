@@ -26,7 +26,9 @@ description: "The capital of Andoran, seat of the People's Council and home of t
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Andoran]] |
 > | **Knowledge** | common |
+> | **Place type** | Capital city |
 > | **Atlas** | [[The Atlas#at-almas\|Show on the Atlas]] |
 
 The capital of [[Andoran]], seat of the People's Council and home of the Lamplighters' [[Almas Chapter]].

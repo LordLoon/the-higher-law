@@ -29,12 +29,11 @@ description: "A Chelish house with a strong presence in Absalom, where it keeps 
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | minor |
 > | **Leader** | [[House Caperina#Annalia Caperina\|Annalia Caperina]] |
-> | **Seat** | Absalom |
+> | **Seat** | [[Absalom]] |
 > | **Known for** | Narrow eyes, high cheekbones |
+> | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 A Chelish house with a strong presence in [[Absalom]], where it keeps a mansion in the Petal District. It is led by its matriarch, [[House Caperina#Annalia Caperina|Annalia Caperina]].
 

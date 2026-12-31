@@ -28,7 +28,7 @@ description: "One of the great mountain ranges of southwestern Avistan."
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | [[Archduchy of Menador]] |
+> | **Location** | [[Archduchy of Menador]] |
 > | **Knowledge** | regional |
 > | **Place type** | Mountain range |
 > | **Atlas** | [[The Atlas#at-menador-mountains\|Show on the Atlas]] |

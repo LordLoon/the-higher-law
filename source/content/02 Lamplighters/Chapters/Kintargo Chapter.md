@@ -26,11 +26,10 @@ description: "Founded before Ravounel broke away from Cheliax, the chapter in Ki
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Region** | Ravounel |
-> | **Location** | [[Kintargo]] |
-> | **Factions** | [[The Lamplighters]] |
-> | **Knowledge** | common |
+> | **Kind** | Lamplighter chapter |
+> | **Seat** | [[Kintargo]] |
+> | **Part of** | [[The Lamplighters]] |
 > | **Faction tier** | minor |
+> | **Knowledge** | common |
 
 Founded before [[Ravounel]] broke away from [[Cheliax]], the chapter in [[Kintargo]] is proof that the guild takes no sides. It is among the guild's busiest. The Silver Council relies on it to cover ground the young government cannot.

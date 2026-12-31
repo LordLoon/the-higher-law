@@ -26,7 +26,9 @@ description: "A town on the Adivian River."
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Adivian River]] |
 > | **Knowledge** | common |
+> | **Place type** | Town |
 > | **Atlas** | [[The Atlas#at-westpool\|Show on the Atlas]] |
 
 A town on the [[Adivian River]].

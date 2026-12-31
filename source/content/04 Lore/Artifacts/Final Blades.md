@@ -26,10 +26,12 @@ description: "The soul-trapping guillotines of Galt, symbols of the Red Revoluti
 >
 > | | |
 > |---|---|
-> | **Type** | Guillotines, artifacts |
-> | **Made** | 4667, for the Revolutionary Council |
-> | **Designer** | Citizen Margaery San Trayne |
-> | **Kept by** | The Gray Gardeners, Galt's executioners |
+> | **Kind** | Guillotines, artifacts |
+> | **Maker** | Citizen Margaery San Trayne (designer) |
+> | **Made** | 4667 AR, for the Revolutionary Council |
+> | **Bearer** | The Gray Gardeners, Galt's executioners (former) |
+> | **Location** | [[Galt]] |
+> | **Status** | Being taken apart; several missing or stolen |
 > | **Knowledge** | common |
 
 The magical guillotines of [[Galt]], and the symbol of its [[Red Revolution]]. A final blade does not only kill. It traps the soul of the person it executes, so that no magic can raise them. Only the Gray Gardeners, Galt's masked executioners, knew the ritual to set a soul free. No one knows how many souls a single blade can hold.

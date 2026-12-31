@@ -26,7 +26,7 @@ description: "The city watch of Chelish cities such as Egorian."
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
+> | **Kind** | City watch |
 > | **Knowledge** | common |
 
 The city watch of Chelish cities such as [[Egorian]].

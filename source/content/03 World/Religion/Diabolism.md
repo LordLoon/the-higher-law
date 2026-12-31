@@ -23,6 +23,11 @@ description: "The philosophy of Cheliax: that Hell is the most ordered and ratio
 > [!infobox] Diabolism
 > ![[chelaxian-devil-binder.jpg]]
 > <span class="thl-art-credit">Art: Carolina Eade, © Paizo Publishing, LLC. Used under Paizo's Fan Content Policy.</span
+>
+> | | |
+> |---|---|
+> | **Kind** | Philosophy |
+> | **Knowledge** | common |
 
 The philosophy of [[Cheliax]]: that Hell is the most ordered and rational society there is, and the right model for mortal society. Diabolists study and copy Hell's hierarchies and structures rather than worshiping any one devil, and the philosophy grants no divine power by itself. Many who start as diabolists end as worshipers of [[Asmodeus]] or the [[Archdevils|archdevils]].
 

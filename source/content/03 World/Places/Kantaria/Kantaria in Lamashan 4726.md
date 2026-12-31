@@ -24,10 +24,9 @@ description: "The situations in town at the start of the campaign."
 > [!infobox] Kantaria in Lamashan 4726
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Location** | [[Kantaria]] |
-> | **Knowledge** | regional |
 > | **Date** | Lamashan 4726 AR |
+> | **Place** | [[Kantaria]] |
+> | **Knowledge** | regional |
 
 The situations in town at the start of the campaign.
 

@@ -24,7 +24,6 @@ description: "A gray-winged griffon kills devil-worshippers, and anyone making s
 >
 > | | |
 > |---|---|
-> | **Type** | rumor |
 > | **Location** | [[Barrowood]] |
 > | **Knowledge** | rumor |
 

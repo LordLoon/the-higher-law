@@ -29,9 +29,9 @@ description: "A ruined Hellknight citadel on the north shore of Lake Sorrow, nea
 > |---|---|
 > | **Type** | place |
 > | **Location** | [[Lake Sorrow]] |
-> | **Status** | destroyed |
 > | **Knowledge** | rumor |
 > | **Place type** | Hellknight citadel (ruined) |
+> | **Status** | Destroyed |
 > | **Atlas** | [[The Atlas#at-citadel-darvhage\|Show on the Atlas]] |
 
 > [!rumor] This is rumor

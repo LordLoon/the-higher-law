@@ -26,7 +26,9 @@ description: "A Hellknight citadel in Isger, taken by the Glorious Reclamation."
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Isger]] |
 > | **Knowledge** | common |
+> | **Place type** | Hellknight citadel |
 
 A Hellknight citadel in [[Isger]], taken by the [[Glorious Reclamation]]. Who holds it now is unknown.
 

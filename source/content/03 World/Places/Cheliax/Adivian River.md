@@ -26,7 +26,9 @@ description: "Flows south from Lake Sorrow past Westpool and East Rikkan into Ge
 > | | |
 > |---|---|
 > | **Type** | place |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | common |
+> | **Place type** | River |
 > | **Atlas** | [[The Atlas#at-adivian-river\|Show on the Atlas]] |
 
 Flows south from [[Lake Sorrow]] past [[Westpool]] and [[East Rikkan]] into [[Gemcrown Bay]] at [[Westcrown]].

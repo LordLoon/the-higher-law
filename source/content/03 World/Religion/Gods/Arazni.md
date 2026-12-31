@@ -28,11 +28,12 @@ description: "The goddess of the abused, of dignity and of unwilling undeath."
 >
 > | | |
 > |---|---|
-> | **Type** | deity |
 > | **Titles** | The Unyielding |
-> | **Knowledge** | common |
 > | **Areas of concern** | The abused, dignity, unwilling undeath |
-> | **Standing** | Legal |
+> | **Symbol** | A winged rapier |
+> | **Realm** | The Fields of Resolve, in Elysium |
+> | **Standing in Cheliax** | Legal |
+> | **Knowledge** | common |
 
 The goddess of the abused, of dignity and of unwilling undeath. Once a mortal adventurer, then the herald of a god who abandoned her, and then the captive lich-queen of the nation of Geb, she broke free in 4719 AR. She scorns those who venerate her, and teaches survival at any cost and never forgiving those who hurt you.
 

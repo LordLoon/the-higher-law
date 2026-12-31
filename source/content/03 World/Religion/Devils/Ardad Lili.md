@@ -25,11 +25,12 @@ description: "A Queen of the Night: a fallen angel of Shelyn, Hell's great seduc
 >
 > | | |
 > |---|---|
-> | **Type** | Queen of the Night |
-> | **Title** | The End of Innocence |
-> | **Home** | The Stainless Caress, in Avernus |
-> | **Areas** | Seduction, snakes, women |
+> | **Titles** | The End of Innocence |
+> | **Rank** | Queen of the Night |
+> | **Areas of concern** | Seduction, snakes, women |
+> | **Realm** | The Stainless Caress, in Avernus |
 > | **Once served** | [[Shelyn]] |
+> | **Knowledge** | common |
 
 A Queen of the Night. She was an angel of [[Shelyn]], sent to inspire artists, and came to hate the lust she saw in them. She began taking their souls for promises she never kept, then killing those who refused her, and followed [[Asmodeus]] into Hell.
 

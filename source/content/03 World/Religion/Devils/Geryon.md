@@ -26,11 +26,12 @@ description: "Archdevil of Stygia, the fifth layer of Hell: heresy, lies, false 
 >
 > | | |
 > |---|---|
-> | **Type** | archdevil |
-> | **Title** | The Serpent |
-> | **Layer** | Stygia, layer 5 of Hell |
-> | **Areas** | Heresy, lies, false teachings |
+> | **Titles** | The Serpent |
+> | **Rank** | Archdevil |
+> | **Areas of concern** | Heresy, lies, false teachings |
+> | **Realm** | Stygia, layer 5 of Hell |
 > | **Serves** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 Lord of Stygia, Hell's frozen swamp, and the source of every great heresy. He appears as a knot of three huge serpents, and even that may be a lie. He devoured 812 other tyrants of Hell, then swore himself to [[Asmodeus]] in [[The Only Vow]]. Whatever he teaches is a truth bent just far enough to damn the believer.
 

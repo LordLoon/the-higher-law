@@ -28,10 +28,10 @@ description: "An unscrupulous trading company headquartered in Ostenso with inte
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
-> | **Faction tier** | moderate |
+> | **Kind** | Trading company |
 > | **Seat** | [[Ostenso]] |
+> | **Faction tier** | moderate |
+> | **Knowledge** | common |
 
 <figure class="thl-wrap right small"><img src="./assets/paizo/aspis-badge.webp" alt="An Aspis agent's bronze badge." loading="lazy"/><figcaption>An Aspis agent's bronze badge.</figcaption></figure>
 

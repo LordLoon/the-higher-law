@@ -26,11 +26,12 @@ description: "Archdevil of Phlegethon, the fourth layer of Hell: desire, adulter
 >
 > | | |
 > |---|---|
-> | **Type** | archdevil |
-> | **Title** | The Pale Kiss |
-> | **Layer** | Phlegethon, layer 4 of Hell |
-> | **Areas** | Desire, adultery, deception |
+> | **Titles** | The Pale Kiss |
+> | **Rank** | Archdevil |
+> | **Areas of concern** | Desire, adultery, deception |
+> | **Realm** | Phlegethon, layer 4 of Hell |
 > | **Serves** | [[Asmodeus]] |
+> | **Knowledge** | common |
 
 Lord of Phlegethon, Hell's burning forges. Asmodeus gave Belial the power to take any shape, and they shift form, species and gender to become whatever a lover most desires. Their symbol is a mask split between comedy and tragedy. Belial deals in desire, and in the betrayals that follow it.
 

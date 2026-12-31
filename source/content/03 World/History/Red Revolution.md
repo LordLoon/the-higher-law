@@ -28,11 +28,10 @@ description: "The uprising of 4667 that overthrew the nobles of Galt and became 
 >
 > | | |
 > |---|---|
-> | **Type** | event |
-> | **Knowledge** | common |
 > | **Date** | 4667–4721 AR |
 > | **Place** | [[Galt]] |
 > | **Outcome** | The nobles fall; decades of purges follow |
+> | **Knowledge** | common |
 
 The uprising of 4667 that overthrew the nobles of [[Galt]] and became a slaughter that lasted for generations.
 

@@ -30,16 +30,15 @@ description: "The Archduchy of Menador is named for the Menador Mountains that r
 > | | |
 > |---|---|
 > | **Type** | place |
-> | **Region** | Cheliax |
+> | **Location** | [[Cheliax]] |
 > | **Knowledge** | regional |
 > | **Place type** | Archduchy |
 > | **Ruler** | [[House Narikopolus]] |
-> | **Notable places** | [[Kantaria]], [[Taggun Hold]], [[Menador Mountains]], [[Citadel Onus]], [[Citadel Enferac]], [[Menador Gap]] |
 > | **Atlas** | [[The Atlas#at-archduchy-of-menador\|Show on the Atlas]] |
 
 The Archduchy of Menador is named for the [[Menador Mountains]] that run across most of it. It is a strip of northern [[Cheliax]] reaching from [[Devil's Perch]] in the west to [[Isger]] in the east, along the nation's northern border. The [[Barrowood]], the [[Fields of Chelam]] and the [[Whisperwood]] mark its southern edge.
 
-Menador is the religious homeland of Cheliax and home to scores of Hellknights hardened by the land: the [[Order of the Yoke]] at [[Citadel Onus]] and the [[Order of the Gate]] at [[Citadel Enferac]].
+Menador is the religious homeland of Cheliax and home to scores of Hellknights hardened by the land: the [[Order of the Yoke]] at [[Citadel Onus]] and the [[Order of the Gate]] at [[Citadel Enferac]]. The dwarven town of [[Taggun Hold]] mines its silver. The [[Menador Gap]], its pass to Ravounel, was destroyed in 4717.
 
 It is ruled from [[Kantaria]], on the [[Sedna River]] north of the Barrowood, by [[House Narikopolus]], under [[House Thrune]]. The family has held it since the 3800s AR and is now in [[Egorian]] for the war.
 

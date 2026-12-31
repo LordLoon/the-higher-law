@@ -15,6 +15,23 @@ publish: false
 draft: true
 ---
 
+> [!infobox] {{title}}
+> ![[placeholder.svg]]
+>
+> | | |
+> |---|---|
+> | **Titles** | |
+> | **Ancestry** | |
+> | **Status** | |
+> | **Born** | |
+> | **Location** | |
+> | **Factions** | |
+> | **Faith** | |
+> | **Family** | |
+> | **Marks** | |
+> | **Arms** | |
+> | **Knowledge** | |
+
 ## Public bio
 *Approved by the player.*
 

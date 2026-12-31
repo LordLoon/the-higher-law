@@ -27,10 +27,11 @@ description: "A world-spanning society of explorers and lore-hunters based in Ab
 >
 > | | |
 > |---|---|
-> | **Type** | faction |
-> | **Knowledge** | common |
+> | **Kind** | Explorers' society |
+> | **Leader** | The Decemvirate |
+> | **Seat** | [[Absalom]] |
 > | **Faction tier** | moderate |
-> | **Seat** | Absalom |
+> | **Knowledge** | common |
 
 A world-spanning society of explorers and lore-hunters based in [[Absalom]], led by the masked Decemvirate. Pathfinders explore the lesser-seen corners of the world and send their journals back to be collected in the Pathfinder Chronicles.
 

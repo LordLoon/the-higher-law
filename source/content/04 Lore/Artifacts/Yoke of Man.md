@@ -25,11 +25,9 @@ description: "The sword of Magnus Brightburn and the great relic of the Order of
 >
 > | | |
 > |---|---|
-> | **Type** | Relic, sword |
-> | **Order** | [[Order of the Yoke]] |
-> | **First bearer** | [[Magnus Brightburn]] |
-> | **Bearer** | Lictor [[Severin Narikopolus]] |
-> | **Kept at** | [[Citadel Onus]] |
+> | **Kind** | Sword, relic of the [[Order of the Yoke]] |
+> | **Bearer** | Lictor [[Severin Narikopolus]]; [[Magnus Brightburn]] (former) |
+> | **Location** | [[Citadel Onus]] |
 > | **Knowledge** | regional |
 
 The sword of [[Magnus Brightburn]] and the great relic of the [[Order of the Yoke]]. It passes from lictor to lictor, and no one else carries it.
