@@ -54,7 +54,7 @@ Their magic is Milani's. They can take a wound, poison or curse from another cre
 
 A rose dragon's horns, crest and tail grow through its whole life. The tail is the easiest way to judge its age.
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:1rem;clear:both;margin:1rem 0"><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-young.webp" alt="A young rose dragon." loading="lazy"/><figcaption>Young</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-adult.webp" alt="An adult rose dragon." loading="lazy"/><figcaption>Adult</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-ancient.webp" alt="An ancient rose dragon." loading="lazy"/><figcaption>Ancient</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-archdragon.webp" alt="A rose archdragon." loading="lazy"/><figcaption>Archdragon</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:1rem;clear:both;margin:1rem 0"><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-young.webp" alt="A young rose dragon." loading="lazy"/><figcaption>Young</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-adult.webp" alt="An adult rose dragon." loading="lazy"/><figcaption>Adult</figcaption></figure><figure class="thl-wrap" style="width:auto;margin:0"><img src="./assets/art/rose-dragon-ancient.webp" alt="An ancient rose dragon." loading="lazy"/><figcaption>Ancient</figcaption></figure></div>
 
 ### Young
 
@@ -70,4 +70,4 @@ Huge, with thick, layered scales and wings wide enough to cover a crowd. The hor
 
 ### Archdragon
 
-Age alone does not make an archdragon. It is a dragon that has mastered its own magic, and the magic has changed its body. The horns of a rose archdragon branch into a crown of thorns, the plates over its heart open into a rose lit from within, and the bud on its tail blooms.
+None is known to exist.
