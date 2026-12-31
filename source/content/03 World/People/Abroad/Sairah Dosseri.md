@@ -32,6 +32,7 @@ description: "An old lizardfolk rebel blessed by Milani, who spoke for the poor 
 > | **Born** | 4554 AR |
 > | **Factions** | [[Halfmortals]] |
 > | **Faith** | [[Milani]], the Everbloom |
+> | **Family** | Six sons, with [[Penthos Irodine]] |
 > | **Marks** | Milani's golden rose |
 > | **Knowledge** | common |
 
@@ -45,4 +46,4 @@ In her youth she was a rebel. She organized uprisings in Jarbati and riots again
 
 She was already old when the siege ended, and died in 4688. The poor of Jarbati still leave roses at her shrine.
 
-It is rumored that she and [[Penthos Irodine]] were lovers. Neither ever said so, and if it was true, it was never made public.
+Throughout their lives in Jarbati, it was often rumored that she and [[Penthos Irodine]] were lovers. Neither ever admitted it publicly. As both aged, Penthos became father to six boys, one of them with stark white scales like hers, and their parentage became abundantly clear.

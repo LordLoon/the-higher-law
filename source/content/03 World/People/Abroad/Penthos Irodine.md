@@ -32,7 +32,7 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 > | **Born** | 4610 AR |
 > | **Factions** | [[Halfmortals]], House Irodine |
 > | **Faith** | [[Cayden Cailean]] |
-> | **Family** | Penthos Irodine the Elder (father, dead) |
+> | **Family** | Penthos Irodine the Elder (father, dead); six sons, with [[Sairah Dosseri]] |
 > | **Arms** | Kobold's Height, a sword taken from the dragon that ruled his family |
 > | **Knowledge** | common |
 
@@ -46,4 +46,4 @@ For generations a dragon had ruled the Irodines. Penthos killed it and took its 
 
 After the war he went home to rebuild his house. He died in 4683. The Irodines still mint coins with his face on them.
 
-It is rumored that Penthos and [[Sairah Dosseri]] were lovers. Neither ever said so, and if it was true, it was never made public.
+Throughout their lives in Jarbati, it was often rumored that Penthos and [[Sairah Dosseri]] were lovers. Neither ever admitted it publicly. As both aged, Penthos became father to six boys, one of them with stark white scales like Dosseri's, and their parentage became abundantly clear.
