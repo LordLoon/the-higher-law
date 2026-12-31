@@ -44,7 +44,7 @@ description: "The Order of the Yoke operates from Citadel Onus in Menador, a day
 
 The Order of the Yoke operates from [[Citadel Onus]] in [[Archduchy of Menador|Menador]], a day's ride from [[Kantaria]].
 
-[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the Order of the Godclaw, most of whom never came back from the Worldwound, and a band of elite, loyal crusaders of Jarbati known as the [[Mazebreakers]]. He founded it to settle a grudge against the demon lord [[Baphomet]], who had taken his brother [[Decimus Brightburn]], and whose cult nearly destroyed Jarbati in the [[Sunfall Crisis]]. Since about 4723 it has been led by Lictor [[Severin Narikopolus]].
+[[Magnus Brightburn]], a veteran of the Mendevian Crusades, founded it from the remnants of the Order of the Godclaw, most of whom never came back from the Worldwound, and a band of elite, loyal crusaders of Jarbati known as the [[Mazebreakers]]. He founded it to settle a grudge against the demon lord [[Baphomet]], who had taken his brother [[Decimus Brightburn]], and whose cult nearly destroyed Jarbati in the [[Sunfall Crisis]]. Since 4723 it has been led by Lictor [[Severin Narikopolus]].
 
 > *"We men are beasts of burden. We struggle, and by that struggle we are made righteous."*
 
@@ -88,7 +88,7 @@ Keeping [[Asmodeus]] among the five gods was the price of the charter. Magnus di
 
 **The Menador Gap.** The Yoke was at the [[Menador Gap]] in 4717 when it was destroyed, and failed to hold it. The order does not speak of it.
 
-**The founder's death.** Magnus led the order for more than eighty years. He died about 4723; how is not known. He lies in a tomb beneath [[Citadel Onus]].
+**The founder's death.** Magnus led the order for more than eighty years. He died in 4723; how is not known. He lies in a tomb beneath [[Citadel Onus]].
 
 ## The Yoke of Man
 
@@ -96,7 +96,7 @@ Magnus's sword is the order's great relic, called the [[Yoke of Man]]. It passes
 
 ## Succession
 
-A new lictor must be approved three times: by the order, by the crown, and last by Magnus. The candidate goes down alone into the founder's tomb and claims the Yoke of Man. The rite has been performed once, in about 4723, when Lictor [[Severin Narikopolus]] succeeded Magnus.
+A new lictor must be approved three times: by the order, by the crown, and last by Magnus. The candidate goes down alone into the founder's tomb and claims the Yoke of Man. The rite has been performed once, in 4723, when Lictor [[Severin Narikopolus]] succeeded Magnus.
 
 ## The war
 

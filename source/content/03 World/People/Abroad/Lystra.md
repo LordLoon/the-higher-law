@@ -28,7 +28,8 @@ description: "A strix of Jarbati, one of the Halfmortals, who rang the Bell of M
 > |---|---|
 > | **Titles** | The Bell-Ringer; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Strix |
-> | **Status** | Dead |
+> | **Status** | Dead (4672 AR, age 61) |
+> | **Born** | 4611 AR |
 > | **Factions** | [[Halfmortals]] |
 > | **Faith** | [[Desna]] |
 > | **Marks** | The golden butterfly of Desna; wings torn to stumps by hellhounds |
@@ -42,4 +43,4 @@ A strix of [[Jarbati]] and one of the [[Halfmortals]] who held the city through 
 
 The war took her brother, her wings, and once her life. She was brought back. In the last days of the siege she found the lost Bell of Mercy of her ancestors, repaired it, and rang it for the first time in ages. The strix say it called them home.
 
-After Jarbati she traveled widely. Strix do not live long, and she died decades ago, among her people. Where she is buried, they do not say.
+After Jarbati she traveled widely. Strix do not live long, and she died in 4672, among her people. Where she is buried, they do not say.

@@ -18,7 +18,7 @@ hidden: false
 publish: true
 draft: false
 profession: "Lictor of the Order of the Yoke"
-description: "The third son of House Narikopolus, trained in the Order of the Rack, and since about 4723 lictor of the Order of the Yoke."
+description: "The third son of House Narikopolus, trained in the Order of the Rack, and since 4723 lictor of the Order of the Yoke."
 ---
 
 > [!infobox] Severin Narikopolus
@@ -32,7 +32,7 @@ description: "The third son of House Narikopolus, trained in the Order of the Ra
 > | **Factions** | [[Order of the Yoke]], [[House Narikopolus]], [[Order of the Rack]] (former) |
 > | **Knowledge** | regional |
 
-The third son of [[House Narikopolus]], which rules [[Archduchy of Menador|Menador]] from [[Kantaria]], and since about 4723 lictor of the [[Order of the Yoke]]. He is about thirty-four. Like every Narikopolus child he has drawn a bow since the age of six, and he is a fine archer.
+The third son of [[House Narikopolus]], which rules [[Archduchy of Menador|Menador]] from [[Kantaria]], and since 4723 lictor of the [[Order of the Yoke]]. He is about thirty-four. Like every Narikopolus child he has drawn a bow since the age of six, and he is a fine archer.
 
 He did not come up through the Yoke. He earned his spurs in the [[Order of the Rack]] at [[Citadel Rivad]], and as a young armiger he was among the Hellknights who took Kantaria back from the [[Glorious Reclamation]] in 4716.
 

@@ -29,6 +29,7 @@ description: "The Dawnshield. A one-eyed dwarf of Jarbati whom Iomedae chose as 
 > | **Titles** | Herald of [[Iomedae]]; The Dawnshield; Knight of the Sun; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Dwarf |
 > | **Status** | Alive, a mortal herald |
+> | **Born** | 4581 AR (age 145) |
 > | **Factions** | [[Halfmortals]] |
 > | **Faith** | [[Iomedae]] |
 > | **Family** | Brunus Onyxborn (father), smith of Soot Street; Arco Onyxborn (brother, dead) |

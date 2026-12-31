@@ -7,7 +7,7 @@ region: ""
 location: ""
 factions: ["[[Irori]]"]
 connections: ["[[Halfmortals]]"]
-status: "unknown"
+status: "alive"
 knowledge: "common"
 canon: "table"
 source: "The Higher Law"
@@ -28,7 +28,8 @@ description: "A half-dwarf blessed by Irori, who left her traitorous family's hi
 > |---|---|
 > | **Titles** | Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Half-dwarf, half-human |
-> | **Status** | Unknown, possibly alive |
+> | **Status** | Alive |
+> | **Born** | 4576 AR (age 150) |
 > | **Factions** | [[Halfmortals]], House Hollowmore (former) |
 > | **Faith** | [[Irori]] |
 > | **Knowledge** | common |
@@ -41,4 +42,4 @@ A half-dwarf, half-human woman and one of the [[Halfmortals]] who held [[Jarbati
 
 Her clan shunned her for her mixed blood. During the siege the Hollowmores, the bloodstone house of the city, were exposed as traitors. She left her family's history behind and made her own. When the [[Sword of Jarbati]] was forged, the bloodstone in its pommel came from her own ring.
 
-She left Jarbati after the war to walk Irori's path. Half-dwarves live long, and she may well be alive. Where she is, no one knows.
+She left Jarbati after the war to walk Irori's path. She is still alive. Where she is, no one knows.

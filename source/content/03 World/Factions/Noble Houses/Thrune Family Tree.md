@@ -40,7 +40,7 @@ The royal line of [[House Thrune]], as far as the court and the common folk know
 >         - [[Druvalia Thrune]] *Second daughter. Admiral and inquisitor; the queen's cousin*
 >     - **UNKNOWN** *Another line*
 >         - [[Velenne Thrune]] *The queen's cousin. Diabolist and negotiator; recently married*
->         - ![[assets/portraits/barzillai-thrune.webp]] [[Barzillai Thrune]] *A distant cousin. High Inquisitor*
+>         - † ![[assets/portraits/barzillai-thrune.webp]] [[Barzillai Thrune]] *A distant cousin. High Inquisitor*
 >         - **Astran Thrune** *High admiral of the navy*
 
 *Click a person to trace their line, or fold a branch with its button. A skull marks the dead. Gaps marked UNKNOWN wait to be filled in. See all the [[Family Trees]].*

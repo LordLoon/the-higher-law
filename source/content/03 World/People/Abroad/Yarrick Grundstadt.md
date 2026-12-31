@@ -28,7 +28,8 @@ description: "A dead crusader of Drezen, raised by the Whispering Way and reclai
 > |---|---|
 > | **Titles** | Councilor of [[Jarbati]] (former); crusader of Drezen (former) |
 > | **Ancestry** | Undead |
-> | **Status** | Unknown |
+> | **Status** | Unknown (died 4613 AR, then raised undead) |
+> | **Born** | About 4577 AR |
 > | **Factions** | [[Halfmortals]] |
 > | **Faith** | [[Torag]] |
 > | **Marks** | Torag's hammer |

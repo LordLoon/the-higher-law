@@ -27,7 +27,8 @@ description: "A veteran of the Mendevian Crusades who founded the Order of the Y
 > | | |
 > |---|---|
 > | **Titles** | Founder and first lictor of the [[Order of the Yoke]] |
-> | **Status** | Dead (about 4723 AR) |
+> | **Status** | Dead (4723 AR, age 118) |
+> | **Born** | 4605 AR, on Ascension Day |
 > | **Location** | [[Citadel Onus]] (tomb) |
 > | **Factions** | [[Order of the Yoke]], [[Halfmortals]] |
 > | **Family** | [[Decimus Brightburn]] (brother, dead) |
@@ -44,6 +45,6 @@ He came south as the [[Chelaxian Civil War|civil war]] ended, knowing [[House Th
 
 <figure class="thl-wrap right small"><img src="./assets/art/citadel-onus.webp" alt="Citadel Onus, where he lies." loading="lazy"/><figcaption>Citadel Onus, where he lies.</figcaption></figure>
 
-He led the Yoke for more than eighty years, long past any natural span. He died about 4723, and how is not known. He lies in a tomb beneath [[Citadel Onus]], where each new lictor goes to claim his sword, the [[Yoke of Man]]. His successor is [[Severin Narikopolus]]. He was an old friend of [[Kragnak Onyxborn]], the herald of Iomedae.
+He led the Yoke for more than eighty years, long past any natural span. He died in 4723, and how is not known. He lies in a tomb beneath [[Citadel Onus]], where each new lictor goes to claim his sword, the [[Yoke of Man]]. His successor is [[Severin Narikopolus]]. He was an old friend of [[Kragnak Onyxborn]], the herald of Iomedae.
 
 > *"We aim higher, we aim for the light. For we know the sun will rise with or without us."*

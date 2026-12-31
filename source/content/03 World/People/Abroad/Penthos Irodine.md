@@ -28,7 +28,8 @@ description: "A golden kobold of House Irodine, blessed by Cayden Cailean, who s
 > |---|---|
 > | **Titles** | The Younger; banker; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Kobold, with scales of real gold |
-> | **Status** | Dead |
+> | **Status** | Dead (within the last ten years) |
+> | **Born** | 4610 AR |
 > | **Factions** | [[Halfmortals]], House Irodine |
 > | **Faith** | [[Cayden Cailean]] |
 > | **Family** | Penthos Irodine the Elder (father, dead) |
@@ -43,6 +44,6 @@ A golden kobold of the banking house of Irodine and one of the [[Halfmortals]] w
 
 For generations a dragon had ruled the Irodines. Penthos killed it and took its sword, and gave his blood the freedom to choose its own path. Jarbati loved him for his quick wit and his jokes, and for a courage nobody expected of a kobold.
 
-After the war he went home to rebuild his house. He is thought to have died years ago. The Irodines still mint coins with his face on them.
+After the war he went home to rebuild his house. He died within the last ten years. The Irodines still mint coins with his face on them.
 
 It is rumored that Penthos and [[Sairah Dosseri]] were lovers. Neither ever said so, and if it was true, it was never made public.
