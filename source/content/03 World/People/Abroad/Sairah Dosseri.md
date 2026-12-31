@@ -28,7 +28,7 @@ description: "An old lizardfolk rebel blessed by Milani, who spoke for the poor 
 > |---|---|
 > | **Titles** | Queen of Pauper's Burrow; Councilor of [[Jarbati]] (former) |
 > | **Ancestry** | Lizardfolk, white-scaled |
-> | **Status** | Dead (4717 AR, age 163) |
+> | **Status** | Dead (4688 AR, age 134) |
 > | **Born** | 4554 AR |
 > | **Factions** | [[Halfmortals]] |
 > | **Faith** | [[Milani]], the Everbloom |
@@ -43,6 +43,6 @@ An old, white-scaled lizardfolk woman and one of the [[Halfmortals]] who held [[
 
 In her youth she was a rebel. She organized uprisings in Jarbati and riots against its elite, and she never stopped being one. On the council she spoke for the poor of Pauper's Burrow, who called her their queen. Her most famous uprising was the Night of Broken Casks: the Pauper's Burrow rose against the West End merchants who were hoarding water, broke into their warehouses and cellars, and smashed every cask.
 
-She was already old when the siege ended, and died in 4717. The poor of Jarbati still leave roses at her shrine.
+She was already old when the siege ended, and died in 4688. The poor of Jarbati still leave roses at her shrine.
 
 It is rumored that she and [[Penthos Irodine]] were lovers. Neither ever said so, and if it was true, it was never made public.
