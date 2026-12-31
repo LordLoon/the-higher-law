@@ -58,8 +58,8 @@ The war fought around [[Jarbati]] in the last years of the [[Worldwound|Worldwou
 - [[Magnus Brightburn]] came south with Miron, Renrallie, Tetvalus and the Mazebreakers, and in 4640 founded the [[Order of the Yoke]], with all three Godclaw survivors among its first knights. He died in 4723.
 - [[Yarrick Grundstadt]], a dead crusader raised by the Whispering Way and reclaimed by [[Torag]], went no one knows where.
 - [[Lystra]] traveled widely, and died among her people.
-- [[Penthos Irodine]] went home to rebuild the house of Irodine. He died within the last ten years, and the Irodines still mint coins with his face.
-- [[Sairah Dosseri]] was already old when the siege ended, and died within the last ten years. The poor of Jarbati still leave roses at her shrine.
+- [[Penthos Irodine]] went home to rebuild the house of Irodine. He died in 4721, and the Irodines still mint coins with his face.
+- [[Sairah Dosseri]] was already old when the siege ended, and died in 4717. The poor of Jarbati still leave roses at her shrine.
 - [[Zemila Hollowmore]] left to walk [[Irori]]'s path. Where she is now, no one knows.
 
 Pilgrims of many faiths still travel to Jarbati to see the legacy of the Halfmortals.
