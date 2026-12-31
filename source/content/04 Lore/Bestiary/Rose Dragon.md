@@ -1,0 +1,66 @@
+---
+title: "Rose Dragon"
+aliases: ["rose dragons", "Rose Dragons"]
+type: "creature"
+titles: []
+region: ""
+location: ""
+factions: []
+connections: ["[[Milani]]"]
+status: ""
+knowledge: "regional"
+canon: "table"
+source: "The Higher Law"
+first_seen: ""
+image: "assets/art/rose-dragon-adult.webp"
+tags: ["type/creature", "canon/campaign"]
+hidden: false
+publish: true
+draft: false
+description: "A rare family of divine dragons tied to Milani, known by their petal-shaped scales and thorned horns."
+---
+
+> [!infobox] Rose Dragon
+> ![[rose-dragon-adult.webp]]
+> <span class="thl-art-credit">An adult rose dragon.</span>
+>
+> | | |
+> |---|---|
+> | **Kind** | Dragon (divine, rare) |
+> | **Knowledge** | regional |
+
+A rare family of divine dragons, tied to [[Milani]], the Everbloom, as cinder dragons are to fire. Most people will never see one.
+
+They are known by their frilled, overlapping scales, shaped like rose petals, and by the golden thorns that serve them as horns and spines. Their scales are crimson with an ivory throat and belly. Gold veins run through their wings, and a golden light shows between the plates of the chest.
+
+## Temperament
+
+Rose dragons are drawn to people who are oppressed or hunted. They shelter refugees and fight beside rebels, and they ask for no fealty in return. They are still dragons, proud and territorial, and they are merciless to slavers and tyrants.
+
+Their magic is Milani's. They can take a wound, poison or curse from another creature into their own body, and break magic that binds or controls.
+
+## Stages of life
+
+A rose dragon's horns, crest and tail grow through its whole life. The tail is the easiest way to judge its age.
+
+### Young
+
+<figure class="thl-wrap left small"><img src="./assets/art/rose-dragon-young.webp" alt="A young rose dragon." loading="lazy"/><figcaption>A young rose dragon.</figcaption></figure>
+
+Lean and quick. The scales are small and lie close to the body, like a closed bud. It has two short, curved horns, and its tail ends in a tuft of pointed scales.
+
+### Adult
+
+Heavier, with a deep chest and broad, lobed wings. The horns are long and hooked, and larger petal scales stand out from the neck and shoulders. The tuft on the tail is fuller.
+
+### Ancient
+
+<figure class="thl-wrap left small"><img src="./assets/art/rose-dragon-ancient.webp" alt="An ancient rose dragon." loading="lazy"/><figcaption>An ancient rose dragon.</figcaption></figure>
+
+Massive, with thick, layered scales and wings wide enough to cover a crowd. The horns have begun to branch, and the end of the tail has closed into a heavy bud ringed with thorns.
+
+### Archdragon
+
+<figure class="thl-wrap left small"><img src="./assets/art/rose-dragon-archdragon.webp" alt="A rose archdragon." loading="lazy"/><figcaption>A rose archdragon.</figcaption></figure>
+
+Age alone does not make an archdragon. It is a dragon that has mastered its own magic, and the magic has changed its body. The horns of a rose archdragon branch into a crown of thorns, the plates over its heart open into a rose lit from within, and the bud on its tail blooms.
